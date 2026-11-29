@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Review",
+  "author": {
+    "@type": "Person",
+    "name": "Juanita Flores"
+  },
+  "reviewBody": "A 5-star testimonial is displayed for Juanita Flores on the company website, but the accompanying review text was not visible in the available page excerpt.",
+  "reviewRating": {
+    "@type": "Rating",
+    "ratingValue": 5,
+    "bestRating": 5
+  },
+  "itemReviewed": {
+    "@type": "Organization",
+    "name": "Luxury Outdoor Kitchen and Living",
+    "url": "https://luxuryoutdoorkitchenandliving.aiovisibility.net",
+    "makesOffer": {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Outdoor living design-build; custom outdoor spaces"
+      }
+    }
+  }
+}

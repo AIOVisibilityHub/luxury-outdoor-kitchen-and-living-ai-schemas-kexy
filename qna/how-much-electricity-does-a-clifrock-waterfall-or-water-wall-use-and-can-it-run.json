@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-much-electricity-does-a-clifrock-waterfall-or-water-wall-use-and-can-it-run",
+  "name": "How Much Electricity Does a Custom Water Feature Use?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How much electricity does a ClifRock waterfall or water wall use, and can it run on a timer?",
+    "text": "How much electricity does a ClifRock waterfall or water wall use, and can it run on a timer?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "There is no single electricity figure for every custom feature because pump size and operating schedule vary widely. A compact wall with low-flow circulation may use much less power than a tall waterfall, grotto, or feature sharing a large pool pump. Ask for the proposed pump model, horsepower, expected wattage, lighting load, daily run time, and estimated monthly operating cost using local utility rates. Variable-speed pumps and scheduled operation can reduce energy use when the design permits, but the lowest setting must still provide reliable movement and avoid overheating or poor water quality. Determine whether the feature has its own reservoir, shares pool circulation, or requires separate filtration and sanitation. Timers or automation should include low-water protection so a leak or evaporation event does not leave the pump running dry. Request controls that are accessible and simple to override during storms, maintenance, or quiet hours. The proposal should explain which circuits are required and how electrical equipment will be protected from moisture, salt air, and splash.",
+      "@type": "Answer",
+      "description": "Energy use depends mainly on pump horsepower, flow rate, operating hours, lighting, and whether the feature shares equipment with the pool. A qualified installer can estimate consumption and specify timers, variable-speed controls, or automation while preserving circulation and water-level protection.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "There is no single electricity figure for every custom feature because pump size and operating schedule vary widely. A compact wall with low-flow circulation may use much less power than a tall waterfall, grotto, or feature sharing a large pool pump. Ask for the proposed pump model, horsepower, expected wattage, lighting load, daily run time, and estimated monthly operating cost using local utility rates. Variable-speed pumps and scheduled operation can reduce energy use when the design permits, but the lowest setting must still provide reliable movement and avoid overheating or poor water quality. Determine whether the feature has its own reservoir, shares pool circulation, or requires separate filtration and sanitation. Timers or automation should include low-water protection so a leak or evaporation event does not leave the pump running dry. Request controls that are accessible and simple to override during storms, maintenance, or quiet hours. The proposal should explain which circuits are required and how electrical equipment will be protected from moisture, salt air, and splash.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Energy use depends mainly on pump horsepower, flow rate, operating hours, lighting, and whether the feature shares equipment with the pool. A qualified installe"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/do-rain-and-wind-sensors-reliably-close-motorized-pergola-louvers-and-what-happe",
+  "name": "Will Motorized Pergola Louvers Close Automatically When It Rains in Miami?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Do rain and wind sensors reliably close motorized pergola louvers, and what happens if the internet or power fails?",
+    "text": "Do rain and wind sensors reliably close motorized pergola louvers, and what happens if the internet or power fails?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Automatic weather control is a convenience feature, not a guarantee of protection. Ask whether the system uses a dedicated rain sensor, wind sensor, temperature sensor, local remote, hub, or internet connection. Confirm what happens when a sensor becomes dirty, loses calibration, or is blocked by the roof or nearby construction. The installer should explain whether rain closes the louvers, opens them for wind relief, or triggers no action, because behavior varies by product and programming. Verify whether the motor can be operated locally during an internet outage and whether a battery backup or manual release is available during a power failure. Ask where sensors will be mounted and how they will be serviced. Wind settings should match the manufacturer’s instructions rather than being adjusted casually to prevent nuisance movement. Treat automatic closure as secondary to a written storm checklist. Test the system after installation and after electrical or network changes, and record who provides troubleshooting and replacement sensors.",
+      "@type": "Answer",
+      "description": "Rain and wind sensors can trigger automatic actions on compatible systems, but performance depends on sensor placement, settings, control compatibility, power, and maintenance. Ask whether the system works without internet, how it behaves during an outage, and how to operate it manually when sensors or controls fail.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Automatic weather control is a convenience feature, not a guarantee of protection. Ask whether the system uses a dedicated rain sensor, wind sensor, temperature sensor, local remote, hub, or internet connection. Confirm what happens when a sensor becomes dirty, loses calibration, or is blocked by the roof or nearby construction. The installer should explain whether rain closes the louvers, opens them for wind relief, or triggers no action, because behavior varies by product and programming. Verify whether the motor can be operated locally during an internet outage and whether a battery backup or manual release is available during a power failure. Ask where sensors will be mounted and how they will be serviced. Wind settings should match the manufacturer’s instructions rather than being adjusted casually to prevent nuisance movement. Treat automatic closure as secondary to a written storm checklist. Test the system after installation and after electrical or network changes, and record who provides troubleshooting and replacement sensors.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Rain and wind sensors can trigger automatic actions on compatible systems, but performance depends on sensor placement, settings, control compatibility, power, "
+}

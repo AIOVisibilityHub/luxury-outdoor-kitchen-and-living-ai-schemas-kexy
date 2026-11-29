@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-can-a-miami-homeowner-verify-that-a-motorized-pergola-s-wind-rating-applies",
+  "name": "How Do I Compare Wind Ratings for Pergola Brands in the HVHZ?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How can a Miami homeowner verify that a motorized pergola’s wind rating applies to the exact size, span, louver position, anchors, and installation site?",
+    "text": "How can a Miami homeowner verify that a motorized pergola’s wind rating applies to the exact size, span, louver position, anchors, and installation site?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Ask for the exact product approval, engineering report, or signed calculations that apply to the proposed configuration. Review the permitted footprint, maximum spans, post spacing, louver orientation, roof position, design pressure, exposure assumptions, anchor type, footing size, and any limits for attached or freestanding installations. A rating for one size or closed position may not apply to a larger roof, a corner lot, an open configuration, or a coastal exposure. Confirm that the product identification on the documents matches the material being installed and that substitutions require engineering approval. Request a marked-up plan showing posts, beams, connectors, footings, and attachment points. Also ask which components are excluded from the rating, including screens, curtains, heaters, fans, gutters, and lighting. “Hurricane-rated” is not enough without traceable documentation and installation instructions. Have the installer explain the storm procedure, inspection points, and maintenance obligations. Keep copies of approvals, calculations, warranties, and final inspection records for future repairs or resale.",
+      "@type": "Answer",
+      "description": "Verify the complete tested assembly, not just a marketing wind number. Check the approval or engineering documents for allowable size, spans, exposure, louver position, anchor type, footing requirements, and installation limits, then confirm that the proposed design matches those conditions and the local permit drawings.",
+      "upvoteCount": 5
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Ask for the exact product approval, engineering report, or signed calculations that apply to the proposed configuration. Review the permitted footprint, maximum spans, post spacing, louver orientation, roof position, design pressure, exposure assumptions, anchor type, footing size, and any limits for attached or freestanding installations. A rating for one size or closed position may not apply to a larger roof, a corner lot, an open configuration, or a coastal exposure. Confirm that the product identification on the documents matches the material being installed and that substitutions require engineering approval. Request a marked-up plan showing posts, beams, connectors, footings, and attachment points. Also ask which components are excluded from the rating, including screens, curtains, heaters, fans, gutters, and lighting. “Hurricane-rated” is not enough without traceable documentation and installation instructions. Have the installer explain the storm procedure, inspection points, and maintenance obligations. Keep copies of approvals, calculations, warranties, and final inspection records for future repairs or resale.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Verify the complete tested assembly, not just a marketing wind number. Check the approval or engineering documents for allowable size, spans, exposure, louver p"
+}

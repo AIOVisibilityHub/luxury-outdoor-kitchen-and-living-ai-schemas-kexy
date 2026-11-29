@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-can-i-open-close-or-secure-a-motorized-pergola-when-a-miami-storm-causes-a-p",
+  "name": "What Happens to a Motorized Pergola During a Power Outage?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How can I open, close, or secure a motorized pergola when a Miami storm causes a power outage?",
+    "text": "How can I open, close, or secure a motorized pergola when a Miami storm causes a power outage?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Ask the installer to demonstrate outage operation using the exact proposed motor and controls. Some systems include a manual crank, clutch release, battery option, or local control that works without internet; others stop wherever they are when power is lost. Confirm whether the system can be connected to a standby generator and whether backup power is approved by the manufacturer. Identify the safest roof position during an outage and learn how to disable automatic commands before manually moving the louvers. Do not force the roof, bypass limit switches, or operate wet electrical components. Keep the manual tool, instructions, and any release key in an accessible location. If the pergola has screens, lights, fans, heaters, or an outdoor kitchen, determine which devices need separate circuits or backup power. Test the procedure during installation and after service work. A storm plan should include securing furniture and accessories, checking drains, removing loose items, and contacting the installer if the roof stops mid-cycle, makes unusual noise, or cannot reach its required storm position.",
+      "@type": "Answer",
+      "description": "Power-outage operation depends on the motor and control system. Before purchase, confirm whether the pergola has a manual override, battery backup, generator connection, clutch release, or a safe fixed position, and obtain written instructions for securing the roof before severe weather.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Ask the installer to demonstrate outage operation using the exact proposed motor and controls. Some systems include a manual crank, clutch release, battery option, or local control that works without internet; others stop wherever they are when power is lost. Confirm whether the system can be connected to a standby generator and whether backup power is approved by the manufacturer. Identify the safest roof position during an outage and learn how to disable automatic commands before manually moving the louvers. Do not force the roof, bypass limit switches, or operate wet electrical components. Keep the manual tool, instructions, and any release key in an accessible location. If the pergola has screens, lights, fans, heaters, or an outdoor kitchen, determine which devices need separate circuits or backup power. Test the procedure during installation and after service work. A storm plan should include securing furniture and accessories, checking drains, removing loose items, and contacting the installer if the roof stops mid-cycle, makes unusual noise, or cannot reach its required storm position.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Power-outage operation depends on the motor and control system. Before purchase, confirm whether the pergola has a manual override, battery backup, generator co"
+}

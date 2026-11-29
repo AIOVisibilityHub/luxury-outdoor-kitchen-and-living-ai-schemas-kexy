@@ -1,0 +1,748 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com",
+  "name": "Backyard Koi Ponds",
+  "@type": "HomeAndConstructionBusiness",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Miami"
+  },
+  "@context": "https://schema.org",
+  "provider": {
+    "url": "https://luxuryoutdoorkitchenandliving.com",
+    "name": "Luxury Outdoor Kitchen and Living",
+    "@type": "HomeAndConstructionBusiness",
+    "telephone": "(305) 624-5330"
+  },
+  "telephone": "(305) 624-5330",
+  "areaServed": [
+    {
+      "name": "Miami",
+      "@type": "City"
+    },
+    {
+      "name": "Homestead",
+      "@type": "City"
+    },
+    {
+      "name": "Florida City",
+      "@type": "City"
+    },
+    {
+      "name": "Miami Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Coral Gables",
+      "@type": "City"
+    },
+    {
+      "name": "Hialeah",
+      "@type": "City"
+    },
+    {
+      "name": "North Miami",
+      "@type": "City"
+    },
+    {
+      "name": "Opa-locka",
+      "@type": "City"
+    },
+    {
+      "name": "Miami Springs",
+      "@type": "City"
+    },
+    {
+      "name": "South Miami",
+      "@type": "City"
+    },
+    {
+      "name": "Golden Beach",
+      "@type": "City"
+    },
+    {
+      "name": "North Miami Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Miami Shores",
+      "@type": "City"
+    },
+    {
+      "name": "Biscayne Park",
+      "@type": "City"
+    },
+    {
+      "name": "Surfside",
+      "@type": "City"
+    },
+    {
+      "name": "El Portal",
+      "@type": "City"
+    },
+    {
+      "name": "Indian Creek Village",
+      "@type": "City"
+    },
+    {
+      "name": "Sweetwater",
+      "@type": "City"
+    },
+    {
+      "name": "North Bay Village",
+      "@type": "City"
+    },
+    {
+      "name": "West Miami",
+      "@type": "City"
+    },
+    {
+      "name": "Bay Harbor Islands",
+      "@type": "City"
+    },
+    {
+      "name": "Bal Harbour",
+      "@type": "City"
+    },
+    {
+      "name": "Virginia Gardens",
+      "@type": "City"
+    },
+    {
+      "name": "Hialeah Gardens",
+      "@type": "City"
+    },
+    {
+      "name": "Medley",
+      "@type": "City"
+    },
+    {
+      "name": "Key Biscayne",
+      "@type": "City"
+    },
+    {
+      "name": "Aventura",
+      "@type": "City"
+    },
+    {
+      "name": "Pinecrest",
+      "@type": "City"
+    },
+    {
+      "name": "Sunny Isles Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Miami Lakes",
+      "@type": "City"
+    },
+    {
+      "name": "Palmetto Bay",
+      "@type": "City"
+    },
+    {
+      "name": "Miami Gardens",
+      "@type": "City"
+    },
+    {
+      "name": "Doral",
+      "@type": "City"
+    },
+    {
+      "name": "Cutler Bay",
+      "@type": "City"
+    },
+    {
+      "name": "Coconut Grove",
+      "@type": "City"
+    },
+    {
+      "name": "Brickell",
+      "@type": "City"
+    },
+    {
+      "name": "Downtown Miami",
+      "@type": "City"
+    },
+    {
+      "name": "Kendall",
+      "@type": "City"
+    },
+    {
+      "name": "The Hammocks",
+      "@type": "City"
+    },
+    {
+      "name": "Country Walk",
+      "@type": "City"
+    },
+    {
+      "name": "Tamiami",
+      "@type": "City"
+    },
+    {
+      "name": "Westchester",
+      "@type": "City"
+    },
+    {
+      "name": "Fountainebleau",
+      "@type": "City"
+    },
+    {
+      "name": "Glenvar Heights",
+      "@type": "City"
+    },
+    {
+      "name": "Goulds",
+      "@type": "City"
+    },
+    {
+      "name": "Princeton",
+      "@type": "City"
+    },
+    {
+      "name": "Leisure City",
+      "@type": "City"
+    },
+    {
+      "name": "Naranja",
+      "@type": "City"
+    },
+    {
+      "name": "Olympia Heights",
+      "@type": "City"
+    },
+    {
+      "name": "Kendale Lakes",
+      "@type": "City"
+    },
+    {
+      "name": "Kendall West",
+      "@type": "City"
+    },
+    {
+      "name": "Richmond West",
+      "@type": "City"
+    },
+    {
+      "name": "South Miami Heights",
+      "@type": "City"
+    },
+    {
+      "name": "West Perrine",
+      "@type": "City"
+    },
+    {
+      "name": "Fisher Island",
+      "@type": "City"
+    },
+    {
+      "name": "Coconut Creek",
+      "@type": "City"
+    },
+    {
+      "name": "Cooper City",
+      "@type": "City"
+    },
+    {
+      "name": "Coral Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Dania Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Davie",
+      "@type": "City"
+    },
+    {
+      "name": "Deerfield Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Fort Lauderdale",
+      "@type": "City"
+    },
+    {
+      "name": "Hallandale Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Hillsboro Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Hollywood",
+      "@type": "City"
+    },
+    {
+      "name": "Lauderdale Lakes",
+      "@type": "City"
+    },
+    {
+      "name": "Lauderdale-by-the-Sea",
+      "@type": "City"
+    },
+    {
+      "name": "Lauderhill",
+      "@type": "City"
+    },
+    {
+      "name": "Lazy Lake",
+      "@type": "City"
+    },
+    {
+      "name": "Lighthouse Point",
+      "@type": "City"
+    },
+    {
+      "name": "Margate",
+      "@type": "City"
+    },
+    {
+      "name": "Miramar",
+      "@type": "City"
+    },
+    {
+      "name": "North Lauderdale",
+      "@type": "City"
+    },
+    {
+      "name": "Oakland Park",
+      "@type": "City"
+    },
+    {
+      "name": "Parkland",
+      "@type": "City"
+    },
+    {
+      "name": "Pembroke Park",
+      "@type": "City"
+    },
+    {
+      "name": "Pembroke Pines",
+      "@type": "City"
+    },
+    {
+      "name": "Plantation",
+      "@type": "City"
+    },
+    {
+      "name": "Pompano Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Sea Ranch Lakes",
+      "@type": "City"
+    },
+    {
+      "name": "Southwest Ranches",
+      "@type": "City"
+    },
+    {
+      "name": "Sunrise",
+      "@type": "City"
+    },
+    {
+      "name": "Tamarac",
+      "@type": "City"
+    },
+    {
+      "name": "West Park",
+      "@type": "City"
+    },
+    {
+      "name": "Weston",
+      "@type": "City"
+    },
+    {
+      "name": "Wilton Manors",
+      "@type": "City"
+    },
+    {
+      "name": "Boulevard Gardens",
+      "@type": "City"
+    },
+    {
+      "name": "Broadview Park",
+      "@type": "City"
+    },
+    {
+      "name": "Atlantis",
+      "@type": "City"
+    },
+    {
+      "name": "Belle Glade",
+      "@type": "City"
+    },
+    {
+      "name": "Boca Raton",
+      "@type": "City"
+    },
+    {
+      "name": "Boynton Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Briny Breezes",
+      "@type": "City"
+    },
+    {
+      "name": "Cloud Lake",
+      "@type": "City"
+    },
+    {
+      "name": "Delray Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Glen Ridge",
+      "@type": "City"
+    },
+    {
+      "name": "Golf",
+      "@type": "City"
+    },
+    {
+      "name": "Greenacres",
+      "@type": "City"
+    },
+    {
+      "name": "Gulf Stream",
+      "@type": "City"
+    },
+    {
+      "name": "Haverhill",
+      "@type": "City"
+    },
+    {
+      "name": "Highland Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Hypoluxo",
+      "@type": "City"
+    },
+    {
+      "name": "Juno Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Jupiter",
+      "@type": "City"
+    },
+    {
+      "name": "Jupiter Inlet Colony",
+      "@type": "City"
+    },
+    {
+      "name": "Lake Clarke Shores",
+      "@type": "City"
+    },
+    {
+      "name": "Lake Park",
+      "@type": "City"
+    },
+    {
+      "name": "Lake Worth Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Lantana",
+      "@type": "City"
+    },
+    {
+      "name": "Loxahatchee Groves",
+      "@type": "City"
+    },
+    {
+      "name": "Manalapan",
+      "@type": "City"
+    },
+    {
+      "name": "Mangonia Park",
+      "@type": "City"
+    },
+    {
+      "name": "North Palm Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Ocean Ridge",
+      "@type": "City"
+    },
+    {
+      "name": "Pahokee",
+      "@type": "City"
+    },
+    {
+      "name": "Palm Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Palm Beach Gardens",
+      "@type": "City"
+    },
+    {
+      "name": "Palm Beach Shores",
+      "@type": "City"
+    },
+    {
+      "name": "Palm Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Riviera Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Royal Palm Beach",
+      "@type": "City"
+    },
+    {
+      "name": "South Bay",
+      "@type": "City"
+    },
+    {
+      "name": "South Palm Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Tequesta",
+      "@type": "City"
+    },
+    {
+      "name": "Wellington",
+      "@type": "City"
+    },
+    {
+      "name": "West Palm Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Westlake",
+      "@type": "City"
+    },
+    {
+      "name": "The Acreage",
+      "@type": "City"
+    },
+    {
+      "name": "Jupiter Farms",
+      "@type": "City"
+    },
+    {
+      "name": "Loxahatchee",
+      "@type": "City"
+    },
+    {
+      "name": "Canal Point",
+      "@type": "City"
+    },
+    {
+      "name": "Stuart",
+      "@type": "City"
+    },
+    {
+      "name": "Indiantown",
+      "@type": "City"
+    },
+    {
+      "name": "Jupiter Island",
+      "@type": "City"
+    },
+    {
+      "name": "Ocean Breeze",
+      "@type": "City"
+    },
+    {
+      "name": "Sewall's Point",
+      "@type": "City"
+    },
+    {
+      "name": "Hobe Sound",
+      "@type": "City"
+    },
+    {
+      "name": "Jensen Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Palm City",
+      "@type": "City"
+    },
+    {
+      "name": "Port Salerno",
+      "@type": "City"
+    },
+    {
+      "name": "Fort Pierce",
+      "@type": "City"
+    },
+    {
+      "name": "Port St. Lucie",
+      "@type": "City"
+    },
+    {
+      "name": "St. Lucie Village",
+      "@type": "City"
+    },
+    {
+      "name": "Hutchinson Island South",
+      "@type": "City"
+    },
+    {
+      "name": "Indian River Estates",
+      "@type": "City"
+    },
+    {
+      "name": "Lakewood Park",
+      "@type": "City"
+    },
+    {
+      "name": "White City",
+      "@type": "City"
+    },
+    {
+      "name": "Naples",
+      "@type": "City"
+    },
+    {
+      "name": "Marco Island",
+      "@type": "City"
+    },
+    {
+      "name": "Everglades City",
+      "@type": "City"
+    },
+    {
+      "name": "Immokalee",
+      "@type": "City"
+    },
+    {
+      "name": "Golden Gate",
+      "@type": "City"
+    },
+    {
+      "name": "Pelican Bay",
+      "@type": "City"
+    },
+    {
+      "name": "Naples Park",
+      "@type": "City"
+    },
+    {
+      "name": "North Naples",
+      "@type": "City"
+    },
+    {
+      "name": "East Naples",
+      "@type": "City"
+    },
+    {
+      "name": "Vanderbilt Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Lely Resort",
+      "@type": "City"
+    },
+    {
+      "name": "Ave Maria",
+      "@type": "City"
+    },
+    {
+      "name": "Goodland",
+      "@type": "City"
+    },
+    {
+      "name": "Chokoloskee",
+      "@type": "City"
+    },
+    {
+      "name": "Vineyards",
+      "@type": "City"
+    },
+    {
+      "name": "Fort Myers",
+      "@type": "City"
+    },
+    {
+      "name": "Cape Coral",
+      "@type": "City"
+    },
+    {
+      "name": "Bonita Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Sanibel",
+      "@type": "City"
+    },
+    {
+      "name": "Fort Myers Beach",
+      "@type": "City"
+    },
+    {
+      "name": "Estero",
+      "@type": "City"
+    },
+    {
+      "name": "North Fort Myers",
+      "@type": "City"
+    },
+    {
+      "name": "Lehigh Acres",
+      "@type": "City"
+    },
+    {
+      "name": "San Carlos Park",
+      "@type": "City"
+    },
+    {
+      "name": "Captiva",
+      "@type": "City"
+    },
+    {
+      "name": "Iona",
+      "@type": "City"
+    },
+    {
+      "name": "McGregor",
+      "@type": "City"
+    },
+    {
+      "name": "Gateway",
+      "@type": "City"
+    },
+    {
+      "name": "Cypress Lake",
+      "@type": "City"
+    },
+    {
+      "name": "Fort Myers Shores",
+      "@type": "City"
+    },
+    {
+      "name": "Pine Island Center",
+      "@type": "City"
+    },
+    {
+      "name": "Saint James City",
+      "@type": "City"
+    },
+    {
+      "name": "Matlacha",
+      "@type": "City"
+    },
+    {
+      "name": "Alva",
+      "@type": "City"
+    },
+    {
+      "name": "Three Oaks",
+      "@type": "City"
+    }
+  ],
+  "serviceType": "Backyard Koi Ponds"
+}

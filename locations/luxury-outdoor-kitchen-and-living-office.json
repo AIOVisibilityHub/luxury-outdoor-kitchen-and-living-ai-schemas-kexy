@@ -1,0 +1,14 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com",
+  "name": "Luxury Outdoor Kitchen and Living - Luxury Outdoor Kitchen and Living Office",
+  "@type": "LocalBusiness",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "33004",
+    "addressRegion": "FL",
+    "streetAddress": "1320 Stirling Rd Ste 1B",
+    "addressLocality": "Dania Beach"
+  },
+  "@context": "https://schema.org",
+  "telephone": "(305) 624-5330"
+}

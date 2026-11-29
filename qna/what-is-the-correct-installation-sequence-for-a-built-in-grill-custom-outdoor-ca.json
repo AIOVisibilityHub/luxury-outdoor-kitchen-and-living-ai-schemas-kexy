@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/what-is-the-correct-installation-sequence-for-a-built-in-grill-custom-outdoor-ca",
+  "name": "What Should Be Installed First: Cabinets, Countertops, or Appliances?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "What is the correct installation sequence for a built-in grill, custom outdoor cabinets, stone countertop, and appliances?",
+    "text": "What is the correct installation sequence for a built-in grill, custom outdoor cabinets, stone countertop, and appliances?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "A successful installation starts with the appliance models, not with a generic cabinet opening. First confirm the site, layout, permits, utility loads, drainage, clearances, and manufacturer specifications. Build or prepare the base, then install gas, electrical, water, drainage, and any required conduit or sleeves while access remains open. Complete waterproofing and cabinet or masonry construction before field-templating custom counters. Countertops should be fabricated from verified as-built dimensions and the actual cutout requirements. After counters cure and finishes are protected, set the grill and other appliances, connect utilities, install doors and trim, and complete required inspections. Final commissioning should include gas leak checks, electrical tests, ignition, burner operation, refrigerator ventilation, water flow, drainage, door alignment, and heat-clearance verification. Do not place expensive appliances in a construction area where masonry dust, sealers, or cutting debris can damage controls and finishes. Keep removable panels available until all testing is complete. The written scope should identify who supplies each appliance, who handles delivery damage, who makes cutouts, who performs connections, and who corrects dimensional conflicts discovered after fabrication.",
+      "@type": "Answer",
+      "description": "The typical sequence is design and measurements, permits and utility planning, base construction, rough utilities, waterproofing, cabinet or island installation, field templating, countertop fabrication, appliance placement, connections, inspections, and final testing. Exact order varies by system, but appliance specifications must be confirmed before fabrication.",
+      "upvoteCount": 3
+    },
+    "suggestedAnswer": [
+      {
+        "text": "A successful installation starts with the appliance models, not with a generic cabinet opening. First confirm the site, layout, permits, utility loads, drainage, clearances, and manufacturer specifications. Build or prepare the base, then install gas, electrical, water, drainage, and any required conduit or sleeves while access remains open. Complete waterproofing and cabinet or masonry construction before field-templating custom counters. Countertops should be fabricated from verified as-built dimensions and the actual cutout requirements. After counters cure and finishes are protected, set the grill and other appliances, connect utilities, install doors and trim, and complete required inspections. Final commissioning should include gas leak checks, electrical tests, ignition, burner operation, refrigerator ventilation, water flow, drainage, door alignment, and heat-clearance verification. Do not place expensive appliances in a construction area where masonry dust, sealers, or cutting debris can damage controls and finishes. Keep removable panels available until all testing is complete. The written scope should identify who supplies each appliance, who handles delivery damage, who makes cutouts, who performs connections, and who corrects dimensional conflicts discovered after fabrication.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "The typical sequence is design and measurements, permits and utility planning, base construction, rough utilities, waterproofing, cabinet or island installation"
+}

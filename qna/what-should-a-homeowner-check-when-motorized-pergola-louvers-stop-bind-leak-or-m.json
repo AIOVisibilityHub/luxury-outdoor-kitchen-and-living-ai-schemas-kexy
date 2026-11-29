@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/what-should-a-homeowner-check-when-motorized-pergola-louvers-stop-bind-leak-or-m",
+  "name": "How Do I Repair a Stuck Motorized Pergola Louver?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "What should a homeowner check when motorized pergola louvers stop, bind, leak, or make noise after rain or a power interruption?",
+    "text": "What should a homeowner check when motorized pergola louvers stop, bind, leak, or make noise after rain or a power interruption?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Begin with the safest basic checks: confirm the circuit has power, verify the remote or wall control, check for an active wind or rain lockout, and inspect visible debris without reaching into moving parts. Review the manufacturer’s reset and manual-override instructions. Do not repeatedly cycle a grinding or stalled motor, force a louver with a tool, drill into the frame, or open electrical housings while wet. Record the roof position, error indicator, weather conditions, unusual sound, water leak, and any recent power or network event. A louver may bind because of debris, misalignment, damaged seals, limit settings, a failed motor, structural movement, or an electrical problem. Ask the installer whether the system has a service mode and whether moving it manually can void the warranty. If a storm caused damage, photograph the condition before cleanup and follow the storm-damage reporting procedure. Keep the roof in the manufacturer-approved position and secure the area below it until a qualified technician confirms safe operation.",
+      "@type": "Answer",
+      "description": "First stop repeated commands and check power, controls, visible obstructions, weather conditions, and the manufacturer’s reset procedure. Do not force the louvers or remove covers unless authorized; contact the installer if the motor, limits, wiring, seals, or structural connections may be damaged.",
+      "upvoteCount": 2
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Begin with the safest basic checks: confirm the circuit has power, verify the remote or wall control, check for an active wind or rain lockout, and inspect visible debris without reaching into moving parts. Review the manufacturer’s reset and manual-override instructions. Do not repeatedly cycle a grinding or stalled motor, force a louver with a tool, drill into the frame, or open electrical housings while wet. Record the roof position, error indicator, weather conditions, unusual sound, water leak, and any recent power or network event. A louver may bind because of debris, misalignment, damaged seals, limit settings, a failed motor, structural movement, or an electrical problem. Ask the installer whether the system has a service mode and whether moving it manually can void the warranty. If a storm caused damage, photograph the condition before cleanup and follow the storm-damage reporting procedure. Keep the roof in the manufacturer-approved position and secure the area below it until a qualified technician confirms safe operation.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "First stop repeated commands and check power, controls, visible obstructions, weather conditions, and the manufacturer’s reset procedure. Do not force the louve"
+}

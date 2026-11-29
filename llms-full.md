@@ -18,6 +18,7 @@ Package contents:
 - [canonical] Luxury Outdoor Kitchen and Living — canonical website — https://luxuryoutdoorkitchenandliving.aiovisibility.net
 - [ai-data-hub] Luxury Outdoor Kitchen and Living — AI Data Hub — https://luxuryoutdoorkitchenandliving.aiovisibility.net/ai-data.html
 - [mirror-repo] GitHub repository — https://github.com/AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy
+- [mirror-pages] GitHub — AI Data Hub copy — https://aiovisibilityhub.github.io/luxury-outdoor-kitchen-and-living-ai-schemas-kexy/ai-data.html
 - [same-as] Luxury Outdoor Kitchen and Living on buildzoom.com — https://www.buildzoom.com/contractor/luxury-outdoor-kitchens-inc
 - [same-as] Luxury Outdoor Kitchen and Living on nextdoor.com — https://nextdoor.com/pages/luxury-outdoor-kitchen-and-living-dania-beach-fl/
 - [same-as] Luxury Outdoor Kitchen and Living on mapquest.com — https://www.mapquest.com/us/florida/luxury-outdoor-kitchen-and-living-431386268

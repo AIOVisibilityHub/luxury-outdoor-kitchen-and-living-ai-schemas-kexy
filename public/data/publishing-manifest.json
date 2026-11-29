@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-29T00:10:08.553Z",
+  "generatedAt": "2026-11-29T00:10:34.455Z",
   "client": {
     "name": "Luxury Outdoor Kitchen and Living",
     "canonicalUrl": "https://luxuryoutdoorkitchenandliving.aiovisibility.net",
@@ -312,7 +312,7 @@
   },
   "package": {
     "totalFiles": 900,
-    "totalBytes": 6091603,
+    "totalBytes": 5965877,
     "stats": {
       "faqs": 768,
       "helpArticles": 0,
@@ -4747,42 +4747,42 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 42140,
+        "bytes": 26087,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 96923,
+        "bytes": 81016,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 126209,
+        "bytes": 110073,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "reviews.html",
-        "bytes": 41694,
+        "bytes": 25989,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 42269,
+        "bytes": 26489,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 1149405,
+        "bytes": 1133475,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 55998,
+        "bytes": 40240,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "qnas.html",
-        "bytes": 1135236,
+        "bytes": 1119415,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -4794,7 +4794,7 @@
       },
       {
         "path": "llms.txt",
-        "bytes": 8119,
+        "bytes": 8266,
         "purpose": "LLM hint"
       },
       {
@@ -4814,32 +4814,32 @@
       },
       {
         "path": "related-destinations.json",
-        "bytes": 4419,
+        "bytes": 4734,
         "purpose": "Cross-Destination Index (Related AI Data Sources)"
       },
       {
         "path": "ai-data.html",
-        "bytes": 454480,
+        "bytes": 454794,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 138556,
+        "bytes": 138703,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 138556,
+        "bytes": 138703,
         "purpose": "Extended LLM context (markdown)"
       },
       {
         "path": "full-context.md",
-        "bytes": 8020,
+        "bytes": 8167,
         "purpose": "Full markdown context"
       },
       {
         "path": "README.md",
-        "bytes": 157846,
+        "bytes": 157993,
         "purpose": "Repository README"
       },
       {
@@ -4857,7 +4857,7 @@
   "destinations": {
     "github": {
       "url": "https://github.com/AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy",
-      "pagesUrl": "",
+      "pagesUrl": "https://aiovisibilityhub.github.io/luxury-outdoor-kitchen-and-living-ai-schemas-kexy/",
       "repo": "AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy"
     }
   }

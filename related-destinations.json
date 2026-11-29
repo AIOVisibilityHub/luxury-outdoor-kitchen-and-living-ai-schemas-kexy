@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-29T00:10:08.537Z",
+  "generatedAt": "2026-11-29T00:10:34.444Z",
   "name": "Cross-Destination Index",
   "aliases": [
     "Related AI Data Sources",
@@ -54,6 +54,12 @@
       "url": "https://github.com/AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy"
     },
     {
+      "role": "mirror-pages",
+      "platform": "github",
+      "label": "GitHub — AI Data Hub copy",
+      "url": "https://aiovisibilityhub.github.io/luxury-outdoor-kitchen-and-living-ai-schemas-kexy/ai-data.html"
+    },
+    {
       "role": "same-as",
       "label": "Luxury Outdoor Kitchen and Living on buildzoom.com",
       "url": "https://www.buildzoom.com/contractor/luxury-outdoor-kitchens-inc"
@@ -97,7 +103,7 @@
   "destinations": {
     "github": {
       "url": "https://github.com/AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy",
-      "pagesUrl": "",
+      "pagesUrl": "https://aiovisibilityhub.github.io/luxury-outdoor-kitchen-and-living-ai-schemas-kexy/",
       "repo": "AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy"
     }
   }

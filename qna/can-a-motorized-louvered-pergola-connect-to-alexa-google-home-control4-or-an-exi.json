@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/can-a-motorized-louvered-pergola-connect-to-alexa-google-home-control4-or-an-exi",
+  "name": "Can Motorized Pergola Controls Work With Smart Homes?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Can a motorized louvered pergola connect to Alexa, Google Home, Control4, or an existing Miami smart-home system?",
+    "text": "Can a motorized louvered pergola connect to Alexa, Google Home, Control4, or an existing Miami smart-home system?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Many motorized pergola systems can use a remote, wall switch, mobile app, weather sensors, or a smart-home interface, but compatibility is not universal. Some require a proprietary hub or bridge, while others need a low-voltage control interface or an installer familiar with the home-automation platform. Request the exact motor and controller model, supported platforms, wiring requirements, network requirements, and integration cost. Ask whether the roof can still be operated locally during an internet outage and how safety rules override a voice command. A rain or wind sensor should not be disabled by an automation scene that leaves the roof open. Clarify ownership of the account, passwords, firmware updates, and support after the pergola installer leaves. Confirm whether a future replacement motor will work with the existing controller. The electrical contractor and smart-home integrator should coordinate before walls or ceilings are closed. A simple wall control is valuable as a fallback even when the owner prefers app or voice control.",
+      "@type": "Answer",
+      "description": "Integration depends on the pergola motor, control protocol, bridge, wiring, local network, and smart-home platform. Ask whether basic controls remain available without internet, whether rain and wind sensors override voice commands, and who supports the integration after installation. Confirm compatibility before ordering the roof or electrical equipment.",
+      "upvoteCount": 3
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Many motorized pergola systems can use a remote, wall switch, mobile app, weather sensors, or a smart-home interface, but compatibility is not universal. Some require a proprietary hub or bridge, while others need a low-voltage control interface or an installer familiar with the home-automation platform. Request the exact motor and controller model, supported platforms, wiring requirements, network requirements, and integration cost. Ask whether the roof can still be operated locally during an internet outage and how safety rules override a voice command. A rain or wind sensor should not be disabled by an automation scene that leaves the roof open. Clarify ownership of the account, passwords, firmware updates, and support after the pergola installer leaves. Confirm whether a future replacement motor will work with the existing controller. The electrical contractor and smart-home integrator should coordinate before walls or ceilings are closed. A simple wall control is valuable as a fallback even when the owner prefers app or voice control.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Integration depends on the pergola motor, control protocol, bridge, wiring, local network, and smart-home platform. Ask whether basic controls remain available "
+}

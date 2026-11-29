@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-should-the-gas-water-and-electrical-systems-be-separated-in-a-fire-and-water",
+  "name": "Do Fire-and-Water Features Need Separate Gas and Water Systems?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How should the gas, water, and electrical systems be separated in a fire-and-water feature?",
+    "text": "How should the gas, water, and electrical systems be separated in a fire-and-water feature?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "A fire-and-water feature may look like one unit, but its utilities should be planned as separate systems. The fire side needs a suitable gas source, shutoff valve, regulator or control valve where applicable, ignition and flame-sensing equipment, and safe clearances. The water side needs a basin, pump, suction or reservoir arrangement, return plumbing, filtration or straining, overflow control, and a way to drain the system. Electrical controls should be protected from splash and placed where technicians can reach them without standing in a wet area. Gas controls, wiring, and ignition parts should not sit below areas where water can collect. Ask for access panels and labels for every shutoff. If the feature is tied to a pool automation system, confirm whether the fire function has an independent emergency stop and whether the controls remain usable during a network outage. The contractor should provide a utility diagram before installation. It should identify pipe sizes, equipment locations, drainage, service clearances, and the route of every line. Do not rely on a hidden manifold that cannot be reached after the stone is installed. The final commissioning should test flame failure, water loss, leaks, overflow, electrical protection, and simultaneous operation under normal wind and splash conditions.",
+      "@type": "Answer",
+      "description": "The flame and water functions should use distinct, serviceable systems even when they share one visual structure. The design typically needs a dedicated gas supply with accessible shutoff, a correctly sized pump and plumbing circuit, protected electrical controls, drainage, and physical separation that prevents water from reaching burners, valves, wiring, or ignition components.",
+      "upvoteCount": 5
+    },
+    "suggestedAnswer": [
+      {
+        "text": "A fire-and-water feature may look like one unit, but its utilities should be planned as separate systems. The fire side needs a suitable gas source, shutoff valve, regulator or control valve where applicable, ignition and flame-sensing equipment, and safe clearances. The water side needs a basin, pump, suction or reservoir arrangement, return plumbing, filtration or straining, overflow control, and a way to drain the system. Electrical controls should be protected from splash and placed where technicians can reach them without standing in a wet area. Gas controls, wiring, and ignition parts should not sit below areas where water can collect. Ask for access panels and labels for every shutoff. If the feature is tied to a pool automation system, confirm whether the fire function has an independent emergency stop and whether the controls remain usable during a network outage. The contractor should provide a utility diagram before installation. It should identify pipe sizes, equipment locations, drainage, service clearances, and the route of every line. Do not rely on a hidden manifold that cannot be reached after the stone is installed. The final commissioning should test flame failure, water loss, leaks, overflow, electrical protection, and simultaneous operation under normal wind and splash conditions.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "The flame and water functions should use distinct, serviceable systems even when they share one visual structure. The design typically needs a dedicated gas sup"
+}

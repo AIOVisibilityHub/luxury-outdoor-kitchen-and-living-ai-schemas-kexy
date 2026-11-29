@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-reliable-are-automatic-rain-and-wind-sensors-on-a-motorized-pergola-in-miami",
+  "name": "Can Rain and Wind Sensors Close the Louvers Automatically?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How reliable are automatic rain and wind sensors on a motorized pergola in Miami?",
+    "text": "How reliable are automatic rain and wind sensors on a motorized pergola in Miami?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Weather sensors can improve convenience by closing the roof when rain begins or adjusting it when conditions change. Their performance depends on correct placement, unobstructed exposure, calibration, clean sensing surfaces, control-system compatibility, and reliable power or communication. A sensor may not react instantly to a fast-moving squall, and it cannot predict a hurricane. Ask whether the rain sensor closes the roof fully, whether the wind sensor opens or closes it, and which response the manufacturer recommends. Confirm the trigger thresholds, delay settings, manual override, battery life, and behavior during internet, power, or hub failure. A system connected to a smart-home platform may need local controls that still work when the internet is down. Sensors should be tested and cleaned as part of maintenance. Do not leave valuable furnishings or appliances exposed because an automation rule is enabled. The owner remains responsible for following storm instructions and securing loose items. Obtain the settings in writing, including whether a sensor action can conflict with a scheduled automation or a manual command.",
+      "@type": "Answer",
+      "description": "Rain sensors can close louvers when they detect moisture, while wind sensors may trigger a preset response, but they are not a substitute for storm preparation or supervision. Sensor performance depends on placement, calibration, power, connectivity, and maintenance. Ask what happens during outages, false readings, signal loss, and wind speeds above the system’s operating limit.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Weather sensors can improve convenience by closing the roof when rain begins or adjusting it when conditions change. Their performance depends on correct placement, unobstructed exposure, calibration, clean sensing surfaces, control-system compatibility, and reliable power or communication. A sensor may not react instantly to a fast-moving squall, and it cannot predict a hurricane. Ask whether the rain sensor closes the roof fully, whether the wind sensor opens or closes it, and which response the manufacturer recommends. Confirm the trigger thresholds, delay settings, manual override, battery life, and behavior during internet, power, or hub failure. A system connected to a smart-home platform may need local controls that still work when the internet is down. Sensors should be tested and cleaned as part of maintenance. Do not leave valuable furnishings or appliances exposed because an automation rule is enabled. The owner remains responsible for following storm instructions and securing loose items. Obtain the settings in writing, including whether a sensor action can conflict with a scheduled automation or a manual command.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Rain sensors can close louvers when they detect moisture, while wind sensors may trigger a preset response, but they are not a substitute for storm preparation "
+}

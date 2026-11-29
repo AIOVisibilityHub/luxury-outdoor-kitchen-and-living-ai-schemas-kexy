@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-much-water-loss-should-i-expect-from-a-fire-and-water-spillover-in-south-flo",
+  "name": "How Much Water Does a Fire-and-Water Feature Add to a Pool?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How much water loss should I expect from a fire-and-water spillover in South Florida?",
+    "text": "How much water loss should I expect from a fire-and-water spillover in South Florida?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "There is no single water-loss figure for every fire-and-water feature. Loss depends on the spillway width, water velocity, pump schedule, wind exposure, pool temperature, surrounding air movement, splash containment, and how often the feature operates. Miami’s heat, sun, humidity, and seasonal storms can change the result from week to week. A narrow, low-flow spillover generally loses less water than a wide sheet of water or a feature exposed to strong wind. Runoff that leaves the pool deck may appear to be evaporation, but repeated splash can also affect pool level and chemical balance. The installer should design the return path, overflow, deck slope, and drainage so water does not collect near the home or equipment. Ask for a controllable pump schedule rather than a system that runs continuously. An automatic fill device may maintain the level, but it can conceal a plumbing leak if the feature is not monitored. Record the pool level with the system off and on under similar weather conditions, and investigate unusually rapid loss. Before purchase, request estimated flow rates, pump energy use, operating noise, and maintenance requirements. A properly sized pump and adjustable spillway can provide the desired visual effect without unnecessary water movement or operating cost.",
+      "@type": "Answer",
+      "description": "Water loss depends on spillway width, pump runtime, wind, splash, evaporation, pool temperature, and exposure. A fire-and-water feature can increase evaporation and splash loss, especially in Miami’s heat and wind, so the design should include controllable flow, proper drainage, and a way to distinguish normal loss from a leak.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "There is no single water-loss figure for every fire-and-water feature. Loss depends on the spillway width, water velocity, pump schedule, wind exposure, pool temperature, surrounding air movement, splash containment, and how often the feature operates. Miami’s heat, sun, humidity, and seasonal storms can change the result from week to week. A narrow, low-flow spillover generally loses less water than a wide sheet of water or a feature exposed to strong wind. Runoff that leaves the pool deck may appear to be evaporation, but repeated splash can also affect pool level and chemical balance. The installer should design the return path, overflow, deck slope, and drainage so water does not collect near the home or equipment. Ask for a controllable pump schedule rather than a system that runs continuously. An automatic fill device may maintain the level, but it can conceal a plumbing leak if the feature is not monitored. Record the pool level with the system off and on under similar weather conditions, and investigate unusually rapid loss. Before purchase, request estimated flow rates, pump energy use, operating noise, and maintenance requirements. A properly sized pump and adjustable spillway can provide the desired visual effect without unnecessary water movement or operating cost.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Water loss depends on spillway width, pump runtime, wind, splash, evaporation, pool temperature, and exposure. A fire-and-water feature can increase evaporation"
+}

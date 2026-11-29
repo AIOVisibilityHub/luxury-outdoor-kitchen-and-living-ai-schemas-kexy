@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/can-i-safely-use-an-outdoor-gas-fire-feature-when-it-is-raining-in-miami",
+  "name": "Can a Fire-and-Water Feature Run During Rain?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Can I safely use an outdoor gas fire feature when it is raining in Miami?",
+    "text": "Can I safely use an outdoor gas fire feature when it is raining in Miami?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Light rain does not make every outdoor gas feature unsafe, but operating limits vary by burner, enclosure, ignition system, wind exposure, and drainage. A feature designed for open-air use may tolerate some weather, while a model under a roof or beside a spillway may have different restrictions. Water entering the burner pan, igniter, valve compartment, or electrical controls can cause ignition failure, corrosion, or unsafe operation. Strong wind can disturb the flame, blow heat toward combustible surfaces, or extinguish the burner while gas continues to flow if safety controls fail to respond properly. Heavy rainfall can also overwhelm drainage and cause flooding around the equipment. Follow the manufacturer’s instructions and stop operation during severe rain, high winds, lightning, flooding, or unusual flame behavior. Do not cover a hot feature immediately if the cover is not approved for that purpose. After exposure to flooding or debris, have the system inspected before relighting. Ask the installer about approved covers, rain sensors, automatic shutoff, wind limits, drainage, and restart procedures. A weather-aware control may reduce risk, but it does not replace proper placement, maintenance, and homeowner judgment.",
+      "@type": "Answer",
+      "description": "Rain tolerance depends on the specific burner and control system, but heavy rain, wind, flooding, and water entering the burner area can create unsafe conditions or damage equipment. Follow the manufacturer’s operating limits, shut the feature down during severe weather, and never use it after flooding until it has been inspected.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Light rain does not make every outdoor gas feature unsafe, but operating limits vary by burner, enclosure, ignition system, wind exposure, and drainage. A feature designed for open-air use may tolerate some weather, while a model under a roof or beside a spillway may have different restrictions. Water entering the burner pan, igniter, valve compartment, or electrical controls can cause ignition failure, corrosion, or unsafe operation. Strong wind can disturb the flame, blow heat toward combustible surfaces, or extinguish the burner while gas continues to flow if safety controls fail to respond properly. Heavy rainfall can also overwhelm drainage and cause flooding around the equipment. Follow the manufacturer’s instructions and stop operation during severe rain, high winds, lightning, flooding, or unusual flame behavior. Do not cover a hot feature immediately if the cover is not approved for that purpose. After exposure to flooding or debris, have the system inspected before relighting. Ask the installer about approved covers, rain sensors, automatic shutoff, wind limits, drainage, and restart procedures. A weather-aware control may reduce risk, but it does not replace proper placement, maintenance, and homeowner judgment.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Rain tolerance depends on the specific burner and control system, but heavy rain, wind, flooding, and water entering the burner area can create unsafe condition"
+}

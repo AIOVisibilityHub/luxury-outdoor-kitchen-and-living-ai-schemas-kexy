@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/where-should-lighting-go-on-a-clifrock-waterfall-or-water-wall-so-it-looks-attra",
+  "name": "How Should Lighting Be Designed for a ClifRock Water Feature?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Where should lighting go on a ClifRock waterfall or water wall so it looks attractive without glare or difficult repairs?",
+    "text": "Where should lighting go on a ClifRock waterfall or water wall so it looks attractive without glare or difficult repairs?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Lighting should support the feature’s form rather than turn the entire wall into a bright surface. Concealed or low-angle fixtures can emphasize flowing water and texture, while poorly positioned lights may create glare, reveal every splash mark, or shine toward bedrooms and neighboring properties. During design, show the nighttime views from the pool, kitchen, seating, and house. Specify fixture locations, beam direction, color temperature, transformer placement, cable routes, drainage protection, and replacement access. Ask whether lights can be serviced without draining or dismantling the feature. Underwater or splash-zone components require appropriate protection and careful coordination with electrical work. Use separate controls for the waterfall pump, accent lighting, and general patio lighting so owners can reduce sound or brightness independently. Test the design after dark before finalizing surrounding plants and furniture. Avoid burying connections behind permanent masonry or placing transformers where floodwater can collect. A lighting schedule should also explain expected maintenance and how the system will be shut down during storms or service.",
+      "@type": "Answer",
+      "description": "Place lighting to reveal the water path, texture, edges, and surrounding planting without shining directly into seating areas or homes. Use serviceable fixtures, protected wiring, accessible transformers, and controls that separate feature lighting from general patio lighting.",
+      "upvoteCount": 2
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Lighting should support the feature’s form rather than turn the entire wall into a bright surface. Concealed or low-angle fixtures can emphasize flowing water and texture, while poorly positioned lights may create glare, reveal every splash mark, or shine toward bedrooms and neighboring properties. During design, show the nighttime views from the pool, kitchen, seating, and house. Specify fixture locations, beam direction, color temperature, transformer placement, cable routes, drainage protection, and replacement access. Ask whether lights can be serviced without draining or dismantling the feature. Underwater or splash-zone components require appropriate protection and careful coordination with electrical work. Use separate controls for the waterfall pump, accent lighting, and general patio lighting so owners can reduce sound or brightness independently. Test the design after dark before finalizing surrounding plants and furniture. Avoid burying connections behind permanent masonry or placing transformers where floodwater can collect. A lighting schedule should also explain expected maintenance and how the system will be shut down during storms or service.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Place lighting to reveal the water path, texture, edges, and surrounding planting without shining directly into seating areas or homes. Use serviceable fixtures"
+}

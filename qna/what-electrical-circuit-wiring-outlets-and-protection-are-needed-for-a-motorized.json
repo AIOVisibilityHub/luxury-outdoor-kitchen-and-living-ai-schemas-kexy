@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/what-electrical-circuit-wiring-outlets-and-protection-are-needed-for-a-motorized",
+  "name": "What Electrical Work Does a Motorized Pergola Need?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "What electrical circuit, wiring, outlets, and protection are needed for a motorized pergola with lights and fans in Miami?",
+    "text": "What electrical circuit, wiring, outlets, and protection are needed for a motorized pergola with lights and fans in Miami?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "A motorized roof may need a dedicated circuit or a connection to an existing outdoor circuit, while lights, fans, screens, heaters, refrigerator, ice maker, and cooking equipment can require separate loads. The electrical plan should account for voltage, amperage, circuit protection, grounding, disconnect location, conduit routing, weather exposure, and service access. Ask for a load calculation and a line-item electrical scope. Confirm where the motor controller, outlets, switches, sensors, junction boxes, and emergency controls will be placed. Outdoor components must be rated for their location and protected from rain, condensation, salt, and accidental contact. Wiring should not run through a gutter, post channel, or area that can fill with water unless the system is specifically designed for it. Coordinate electrical work with foundation placement and outdoor-kitchen utilities before concrete is poured. Keep serviceable components accessible rather than sealing them behind permanent finishes. Ask who performs the work, who schedules inspection, and what documentation is provided. Do not use extension cords as a permanent solution for motors or kitchen appliances.",
+      "@type": "Answer",
+      "description": "Electrical needs depend on the motor, controls, lights, fans, heaters, screens, and outdoor-kitchen equipment. Outdoor wiring should use weather-protected components, appropriate grounding and circuit protection, and accessible disconnects installed by a qualified electrical professional. Keep motors and connections out of drainage paths and coordinate wiring before the structure is assembled.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "A motorized roof may need a dedicated circuit or a connection to an existing outdoor circuit, while lights, fans, screens, heaters, refrigerator, ice maker, and cooking equipment can require separate loads. The electrical plan should account for voltage, amperage, circuit protection, grounding, disconnect location, conduit routing, weather exposure, and service access. Ask for a load calculation and a line-item electrical scope. Confirm where the motor controller, outlets, switches, sensors, junction boxes, and emergency controls will be placed. Outdoor components must be rated for their location and protected from rain, condensation, salt, and accidental contact. Wiring should not run through a gutter, post channel, or area that can fill with water unless the system is specifically designed for it. Coordinate electrical work with foundation placement and outdoor-kitchen utilities before concrete is poured. Keep serviceable components accessible rather than sealing them behind permanent finishes. Ask who performs the work, who schedules inspection, and what documentation is provided. Do not use extension cords as a permanent solution for motors or kitchen appliances.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Electrical needs depend on the motor, controls, lights, fans, heaters, screens, and outdoor-kitchen equipment. Outdoor wiring should use weather-protected compo"
+}

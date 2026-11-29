@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/should-i-leave-the-louvers-open-or-closed-when-a-hurricane-or-tropical-storm-app",
+  "name": "Should Louvers Stay Open During a Hurricane?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Should I leave the louvers open or closed when a hurricane or tropical storm approaches Miami?",
+    "text": "Should I leave the louvers open or closed when a hurricane or tropical storm approaches Miami?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "There is no universal storm position for every motorized louvered roof. A closed roof may behave like a large solid surface and create significant uplift, while an open roof may reduce some pressure but expose components to wind and debris. The manufacturer’s instructions should state the permitted position, maximum operating wind, and conditions for locking or securing the louvers. Ask for written storm procedures before installation. Confirm whether the roof has a manual override, how to use it during a power outage, and whether the motor must be disconnected or locked. Remove umbrellas, cushions, screens, lightweight furniture, décor, and other loose items. Do not operate the louvers once wind conditions exceed the stated operating limit. The structure’s design rating is not permission to use the roof as a shelter during a hurricane. Follow official emergency guidance and evacuate when directed. After the storm, inspect posts, anchors, louvers, gutters, wiring, sensors, and drainage before operating the system. Photograph damage and contact the installer or manufacturer rather than forcing a jammed roof.",
+      "@type": "Answer",
+      "description": "The correct storm position depends on the manufacturer’s tested instructions and the project’s engineering. Some systems are designed to reduce pressure with louvers open, while others specify a locked position or require securing the roof. Follow the product manual, stop using the system when wind limits are reached, and remove loose furniture and accessories.",
+      "upvoteCount": 5
+    },
+    "suggestedAnswer": [
+      {
+        "text": "There is no universal storm position for every motorized louvered roof. A closed roof may behave like a large solid surface and create significant uplift, while an open roof may reduce some pressure but expose components to wind and debris. The manufacturer’s instructions should state the permitted position, maximum operating wind, and conditions for locking or securing the louvers. Ask for written storm procedures before installation. Confirm whether the roof has a manual override, how to use it during a power outage, and whether the motor must be disconnected or locked. Remove umbrellas, cushions, screens, lightweight furniture, décor, and other loose items. Do not operate the louvers once wind conditions exceed the stated operating limit. The structure’s design rating is not permission to use the roof as a shelter during a hurricane. Follow official emergency guidance and evacuate when directed. After the storm, inspect posts, anchors, louvers, gutters, wiring, sensors, and drainage before operating the system. Photograph damage and contact the installer or manufacturer rather than forcing a jammed roof.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "The correct storm position depends on the manufacturer’s tested instructions and the project’s engineering. Some systems are designed to reduce pressure with lo"
+}

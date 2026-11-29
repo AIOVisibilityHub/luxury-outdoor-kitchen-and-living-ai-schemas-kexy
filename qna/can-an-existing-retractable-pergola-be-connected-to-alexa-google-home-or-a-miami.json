@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/can-an-existing-retractable-pergola-be-connected-to-alexa-google-home-or-a-miami",
+  "name": "Can a Retractable Pergola Be Retrofitted With Smart Home Controls?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Can an existing retractable pergola be connected to Alexa, Google Home, or a Miami smart-home system?",
+    "text": "Can an existing retractable pergola be connected to Alexa, Google Home, or a Miami smart-home system?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Do not assume a remote-controlled pergola can connect directly to every smart-home platform. Identify the exact motor, receiver, control voltage, communication protocol, and available integration module. Ask whether the system supports position feedback, rain or wind sensors, schedules, scenes, and a manual wall control. Automated closing can improve convenience, but it should not encourage operation during unsafe wind or when furniture, screens, or people obstruct the roof. A smart controller should fail safely during a network outage and preserve local manual control. Confirm whether an electrician is needed and whether adding third-party hardware voids the motor or control warranty. Test commands from inside and outside the home, including power restoration after an outage. For an outdoor kitchen, coordinate lighting, fans, screens, and roof controls so one automation does not trap smoke or operate appliances unexpectedly. Keep the original wiring diagram and account credentials for future service.",
+      "@type": "Answer",
+      "description": "Smart-home compatibility depends on the motor controller, radio protocol, sensors, power supply, and manufacturer-approved integrations. A retrofit may require a bridge, replacement control board, or electrician. Confirm safety limits, manual operation, weather automation, and warranty effects before modifying the system.",
+      "upvoteCount": 2
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Do not assume a remote-controlled pergola can connect directly to every smart-home platform. Identify the exact motor, receiver, control voltage, communication protocol, and available integration module. Ask whether the system supports position feedback, rain or wind sensors, schedules, scenes, and a manual wall control. Automated closing can improve convenience, but it should not encourage operation during unsafe wind or when furniture, screens, or people obstruct the roof. A smart controller should fail safely during a network outage and preserve local manual control. Confirm whether an electrician is needed and whether adding third-party hardware voids the motor or control warranty. Test commands from inside and outside the home, including power restoration after an outage. For an outdoor kitchen, coordinate lighting, fans, screens, and roof controls so one automation does not trap smoke or operate appliances unexpectedly. Keep the original wiring diagram and account credentials for future service.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Smart-home compatibility depends on the motor controller, radio protocol, sensors, power supply, and manufacturer-approved integrations. A retrofit may require "
+}

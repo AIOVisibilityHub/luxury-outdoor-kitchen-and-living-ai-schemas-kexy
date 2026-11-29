@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-can-i-open-or-close-a-motorized-louvered-pergola-when-miami-loses-power",
+  "name": "What Backup Operation Is Available During a Power Outage?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How can I open or close a motorized louvered pergola when Miami loses power?",
+    "text": "How can I open or close a motorized louvered pergola when Miami loses power?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "A power outage can occur during the same storm that creates the greatest need to secure the roof. Before purchase, ask whether the motor has a manual override, emergency crank, battery backup, or connection to a standby generator. Confirm whether the backup operates the entire roof or only releases the motor. Request a written procedure and demonstrate it at handover. The override should be accessible without climbing onto the roof or removing unsafe panels. Ask what happens if the louvers stop halfway, the motor loses synchronization, or water is present near the electrical controls. Do not force the louvers by hand unless the manufacturer expressly permits it. A generator or battery system may require separate electrical planning, weather protection, and maintenance. Make sure the control system does not automatically reopen after power returns if the structure should remain secured. Keep the manual, emergency contact information, and any special tools in a dry, accessible location. Practice the process before hurricane season and include it in the household storm checklist.",
+      "@type": "Answer",
+      "description": "Backup options vary by system and may include a manual override, emergency crank, battery backup, or generator connection. Ask how the roof can be placed in the manufacturer’s storm position without power, where the override is located, and whether using it requires a service technician. Test the procedure before storm season.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "A power outage can occur during the same storm that creates the greatest need to secure the roof. Before purchase, ask whether the motor has a manual override, emergency crank, battery backup, or connection to a standby generator. Confirm whether the backup operates the entire roof or only releases the motor. Request a written procedure and demonstrate it at handover. The override should be accessible without climbing onto the roof or removing unsafe panels. Ask what happens if the louvers stop halfway, the motor loses synchronization, or water is present near the electrical controls. Do not force the louvers by hand unless the manufacturer expressly permits it. A generator or battery system may require separate electrical planning, weather protection, and maintenance. Make sure the control system does not automatically reopen after power returns if the structure should remain secured. Keep the manual, emergency contact information, and any special tools in a dry, accessible location. Practice the process before hurricane season and include it in the household storm checklist.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Backup options vary by system and may include a manual override, emergency crank, battery backup, or generator connection. Ask how the roof can be placed in the"
+}

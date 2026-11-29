@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-much-gas-electricity-and-water-does-a-fire-and-water-feature-use-each-month",
+  "name": "Does a Fire-and-Water Feature Increase Outdoor Kitchen Energy Costs?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How much gas, electricity, and water does a fire-and-water feature use each month?",
+    "text": "How much gas, electricity, and water does a fire-and-water feature use each month?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Monthly cost cannot be estimated from the feature’s appearance alone. The installer should provide the burner input or fuel-consumption rating, expected hours of operation, pump wattage or horsepower, lighting load, control standby use, and anticipated water loss from evaporation and splash. A feature used for one evening each week will have a very different operating profile from one used nightly. Ask whether the pump can run at reduced flow when the flame is on, whether a timer can limit operation, and whether the basin uses an automatic refill. An automatic refill can be convenient but should include overflow protection and a way to detect a leak. If the feature shares pool equipment, request an explanation of how the additional run time affects filtration and utility consumption. Compare natural gas and propane using the actual burner rating and local pricing rather than a general preference. Consider seasonal use, storm shutdowns, maintenance, and replacement parts too. Efficient pumps, sensible water flow, timers, LED lighting, and a smaller burner can reduce recurring costs without eliminating the visual effect. Ask for a written operating estimate and treat it as a planning range, not a guaranteed bill.",
+      "@type": "Answer",
+      "description": "Operating costs vary with burner size, daily run time, fuel type, pump efficiency, water loss, lighting, and local utility rates. Gas usually drives flame-related cost, while the pump and lighting add electrical use. Ask for estimated fuel consumption, pump horsepower, evaporation assumptions, refill requirements, and a low-flow operating mode before buying.",
+      "upvoteCount": 3
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Monthly cost cannot be estimated from the feature’s appearance alone. The installer should provide the burner input or fuel-consumption rating, expected hours of operation, pump wattage or horsepower, lighting load, control standby use, and anticipated water loss from evaporation and splash. A feature used for one evening each week will have a very different operating profile from one used nightly. Ask whether the pump can run at reduced flow when the flame is on, whether a timer can limit operation, and whether the basin uses an automatic refill. An automatic refill can be convenient but should include overflow protection and a way to detect a leak. If the feature shares pool equipment, request an explanation of how the additional run time affects filtration and utility consumption. Compare natural gas and propane using the actual burner rating and local pricing rather than a general preference. Consider seasonal use, storm shutdowns, maintenance, and replacement parts too. Efficient pumps, sensible water flow, timers, LED lighting, and a smaller burner can reduce recurring costs without eliminating the visual effect. Ask for a written operating estimate and treat it as a planning range, not a guaranteed bill.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Operating costs vary with burner size, daily run time, fuel type, pump efficiency, water loss, lighting, and local utility rates. Gas usually drives flame-relat"
+}

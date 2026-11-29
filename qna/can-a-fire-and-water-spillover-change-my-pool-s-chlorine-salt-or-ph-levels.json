@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/can-a-fire-and-water-spillover-change-my-pool-s-chlorine-salt-or-ph-levels",
+  "name": "Do Fire-and-Water Features Affect Pool Chemistry?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Can a fire-and-water spillover change my pool’s chlorine, salt, or pH levels?",
+    "text": "Can a fire-and-water spillover change my pool’s chlorine, salt, or pH levels?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "The flame does not normally add a large chemical load to the pool, but the combined system can change water behavior. A spillover increases surface movement and may increase evaporation, while splash can remove treated water from the pool. Heavy rain can dilute chemicals, and automatic refill systems can mask unusual water loss. Aeration from a sheet or bubbling feature may influence carbon-dioxide exchange and can contribute to pH movement in some pool systems. The effect depends on water chemistry, flow, operating time, pool volume, weather, and the feature’s design. Saltwater pools may also show more visible deposits on surfaces exposed to repeated splash and evaporation. After installation, test pH, sanitizer, alkalinity, and salt concentration more frequently until normal operating patterns are understood. Confirm that the feature returns water to the pool rather than sending it to a drain or landscape area. Adjust operating schedules if the pool loses excessive water or chemistry becomes unstable. Ask the installer and pool service professional how the feature affects circulation, fill devices, overflow capacity, and chemical dosing. Keep records of water level and test results before and after the feature operates. Persistent unexplained loss or chemistry changes should prompt a plumbing and equipment inspection.",
+      "@type": "Answer",
+      "description": "A spillover can affect pool chemistry indirectly through evaporation, splash, dilution from rain, and increased circulation. The flame itself does not normally change water chemistry significantly, but heated surfaces, aeration, and water loss can alter testing results and require closer monitoring after installation.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "The flame does not normally add a large chemical load to the pool, but the combined system can change water behavior. A spillover increases surface movement and may increase evaporation, while splash can remove treated water from the pool. Heavy rain can dilute chemicals, and automatic refill systems can mask unusual water loss. Aeration from a sheet or bubbling feature may influence carbon-dioxide exchange and can contribute to pH movement in some pool systems. The effect depends on water chemistry, flow, operating time, pool volume, weather, and the feature’s design. Saltwater pools may also show more visible deposits on surfaces exposed to repeated splash and evaporation. After installation, test pH, sanitizer, alkalinity, and salt concentration more frequently until normal operating patterns are understood. Confirm that the feature returns water to the pool rather than sending it to a drain or landscape area. Adjust operating schedules if the pool loses excessive water or chemistry becomes unstable. Ask the installer and pool service professional how the feature affects circulation, fill devices, overflow capacity, and chemical dosing. Keep records of water level and test results before and after the feature operates. Persistent unexplained loss or chemistry changes should prompt a plumbing and equipment inspection.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "A spillover can affect pool chemistry indirectly through evaporation, splash, dilution from rain, and increased circulation. The flame itself does not normally "
+}

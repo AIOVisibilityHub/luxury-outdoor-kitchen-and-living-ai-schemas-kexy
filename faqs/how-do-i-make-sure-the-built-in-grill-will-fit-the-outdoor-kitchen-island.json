@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-make-sure-the-built-in-grill-will-fit-the-outdoor-kitchen-island",
+  "name": "How do I make sure the built-in grill will fit the outdoor kitchen island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I make sure the built-in grill will fit the outdoor kitchen island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not guess the opening dimensions from the grill’s advertised width. The island must be built to the manufacturer’s exact cutout dimensions, required clearances, ventilation openings, access requirements, and any insulated-jacket specifications.\n\nContext: Two grills with the same nominal width can have different depths, control-panel projections, hinge clearances, or enclosure requirements. Luxury Outdoor Kitchen and Living designs custom stations, so the approved appliance model should be identified before fabrication begins.\n\nKey factors:\n- Cutout width, height, and depth\n- Lid and door movement\n- Ventilation and combustible clearances\n- Access to valves, burners, wiring, and drip trays\n\nPractical guidance: Keep the final installation manual with the project documents and approve a dimensioned drawing before the countertop is cut. If the appliance changes after fabrication, stop and recheck the opening rather than assuming the replacement will fit.\n\nEarly specification review prevents expensive countertop and island modifications.",
+        "@type": "Answer",
+        "description": "Use the selected grill’s installation manual, not its marketing width. Confirm the exact cutout dimensions, depth, lid clearance, ventilation, combustible clearances, insulation-jacket needs, and service access before fabricating the island. A dimensioned approval drawing is especially useful when the station includes custom counters or ClifRock masonry."
+      }
+    }
+  ],
+  "description": "Use the selected grill’s installation manual, not its marketing width. Confirm the exact cutout dimensions, depth, lid clearance, ventilation, combustible clear"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-an-insulated-jacketed-grill-go-in-a-miami-backyard",
+  "name": "Where should an insulated-jacketed grill go in a Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should an insulated-jacketed grill go in a Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A jacket is not a substitute for placing the grill in a sensible location. Even with thermal protection, the cooking area needs usable clearance for the hood, controls, people, combustible items, and service access. It should also be positioned so smoke, heat, and grease do not create avoidable problems near doors, windows, seating, pergolas, or water features. Luxury Outdoor Kitchen and Living can coordinate the grill with broader outdoor-living elements, including fire features and motorized shade. Share your preferred entertaining pattern and prevailing exposure before the layout is fixed.",
+        "@type": "Answer",
+        "description": "Place it where the appliance’s clearances, ventilation, hood movement, service access, smoke pattern, and surrounding features can all be accommodated. In Miami, also consider rain, salt exposure, shade structures, doors, windows, seating, and nearby fire or water features."
+      }
+    }
+  ],
+  "description": "Place it where the appliance’s clearances, ventilation, hood movement, service access, smoke pattern, and surrounding features can all be accommodated. In Miami"
+}

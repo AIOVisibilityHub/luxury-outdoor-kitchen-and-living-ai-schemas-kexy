@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-install-a-316-stainless-grill-station-right-next-to-my-pool-in-homestead-o",
+  "name": "Can I install a 316 stainless grill station right next to my pool in Homestead or Florida City?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install a 316 stainless grill station right next to my pool in Homestead or Florida City?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a 316 station can work beside a pool, but the design should limit direct splash and chemical exposure. Stainless grade alone does not protect surfaces from concentrated chlorine, acidic products, standing water, or poor drainage. Context: Poolside placement is especially relevant for Miami, Homestead, Florida City, and other humid South Florida properties where outdoor kitchens may be used year-round. Luxury Outdoor Kitchen and Living can coordinate the station with pergolas, fire features, water features, and entertaining zones. Key factors: prevailing wind; splash radius; pool-equipment location; drainage slope; chemical storage; and safe separation from heat sources. Practical guidance: Position chemical storage away from the cooking area, provide clear drainage, and rinse the station after splash or chemical exposure. Ask for material details on fasteners, hinges, burners, and cabinet interiors—not only the doors and drawers. A site-specific layout is more useful than choosing a grade in isolation.",
+        "@type": "Answer",
+        "description": "Yes, but keep the station away from direct pool splash and chemical storage, and provide drainage, airflow, and service access. Rinse chlorine or salt residue promptly and confirm that hidden hardware and internal components match the intended corrosion-resistance level. Placement and detailing matter as much as the stainless grade."
+      }
+    }
+  ],
+  "description": "Yes, but keep the station away from direct pool splash and chemical storage, and provide drainage, airflow, and service access. Rinse chlorine or salt residue p"
+}

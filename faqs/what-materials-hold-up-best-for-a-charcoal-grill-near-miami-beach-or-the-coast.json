@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-materials-hold-up-best-for-a-charcoal-grill-near-miami-beach-or-the-coast",
+  "name": "What materials hold up best for a charcoal grill near Miami Beach or the coast?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What materials hold up best for a charcoal grill near Miami Beach or the coast?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a coastal Florida installation, ask how the appliance, fasteners, island finish, drainage, and storage will handle humidity, rain, and salt exposure. Luxury Outdoor Kitchen and Living specifies 100% 304 stainless steel for its custom outdoor-kitchen appliances and weather-resistant panels for its outdoor environments.\n\n**Context:** Material choice is only one part of durability. Standing water, trapped ash, uncovered surfaces, neglected grease, and storm debris can damage even well-suited equipment over time.\n\n**Key factors:**\n- Grade and construction of stainless components\n- Water runoff and countertop drainage\n- Cover, ventilation, and dry fuel storage\n- Access for cleaning and inspection\n\n**Practical guidance:** Ask which components are 304 stainless steel, how seams and cutouts are protected, and where rainwater will go. For a home near Biscayne Bay or the coast, include a maintenance and storm-preparation routine in the project handoff.\n\nA materials conversation is more useful when it covers installation details and care, not just the finish color.",
+        "@type": "Answer",
+        "description": "Ask for corrosion-resistant appliance materials, protected fasteners, good drainage, dry fuel storage, and easy cleaning access. Luxury Outdoor Kitchen and Living uses 304 stainless-steel appliances and weather-resistant panels, but routine ash removal, covering, and storm care still matter in coastal air."
+      }
+    }
+  ],
+  "description": "Ask for corrosion-resistant appliance materials, protected fasteners, good drainage, dry fuel storage, and easy cleaning access. Luxury Outdoor Kitchen and Livi"
+}

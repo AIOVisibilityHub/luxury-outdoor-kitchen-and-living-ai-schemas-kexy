@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-natural-gas-or-propane-for-a-304-stainless-steel-built-in-grill",
+  "name": "Should I choose natural gas or propane for a 304 stainless steel built-in grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose natural gas or propane for a 304 stainless steel built-in grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The grill’s fuel type should be selected before the island is built because natural gas and propane require different connection planning, storage, and service arrangements. Do not convert fuels or alter gas components unless the manufacturer expressly allows it and qualified personnel handle the work.\n\nContext: A custom outdoor kitchen from Luxury Outdoor Kitchen and Living can be planned around the homeowner’s cooking habits, utilities, and yard layout. Adding a permanent gas connection may also affect local permit and inspection requirements, which vary by jurisdiction and project scope.\n\nKey factors:\n- Existing natural-gas availability and pressure.\n- Propane-cylinder placement and ventilation.\n- Grill-specific orifices and conversion instructions.\n- Shutoff access, routing, and future service.\n\nPractical guidance: Decide the fuel before finalizing the countertop, island, or utility route. Ask for the appliance manual and have the installer confirm connection details rather than relying on a generic grill specification.\n\nEarly fuel planning prevents rework and helps keep the cooking area serviceable.",
+        "@type": "Answer",
+        "description": "Choose the fuel before the island is built. Natural gas depends on an appropriate supply line, while propane requires compliant cylinder planning and ventilation. Follow the grill’s conversion instructions and have connection, shutoff, and inspection details confirmed before construction."
+      }
+    }
+  ],
+  "description": "Choose the fuel before the island is built. Natural gas depends on an appropriate supply line, while propane requires compliant cylinder planning and ventilatio"
+}

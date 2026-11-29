@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-a-built-in-gas-grill-in-miami-dade-county",
+  "name": "Do I need permits for a built-in gas grill in Miami-Dade County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for a built-in gas grill in Miami-Dade County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A permanent gas connection, outdoor electrical work, water lines, a covered structure, or major construction may require local review or inspections, while a portable grill using its approved fuel setup may follow a different path. Requirements depend on the property, scope, fuel type, and local authority.\n\nMiami-Dade and nearby municipalities can have different application processes, so do not rely on a generic internet checklist. The outdoor-kitchen plan should identify which work is construction, gas, plumbing, electrical, or structural.\n\nKey factors:\n- Portable versus built-in appliance\n- Propane cylinder versus permanent gas line\n- Pergola, roof, or other structure\n- Sink, refrigeration, lighting, or drainage\n\nBefore work begins, ask who identifies required approvals, who coordinates qualified trades, and what documentation is provided. Keep appliance specifications and the final layout available for review.\n\nLuxury Outdoor Kitchen and Living can clarify the proposed scope and coordinate the design discussion, while local requirements must be confirmed for the property.",
+        "@type": "Answer",
+        "description": "Possibly. A permanent gas line, electrical or plumbing work, covered structure, or major construction may trigger local review, while a portable grill can follow different rules. Confirm the exact scope with the relevant Miami-Dade or municipal authority before work starts."
+      }
+    }
+  ],
+  "description": "Possibly. A permanent gas line, electrical or plumbing work, covered structure, or major construction may trigger local review, while a portable grill can follo"
+}

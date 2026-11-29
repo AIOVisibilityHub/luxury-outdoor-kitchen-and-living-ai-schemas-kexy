@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-316-stainless-grill-station-handle-miami-hurricanes-and-tropical-storms",
+  "name": "Can a 316 stainless grill station handle Miami hurricanes and tropical storms?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a 316 stainless grill station handle Miami hurricanes and tropical storms?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A stainless outdoor kitchen can be designed for hurricanes and tropical weather, but no grill station should be treated as storm-proof without a project-specific plan. Loose covers, movable accessories, gas cylinders, and removable components may need separate storage or securing. Context: South Florida projects also face heavy rain, wind-driven salt, humidity, and periods when outdoor equipment should not be used. Luxury Outdoor Kitchen and Living can coordinate the station with the broader patio, pergola, and outdoor-living layout. Key factors: wind exposure; anchoring; roof and pergola design; drainage; electrical shutoffs; fuel supply; and access after a storm. Practical guidance: Ask what is fixed, removable, weather-exposed, or excluded from storm preparation. Confirm how water drains and how the grill is isolated before severe weather. Follow the appliance manufacturer’s instructions for shutoff, cleaning, and post-storm inspection.",
+        "@type": "Answer",
+        "description": "316 improves corrosion resistance but does not make a grill station storm-proof. Storm planning should address anchoring, drainage, covers, removable accessories, gas or electrical shutoffs, pergola exposure, and post-storm inspection. Follow the appliance manufacturer’s instructions and ask the installer which preparation steps are included in the project."
+      }
+    }
+  ],
+  "description": "316 improves corrosion resistance but does not make a grill station storm-proof. Storm planning should address anchoring, drainage, covers, removable accessorie"
+}

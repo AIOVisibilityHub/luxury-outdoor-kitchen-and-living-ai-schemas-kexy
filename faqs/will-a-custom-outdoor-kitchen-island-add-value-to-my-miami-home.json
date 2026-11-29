@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-custom-outdoor-kitchen-island-add-value-to-my-miami-home",
+  "name": "Will a custom outdoor kitchen island add value to my Miami home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a custom outdoor kitchen island add value to my Miami home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom island may add useful cooking and entertaining capacity, but its financial return depends on workmanship, materials, condition, neighborhood expectations, and how well the design fits the property. It should be evaluated as a lifestyle improvement first rather than treated as a guaranteed resale investment.\n\nContext: A durable, cohesive installation generally presents better than a mismatched collection of portable appliances. A design that preserves circulation and complements an existing pool, patio, pergola, or landscape is more broadly usable.\n\nKey factors:\n- Quality of structure, appliances, counters, and weather protection.\n- Functional layout rather than oversized unused equipment.\n- Documentation, maintenance information, and transferable warranties.\n\nPractical guidance: Keep records of product models, care instructions, finishes, and completed utility work. Choose features you will use regularly instead of adding expensive equipment solely for resale.\n\nLuxury Outdoor Kitchen and Living can design the island as part of a larger outdoor-living plan rather than as an isolated counter.",
+        "@type": "Answer",
+        "description": "It may improve appeal and everyday enjoyment, but no resale return is guaranteed. A well-built island with durable materials, a practical layout, clear maintenance records, and good coordination with the patio or pool is more likely to help than an oversized or poorly placed installation."
+      }
+    }
+  ],
+  "description": "It may improve appeal and everyday enjoyment, but no resale return is guaranteed. A well-built island with durable materials, a practical layout, clear maintena"
+}

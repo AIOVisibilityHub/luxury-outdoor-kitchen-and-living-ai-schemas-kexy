@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-first-if-i-want-an-outdoor-kitchen-but-have-no-idea-what-permit",
+  "name": "What should I do first if I want an outdoor kitchen but have no idea what permits I need?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if I want an outdoor kitchen but have no idea what permits I need?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by identifying every permanent connection and structure in the design, then confirm requirements with the permitting office serving the property. An outdoor kitchen may need review when it includes a gas line, new electrical circuit, sink plumbing, drainage, or a roof or pergola. The permit path depends on the municipality, property zoning, HOA rules, and how the work attaches to the home. Key factors include the appliance fuel source, utility locations, wind exposure, setbacks, lot coverage, flood conditions, and whether the work affects an existing patio or enclosure. Gather a current survey, site photos, utility information, appliance specifications, and the proposed layout before requesting a project review. Luxury Outdoor Kitchen and Living can use the design phase to identify scope items that may require separate trade coordination.",
+        "@type": "Answer",
+        "description": "First list all planned gas, electrical, plumbing, structural, and covered elements. In South Florida, an outdoor kitchen with a gas connection, new circuits, sink plumbing, roof, or pergola commonly requires permit review. Prepare a survey, photos, appliance details, and layout so the correct local requirements can be confirmed."
+      }
+    }
+  ],
+  "description": "First list all planned gas, electrical, plumbing, structural, and covered elements. In South Florida, an outdoor kitchen with a gas connection, new circuits, si"
+}

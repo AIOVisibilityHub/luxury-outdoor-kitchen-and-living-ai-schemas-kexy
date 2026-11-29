@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-design-an-outdoor-kitchen-island-that-works-when-i-have-lots-of-guests",
+  "name": "How do I design an outdoor kitchen island that works when I have lots of guests?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I design an outdoor kitchen island that works when I have lots of guests?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A well-planned island can improve outdoor hosting by placing cooking, serving, storage, and seating in one coordinated area. The design should keep the cook connected to guests without forcing people through the hot-work zone.\n\nContext: Counter seating, a pergola, fire feature, water feature, or pool may change traffic patterns and sightlines. An island that looks attractive but blocks the route from the house to the pool can become frustrating.\n\nKey factors:\n- Guest circulation and serving direction.\n- Seat count, knee space, and counter height.\n- Separation between cooking, children’s activity, pool traffic, and fire features.\n\nPractical guidance: Mark the paths guests will use from the kitchen, back door, pool, and bathroom. Ask for a plan with people and furniture shown, not only cabinets and appliances.\n\nThe company’s broader outdoor-living capabilities can help coordinate the island with shade, water, and fire elements.",
+        "@type": "Answer",
+        "description": "Separate cooking, serving, seating, and circulation zones so guests can gather without crossing the hot-work area. Show the house, pool, doors, furniture, pergola, and fire features on one plan, then confirm counter seating, landing space, storage, and service access."
+      }
+    }
+  ],
+  "description": "Separate cooking, serving, seating, and circulation zones so guests can gather without crossing the hot-work area. Show the house, pool, doors, furniture, pergo"
+}

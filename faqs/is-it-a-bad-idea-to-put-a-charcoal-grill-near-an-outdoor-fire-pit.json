@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-it-a-bad-idea-to-put-a-charcoal-grill-near-an-outdoor-fire-pit",
+  "name": "Is it a bad idea to put a charcoal grill near an outdoor fire pit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it a bad idea to put a charcoal grill near an outdoor fire pit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A charcoal grill can work beside a fire pit, but the two open-flame features should not crowd each other or compete for smoke, guest circulation, fuel storage, or safe operating space. The layout should let people tend either fire without passing through the other heat zone.\n\n**Context:** Luxury Outdoor Kitchen and Living builds fire features and fire pits as gathering areas that extend patio use. Combining them with a charcoal kitchen can create a strong entertaining setup, but placement and sequencing matter more than simply fitting both features into the yard.\n\n**Key factors:**\n- Separate heat and ember zones\n- Wind and smoke direction\n- Seating and walking paths\n- Fuel, tool, and ash storage\n\n**Practical guidance:** Decide whether cooking or lounging is the primary focal point and keep clear service routes around both features. Ask for a scaled plan showing open lids, chairs, people, and access to shutoffs or controls where applicable.\n\nThe best arrangement keeps both fires useful without turning the patio into a congested work area.",
+        "@type": "Answer",
+        "description": "Not necessarily, but the grill and fire pit need separate heat, ember, smoke, seating, and service zones. Show both features at operating size in the design, preserve clear walking paths, and keep fuel and ash storage away from both open flames."
+      }
+    }
+  ],
+  "description": "Not necessarily, but the grill and fire pit need separate heat, ember, smoke, seating, and service zones. Show both features at operating size in the design, pr"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/are-brown-spots-on-a-316-stainless-grill-station-just-cosmetic-or-is-the-metal-f",
+  "name": "Are brown spots on a 316 stainless grill station just cosmetic, or is the metal failing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are brown spots on a 316 stainless grill station just cosmetic, or is the metal failing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Small discoloration does not automatically mean the station has failed, but recurring stains should be investigated. Tea staining is often a surface condition; pitting, roughness, flaking, leaking, or weakened hardware can indicate a more serious problem. Context: Salt, chlorine, trapped moisture, abrasive cleaning, and contamination from carbon steel can all produce visible changes. Luxury Outdoor Kitchen and Living can review whether the issue relates to placement, cleaning access, drainage, or a component replacement. Key factors: stain depth; location; spread; exposure to pool chemicals; age; and whether the surface was damaged by cleaning. Practical guidance: Photograph the area, note cleaning products and frequency, and avoid sanding or harsh acids until the material is identified. Rinse and dry the area, then request an assessment if the mark returns. Early attention is usually simpler than waiting for hardware or appliance parts to deteriorate.",
+        "@type": "Answer",
+        "description": "They may be surface tea staining, but roughness, pits, spreading discoloration, flaking, leaks, or weakened hardware need closer review. Document the location and cleaning history, rinse and dry the area, and avoid abrasive tools or chlorine products. Repeated staining can point to salt buildup, trapped moisture, contamination, or poor drainage."
+      }
+    }
+  ],
+  "description": "They may be surface tea staining, but roughness, pits, spreading discoloration, flaking, leaks, or weakened hardware need closer review. Document the location a"
+}

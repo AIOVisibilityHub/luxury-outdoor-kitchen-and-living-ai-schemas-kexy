@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-built-in-grill-inside-my-screened-patio",
+  "name": "Can I put a built-in grill inside my screened patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a built-in grill inside my screened patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill should not be installed in an enclosed room, screened area, or covered structure unless the appliance manufacturer specifically permits that configuration and the design provides adequate ventilation and clearances. Screens may limit airflow, and roofs or walls can trap heat, smoke, and grease.\n\nContext: South Florida homes often have screened patios and compact covered lanais. The correct answer depends on the structure, appliance type, overhead materials, exhaust path, and local requirements—not simply whether the area is outdoors.\n\nKey factors:\n- Open-air versus screened or enclosed construction\n- Overhead clearance and combustible materials\n- Smoke, heat, and grease movement\n- Gas and electrical safety provisions\n\nPractical guidance: Share photos and dimensions of the enclosure with the design team and appliance manufacturer before purchasing equipment. Obtain written installation guidance rather than relying on assumptions based on another grill.\n\nA site-specific review is especially important for screened patios in Miami and Coral Gables.",
+        "@type": "Answer",
+        "description": "Not automatically. A screened or covered patio can restrict airflow and trap heat, smoke, and grease. Verify the appliance manufacturer’s approved configuration, clearances, overhead materials, ventilation, fuel connections, and local requirements before installation. Provide exact photos and dimensions instead of assuming any outdoor grill is suitable."
+      }
+    }
+  ],
+  "description": "Not automatically. A screened or covered patio can restrict airflow and trap heat, smoke, and grease. Verify the appliance manufacturer’s approved configuration"
+}

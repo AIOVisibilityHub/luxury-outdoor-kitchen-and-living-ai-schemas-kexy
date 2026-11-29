@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-damaged-304-stainless-steel-built-in-grill-be-repaired-or-must-i-replace-t",
+  "name": "Can a damaged 304 stainless steel built-in grill be repaired, or must I replace the whole outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a damaged 304 stainless steel built-in grill be repaired, or must I replace the whole outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill may be repairable when the problem involves a replaceable burner, igniter, grate, thermometer, valve, or tray, but repair depends on the model, parts availability, corrosion severity, and warranty. A heavily pitted body or damaged island opening may make replacement more practical.\n\nContext: Luxury Outdoor Kitchen and Living can design service access into a custom kitchen, which matters when an appliance needs inspection or parts. Coastal exposure should be documented because some warranties distinguish surface discoloration from functional failure.\n\nKey factors:\n- Whether damage is cosmetic, functional, or structural.\n- Availability and cost of replacement parts.\n- Accessibility of the appliance in the island.\n- Age, warranty, and manufacturer support.\n\nPractical guidance: Photograph the issue, record the model and serial number, and stop using the grill if gas, ignition, or structural components appear compromised. Ask the manufacturer or qualified service provider whether a part replacement is safe before ordering components.\n\nDesigning for access can reduce future repair disruption.",
+        "@type": "Answer",
+        "description": "Many issues involve replaceable parts, but severe pitting, structural damage, unavailable components, or an inaccessible installation may change the answer. Record the model and damage, check warranty terms, and have gas or structural problems assessed before continuing to use the grill."
+      }
+    }
+  ],
+  "description": "Many issues involve replaceable parts, but severe pitting, structural damage, unavailable components, or an inaccessible installation may change the answer. Rec"
+}

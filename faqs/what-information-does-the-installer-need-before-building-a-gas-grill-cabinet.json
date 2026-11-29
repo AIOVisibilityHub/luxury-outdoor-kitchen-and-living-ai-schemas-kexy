@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-does-the-installer-need-before-building-a-gas-grill-cabinet",
+  "name": "What information does the installer need before building a gas-grill cabinet?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information does the installer need before building a gas-grill cabinet?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The grill should be selected before the cabinet opening and countertop are finalized. Built-in appliances vary in width, depth, ventilation requirements, fuel connection, door clearance, and service access, so guessing from a product photo can cause fit problems.\n\nLuxury Outdoor Kitchen and Living uses 304 stainless-steel appliances in its custom kitchens, but the exact model still needs to be coordinated with the construction plan. Additional appliances may affect counter length, electrical capacity, and circulation.\n\nKey factors:\n- Cutout dimensions and required tolerances\n- Fuel type and connection location\n- Ventilation and enclosure requirements\n- Door, lid, and service clearances\n\nKeep the manufacturer’s installation manual and model number with the project documents. Confirm whether the appliance is supplied, installed, tested, and covered by a separate warranty.\n\nEarly appliance coordination helps the company build the station around the actual equipment.",
+        "@type": "Answer",
+        "description": "Provide the exact grill model, cutout dimensions, fuel type, connection location, ventilation requirements, lid and door clearances, and service-access needs. The cabinet should be designed from the manufacturer’s installation instructions, not from approximate appliance measurements."
+      }
+    }
+  ],
+  "description": "Provide the exact grill model, cutout dimensions, fuel type, connection location, ventilation requirements, lid and door clearances, and service-access needs. T"
+}

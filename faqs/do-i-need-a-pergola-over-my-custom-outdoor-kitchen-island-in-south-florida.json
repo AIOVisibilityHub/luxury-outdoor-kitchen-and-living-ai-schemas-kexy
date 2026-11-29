@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-pergola-over-my-custom-outdoor-kitchen-island-in-south-florida",
+  "name": "Do I need a pergola over my custom outdoor kitchen island in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a pergola over my custom outdoor kitchen island in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A covered area is not mandatory, but it can make the kitchen more comfortable and help protect people and equipment from intense sun and rain. Luxury Outdoor Kitchen and Living offers motorized louvered and retractable pergolas that can provide adjustable shade as part of a coordinated outdoor-living plan.\n\nContext: A pergola changes the project’s structure, drainage, electrical, and approval considerations. It can also affect smoke movement, appliance clearances, lighting, and the island’s position.\n\nKey factors:\n- Sun direction at the hours you cook most often.\n- Rain runoff, ventilation, and smoke clearance.\n- Whether the pergola needs power, lighting, or motor controls.\n\nPractical guidance: Decide whether shade is part of the initial plan instead of adding posts after the island is installed. Ask for the island and pergola to be shown together on one layout.\n\nThis approach can create a more usable outdoor room without treating the kitchen as a standalone object.",
+        "@type": "Answer",
+        "description": "No, but shade can improve comfort and help manage sun and rain. If you add a motorized pergola, plan its posts, power, drainage, ventilation, and appliance clearances with the island from the beginning rather than retrofitting it later."
+      }
+    }
+  ],
+  "description": "No, but shade can improve comfort and help manage sun and rain. If you add a motorized pergola, plan its posts, power, drainage, ventilation, and appliance clea"
+}

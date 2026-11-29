@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-316-stainless-grill-station-be-combined-with-clifrock-or-stone-look-outdoo",
+  "name": "Can a 316 stainless grill station be combined with ClifRock or stone-look outdoor kitchen finishes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a 316 stainless grill station be combined with ClifRock or stone-look outdoor kitchen finishes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the countertop, cabinet structure, drainage, and heat clearances must be designed as one system. A 316 grill can be paired with stone-look ClifRock masonry, countertops, storage, refrigeration, sinks, and seating when the appliance openings and service access are planned in advance. Context: Luxury Outdoor Kitchen and Living is a design-build company that uses ClifRock panels modeled on natural stone and also creates pergolas, water features, and fire features. Key factors: countertop thickness; heat resistance; movement and expansion; water runoff; access panels; appliance weight; and visual transitions between materials. Practical guidance: Request a finish board or drawing showing the stainless, masonry, countertop, and surrounding features together. Confirm how water is kept away from cabinet interiors and how the grill can be removed for service. The material pairing should support both the desired appearance and practical maintenance.",
+        "@type": "Answer",
+        "description": "Yes. The stainless station can be integrated with ClifRock stone-look panels and other outdoor-kitchen finishes when countertop openings, heat clearances, drainage, appliance weight, movement, and service access are coordinated. Ask for a finish plan and confirm how water is kept out of the cabinet structure."
+      }
+    }
+  ],
+  "description": "Yes. The stainless station can be integrated with ClifRock stone-look panels and other outdoor-kitchen finishes when countertop openings, heat clearances, drain"
+}

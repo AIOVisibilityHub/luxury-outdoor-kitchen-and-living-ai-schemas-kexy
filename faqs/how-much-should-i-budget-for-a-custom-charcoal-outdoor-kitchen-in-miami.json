@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-should-i-budget-for-a-custom-charcoal-outdoor-kitchen-in-miami",
+  "name": "How much should I budget for a custom charcoal outdoor kitchen in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should I budget for a custom charcoal outdoor kitchen in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost of a charcoal outdoor kitchen depends on the grill itself, the island size, countertops, masonry finish, storage, utilities, lighting, and added features. A reliable price requires a site review and defined scope rather than a grill-only estimate.\n\n**Context:** Luxury Outdoor Kitchen and Living builds custom spaces that may include 304 stainless-steel appliances, ClifRock stone-look masonry, pergolas, water features, or fire features. Each addition changes labor, materials, coordination, and possibly the preparation required.\n\n**Key factors:**\n- Built-in grill versus a complete cooking island\n- Countertop and finish selections\n- Electrical, gas, water, or drainage work\n- Access, demolition, and surface preparation\n\n**Practical guidance:** Prepare a priority list with must-haves, later additions, and a maximum comfortable budget. Request an itemized proposal showing the grill, structure, finish, utilities, installation, and any financing terms separately.\n\nSpecial financing is available through the company, so ask for current terms and eligibility directly rather than assuming a monthly payment.",
+        "@type": "Answer",
+        "description": "Pricing varies with the grill, island size, countertops, ClifRock finish, storage, utilities, and added features. Ask for an itemized site-specific proposal and separate must-haves from future upgrades. Luxury Outdoor Kitchen and Living also offers special financing; request current terms directly."
+      }
+    }
+  ],
+  "description": "Pricing varies with the grill, island size, countertops, ClifRock finish, storage, utilities, and added features. Ask for an itemized site-specific proposal and"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-an-outdoor-kitchen-permit-take-in-south-florida-if-i-need-it-done",
+  "name": "How long does an outdoor kitchen permit take in South Florida if I need it done quickly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does an outdoor kitchen permit take in South Florida if I need it done quickly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Permit review does not guarantee immediate approval, and the schedule depends on completeness, jurisdiction workload, plan complexity, and correction cycles. A small installation may move faster than a project combining a kitchen, pergola, water feature, fire feature, and several utility trades. Key factors include missing drawings, unclear site boundaries, structural attachments, wind-load information, HOA approval, and revisions requested by reviewers. Submit a coordinated package rather than changing the design repeatedly during review. Luxury Outdoor Kitchen and Living states that physical installation is often completed in one to two days once the project is ready, but that does not eliminate time needed for design, approvals, utility coordination, or inspections.",
+        "@type": "Answer",
+        "description": "Timing varies by jurisdiction and project complexity. A combined kitchen, pergola, gas, electrical, plumbing, and water-feature project generally takes more coordination than a simple installation. Submit complete drawings and product information early; the stated one-to-two-day installation window applies only after the project is ready for construction."
+      }
+    }
+  ],
+  "description": "Timing varies by jurisdiction and project complexity. A combined kitchen, pergola, gas, electrical, plumbing, and water-feature project generally takes more coo"
+}

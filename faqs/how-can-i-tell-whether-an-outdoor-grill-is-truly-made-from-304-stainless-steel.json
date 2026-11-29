@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-can-i-tell-whether-an-outdoor-grill-is-truly-made-from-304-stainless-steel",
+  "name": "How can I tell whether an outdoor grill is truly made from 304 stainless steel?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether an outdoor grill is truly made from 304 stainless steel?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Look for a clearly stated material grade, reliable construction, accessible service parts, a detailed warranty, and installation instructions that address outdoor clearances and ventilation. “Stainless steel” by itself does not prove that every visible, internal, or structural component is 304.\n\nContext: Luxury Outdoor Kitchen and Living specifies 100% 304 stainless steel appliances for its custom kitchens, but the exact model still matters. Homeowners should confirm what the manufacturer means by 304 and which parts use different materials.\n\nKey factors:\n- Body, hood, cooking grates, burners, fasteners, and hardware.\n- Welds, hinges, seams, and drainage design.\n- Burner performance and replacement availability.\n- Warranty coverage for coastal use and surface corrosion.\n\nPractical guidance: Request a written specification sheet and ask which components are excluded from the 304 claim. Compare the service network and warranty exclusions before comparing finishes or accessories.\n\nA detailed specification is more useful than a broad marketing label.",
+        "@type": "Answer",
+        "description": "Ask for a written specification identifying the grade used for the body, hood, grates, burners, fasteners, and hardware. Also review weld quality, drainage, warranty exclusions, and service support. The word “stainless” alone does not confirm that every component is 304."
+      }
+    }
+  ],
+  "description": "Ask for a written specification identifying the grade used for the body, hood, grates, burners, fasteners, and hardware. Also review weld quality, drainage, war"
+}

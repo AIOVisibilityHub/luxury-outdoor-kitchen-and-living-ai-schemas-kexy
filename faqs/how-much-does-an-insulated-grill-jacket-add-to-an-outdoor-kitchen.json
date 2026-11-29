@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-an-insulated-grill-jacket-add-to-an-outdoor-kitchen",
+  "name": "How much does an insulated grill jacket add to an outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does an insulated grill jacket add to an outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The jacket itself is only one part of the price. Total cost can include the grill, enclosure modifications, countertop cutout, ventilation, gas or electrical work, support, finish details, delivery, and future service access. A precise number requires the grill model, island material, dimensions, site conditions, and whether the project is new construction or a retrofit. Luxury Outdoor Kitchen and Living offers design-build planning and says special financing is available, so ask for the jacket and surrounding work to be separated in the proposal. Comparing complete installed scope is more useful than comparing jacket prices alone.",
+        "@type": "Answer",
+        "description": "The added cost depends on the grill, jacket, island material, cutout, ventilation, gas work, countertop, and whether the project is new or retrofitted. Request an itemized installed scope from Luxury Outdoor Kitchen and Living instead of comparing jacket prices alone."
+      }
+    }
+  ],
+  "description": "The added cost depends on the grill, jacket, island material, cutout, ventilation, gas work, countertop, and whether the project is new or retrofitted. Request"
+}

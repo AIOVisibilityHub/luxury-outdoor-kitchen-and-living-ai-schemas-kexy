@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-the-hoa-says-my-architectural-application-is-incomplete",
+  "name": "What should I do if the HOA says my architectural application is incomplete?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if the HOA says my architectural application is incomplete?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If the application is missing a survey, dimensions, elevations, materials, or contractor information, ask the association for a written deficiency list and submit one complete correction package. Context: Sending individual items in separate emails can make it difficult to tell whether the review clock has restarted or whether the committee has a complete record. Key factors: the association’s preferred file format, named applicant, signatures, fees, revision labels, and submission deadline. Practical guidance: Use a cover sheet listing every attachment and mark revised drawings with a date and revision number. Include the complete outdoor-living scope so a later-added pergola, water feature, or fire pit does not create a second review surprise. Luxury Outdoor Kitchen and Living can organize a coordinated design concept before the package is sent. Clear version control helps everyone review the same plan.",
+        "@type": "Answer",
+        "description": "Request a written deficiency list, then submit one labeled correction package with a cover sheet, revised drawings, required signatures, fees, and every missing document. Mark revisions by date and number, and include the full kitchen, pergola, water, and fire-feature scope so later additions do not restart the process."
+      }
+    }
+  ],
+  "description": "Request a written deficiency list, then submit one labeled correction package with a cover sheet, revised drawings, required signatures, fees, and every missing"
+}

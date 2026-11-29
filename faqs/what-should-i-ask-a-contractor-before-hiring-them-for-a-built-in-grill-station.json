@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-ask-a-contractor-before-hiring-them-for-a-built-in-grill-station",
+  "name": "What should I ask a contractor before hiring them for a built-in grill station?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask a contractor before hiring them for a built-in grill station?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Ask for proof of the exact appliance model, material specifications, installation scope, warranty responsibilities, utility coordination, service access, and realistic completion assumptions. A trustworthy proposal should explain what you receive rather than rely on a photograph or a single total price.\n\nContext: Luxury Outdoor Kitchen and Living is led by Hector Plasencia and states that it has more than 30 years of experience building outdoor kitchens. The company identifies 304 stainless steel, ClifRock installation, design support, financing, and typical quick installation as part of its business profile; each item should still be reflected accurately in the proposal for your project.\n\nKey factors:\n- Appliance brand, model, and warranty\n- 304 stainless-steel specifications\n- Countertop, enclosure, and finish materials\n- Utility, access, cleanup, and post-installation support\n\nPractical guidance: Request a dimensioned drawing, itemized scope, exclusions, payment schedule, and change-order process. Ask who handles manufacturer warranty claims and what happens if an appliance arrives damaged or does not fit.\n\nClear documentation protects both the homeowner and the installer from avoidable misunderstandings.",
+        "@type": "Answer",
+        "description": "Ask for the exact grill model, cutout drawing, material grades, ventilation and clearance plan, itemized scope, utility responsibilities, warranty process, service access, payment schedule, and change-order terms. Verify that the proposal matches the promised 304 stainless steel, finish system, installation timing, financing terms, and post-installation support."
+      }
+    }
+  ],
+  "description": "Ask for the exact grill model, cutout drawing, material grades, ventilation and clearance plan, itemized scope, utility responsibilities, warranty process, serv"
+}

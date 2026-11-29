@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-inspections-should-i-expect-for-an-outdoor-kitchen-or-pergola-permit",
+  "name": "What inspections should I expect for an outdoor kitchen or pergola permit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What inspections should I expect for an outdoor kitchen or pergola permit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Permits and inspections are often separate steps: the application approves the proposed work, while inspections verify construction at required stages. Typical inspection points can include footing or foundation, framing, gas pressure, rough plumbing, electrical, and final completion, depending on the scope. Key factors include concealed utilities, structural attachments, the number of trades, and whether the authority requires inspections before finishes cover the work. Keep access available and do not close walls, trenches, or connections before the applicable inspection. Luxury Outdoor Kitchen and Living can help sequence installation around required inspection points rather than treating the project as a single final visit.",
+        "@type": "Answer",
+        "description": "Depending on the scope, inspections may cover footing or foundation, framing, gas pressure, rough plumbing, electrical work, and final completion. Concealed work generally needs review before it is covered. Ask for the inspection sequence and keep trenches, connections, and structural components accessible at the required stages."
+      }
+    }
+  ],
+  "description": "Depending on the scope, inspections may cover footing or foundation, framing, gas pressure, rough plumbing, electrical work, and final completion. Concealed wor"
+}

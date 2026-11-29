@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-i-already-built-an-outdoor-kitchen-or-pergola-without-hoa-approval",
+  "name": "What if I already built an outdoor kitchen or pergola without HOA approval?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if I already built an outdoor kitchen or pergola without HOA approval?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If a feature was installed without approval, stop adding work and gather the original plans, invoices, photographs, product information, and any messages with the association. Context: The association may request a retroactive review, modifications, removal, or documentation that the completed work meets its standards; the outcome depends on the governing documents and facts. Key factors: visibility, structural changes, utilities, drainage, safety concerns, prior communications, and whether the feature affects common property. Practical guidance: Do not backdate drawings or describe an unbuilt plan as existing. Ask what information the association needs for a regularized submission and have the finished condition measured accurately. Luxury Outdoor Kitchen and Living can evaluate a proposed replacement or redesign, but an already-installed feature should be represented honestly. Prompt, complete information is more useful than waiting for a complaint.",
+        "@type": "Answer",
+        "description": "Stop additional work, gather plans, photos, invoices, product details, and association communications, then ask what is required for a retroactive review. Represent the finished condition accurately, do not backdate documents, and be prepared for requested changes or removal depending on the governing documents."
+      }
+    }
+  ],
+  "description": "Stop additional work, gather plans, photos, invoices, product details, and association communications, then ask what is required for a retroactive review. Repre"
+}

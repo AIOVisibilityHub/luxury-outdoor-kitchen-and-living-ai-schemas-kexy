@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-outdoor-gas-grill-smells-like-gas",
+  "name": "What should I do if my outdoor gas grill smells like gas?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my outdoor gas grill smells like gas?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not light a gas grill if you smell gas, suspect a leak, or see damaged tubing. Turn off the burners and fuel supply if you can do so safely, move away from the area, and contact emergency services or the gas supplier from a safe location.\n\nNever test a suspected leak with a flame or continue troubleshooting beside the grill. If the odor disappears, the appliance still needs inspection before use, especially when it is built into a cabinet or connected to a permanent line.\n\nKey factors:\n- Whether the odor persists after the supply is shut off\n- Condition of the hose, regulator, fittings, and valves\n- Recent tank replacement or utility work\n- Enclosure ventilation and access to shutoffs\n\nKeep the grill lid open when lighting, and follow the appliance manual. Give the installer clear information about when the odor began and whether any parts were recently changed.\n\nLuxury Outdoor Kitchen and Living can assess the design and installation context, while gas-system repairs should be handled by the properly qualified professional.",
+        "@type": "Answer",
+        "description": "Do not light the grill. Shut off the burners and fuel supply if safe, move away, and call emergency services or the gas supplier from a safe location. Never use a flame to find a leak; have the system inspected before using it again."
+      }
+    }
+  ],
+  "description": "Do not light the grill. Shut off the burners and fuel supply if safe, move away, and call emergency services or the gas supplier from a safe location. Never use"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-cleaners-are-safe-for-a-316-stainless-steel-outdoor-grill-station",
+  "name": "What cleaners are safe for a 316 stainless steel outdoor grill station?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What cleaners are safe for a 316 stainless steel outdoor grill station?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The station should be cleaned with products intended for stainless steel and applied along the grain. Fresh water, mild soap, a soft cloth, and thorough drying are a safer baseline than bleach, chlorine, abrasive powders, steel wool, or carbon-steel brushes. Context: Chlorides and abrasive contamination can damage the protective surface layer, while salt residue may remain around handles, seams, grates, and drip trays. Luxury Outdoor Kitchen and Living can help specify finishes that are practical for the property’s exposure and intended maintenance routine. Key factors: brushed versus polished finish; grease load; pool exposure; salt deposits; and whether removable parts need separate cleaning. Practical guidance: Rinse first, clean gently, rinse again, and dry rather than letting salty water evaporate. Test any specialty product in an inconspicuous area and follow the appliance manufacturer’s instructions. Do not mix cleaning chemicals or use pool chemicals on the cooking surfaces.",
+        "@type": "Answer",
+        "description": "Use fresh water, mild soap, a soft cloth, and a stainless-safe non-abrasive cleaner, wiping with the grain and drying afterward. Avoid bleach, chlorine-based products, steel wool, abrasive powders, and carbon-steel brushes. Follow the appliance maker’s instructions for grates, burners, drip trays, and cooking surfaces."
+      }
+    }
+  ],
+  "description": "Use fresh water, mild soap, a soft cloth, and a stainless-safe non-abrasive cleaner, wiping with the grain and drying afterward. Avoid bleach, chlorine-based pr"
+}

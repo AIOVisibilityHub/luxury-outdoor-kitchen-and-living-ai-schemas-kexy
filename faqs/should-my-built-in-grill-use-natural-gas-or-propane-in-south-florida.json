@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-my-built-in-grill-use-natural-gas-or-propane-in-south-florida",
+  "name": "Should my built-in grill use natural gas or propane in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should my built-in grill use natural gas or propane in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Natural gas may be convenient when a properly sized service is already available, while propane can be practical where extending a gas line is difficult. The correct choice depends on fuel availability, appliance compatibility, tank placement, refill arrangements, utility work, and local safety requirements.\n\nContext: A built-in grill must be configured for the selected fuel; some models cannot be changed without an approved conversion kit and qualified service. A custom station also needs access for shutoffs, ventilation, maintenance, and future appliance service.\n\nKey factors:\n- Existing gas capacity and connection location\n- Propane tank size and placement\n- Manufacturer-approved fuel configuration\n- Cost and disruption of utility work\n\nPractical guidance: Decide the fuel source before ordering the grill or designing the island. Ask for the required line size, pressure, shutoff location, ventilation, and conversion documentation, and never conceal connections that technicians may need to inspect.\n\nThe design team can compare the practical fit of each option for the specific property.",
+        "@type": "Answer",
+        "description": "Natural gas can be convenient when an adequate connection already exists; propane may be more practical when extending a gas line is difficult. Select the fuel before ordering the grill, verify manufacturer compatibility, and plan shutoffs, ventilation, tank placement, and maintenance access. Utility sizing and local requirements should be confirmed for the property."
+      }
+    }
+  ],
+  "description": "Natural gas can be convenient when an adequate connection already exists; propane may be more practical when extending a gas line is difficult. Select the fuel"
+}

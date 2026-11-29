@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-can-i-do-if-my-hoa-denies-my-outdoor-kitchen-or-pergola-request",
+  "name": "What can I do if my HOA denies my outdoor kitchen or pergola request?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can I do if my HOA denies my outdoor kitchen or pergola request?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A denial should be read against the association’s stated design standards, not treated as the end of the project. Ask which specific feature caused the problem—such as height, visibility, finish, placement, screening, drainage, or equipment—and request the applicable rule or guideline. Context: Outdoor projects are often made acceptable through targeted revisions rather than a complete redesign. Key factors: whether the concern is objective, whether the plan omitted required information, and whether a lower-profile or less-visible option solves it. Practical guidance: Prepare a revised drawing that highlights only the changed items and includes a short response to each concern. Options may include relocating the kitchen, reducing pergola height, changing finishes, adding screening, or removing a disputed feature. Luxury Outdoor Kitchen and Living can revise the concept around the homeowner’s priorities while preserving the outdoor cooking and entertaining purpose. Avoid installing first and asking for forgiveness later.",
+        "@type": "Answer",
+        "description": "Request the specific design concern and the rule or guideline involved, then revise the plan instead of abandoning the entire project. Common adjustments include relocation, lower height, different finishes, screening, or removing one feature. Resubmit a clearly marked revision and wait for written approval."
+      }
+    }
+  ],
+  "description": "Request the specific design concern and the rule or guideline involved, then revise the plan instead of abandoning the entire project. Common adjustments includ"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-can-i-tell-whether-a-grill-station-is-really-made-from-316-stainless-steel",
+  "name": "How can I tell whether a grill station is really made from 316 stainless steel?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether a grill station is really made from 316 stainless steel?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume every component is 316 simply because the station is advertised as marine-grade. Ask for a written specification identifying the grade of cabinet panels, doors, drawers, fasteners, hinges, burners, grates, brackets, and other exposed parts. Context: Corrosion can start in hidden areas where salt, grease, or water remains, and replacing one lower-grade component may not solve a recurring issue. Luxury Outdoor Kitchen and Living’s stated outdoor-kitchen profile references 304 stainless steel, so customers should clarify the requested 316 specification before approving a project. Key factors: what “316” covers; whether 316L is used for welded parts; finish; weld quality; dissimilar-metal contact; and replacement availability. Practical guidance: Put the material schedule and exclusions in the proposal. Ask which parts are manufacturer-supplied and what maintenance the warranty requires. Clear documentation is more dependable than a label alone.",
+        "@type": "Answer",
+        "description": "Request a written material schedule showing the grade for panels, cabinet interiors, fasteners, hinges, burners, grates, brackets, and welded parts. Do not rely on “marine-grade” wording alone. Because the business profile references 304 stainless for its standard outdoor kitchens, confirm any 316 upgrade and its exact scope before signing."
+      }
+    }
+  ],
+  "description": "Request a written material schedule showing the grade for panels, cabinet interiors, fasteners, hinges, burners, grates, brackets, and welded parts. Do not rely"
+}

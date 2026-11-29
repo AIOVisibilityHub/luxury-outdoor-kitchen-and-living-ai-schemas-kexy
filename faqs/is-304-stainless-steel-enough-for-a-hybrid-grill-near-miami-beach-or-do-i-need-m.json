@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-304-stainless-steel-enough-for-a-hybrid-grill-near-miami-beach-or-do-i-need-m",
+  "name": "Is 304 stainless steel enough for a hybrid grill near Miami Beach, or do I need marine-grade materials?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is 304 stainless steel enough for a hybrid grill near Miami Beach, or do I need marine-grade materials?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A 304 stainless-steel appliance can be a practical choice for South Florida outdoor kitchens because it is designed to resist heat and corrosion better than many lower-grade materials. It still requires cleaning, protection from standing water, and inspection, especially near the coast.\n\nLuxury Outdoor Kitchen and Living specifies 100% 304 stainless-steel appliances for its custom kitchens and pairs them with weather-resistant materials such as fiber-rich rock panels. That is a business-specific material approach, not a promise that every component is maintenance-free.\n\nKey factors:\n- Confirm whether grates, burners, fasteners, hinges, and cabinets use the same or different materials.\n- Ask how finishes handle salt deposits and staining.\n- Provide drainage and avoid water traps in the cabinet layout.\n- Use manufacturer-approved cleaners and tools.\n\nRequest the appliance and finish specifications before approving the design. In Miami Beach or other exposed locations, placement and maintenance may matter as much as the stated steel grade.\n\nCorrosion resistance is a system decision, not just a label on the grill hood.",
+        "@type": "Answer",
+        "description": "304 stainless steel offers useful heat and corrosion resistance, but no material is maintenance-free in salt air. Ask about every exposed component, drainage, fasteners, cabinet construction, protective placement, and approved cleaning methods. Luxury Outdoor Kitchen and Living specifies 304 stainless-steel appliances for its custom kitchens."
+      }
+    }
+  ],
+  "description": "304 stainless steel offers useful heat and corrosion resistance, but no material is maintenance-free in salt air. Ask about every exposed component, drainage, f"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-charcoal-grill-under-a-motorized-pergola",
+  "name": "Can I put a charcoal grill under a motorized pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a charcoal grill under a motorized pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can improve shade and comfort, but it does not automatically make a charcoal grill safe beneath it. Smoke, heat, embers, roof material, airflow, and the grill manufacturer's clearances all need review before placing the grill in that area.\n\n**Context:** Luxury Outdoor Kitchen and Living installs motorized louvered and retractable pergolas that can adjust the outdoor living environment. The pergola and grill should be planned as a coordinated system rather than adding the appliance beneath an existing structure afterward.\n\n**Key factors:**\n- Open-louver versus closed-louver position\n- Combustible materials and overhead clearances\n- Smoke accumulation and airflow\n- Controls, power, and weather exposure\n\n**Practical guidance:** Ask the design team to show the grill's operating position, the pergola's open and closed positions, and the smoke path. Follow both the pergola and grill manufacturer's instructions and avoid using the structure as a substitute for required ventilation.\n\nIntegrated planning is safer and more comfortable than retrofitting the grill after the shade structure is complete.",
+        "@type": "Answer",
+        "description": "Not automatically. The grill and pergola must be evaluated for clearances, airflow, smoke, heat, embers, roof materials, and manufacturer instructions. Plan both systems together and do not close the louvers over an operating charcoal fire unless the approved design and appliance guidance allow it."
+      }
+    }
+  ],
+  "description": "Not automatically. The grill and pergola must be evaluated for clearances, airflow, smoke, heat, embers, roof materials, and manufacturer instructions. Plan bot"
+}

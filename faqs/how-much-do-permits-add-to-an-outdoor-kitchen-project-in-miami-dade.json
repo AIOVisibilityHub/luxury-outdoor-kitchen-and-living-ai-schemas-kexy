@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-do-permits-add-to-an-outdoor-kitchen-project-in-miami-dade",
+  "name": "How much do permits add to an outdoor kitchen project in Miami-Dade?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much do permits add to an outdoor kitchen project in Miami-Dade?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Budget for more than the permit fee itself: drawings, engineering, survey updates, utility work, inspections, revisions, and possible HOA review can affect the total project cost. Permit fees vary by jurisdiction and scope, so a single regional price would be unreliable. The most useful early step is to separate design, materials, trade work, professional review, and government fees in the estimate. Key cost drivers include gas-line length, electrical capacity, sink drainage, slab or footing changes, pergola engineering, flood-related requirements, and revisions requested during review. Ask for a written scope that identifies exclusions and allowances before approving construction. Luxury Outdoor Kitchen and Living can use the planned appliance list and site layout to clarify which portions of the project may require separate trade work.",
+        "@type": "Answer",
+        "description": "There is no dependable single price because fees depend on the municipality and project scope. Gas, electrical, plumbing, structural work, surveys, engineering, inspections, HOA review, and revisions may all affect the budget. Request a written breakdown separating government fees from design and trade costs."
+      }
+    }
+  ],
+  "description": "There is no dependable single price because fees depend on the municipality and project scope. Gas, electrical, plumbing, structural work, surveys, engineering,"
+}

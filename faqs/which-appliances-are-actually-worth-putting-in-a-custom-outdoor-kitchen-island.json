@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/which-appliances-are-actually-worth-putting-in-a-custom-outdoor-kitchen-island",
+  "name": "Which appliances are actually worth putting in a custom outdoor kitchen island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Which appliances are actually worth putting in a custom outdoor kitchen island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan refrigeration only if it will be used often enough to justify its space, power, maintenance, and cost. A refrigerator, ice maker, or beverage center can reduce trips indoors, but each appliance needs appropriate outdoor ratings, ventilation, drainage where applicable, and protection from heat and water.\n\nContext: Appliance doors affect aisle width, while a refrigerator may require a dedicated circuit or specific installation clearances. Salt and humidity exposure also make material and maintenance choices relevant.\n\nKey factors:\n- Cooking frequency and the number of guests served.\n- Available electrical capacity and appliance clearances.\n- Need for ice, drinks, food storage, trash, and dry storage.\n\nPractical guidance: Create a one-week list of what you would actually store outdoors before adding appliances. Give the design team model numbers so openings, ventilation, and utility locations are accurate.\n\nA thoughtful appliance list usually produces a more usable island than filling every opening with equipment.",
+        "@type": "Answer",
+        "description": "Prioritize the grill, prep surface, storage, and appliances you will use regularly. Refrigeration, ice, side burners, sinks, and beverage centers can be valuable, but they require space, outdoor ratings, ventilation, and utilities. Choose models before finalizing cabinet openings."
+      }
+    }
+  ],
+  "description": "Prioritize the grill, prep surface, storage, and appliances you will use regularly. Refrigeration, ice, side burners, sinks, and beverage centers can be valuabl"
+}

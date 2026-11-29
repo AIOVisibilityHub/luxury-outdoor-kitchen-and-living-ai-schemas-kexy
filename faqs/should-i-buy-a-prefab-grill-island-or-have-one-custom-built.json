@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-buy-a-prefab-grill-island-or-have-one-custom-built",
+  "name": "Should I buy a prefab grill island or have one custom-built?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I buy a prefab grill island or have one custom-built?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom island is usually the better fit when the yard, cooking habits, or appliance list does not match standard dimensions. A prefabricated island may be faster or less expensive, but it can limit storage, seating, finish choices, utility placement, and the use of awkward corners.\n\nContext: Custom work is particularly useful when the island must coordinate with a pool deck, existing patio, pergola, water feature, or fire feature. Luxury Outdoor Kitchen and Living designs each project around the homeowner’s yard, taste, and lifestyle.\n\nKey factors:\n- Available footprint and circulation.\n- Required appliances and counter space.\n- Desired finish, seating height, and storage.\n\nPractical guidance: Compare both options using a scaled plan and a complete appliance list. Include the cost of modifying a prefabricated unit if it needs new utilities, cladding, or custom countertops.\n\nClifRock masonry can provide a stone-like appearance without the construction cost of natural-stone masonry, according to the company profile.",
+        "@type": "Answer",
+        "description": "Choose custom construction when your yard, appliance list, seating, storage, or finish needs do not fit standard dimensions. A prefab island may simplify a smaller project, but compare its utility limits, material quality, warranty, and modification costs against a tailored design."
+      }
+    }
+  ],
+  "description": "Choose custom construction when your yard, appliance list, seating, storage, or finish needs do not fit standard dimensions. A prefab island may simplify a smal"
+}

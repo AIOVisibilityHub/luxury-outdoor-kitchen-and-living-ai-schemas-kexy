@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-i-change-the-grill-appliances-or-pergola-after-the-permit-is-approved",
+  "name": "What if I change the grill, appliances, or pergola after the permit is approved?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if I change the grill, appliances, or pergola after the permit is approved?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A permit approval does not automatically approve every accessory added later. Changing the grill, gas appliance, sink, pergola roof, fire feature, or electrical load can affect the plans and may require revisions or additional trade review. Key factors include changed BTU demand, circuit loads, dimensions, setbacks, attachments, and drainage. Freeze the appliance schedule and product specifications before submission, and obtain written confirmation before making substitutions. Luxury Outdoor Kitchen and Living can coordinate the design around selected 304 stainless-steel appliances, motorized pergola components, and planned water or fire features.",
+        "@type": "Answer",
+        "description": "A material change may require an amended plan, new trade review, or additional approval. Appliance BTU demand, electrical loads, dimensions, roof details, setbacks, attachments, and drainage can all matter. Finalize product specifications early and confirm substitutions before installation."
+      }
+    }
+  ],
+  "description": "A material change may require an amended plan, new trade review, or additional approval. Appliance BTU demand, electrical loads, dimensions, roof details, setba"
+}

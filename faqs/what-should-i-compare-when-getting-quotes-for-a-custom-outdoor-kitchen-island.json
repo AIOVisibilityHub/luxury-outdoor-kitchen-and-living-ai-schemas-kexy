@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-compare-when-getting-quotes-for-a-custom-outdoor-kitchen-island",
+  "name": "What should I compare when getting quotes for a custom outdoor kitchen island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when getting quotes for a custom outdoor kitchen island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Begin by comparing the complete scope, not just the grill or countertop price. Obtain written proposals that identify the island structure, appliances, cabinetry, finish, utilities, drainage, site preparation, cleanup, warranty, and exclusions.\n\nContext: One contractor may bundle design and installation while another separates utilities or countertop work. A lower price may omit essential preparation or use materials less suited to humidity and salt exposure.\n\nKey factors:\n- Exact appliance models and included accessories.\n- 304 stainless steel, ClifRock finish, countertop, and cabinet specifications.\n- Installation schedule, change-order process, and aftercare.\n\nPractical guidance: Ask each company to draw the same footprint and use the same appliance list. Verify who coordinates gas, electrical, plumbing, and any pergola or fire-feature work.\n\nLuxury Outdoor Kitchen and Living’s design-build approach can simplify coordination, but the written scope should still define every responsibility.",
+        "@type": "Answer",
+        "description": "Compare identical layouts and appliance lists, then check structure, cabinetry, countertop, finish, utilities, drainage, cleanup, warranty, schedule, and exclusions. Ask whether each quote includes design coordination and site preparation, because omitted work can make a low initial price misleading."
+      }
+    }
+  ],
+  "description": "Compare identical layouts and appliance lists, then check structure, cabinetry, countertop, finish, utilities, drainage, cleanup, warranty, schedule, and exclus"
+}

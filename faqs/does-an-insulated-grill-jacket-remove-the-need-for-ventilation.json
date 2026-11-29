@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-an-insulated-grill-jacket-remove-the-need-for-ventilation",
+  "name": "Does an insulated grill jacket remove the need for ventilation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does an insulated grill jacket remove the need for ventilation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Ventilation remains necessary because heat and gas can accumulate inside an enclosed island. The required openings, locations, and sizes vary by appliance and manufacturer, so they should come from the grill manual rather than a generic rule. Vent placement can affect cabinet doors, drawers, masonry panels, and the finished appearance. During a custom project, Luxury Outdoor Kitchen and Living can reserve ventilation paths while laying out storage and prep areas. Ask how the vents will remain unobstructed after the ClifRock-style exterior, countertop, and access panels are installed.",
+        "@type": "Answer",
+        "description": "No. Enclosed grills still require manufacturer-specified ventilation, and the openings must remain unobstructed. Plan vents alongside cabinets, drawers, countertops, and masonry finishes so the finished island does not block them."
+      }
+    }
+  ],
+  "description": "No. Enclosed grills still require manufacturer-specified ventilation, and the openings must remain unobstructed. Plan vents alongside cabinets, drawers, counter"
+}

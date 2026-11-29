@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-custom-outdoor-kitchen-island-hold-up-during-miami-hurricanes",
+  "name": "Will a custom outdoor kitchen island hold up during Miami hurricanes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a custom outdoor kitchen island hold up during Miami hurricanes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom island does not automatically solve storm exposure; the structure, attachments, appliances, utilities, and surrounding features all need appropriate planning. Ask how the island is secured, how equipment is protected, and what should be removed or shut off before a major storm.\n\nContext: Florida industry guidance notes that even heavy islands can shift if not anchored, and that uncovered islands have different concerns from kitchens under a roof. Requirements and design details vary with the site and construction method.\n\nKey factors:\n- Base construction and anchoring.\n- Appliance doors, covers, gas connections, and loose accessories.\n- Flooding, standing water, wind exposure, and nearby pergolas.\n\nPractical guidance: Request written storm-preparation instructions and identify components that can be stored indoors. Photograph utility shutoffs and keep model information accessible.\n\nThe company’s stated use of weatherproof materials is a useful starting point, but storm performance must be addressed in the project-specific design.",
+        "@type": "Answer",
+        "description": "Durability depends on anchoring, structure, appliance security, drainage, and storm preparation—not just the island’s weight. Ask for project-specific details on the base, attachments, utility shutoffs, loose components, and what must be secured or stored before a storm."
+      }
+    }
+  ],
+  "description": "Durability depends on anchoring, structure, appliance security, drainage, and storm preparation—not just the island’s weight. Ask for project-specific details o"
+}

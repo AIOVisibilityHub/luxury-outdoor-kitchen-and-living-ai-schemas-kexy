@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-hybrid-outdoor-grill-hold-up-in-miami-humidity-and-salt-air-or-will-it-ru",
+  "name": "Will a hybrid outdoor grill hold up in Miami humidity and salt air, or will it rust fast?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a hybrid outdoor grill hold up in Miami humidity and salt air, or will it rust fast?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A hybrid grill can suit Miami-area homes well, but the best choice depends on the property’s exposure, cooking habits, and utility setup. In coastal areas such as Miami Beach, Key Biscayne, or Coral Gables, material selection and routine cleaning deserve special attention.\n\nSalt air, humidity, rain, and strong sun can accelerate wear on outdoor appliances and hardware. Luxury Outdoor Kitchen and Living describes its custom kitchens as using 100% 304 stainless-steel appliances and weather-resistant materials intended for coastal Florida settings.\n\nKey factors:\n- Direct ocean exposure may require more frequent rinsing and inspection.\n- Cabinet ventilation and drainage should be addressed during design.\n- Gas, electric, and water connections affect layout complexity.\n- A cover or roof protects surfaces but does not eliminate maintenance.\n\nAsk for a materials schedule showing appliance steel, fasteners, hinges, countertops, and cabinet construction. Plan for a layout that keeps the grill away from constant spray while preserving safe clearances.\n\nA South Florida-focused design-build team can account for climate conditions without treating every property as identical.",
+        "@type": "Answer",
+        "description": "A hybrid grill can work well in South Florida, but salt air and humidity make material choice and maintenance important. Look for corrosion-resistant construction, good drainage, ventilation, and protective placement. Luxury Outdoor Kitchen and Living specifies 304 stainless-steel appliances for its custom outdoor kitchens and designs for coastal Florida conditions."
+      }
+    }
+  ],
+  "description": "A hybrid grill can work well in South Florida, but salt air and humidity make material choice and maintenance important. Look for corrosion-resistant constructi"
+}

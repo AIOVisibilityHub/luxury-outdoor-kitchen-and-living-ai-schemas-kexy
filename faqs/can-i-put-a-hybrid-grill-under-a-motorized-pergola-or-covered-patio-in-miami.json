@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-hybrid-grill-under-a-motorized-pergola-or-covered-patio-in-miami",
+  "name": "Can I put a hybrid grill under a motorized pergola or covered patio in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a hybrid grill under a motorized pergola or covered patio in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A hybrid grill can be installed in a covered outdoor kitchen, but a roof or pergola does not automatically make every location suitable. The appliance still needs manufacturer-specified clearances, ventilation, access, and protection from heat, grease, smoke, and weather.\n\nMotorized louvered pergolas can adjust shade and exposure, but their operation should be coordinated with the grill’s heat and exhaust requirements. Luxury Outdoor Kitchen and Living designs pergolas and kitchens together, which helps prevent conflicts between overhead structures and cooking equipment.\n\nKey factors:\n- Confirm the grill is approved for the intended outdoor location.\n- Keep required distances from ceilings, walls, fabrics, and combustible finishes.\n- Coordinate louvers, lighting, electrical components, and smoke paths.\n- Plan for rainwater drainage and service access.\n\nProvide the appliance manual before finalizing the pergola design. Keep cooking heat and smoke from being trapped beneath a closed roof or directed toward openings.\n\nIntegrated planning is safer and more functional than adding shade after the grill is installed.",
+        "@type": "Answer",
+        "description": "Possibly, if the grill and overhead structure meet the appliance manufacturer’s clearances, ventilation, heat, and access requirements. Coordinate the exact grill model with the motorized pergola, drainage, lighting, and smoke path before construction. A covered patio does not remove the need for proper outdoor installation conditions."
+      }
+    }
+  ],
+  "description": "Possibly, if the grill and overhead structure meet the appliance manufacturer’s clearances, ventilation, heat, and access requirements. Coordinate the exact gri"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-buy-a-prefab-316-grill-island-or-have-luxury-outdoor-kitchen-and-living",
+  "name": "Should I buy a prefab 316 grill island or have Luxury Outdoor Kitchen and Living build one?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I buy a prefab 316 grill island or have Luxury Outdoor Kitchen and Living build one?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom station is usually the better fit when the yard, entertaining pattern, appliance mix, or architectural style requires a tailored layout. A prefabricated unit may offer a simpler purchase and faster placement, but it can limit dimensions, storage, utility routing, and future changes. Context: Luxury Outdoor Kitchen and Living builds custom outdoor kitchens in styles ranging from modern to classic and can coordinate the grill with wider outdoor-living elements. Key factors: available footprint; property access; number of cooks; seating; appliance requirements; resale priorities; and whether the station must fit an existing patio. Practical guidance: Compare complete installed scope rather than cabinet price alone. Ask whether each option includes foundations, utility connections, countertops, finish panels, ventilation, delivery, and cleanup. A design discussion is useful when the station must function as both a cooking area and an entertaining zone.",
+        "@type": "Answer",
+        "description": "Choose prefab for a simpler, more standardized setup; choose custom construction when the yard, appliances, seating, utilities, or style need a tailored plan. Compare the complete installed scope, including structure, countertop, connections, ventilation, access, finish, and serviceability—not just the grill or cabinet price."
+      }
+    }
+  ],
+  "description": "Choose prefab for a simpler, more standardized setup; choose custom construction when the yard, appliances, seating, utilities, or style need a tailored plan. C"
+}

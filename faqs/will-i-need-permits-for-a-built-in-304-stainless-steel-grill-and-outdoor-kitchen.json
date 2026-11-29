@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-i-need-permits-for-a-built-in-304-stainless-steel-grill-and-outdoor-kitchen",
+  "name": "Will I need permits for a built-in 304 stainless steel grill and outdoor kitchen in Miami or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will I need permits for a built-in 304 stainless steel grill and outdoor kitchen in Miami or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A permanent built-in grill with a gas line, electrical connection, plumbing, or structural outdoor cover may trigger permits and inspections, but requirements vary by the city, county, and work scope. A portable grill on an existing patio is treated differently from a custom island with utilities.\n\nContext: Miami, Homestead, Florida City, Miami Beach, and Coral Gables may apply different local processes. Luxury Outdoor Kitchen and Living should review the project scope and jurisdiction before construction begins, rather than assuming one municipality’s approach applies everywhere.\n\nKey factors:\n- Gas piping and pressure testing.\n- New electrical circuits, outlets, or lighting.\n- Plumbing for sinks or drainage.\n- Permanent structures such as pergolas, roofs, or anchored covers.\n\nPractical guidance: Ask for a written scope identifying who handles design documents, utility coordination, permits, inspections, and owner approvals. Keep appliance manuals and site plans available because clearances and ventilation may be reviewed.\n\nConfirming requirements early helps avoid delays after the island is built.",
+        "@type": "Answer",
+        "description": "Possibly. A permanent island with gas, electrical, plumbing, or a structural cover may involve permits and inspections, while a portable grill on an existing patio may be treated differently. Requirements vary by municipality and scope, so confirm them before construction."
+      }
+    }
+  ],
+  "description": "Possibly. A permanent island with gas, electrical, plumbing, or a structural cover may involve permits and inspections, while a portable grill on an existing pa"
+}

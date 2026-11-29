@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-built-in-hybrid-grill-better-than-a-freestanding-one-for-my-south-florida-b",
+  "name": "Is a built-in hybrid grill better than a freestanding one for my South Florida backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a built-in hybrid grill better than a freestanding one for my South Florida backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in hybrid grill can be a strong choice when you want a permanent, coordinated outdoor kitchen, but a freestanding unit may make more sense when flexibility, lower initial commitment, or future relocation matters. The better option depends on the property and how long you expect to use the space.\n\nBuilt-in installations can integrate with counters, storage, refrigeration, pergolas, and finished masonry. Freestanding grills are easier to reposition, replace, or take with you, but they may provide less continuous work surface and a less tailored layout.\n\nKey factors:\n- Compare permanence with future flexibility.\n- Check service access and replacement dimensions.\n- Consider storm preparation and protective storage.\n- Evaluate whether the patio layout is already settled.\n\nIf choosing built-in, select an appliance with a clear service path and documented cutout dimensions. Luxury Outdoor Kitchen and Living can plan custom ClifRock masonry and other finishes around the appliance while preserving access for maintenance.\n\nA permanent grill makes most sense when the surrounding kitchen is permanent too.",
+        "@type": "Answer",
+        "description": "A built-in model suits a permanent, coordinated kitchen with counters, storage, and finished materials. A freestanding grill offers easier movement, replacement, and relocation. Choose built-in only after confirming service access, cutout dimensions, storm protection, and long-term plans for the patio."
+      }
+    }
+  ],
+  "description": "A built-in model suits a permanent, coordinated kitchen with counters, storage, and finished materials. A freestanding grill offers easier movement, replacement"
+}

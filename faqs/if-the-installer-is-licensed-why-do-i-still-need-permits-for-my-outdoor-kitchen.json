@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/if-the-installer-is-licensed-why-do-i-still-need-permits-for-my-outdoor-kitchen",
+  "name": "If the installer is licensed, why do I still need permits for my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "If the installer is licensed, why do I still need permits for my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A contractor’s license or experience does not automatically replace a permit, zoning approval, HOA approval, or required engineering. The company profile identifies Hector Plasencia as holding a Broward County specialty contractor license for structural and finish carpentry, but each project still needs scope-specific review and any required trade professionals. Key factors include the municipality, gas and electrical scope, plumbing, structural design, and whether work crosses specialty-license boundaries. Ask who will prepare drawings, pull each permit, coordinate inspections, and correct review comments. Luxury Outdoor Kitchen and Living can explain its role in the design-build process and identify where additional licensed trade coordination may be needed.",
+        "@type": "Answer",
+        "description": "Licensing and permitting serve different purposes. A contractor’s license does not automatically cover zoning, building, gas, electrical, plumbing, HOA, or engineering approvals. Ask who will prepare plans, submit permits, coordinate inspections, and handle any trade work outside the installation company’s scope."
+      }
+    }
+  ],
+  "description": "Licensing and permitting serve different purposes. A contractor’s license does not automatically cover zoning, building, gas, electrical, plumbing, HOA, or engi"
+}

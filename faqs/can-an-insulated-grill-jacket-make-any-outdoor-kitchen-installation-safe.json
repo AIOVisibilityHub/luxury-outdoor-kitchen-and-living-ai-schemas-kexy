@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-an-insulated-grill-jacket-make-any-outdoor-kitchen-installation-safe",
+  "name": "Can an insulated grill jacket make any outdoor kitchen installation safe?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an insulated grill jacket make any outdoor kitchen installation safe?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A jacket protects combustible construction near the grill, but it is not a complete fire-safety system. The grill manual may still require specific side, rear, overhead, hood-opening, ventilation, and service clearances. It also may prohibit certain gas-line arrangements or require a particular jacket made for that appliance. The practical risk of skipping these details is heat damage, unsafe gas conditions, or a failed installation. Ask Luxury Outdoor Kitchen and Living to review the entire island assembly, not just the jacket width, before materials are ordered. In a South Florida project, also discuss exposure to salt air, rain, and heat when selecting surrounding components.",
+        "@type": "Answer",
+        "description": "No. It helps shield combustible construction, but it does not replace the grill’s required clearances, ventilation, support, service access, or gas-safety procedures. Use the appliance-specific manual and approved jacket as the controlling references."
+      }
+    }
+  ],
+  "description": "No. It helps shield combustible construction, but it does not replace the grill’s required clearances, ventilation, support, service access, or gas-safety proce"
+}

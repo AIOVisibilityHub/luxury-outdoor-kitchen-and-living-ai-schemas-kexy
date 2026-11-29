@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/why-does-my-charcoal-grill-keep-getting-too-hot-or-too-cold",
+  "name": "Why does my charcoal grill keep getting too hot or too cold?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does my charcoal grill keep getting too hot or too cold?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Control a charcoal grill by adjusting airflow and managing the amount and arrangement of fuel. Opening the intake and exhaust vents generally increases heat, while reducing airflow lowers the fire; moving food between direct and indirect zones also helps.\n\n**Context:** Charcoal does not offer the instant burner adjustment found on gas equipment, so temperature changes take time. A reliable lid thermometer, stable vents, and consistent fuel placement make the process more repeatable.\n\n**Key factors:**\n- Wind can intensify the fire or make temperatures fluctuate\n- A crowded grate can block airflow and slow cooking\n- Wet ash can obstruct vents and promote corrosion\n- Frequent lid opening releases heat\n\n**Practical guidance:** Change one thing at a time, wait for the grill to respond, and record the vent settings that work for your preferred foods. When planning a built-in grill area, ask for enough counter space to stage food so the lid does not need to stay open unnecessarily.\n\nLuxury Outdoor Kitchen and Living can design the cooking area around the way you actually grill, from quick searing to longer low-temperature cooks.",
+        "@type": "Answer",
+        "description": "Charcoal temperature changes with airflow, fuel amount, vent settings, wind, and how often the lid is opened. Check for blocked vents and wet ash, use a two-zone fire, adjust vents gradually, and give the grill time to respond before making another change."
+      }
+    }
+  ],
+  "description": "Charcoal temperature changes with airflow, fuel amount, vent settings, wind, and how often the lid is opened. Check for blocked vents and wet ash, use a two-zon"
+}

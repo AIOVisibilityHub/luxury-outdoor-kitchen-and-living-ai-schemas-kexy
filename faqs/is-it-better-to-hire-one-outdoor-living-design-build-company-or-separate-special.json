@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-it-better-to-hire-one-outdoor-living-design-build-company-or-separate-special",
+  "name": "Is it better to hire one outdoor living design-build company or separate specialists?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it better to hire one outdoor living design-build company or separate specialists?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor living design may be appropriate when you want a coordinated plan for cooking, shade, gathering, water, or fire features rather than a single isolated product. Luxury Outdoor Kitchen and Living handles custom outdoor kitchens, motorized pergolas, water features, fire features, and ClifRock masonry, which can reduce coordination between separate installers. Context: A single feature may be simpler when the yard and utilities are already prepared. A multi-feature project benefits more from one layout that resolves circulation, drainage, finishes, and service access together. Key factors: • number of features • utility and structural coordination • desired design continuity • maintenance responsibilities. Practical guidance: Make a list of every feature you might add within the next few years before finalizing the first installation. Ask for a phased concept if the complete plan is not ready to build at once. This helps prevent one improvement from blocking the next.",
+        "@type": "Answer",
+        "description": "One design-build company can simplify coordination when the project combines a kitchen, pergola, water feature, fire feature, and masonry. Separate specialists may make sense for a single prepared feature. Compare design responsibility, utility coordination, approvals, warranties, scheduling, maintenance, and who resolves problems between trades."
+      }
+    }
+  ],
+  "description": "One design-build company can simplify coordination when the project combines a kitchen, pergola, water feature, fire feature, and masonry. Separate specialists"
+}

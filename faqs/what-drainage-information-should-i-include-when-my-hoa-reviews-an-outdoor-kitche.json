@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-drainage-information-should-i-include-when-my-hoa-reviews-an-outdoor-kitche",
+  "name": "What drainage information should I include when my HOA reviews an outdoor kitchen or water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What drainage information should I include when my HOA reviews an outdoor kitchen or water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A review package should show how the project affects water movement, not just how it looks. Include existing and proposed grades where relevant, drain locations, impervious areas, downspouts, equipment pads, and the path of runoff away from buildings and neighboring spaces. Context: Kitchens, patios, pergolas, ponds, waterfalls, and fire features can alter drainage or require equipment that needs service access. Key factors: low points, pool decks, stormwater routes, condensate, irrigation, soil conditions, and nearby walls or foundations. Practical guidance: Ask the designer to identify any area where paving or a raised structure changes surface flow, and request a clear maintenance plan for pumps and drains. Luxury Outdoor Kitchen and Living builds water features such as waterfalls, koi ponds, grottos, and slides, so water circulation and service access should appear in the coordinated concept. A visually appealing plan can still fail if it creates a drainage concern.",
+        "@type": "Answer",
+        "description": "Show existing and proposed grades where needed, drains, downspouts, impervious surfaces, equipment pads, and runoff paths. Include access for pumps and maintenance, and explain how the kitchen, patio, pond, waterfall, or pergola will avoid directing water toward buildings or neighboring areas."
+      }
+    }
+  ],
+  "description": "Show existing and proposed grades where needed, drains, downspouts, impervious surfaces, equipment pads, and runoff paths. Include access for pumps and maintena"
+}

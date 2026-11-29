@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-often-do-i-need-to-clean-a-316-stainless-steel-grill-station-near-miami-beac",
+  "name": "How often do I need to clean a 316 stainless steel grill station near Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How often do I need to clean a 316 stainless steel grill station near Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a coastal Florida grill station, clean exposed stainless after heavy salt exposure and establish a recurring routine rather than waiting for visible rust. The exact frequency depends on whether the property is oceanfront, poolside, covered, or inland. Context: Covered patios may retain salt because rain does not wash the surfaces, and wind-driven residue can settle beneath lids and around hardware. Luxury Outdoor Kitchen and Living can account for these conditions when placing the station and specifying finishes. Key factors: distance from the surf; wind exposure; pool splash; cover use; cooking grease; and whether surfaces can dry fully. Practical guidance: Rinse with fresh water, wipe with mild soap when needed, follow the grain, and dry around handles, seams, grates, and drip areas. Inspect at least monthly and more often where salt exposure is heavy. Ask for access to hidden surfaces so routine cleaning is practical.",
+        "@type": "Answer",
+        "description": "Rinse and wipe it more often in heavy salt exposure, especially after windy or stormy weather. At minimum, inspect monthly and clean with fresh water and mild, non-chloride soap as needed. Dry seams, handles, grates, and drip areas. Covered stations still need cleaning because salt can remain trapped."
+      }
+    }
+  ],
+  "description": "Rinse and wipe it more often in heavy salt exposure, especially after windy or stormy weather. At minimum, inspect monthly and clean with fresh water and mild,"
+}

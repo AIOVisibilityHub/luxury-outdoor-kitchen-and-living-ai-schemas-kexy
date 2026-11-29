@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-built-in-grill-station-in-south-florida",
+  "name": "How long does it take to install a built-in grill station in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a built-in grill station in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days with little property disruption and that a finished backyard may be ready in less than a week, but the exact schedule depends on the project scope. A stand-alone grill station is generally simpler than one involving new utilities, a pergola, water feature, fire feature, or extensive masonry.\n\nContext: The company attributes its quick installation approach to prefabricated or panel-based construction and limited need for heavy equipment. Site access, appliance availability, weather, design approvals, utility work, inspections, and material selections can still affect the calendar.\n\nKey factors:\n- Whether gas, electric, water, or drainage is added\n- Custom masonry and countertop choices\n- Existing patio and access conditions\n- Appliance delivery and weather\n\nPractical guidance: Ask for the expected on-site installation duration separately from design, ordering, utility, and approval time. Get clarification on what happens if rain, a delayed appliance, or an unexpected site condition interrupts the work.\n\nThe company’s stated quick-installation model may suit homeowners seeking limited disruption.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says installations are typically completed in one to two days, with a finished backyard potentially ready in less than a week. The actual timeline can change when the project includes gas, electrical, plumbing, inspections, custom masonry, a pergola, weather-sensitive work, or delayed appliances."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says installations are typically completed in one to two days, with a finished backyard potentially ready in less than a week."
+}

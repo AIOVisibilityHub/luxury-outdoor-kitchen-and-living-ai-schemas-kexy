@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-size-charcoal-grill-do-i-need-for-my-backyard",
+  "name": "What size charcoal grill do I need for my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What size charcoal grill do I need for my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The right charcoal grill size depends on the number of people you typically serve, the food you cook at the same time, and the counter space available around the appliance. A larger grate is not automatically better if it consumes valuable prep and serving area.\n\n**Context:** Luxury Outdoor Kitchen and Living designs each outdoor kitchen around the homeowner's yard, style, and lifestyle. The grill should be sized together with landing space, seating, storage, and any refrigerator or sink rather than selected in isolation.\n\n**Key factors:**\n- Typical guest count and entertaining frequency\n- Direct and indirect cooking zones\n- Required clearance around the lid and handles\n- Space for raw food, cooked food, and tools\n\n**Practical guidance:** Measure the available footprint and make a list of the largest meals you prepare. Tell the design team whether you cook mainly for your household or host large gatherings, then compare usable grate area with the counter space lost to a bigger unit.\n\nA well-proportioned station usually feels more functional than the largest grill that fits.",
+        "@type": "Answer",
+        "description": "Choose based on your usual guest count, cooking style, and available counter space—not just the largest grate that fits. Account for direct and indirect zones, lid clearance, prep surfaces, serving space, and storage when planning a custom outdoor kitchen."
+      }
+    }
+  ],
+  "description": "Choose based on your usual guest count, cooking style, and available counter space—not just the largest grate that fits. Account for direct and indirect zones,"
+}

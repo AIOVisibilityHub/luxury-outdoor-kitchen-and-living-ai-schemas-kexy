@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/why-is-my-304-stainless-steel-grill-turning-brown-and-can-i-fix-the-rust",
+  "name": "Why is my 304 stainless steel grill turning brown, and can I fix the rust?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is my 304 stainless steel grill turning brown, and can I fix the rust?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brown “tea staining” usually indicates surface contamination or early corrosion rather than proof that the entire grill has failed. Stop using harsh chemicals and abrasive materials, rinse the area, and follow the grill maker’s stainless-steel restoration instructions.\n\nContext: 304 resists corrosion but remains vulnerable to salt, chlorine, iron particles, and moisture that sits on the surface. This matters especially for Miami Beach, Sunny Isles Beach, Key Biscayne, and poolside installations.\n\nKey factors:\n- Whether the mark wipes away or has become pitted.\n- Presence of salt, pool chemicals, grease, or metal dust.\n- Cleaning direction and product chemistry.\n- Whether the affected part is cosmetic or structural.\n\nPractical guidance: Photograph the area, note the products used, and ask the installer or manufacturer before applying a passivating or restoration product. If pits, weakened seams, burner problems, or spreading discoloration appear, arrange a professional inspection rather than polishing blindly.\n\nEarly assessment can prevent a finish problem from becoming an appliance or island issue.",
+        "@type": "Answer",
+        "description": "Brown staining can come from salt, chlorine, iron contamination, grease, or early corrosion. Rinse the area and follow the manufacturer’s approved restoration method; never attack it with steel wool or bleach. Deep pits, weakened seams, or burner damage warrant professional assessment."
+      }
+    }
+  ],
+  "description": "Brown staining can come from salt, chlorine, iron contamination, grease, or early corrosion. Rinse the area and follow the manufacturer’s approved restoration m"
+}

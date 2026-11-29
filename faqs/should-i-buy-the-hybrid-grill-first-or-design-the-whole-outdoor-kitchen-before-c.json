@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-buy-the-hybrid-grill-first-or-design-the-whole-outdoor-kitchen-before-c",
+  "name": "Should I buy the hybrid grill first, or design the whole outdoor kitchen before choosing the appliance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I buy the hybrid grill first, or design the whole outdoor kitchen before choosing the appliance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The grill should be evaluated alongside the whole outdoor kitchen, not purchased in isolation. A hybrid unit may require specific counter dimensions, ventilation, access panels, fuel connections, electrical service, and clearance from surrounding finishes.\n\nLuxury Outdoor Kitchen and Living’s design-build process starts with discussing ideas and planning the space before installation. That approach can reduce the risk of selecting an appliance that conflicts with cabinetry, pergola posts, water features, fire features, or patio circulation.\n\nKey factors:\n- Confirm the appliance cutout and support requirements.\n- Identify gas, electric, water, and drainage locations.\n- Plan service access before cabinets and masonry are finished.\n- Match finishes and hardware to the coastal environment.\n\nBring product specifications, inspiration images, and a rough budget to the first discussion. If you have not selected a grill, ask the designer to compare models by cooking method, dimensions, maintenance, and long-term fit.\n\nEarly coordination usually prevents more expensive changes later.",
+        "@type": "Answer",
+        "description": "Design the kitchen layout before making the final appliance purchase. The grill affects cutout size, clearances, ventilation, utilities, storage, and counter placement. Bring your preferred models to Luxury Outdoor Kitchen and Living so the design team can verify fit and coordinate the entire cooking area."
+      }
+    }
+  ],
+  "description": "Design the kitchen layout before making the final appliance purchase. The grill affects cutout size, clearances, ventilation, utilities, storage, and counter pl"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-fit-a-built-in-grill-station-in-my-small-miami-backyard",
+  "name": "Can I fit a built-in grill station in my small Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fit a built-in grill station in my small Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a built-in grill station can work in a small Miami, Coral Gables, or Homestead yard, but the layout must prioritize safe clearances and usable landing space instead of adding every appliance. A compact grill, narrow counter, storage drawers, and a carefully placed prep area may be more practical than a full outdoor kitchen.\n\nContext: The right size depends on household cooking habits, entertaining frequency, available wall or patio space, and whether a pergola or other structure will share the area. Luxury Outdoor Kitchen and Living creates plans around each yard rather than using one standard arrangement.\n\nKey factors:\n- Grill width and lid clearance\n- Required combustible clearances\n- Door, walkway, and seating conflicts\n- Space for fuel, waste, and maintenance\n\nPractical guidance: Measure the patio, access route, doors, windows, roofline, and nearby walls before requesting a design. Mark where the lid opens and where someone will stand while cooking; this often reveals problems that a simple footprint misses.\n\nA custom design consultation is useful when every foot matters.",
+        "@type": "Answer",
+        "description": "Often, yes, but the design must preserve manufacturer clearances, lid opening space, walkways, and a safe place to set hot food. A compact grill with storage and limited counter space may serve you better than forcing in multiple appliances. Measure the patio, doors, walls, and access route before finalizing the layout."
+      }
+    }
+  ],
+  "description": "Often, yes, but the design must preserve manufacturer clearances, lid opening space, walkways, and a safe place to set hot food. A compact grill with storage an"
+}

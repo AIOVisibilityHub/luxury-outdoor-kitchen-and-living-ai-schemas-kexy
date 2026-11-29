@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-it-better-to-use-an-insulated-jacket-or-build-the-whole-island-from-noncombus",
+  "name": "Is it better to use an insulated jacket or build the whole island from noncombustible materials?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it better to use an insulated jacket or build the whole island from noncombustible materials?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A jacket is most useful when it solves a specific enclosure problem without creating new access or layout problems. Compare the cost of the approved jacket with using a fully noncombustible enclosure, but base the comparison on the complete installed assembly rather than one component. A noncombustible design may affect materials, labor, weight, finish, and construction time; a jacket may affect cavity size and service access. Luxury Outdoor Kitchen and Living can discuss those tradeoffs within a custom kitchen plan and available financing options. Ask for both options only if the grill manufacturer allows them.",
+        "@type": "Answer",
+        "description": "Either approach may work when permitted by the grill manufacturer. Compare the complete installed cost, cavity size, ventilation, finish, service access, and construction method—not just the jacket price. Request alternatives only when both configurations meet the appliance instructions."
+      }
+    }
+  ],
+  "description": "Either approach may work when permitted by the grill manufacturer. Compare the complete installed cost, cavity size, ventilation, finish, service access, and co"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-could-happen-if-i-build-my-outdoor-kitchen-first-and-apply-for-permits-late",
+  "name": "What could happen if I build my outdoor kitchen first and apply for permits later?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What could happen if I build my outdoor kitchen first and apply for permits later?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Starting work before required approvals can lead to stop-work orders, failed inspections, correction costs, delayed resale, insurance questions, or the need to remove finished work. The risk is higher when concealed gas, electrical, plumbing, structural, or drainage work cannot be inspected. Key factors include whether the project is attached to the home, whether utilities were altered, and whether the municipality requires zoning or HOA approval in addition to a building permit. Confirm the written approval path before excavation, trenching, slab work, or utility connection. Luxury Outdoor Kitchen and Living can help sequence design and installation so the work is not scheduled before required project information is assembled.",
+        "@type": "Answer",
+        "description": "You may face stop-work orders, correction costs, failed inspections, delays, resale complications, or removal of work that cannot be verified. Unpermitted gas, electrical, plumbing, structural, and drainage work is especially difficult once concealed. Confirm approvals before excavation, slab work, or utility connections."
+      }
+    }
+  ],
+  "description": "You may face stop-work orders, correction costs, failed inspections, delays, resale complications, or removal of work that cannot be verified. Unpermitted gas,"
+}

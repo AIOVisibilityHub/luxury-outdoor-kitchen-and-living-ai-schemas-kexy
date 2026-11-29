@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-304-stainless-steel-grill-under-a-motorized-pergola",
+  "name": "Can I put a 304 stainless steel grill under a motorized pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a 304 stainless steel grill under a motorized pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can reduce sun and rain exposure, but it does not make a grill automatically safe or maintenance-free. The grill still needs the manufacturer’s clearances, ventilation, heat management, and access for cleaning and service.\n\nContext: Luxury Outdoor Kitchen and Living installs motorized louvered and retractable pergolas alongside outdoor kitchens. The design should coordinate the louver position, smoke path, appliance heat, lighting, and rainwater behavior rather than treating the pergola as an unrelated roof.\n\nKey factors:\n- Required vertical and horizontal clearances.\n- Whether louvers are open during cooking.\n- Wind-driven rain and salt exposure.\n- Safe routing for motors, lights, and other utilities.\n\nPractical guidance: Give the design team the exact grill model and manual before finalizing the pergola. Ask how smoke, heat, rain, and service access will be handled in both open and closed positions.\n\nCoordinated planning can make the cooking and shaded-living areas work together.",
+        "@type": "Answer",
+        "description": "Usually, the answer depends on the grill manual, clearances, ventilation, heat, smoke, and pergola design. A motorized pergola can add shade and weather control, but it does not replace required spacing or safe operation. Coordinate both systems before installation."
+      }
+    }
+  ],
+  "description": "Usually, the answer depends on the grill manual, clearances, ventilation, heat, smoke, and pergola design. A motorized pergola can add shade and weather control"
+}

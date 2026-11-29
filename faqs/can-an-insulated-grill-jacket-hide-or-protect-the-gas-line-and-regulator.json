@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-an-insulated-grill-jacket-hide-or-protect-the-gas-line-and-regulator",
+  "name": "Can an insulated grill jacket hide or protect the gas line and regulator?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an insulated grill jacket hide or protect the gas line and regulator?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A jacket may not solve problems caused by a poorly planned gas or electrical layout. The appliance still needs the correct fuel connection, shutoff access, regulator arrangement, electrical supply where applicable, ventilation, and service clearance. Never hide connections behind a sealed cavity or place hoses where they can be pinched by the grill. Luxury Outdoor Kitchen and Living can coordinate utility locations during the outdoor-kitchen design, while qualified professionals should complete and test the connections. Provide the appliance’s fuel type and utility requirements at the start.",
+        "@type": "Answer",
+        "description": "It should not be treated as a cover for incorrect or inaccessible connections. The gas line, regulator, shutoff, ventilation, and service access must follow the grill manual and local professional installation requirements. Plan utility routes before the cavity is closed."
+      }
+    }
+  ],
+  "description": "It should not be treated as a cover for incorrect or inaccessible connections. The gas line, regulator, shutoff, ventilation, and service access must follow the"
+}

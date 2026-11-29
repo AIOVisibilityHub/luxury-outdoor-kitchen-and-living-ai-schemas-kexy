@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-316-stainless-if-my-home-is-in-coral-gables-instead-of-directly-on-the",
+  "name": "Do I need 316 stainless if my home is in Coral Gables instead of directly on the beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need 316 stainless if my home is in Coral Gables instead of directly on the beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "304 stainless may be sufficient for some inland or sheltered locations, but 316 is generally the more appropriate upgrade for properties with strong salt or chloride exposure. The best choice depends on the complete construction, not just the front face. Context: Miami, Miami Beach, Coral Gables, Homestead, and Florida City can have very different exposure based on distance from the coast, pool placement, wind, and patio coverage. Luxury Outdoor Kitchen and Living can evaluate the site as part of a custom outdoor-kitchen plan. Key factors: ocean or bay proximity; saltwater pool; roof coverage; cleaning capacity; budget; and the grade of hidden hardware. Practical guidance: If budget is limited, prioritize the most exposed and difficult-to-replace components, then ask whether mixed grades create compatibility or maintenance concerns. Compare long-term upkeep and replacement access, not only initial material cost. A site-specific recommendation is preferable to a blanket rule.",
+        "@type": "Answer",
+        "description": "Not necessarily for every component. A sheltered inland property may perform well with 304 in some areas, while a poolside, windy, or highly exposed location may justify 316. Evaluate salt exposure, roof coverage, hidden hardware, drainage, maintenance, and budget. Ask for a component-by-component material recommendation."
+      }
+    }
+  ],
+  "description": "Not necessarily for every component. A sheltered inland property may perform well with 304 in some areas, while a poolside, windy, or highly exposed location ma"
+}

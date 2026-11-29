@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-has-to-be-planned-before-installing-a-built-in-304-stainless-steel-grill",
+  "name": "What has to be planned before installing a built-in 304 stainless steel grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What has to be planned before installing a built-in 304 stainless steel grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in 304 stainless steel grill should not be installed by simply placing it into a countertop opening. The island must provide manufacturer-required clearances, support, ventilation, utility access, drainage, and heat protection for adjacent materials.\n\nContext: Luxury Outdoor Kitchen and Living designs and installs complete outdoor kitchens rather than treating the grill as an isolated appliance. Its work may also combine cooking areas with ClifRock masonry, pergolas, fire features, and other outdoor-living elements.\n\nKey factors:\n- Exact cutout dimensions and appliance support.\n- Gas type, shutoff access, and connection route.\n- Ventilation and clearance from combustible materials.\n- Drainage and protection from rainwater entering the cabinet.\n\nPractical guidance: Provide the installer with the final grill model before construction begins. Keep the manufacturer’s installation manual, utility locations, and inspection requirements together so a late appliance change does not force costly island modifications.\n\nA coordinated design reduces fit, heat, and service-access problems.",
+        "@type": "Answer",
+        "description": "Plan the exact model, cutout, support, ventilation, clearances, gas or electrical connections, drainage, and service access before building the island. A built-in grill is not a drop-in appliance; its installation must follow the manufacturer’s instructions and local requirements."
+      }
+    }
+  ],
+  "description": "Plan the exact model, cutout, support, ventilation, clearances, gas or electrical connections, drainage, and service access before building the island. A built-"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-built-in-gas-grill-worth-it-if-i-only-barbecue-a-few-times-a-month",
+  "name": "Is a built-in gas grill worth it if I only barbecue a few times a month?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a built-in gas grill worth it if I only barbecue a few times a month?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill can be a practical choice for frequent entertainers, but it may not be the best fit for someone who rarely cooks outdoors or expects to relocate soon. The value comes from the complete cooking setup, not merely from having a larger appliance.\n\nPermanent installations can improve prep flow and create a defined entertaining area. They also reduce flexibility, require more planning, and may involve utility work, inspections, and ongoing cleaning.\n\nKey factors:\n- Frequency of outdoor cooking\n- Number of people typically served\n- Need for prep, storage, and refrigeration\n- Long-term plans for the property\n\nList the meals you actually cook, the number of guests, and the features you use most. A design team can then size the grill and counters around real habits instead of showroom appearance.\n\nLuxury Outdoor Kitchen and Living can build a compact or expansive solution around the homeowner’s lifestyle.",
+        "@type": "Answer",
+        "description": "It may be worthwhile when you value permanent prep space, storage, entertaining, and a finished backyard, but a portable grill may be more practical for occasional use. Compare the full installation scope with your cooking frequency and long-term plans."
+      }
+    }
+  ],
+  "description": "It may be worthwhile when you value permanent prep space, storage, entertaining, and a finished backyard, but a portable grill may be more practical for occasio"
+}

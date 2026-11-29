@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-an-insulated-grill-jacket-to-an-outdoor-kitchen-i-already-have",
+  "name": "Can I add an insulated grill jacket to an outdoor kitchen I already have?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add an insulated grill jacket to an outdoor kitchen I already have?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Retrofitting is possible, but it may require removing or modifying the countertop and rebuilding the cavity around the jacket. The existing island must be checked for material type, structural support, clearances, ventilation, gas routing, and service access. A jacket cannot correct an opening that is too shallow, too low, or poorly supported without related construction. Before booking, photograph the island, measure the opening, and identify the grill model and fuel type. Luxury Outdoor Kitchen and Living can use that information to determine whether a retrofit is practical or whether a redesigned section would provide a better result.",
+        "@type": "Answer",
+        "description": "Often, but not always. A retrofit may require countertop removal, cavity changes, added support, ventilation, or gas adjustments. Send photos, measurements, the grill model, and the island material before assuming the existing opening can accept a jacket."
+      }
+    }
+  ],
+  "description": "Often, but not always. A retrofit may require countertop removal, cavity changes, added support, ventilation, or gas adjustments. Send photos, measurements, the"
+}

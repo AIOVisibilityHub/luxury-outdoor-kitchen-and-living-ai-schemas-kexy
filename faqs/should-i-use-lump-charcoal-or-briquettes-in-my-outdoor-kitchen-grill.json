@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-use-lump-charcoal-or-briquettes-in-my-outdoor-kitchen-grill",
+  "name": "Should I use lump charcoal or briquettes in my outdoor kitchen grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I use lump charcoal or briquettes in my outdoor kitchen grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Lump charcoal and briquettes are both usable, but they behave differently. Lump charcoal often lights faster and can reach high heat, while briquettes generally offer more uniform pieces and steadier burning; the right choice depends on the cook and grill design.\n\n**Context:** A charcoal station should have dry, accessible fuel storage because humidity can affect lighting and handling. Luxury Outdoor Kitchen and Living can include storage and prep surfaces in a custom island so bags do not have to sit on the ground or in an exposed corner.\n\n**Key factors:**\n- Lump size can vary from piece to piece\n- Briquettes may produce more ash\n- Long cooks benefit from predictable fuel behavior\n- Storage must stay dry and away from heat\n\n**Practical guidance:** Use lump for quick, high-heat cooks when fast ignition matters, and consider briquettes for longer sessions requiring steady fuel. Test one fuel at a time and note how much is needed for your grill before hosting a large gathering.\n\nThe fuel choice is easier when the kitchen includes a dry storage location and a simple ash-management plan.",
+        "@type": "Answer",
+        "description": "Lump charcoal often lights faster and burns hotter, while briquettes tend to burn more evenly and predictably. Store either fuel dry, compare ash production and cook length, and choose the type that fits your grill, recipes, and cleanup routine."
+      }
+    }
+  ],
+  "description": "Lump charcoal often lights faster and burns hotter, while briquettes tend to burn more evenly and predictably. Store either fuel dry, compare ash production and"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-clean-and-maintain-a-built-in-gas-grill-near-the-coast",
+  "name": "How do I clean and maintain a built-in gas grill near the coast?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I clean and maintain a built-in gas grill near the coast?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gas grill should be cleaned when it is fully cool, with the fuel supply shut off according to the manufacturer’s instructions. Remove food residue from the grates, clear grease from trays, and inspect burners without damaging their ports.\n\nGrease accumulation can contribute to flare-ups, while blocked burner openings can create uneven heating. Coastal Florida conditions also make it sensible to check exposed stainless-steel surfaces, fasteners, hoses, and connections for corrosion or deterioration.\n\nKey factors:\n- How often the grill is used\n- Amount of grease and food buildup\n- Condition of the drip tray and burner shields\n- Salt exposure, rain, and nearby pool chemicals\n\nKeep the grease-management area accessible in the kitchen design and avoid spraying cleaners into gas openings. Replace worn components with parts approved for the specific grill model.\n\nLuxury Outdoor Kitchen and Living can incorporate service access and 304 stainless-steel equipment into the custom layout.",
+        "@type": "Answer",
+        "description": "Clean cool grates, grease trays, and cooking surfaces regularly, and inspect burners, hoses, fittings, and stainless-steel surfaces for wear or corrosion. In coastal Florida, service access and salt exposure should be considered when the outdoor kitchen is designed."
+      }
+    }
+  ],
+  "description": "Clean cool grates, grease trays, and cooking surfaces regularly, and inspect burners, hoses, fittings, and stainless-steel surfaces for wear or corrosion. In co"
+}

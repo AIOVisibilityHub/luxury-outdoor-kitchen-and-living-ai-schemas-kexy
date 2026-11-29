@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-is-the-safest-way-to-clean-a-304-stainless-steel-outdoor-grill-near-miami-s",
+  "name": "What is the safest way to clean a 304 stainless steel outdoor grill near Miami salt air?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the safest way to clean a 304 stainless steel outdoor grill near Miami salt air?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Clean 304 stainless steel with fresh water, mild soap, and a soft cloth or nonmetallic pad, moving with the grain. Rinse away cleaner and dry the surface completely; avoid bleach, chlorine-containing products, steel wool, and abrasive tools unless the manufacturer specifically approves them.\n\nContext: Coastal Florida conditions can leave salt and pool residue on exposed metal. Luxury Outdoor Kitchen and Living designs kitchens for the local environment, so the care plan should account for whether the installation is in Miami, Homestead, Florida City, or near the beach.\n\nKey factors:\n- Always check the grill manufacturer’s instructions first.\n- Clean when the appliance is cool.\n- Wipe with the grain rather than in circles.\n- Pay attention to seams, corners, handles, and drip areas.\n\nPractical guidance: Rinse more often when salt spray or pool splash is common, then dry with microfiber. Treat brown discoloration early with a product approved for stainless steel instead of scraping it aggressively.\n\nGood care protects both the finish and the investment in the custom kitchen.",
+        "@type": "Answer",
+        "description": "When the grill is cool, use fresh water, mild soap, and a soft cloth with the grain. Rinse and dry completely. Avoid bleach, chlorine products, steel wool, and abrasive tools unless the manufacturer approves them, and address brown staining early."
+      }
+    }
+  ],
+  "description": "When the grill is cool, use fresh water, mild soap, and a soft cloth with the grain. Rinse and dry completely. Avoid bleach, chlorine products, steel wool, and"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-built-in-grill-inside-a-wood-or-composite-outdoor-kitchen-island",
+  "name": "Can I put a built-in grill inside a wood or composite outdoor kitchen island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a built-in grill inside a wood or composite outdoor kitchen island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A combustible island can often use an insulated jacket, but the jacket does not permit the island to ignore all other requirements. The manufacturer may specify an approved jacket, minimum clearances, ventilation, noncombustible support, and access openings. Combustible materials can include wood framing, composite panels, and other components that the appliance manual identifies as heat-sensitive. Luxury Outdoor Kitchen and Living can design a custom enclosure using weather-oriented materials and a ClifRock masonry system, but the selected grill still controls the appliance requirements. Confirm the complete assembly before choosing finishes.",
+        "@type": "Answer",
+        "description": "Often only with the grill manufacturer’s approved insulated jacket and all required clearances, support, and ventilation. The jacket does not make every combustible design acceptable. Identify every island material before selecting the enclosure."
+      }
+    }
+  ],
+  "description": "Often only with the grill manufacturer’s approved insulated jacket and all required clearances, support, and ventilation. The jacket does not make every combust"
+}

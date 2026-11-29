@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-my-hoa-does-not-respond-to-my-architectural-review-application",
+  "name": "What if my HOA does not respond to my architectural review application?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if my HOA does not respond to my architectural review application?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume silence means approval. Submit through the stated process, keep proof of delivery, and ask the association to confirm whether the application is complete and when a written decision will be issued. Context: Starting work without documented approval can create avoidable disputes, stop-work interruptions, or demands to change completed work. Key factors: the association’s rules, submission receipt, meeting schedule, conditions of approval, and whether city permits are also required. Practical guidance: If no response arrives, send a concise status request referencing the submission date and ask what specific item remains outstanding. Do not treat a contractor’s verbal conversation with a board member as authorization to build. Luxury Outdoor Kitchen and Living can help keep the design scope organized, but the homeowner should retain the association’s written decision and conditions. A clear paper trail protects the project schedule and reduces misunderstandings.",
+        "@type": "Answer",
+        "description": "Do not treat silence as approval. Keep proof of submission, request confirmation that the application is complete, ask for the decision date, and wait for written approval before construction. A verbal comment from one board member may not be the association’s formal authorization."
+      }
+    }
+  ],
+  "description": "Do not treat silence as approval. Keep proof of submission, request confirmation that the application is complete, ask for the decision date, and wait for writt"
+}

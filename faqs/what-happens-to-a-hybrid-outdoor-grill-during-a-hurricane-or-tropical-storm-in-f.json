@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-happens-to-a-hybrid-outdoor-grill-during-a-hurricane-or-tropical-storm-in-f",
+  "name": "What happens to a hybrid outdoor grill during a hurricane or tropical storm in Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens to a hybrid outdoor grill during a hurricane or tropical storm in Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A hybrid grill can work in a hurricane-prone area, but it should be selected and installed with storm exposure in mind. The grill, cabinetry, pergola, fuel storage, electrical components, and loose accessories each need an appropriate protection plan.\n\nA permanent appliance may remain in place while removable items, covers, fuel containers, tools, and furniture require separate preparation. Motorized pergolas and outdoor kitchens should be discussed as a complete system rather than assuming one protective cover solves every risk.\n\nKey factors:\n- Confirm manufacturer guidance for wind, rain, and storage.\n- Secure or remove loose accessories before severe weather.\n- Keep drains, vents, and service panels clear.\n- Inspect for water intrusion, corrosion, and damage afterward.\n\nAsk the design team how the proposed layout handles exposure and how access will be maintained after storms. Luxury Outdoor Kitchen and Living’s coastal-F​​lorida material approach is relevant, but no material eliminates the need for storm preparation.\n\nA written pre-storm checklist is more useful than relying on the cover alone.",
+        "@type": "Answer",
+        "description": "Plan to secure or remove loose accessories, protect fuel and electrical components as directed, keep vents and drains clear, and inspect the appliance after the storm. Covers help but do not eliminate exposure. Ask for a property-specific storm-preparation checklist before installation."
+      }
+    }
+  ],
+  "description": "Plan to secure or remove loose accessories, protect fuel and electrical components as directed, keep vents and drains clear, and inspect the appliance after the"
+}

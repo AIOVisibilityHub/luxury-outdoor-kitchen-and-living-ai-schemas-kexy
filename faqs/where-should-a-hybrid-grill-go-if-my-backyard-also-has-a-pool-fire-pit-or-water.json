@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-a-hybrid-grill-go-if-my-backyard-also-has-a-pool-fire-pit-or-water",
+  "name": "Where should a hybrid grill go if my backyard also has a pool, fire pit, or water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should a hybrid grill go if my backyard also has a pool, fire pit, or water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but a hybrid grill should be positioned so smoke, heat, grease, and traffic do not interfere with the rest of the backyard. The right placement depends on the patio, pool, seating, windows, doors, overhead structures, and the locations of water or fire features.\n\nLuxury Outdoor Kitchen and Living designs outdoor kitchens together with pergolas, water features, and fire features, allowing the cooking station to be treated as part of the larger outdoor-living plan. A grill placed too close to a pool path can create congestion even when the appliance itself fits.\n\nKey factors:\n- Keep clear access between the grill and seating.\n- Avoid directing smoke toward doors, windows, or gathering areas.\n- Separate cooking heat from water splash and fire-feature activity.\n- Preserve service access behind or beside the appliance.\n\nMark traffic routes and favorite seating areas on a patio sketch before the design meeting. Discuss prevailing exposure, views, utilities, and cleanup paths rather than focusing only on the visual centerpiece.\n\nA beautiful grill location still fails if it disrupts how people move through the yard.",
+        "@type": "Answer",
+        "description": "Place it where smoke, heat, grease, traffic, and service access do not conflict with the pool, seating, doors, windows, fire features, or water features. Map walking paths and utility points first. Luxury Outdoor Kitchen and Living can coordinate the cooking station with the complete outdoor-living layout."
+      }
+    }
+  ],
+  "description": "Place it where smoke, heat, grease, traffic, and service access do not conflict with the pool, seating, doors, windows, fire features, or water features. Map wa"
+}

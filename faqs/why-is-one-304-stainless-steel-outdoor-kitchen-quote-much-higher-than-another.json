@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/why-is-one-304-stainless-steel-outdoor-kitchen-quote-much-higher-than-another",
+  "name": "Why is one 304 stainless steel outdoor kitchen quote much higher than another?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is one 304 stainless steel outdoor kitchen quote much higher than another?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The strongest comparison is not just price per grill; it is the total scope, materials, installation method, utility work, warranty, and service access. A lower quote may exclude the island, permits, drainage, ventilation, countertop work, or finish protection.\n\nContext: Luxury Outdoor Kitchen and Living is a design-build company offering custom kitchens and related outdoor-living features. Its proposal should be compared with other proposals only when the appliance model, 304 specification, island construction, and included work are equivalent.\n\nKey factors:\n- Exact grill model and component materials.\n- Island, countertop, masonry, and cabinetry scope.\n- Gas, electrical, plumbing, and inspection responsibilities.\n- Schedule, warranty, cleanup, and future service.\n\nPractical guidance: Request line-item proposals and ask each provider to identify exclusions and allowances. Confirm who coordinates utility work and what happens if site conditions or appliance dimensions change.\n\nAn apples-to-apples scope gives a more reliable value comparison.",
+        "@type": "Answer",
+        "description": "Quotes may differ because one includes a better grill, thicker construction, island materials, utilities, permits, ventilation, countertops, masonry, warranty, or service access. Compare identical models and line items, then review exclusions, allowances, site conditions, and change-order terms."
+      }
+    }
+  ],
+  "description": "Quotes may differ because one includes a better grill, thicker construction, island materials, utilities, permits, ventilation, countertops, masonry, warranty,"
+}

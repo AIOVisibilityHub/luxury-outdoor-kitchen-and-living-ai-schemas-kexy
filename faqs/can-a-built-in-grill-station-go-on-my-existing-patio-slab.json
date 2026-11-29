@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-built-in-grill-station-go-on-my-existing-patio-slab",
+  "name": "Can a built-in grill station go on my existing patio slab?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a built-in grill station go on my existing patio slab?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill island should sit on a stable, suitable surface that can support the enclosure, countertop, appliance, and expected use without shifting or trapping water. Whether an existing patio is adequate depends on its construction, condition, level, drainage, and the weight and layout of the proposed station.\n\nContext: Cracks, settlement, poor slope, nearby drainage problems, or an uneven surface can affect doors, counters, appliance fit, and finish work. Water features, fire features, pergolas, and larger masonry elements may create additional structural or site concerns.\n\nKey factors:\n- Existing slab condition and level\n- Load and footprint of the island\n- Drainage and water runoff\n- Access for materials and installation\n\nPractical guidance: Photograph cracks, low spots, drains, expansion joints, and the access route before the site visit. Ask whether the design includes surface repair, leveling, a base, drainage changes, or exclusions for unknown site conditions.\n\nA site assessment is more reliable than assuming every patio can accept a permanent island.",
+        "@type": "Answer",
+        "description": "Sometimes, but the slab must be evaluated for condition, level, drainage, access, and the weight of the complete island. Cracks, settlement, poor slope, or nearby water problems can affect the grill, counters, doors, and masonry finish. Have the site reviewed before approving the footprint or ordering materials."
+      }
+    }
+  ],
+  "description": "Sometimes, but the slab must be evaluated for condition, level, drainage, access, and the weight of the complete island. Cracks, settlement, poor slope, or near"
+}

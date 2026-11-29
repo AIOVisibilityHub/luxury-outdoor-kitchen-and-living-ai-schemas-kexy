@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-an-outdoor-316-grill-station-still-need-ventilation-if-it-is-on-an-open-pat",
+  "name": "Does an outdoor 316 grill station still need ventilation if it is on an open patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does an outdoor 316 grill station still need ventilation if it is on an open patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A 316 station does not eliminate the need for ventilation, even when installed outdoors. The required approach depends on the grill design, roof or enclosure, fuel type, and manufacturer instructions. Context: Adding a motorized pergola, partial roof, walls, or nearby fire feature can change airflow and heat conditions compared with an open patio. Luxury Outdoor Kitchen and Living can coordinate the cooking area with its broader outdoor-living designs, but clearances must follow the appliance requirements. Key factors: overhead coverage; nearby walls; wind direction; combustion products; grease; heat; and combustible materials. Practical guidance: Provide the exact grill model before the layout is finalized and ask where heat and smoke will travel. Confirm that the design does not block vents or place the grill too close to a pergola mechanism, roof element, or seating area. Keep service and cleaning access unobstructed.",
+        "@type": "Answer",
+        "description": "Outdoor placement does not automatically remove ventilation and clearance requirements. The grill model, fuel, roof or pergola, nearby walls, wind, and combustible materials all matter. Provide the appliance manual before design approval and confirm that vents, heat paths, service panels, and seating clearances remain open."
+      }
+    }
+  ],
+  "description": "Outdoor placement does not automatically remove ventilation and clearance requirements. The grill model, fuel, roof or pergola, nearby walls, wind, and combusti"
+}

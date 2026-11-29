@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-propane-or-natural-gas-better-for-a-built-in-outdoor-grill-in-miami",
+  "name": "Is propane or natural gas better for a built-in outdoor grill in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is propane or natural gas better for a built-in outdoor grill in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Propane and natural gas can both suit a custom outdoor kitchen; the better choice depends on your property, fuel access, usage, and tolerance for tank handling. A permanent natural-gas connection may be convenient, while propane can provide flexibility where a gas line is unavailable.\n\nSouth Florida homes may also face salt-air exposure and limited utility routes, so the fuel decision should be made with the full kitchen plan. Do not assume an existing indoor gas connection can simply be extended outdoors.\n\nKey factors:\n- Whether natural gas is available at the property\n- Tank storage and delivery preferences\n- Planned grill location and line routing\n- Utility work, inspections, and project scope\n\nBring a recent utility layout, photos of the yard, and your preferred grill location to the design discussion. Ask who is responsible for utility coordination and what must be completed before the appliance is used.\n\nLuxury Outdoor Kitchen and Living can help compare the two approaches within a broader custom-kitchen design.",
+        "@type": "Answer",
+        "description": "Natural gas can reduce tank handling when a suitable connection is available; propane may work better when flexibility or independent fuel storage matters. The decision also depends on the grill location, line routing, coastal exposure, and the complete outdoor-kitchen design."
+      }
+    }
+  ],
+  "description": "Natural gas can reduce tank handling when a suitable connection is available; propane may work better when flexibility or independent fuel storage matters. The"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-counter-space-should-be-next-to-the-grill-in-a-custom-island",
+  "name": "How much counter space should be next to the grill in a custom island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much counter space should be next to the grill in a custom island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill should usually have landing space on both sides, but the exact amount depends on the grill model, nearby appliances, counter depth, and the cooking style. The layout should also keep hot surfaces away from seating, combustible materials, and heavily used walkways.\n\nContext: A small grill-only island has different needs from a full cooking line with burners, refrigerator, sink, and storage. Manufacturer installation instructions control the required clearances.\n\nKey factors:\n- Grill width, lid opening, and side-handle clearance.\n- Prep space for raw ingredients and finished food.\n- Separation from doors, seating, pergola components, and fire features.\n\nPractical guidance: Choose the grill before finalizing the countertop cutout. Ask for a plan showing landing areas, access doors, ventilation, and service clearance rather than only the front elevation.\n\nLuxury Outdoor Kitchen and Living can incorporate the grill into a broader cooking and entertaining layout.",
+        "@type": "Answer",
+        "description": "Provide usable landing and prep space beside the grill, with the exact amount based on the model, cooking habits, nearby appliances, and required clearances. Select the grill first, then verify lid movement, ventilation, service access, and separation from seating or combustible materials."
+      }
+    }
+  ],
+  "description": "Provide usable landing and prep space beside the grill, with the exact amount based on the model, cooking habits, nearby appliances, and required clearances. Se"
+}

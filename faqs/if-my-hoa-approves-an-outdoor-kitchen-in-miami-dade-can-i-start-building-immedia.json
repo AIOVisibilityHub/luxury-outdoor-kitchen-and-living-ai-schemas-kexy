@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/if-my-hoa-approves-an-outdoor-kitchen-in-miami-dade-can-i-start-building-immedia",
+  "name": "If my HOA approves an outdoor kitchen in Miami-Dade, can I start building immediately?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "If my HOA approves an outdoor kitchen in Miami-Dade, can I start building immediately?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For Miami, Homestead, and Florida City communities, association approval and municipal requirements are separate checkpoints. The association may review appearance, placement, and community standards, while the local authority may evaluate construction, utilities, structural work, or other technical matters. Context: The correct requirements can vary by property, municipality, project scope, and whether the home is in a condo or planned community. Key factors: address, jurisdiction, existing permits, gas or electrical work, plumbing, structural attachment, and flood or drainage conditions. Practical guidance: Give the designer the exact property address and ask which approvals are included in the project scope and which remain the homeowner’s responsibility. Luxury Outdoor Kitchen and Living can develop the outdoor-living design and installation plan, but association approval should not be treated as a substitute for other required approvals. Keep copies of every approval, condition, inspection record, and final revision.",
+        "@type": "Answer",
+        "description": "No. Association approval and local project requirements are separate checkpoints. Provide the exact address, confirm what the contractor handles, and verify any needed technical approvals for structural work, utilities, drainage, gas, electrical, or plumbing before construction begins."
+      }
+    }
+  ],
+  "description": "No. Association approval and local project requirements are separate checkpoints. Provide the exact address, confirm what the contractor handles, and verify any"
+}

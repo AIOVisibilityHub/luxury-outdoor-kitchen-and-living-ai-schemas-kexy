@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-i-place-a-built-in-grill-station-so-smoke-and-heat-do-not-become-a",
+  "name": "Where should I place a built-in grill station so smoke and heat do not become a problem?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should I place a built-in grill station so smoke and heat do not become a problem?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not place the grill where smoke, heat, grease, or open flames will affect doors, windows, combustible walls, low branches, screens, roof materials, or busy walkways. The appliance manual should control the required clearances, and local requirements should be checked when the project adds gas, electrical work, structures, or other utilities.\n\nContext: South Florida yards often combine tight patios, pools, screens, landscaping, and shade structures. A station that looks compact on paper may be uncomfortable or unsafe once the lid opens and people gather around it.\n\nKey factors:\n- Side, rear, and overhead clearances\n- Wind direction and smoke movement\n- Combustible materials and landscaping\n- Traffic between the house, pool, and seating\n\nPractical guidance: Mark the grill’s open-lid position and standing area on the patio before construction. Ask for a clearance plan and identify nearby windows, screens, doors, plants, and overhead structures.\n\nLuxury Outdoor Kitchen and Living can incorporate cooking, shade, fire, and water features into one coordinated yard plan, but each element must retain safe separation.",
+        "@type": "Answer",
+        "description": "Place it away from combustible walls, windows, doors, screens, low branches, roof materials, and crowded walkways, while following the grill manufacturer’s clearances. Check smoke movement, open-lid space, wind, landscaping, pool traffic, and overhead structures. A site plan should show both the appliance and the person cooking."
+      }
+    }
+  ],
+  "description": "Place it away from combustible walls, windows, doors, screens, low branches, roof materials, and crowded walkways, while following the grill manufacturer’s clea"
+}

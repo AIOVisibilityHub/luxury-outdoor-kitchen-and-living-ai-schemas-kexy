@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/if-my-patio-was-already-approved-do-i-still-need-approval-for-the-outdoor-kitche",
+  "name": "If my patio was already approved, do I still need approval for the outdoor kitchen and pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "If my patio was already approved, do I still need approval for the outdoor kitchen and pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A prior approval for a patio, pool, fence, or pavers does not automatically approve a new kitchen, pergola, water feature, or fire feature. Context: The new work may change height, visibility, utilities, drainage, combustible materials, or the exterior appearance beyond the earlier approval. Key factors: whether the old approval has conditions, whether the new feature is attached, and whether the association’s standards have changed. Practical guidance: Attach the earlier approval as background but ask the association to confirm whether a fresh application is required. Show every new element on the updated site plan, including appliance locations, utility lines, water circulation equipment, and fire-feature placement. Luxury Outdoor Kitchen and Living can build from an existing backyard concept, but the new scope still needs to be identified accurately for review. Treat each material exterior change as a separate approval question unless the association confirms otherwise.",
+        "@type": "Answer",
+        "description": "Usually, do not assume the earlier patio approval covers later additions. Ask whether a new application is required and show the kitchen, pergola, utilities, water features, and fire features on an updated plan. Earlier approval can provide context but may not cover changed height, appearance, or equipment."
+      }
+    }
+  ],
+  "description": "Usually, do not assume the earlier patio approval covers later additions. Ask whether a new application is required and show the kitchen, pergola, utilities, wa"
+}

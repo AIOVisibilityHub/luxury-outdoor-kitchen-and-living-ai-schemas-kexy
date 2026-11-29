@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-charcoal-grill-be-installed-next-to-a-koi-pond-or-waterfall",
+  "name": "Can a charcoal grill be installed next to a koi pond or waterfall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a charcoal grill be installed next to a koi pond or waterfall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A water feature can coexist with a charcoal grill when the two areas are separated enough to limit splash, grease contamination, slippery surfaces, and electrical exposure. The layout should also preserve clear service access to the grill and equipment.\n\n**Context:** Luxury Outdoor Kitchen and Living builds waterfalls, koi ponds, grottos, and water slides as part of broader outdoor-living projects. The feature should complement the cooking zone without placing open food, hot surfaces, cords, or ash where water can reach them.\n\n**Key factors:**\n- Splash and runoff direction\n- Slip-resistant walking surfaces\n- Electrical equipment and lighting location\n- Access for cleaning both systems\n\n**Practical guidance:** Tell the designer whether children, pets, or frequent parties will use the yard, and identify where guests naturally walk. Request a plan that keeps charcoal, ash, grease, and cooking tools away from pond edges and water circulation equipment.\n\nA well-zoned design lets the cooking and water features support the same gathering area without competing for maintenance access.",
+        "@type": "Answer",
+        "description": "Yes, with adequate separation and a plan for splash, runoff, slippery surfaces, electrical equipment, ash, grease, and maintenance access. Keep the charcoal station away from pond edges and water equipment, and coordinate both features during the initial outdoor-living design."
+      }
+    }
+  ],
+  "description": "Yes, with adequate separation and a plan for splash, runoff, slippery surfaces, electrical equipment, ash, grease, and maintenance access. Keep the charcoal sta"
+}

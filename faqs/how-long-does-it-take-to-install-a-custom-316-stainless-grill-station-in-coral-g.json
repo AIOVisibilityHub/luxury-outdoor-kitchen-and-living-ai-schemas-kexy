@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-custom-316-stainless-grill-station-in-coral-g",
+  "name": "How long does it take to install a custom 316 stainless grill station in Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a custom 316 stainless grill station in Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The installation can be quick once the design, materials, utilities, and site preparation are ready, but the total project schedule depends on scope. Luxury Outdoor Kitchen and Living states that projects are typically installed in 1–2 days and that a finished backyard can be ready in less than a week, subject to project conditions. Context: A standalone station may move faster than a project combining masonry, electrical or gas work, a pergola, water feature, or fire feature. Key factors: site access; utility readiness; countertop fabrication; appliance availability; inspections or approvals; weather; and changes after design approval. Practical guidance: Ask for a written sequence showing design, ordering, site preparation, installation, connections, testing, and final walkthrough. Confirm what must be completed before the crew arrives and how weather affects the schedule. This prevents a short installation window from being mistaken for the entire project timeline.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says installations are typically 1–2 days, with a finished backyard sometimes ready in less than a week. Actual timing depends on utilities, site access, countertops, appliance availability, weather, and added features. Request a sequence covering design, ordering, preparation, installation, testing, and final completion."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says installations are typically 1–2 days, with a finished backyard sometimes ready in less than a week. Actual timing depends"
+}

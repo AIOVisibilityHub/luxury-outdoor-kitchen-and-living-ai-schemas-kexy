@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-pergola-details-does-an-hoa-need-to-see-before-approving-it",
+  "name": "What pergola details does an HOA need to see before approving it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What pergola details does an HOA need to see before approving it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can be visually acceptable yet still draw questions if its posts, louvers, lighting, motor, or height are shown inaccurately. Context: Reviewers often need to understand the maximum profile from streets, neighboring yards, balconies, and common spaces, not just the open-air appearance. Key factors: closed-louver height, roofline, support locations, color, privacy screens, attachment, and lighting visibility. Practical guidance: Provide elevations from the most visible sides and show both open and closed positions in the renderings. Identify whether the structure is freestanding or attached and preserve access to motors and controls. Luxury Outdoor Kitchen and Living offers motorized louvered and retractable pergola concepts, so the operating positions can be included in the review materials. Accurate visual information gives the committee a fair basis for deciding on the actual design.",
+        "@type": "Answer",
+        "description": "Show height in open and closed positions, support-post locations, roof or louver profile, color, lighting, privacy screens, attachment method, motor location, and visible-side elevations. Include the pergola’s relationship to the kitchen, property boundaries, neighboring views, and maintenance access."
+      }
+    }
+  ],
+  "description": "Show height in open and closed positions, support-post locations, roof or louver profile, color, lighting, privacy screens, attachment method, motor location, a"
+}

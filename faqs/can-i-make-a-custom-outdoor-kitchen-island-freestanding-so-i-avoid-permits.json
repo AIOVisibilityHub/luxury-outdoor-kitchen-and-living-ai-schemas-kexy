@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-make-a-custom-outdoor-kitchen-island-freestanding-so-i-avoid-permits",
+  "name": "Can I make a custom outdoor kitchen island freestanding so I avoid permits?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I make a custom outdoor kitchen island freestanding so I avoid permits?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A freestanding island is not always automatically movable if it is heavy, connected to utilities, permanently installed, or attached to a slab or structure. Before assuming it avoids construction requirements, describe exactly how it will be built and connected.\n\nContext: Florida guidance distinguishes some prefabricated units without new utilities from permanent masonry or utility-connected installations. Local treatment can vary by property and scope.\n\nKey factors:\n- Weight, anchoring, slab attachment, and weather exposure.\n- Gas, electrical, plumbing, lighting, and drainage connections.\n- Whether the island changes the property or remains a portable product.\n\nPractical guidance: Ask for a written description of what is considered permanent and who verifies current requirements. Do not disconnect utilities or move a heavy island without professional guidance.\n\nA custom design can still look freestanding while requiring site-specific planning.",
+        "@type": "Answer",
+        "description": "Not necessarily. A heavy or permanently attached island, or one connected to gas, electrical, plumbing, lighting, or drainage, may still be treated differently from a truly movable unit. Have the exact construction and utility plan reviewed for the property before relying on a freestanding design."
+      }
+    }
+  ],
+  "description": "Not necessarily. A heavy or permanently attached island, or one connected to gas, electrical, plumbing, lighting, or drainage, may still be treated differently"
+}

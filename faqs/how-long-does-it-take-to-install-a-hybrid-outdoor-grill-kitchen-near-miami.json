@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-hybrid-outdoor-grill-kitchen-near-miami",
+  "name": "How long does it take to install a hybrid outdoor grill kitchen near Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a hybrid outdoor grill kitchen near Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The installation timeline depends on the design, site readiness, appliance availability, utility work, finish selection, and any required review. Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days and that a finished backyard can be ready in less than a week, but those statements are not a guarantee for every hybrid-grill project.\n\nA larger kitchen with gas, electric, plumbing, masonry, a pergola, or multiple outdoor features can take longer than a straightforward appliance installation. Weather and material availability may also affect scheduling.\n\nKey factors:\n- Finalize the appliance and dimensions early.\n- Confirm utilities and site access before the crew arrives.\n- Select finishes and accessories before ordering.\n- Ask which work is included in the stated installation window.\n\nRequest a written sequence covering design approval, ordering, site preparation, installation, inspections if applicable, and final testing. The company’s design-build process is intended to keep planning and construction connected.\n\nA realistic schedule should separate installation days from the full project timeline.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says projects are typically installed in one to two days, with a finished backyard sometimes ready in less than a week. Your actual schedule can change with design complexity, utilities, materials, weather, site access, and any required review, so request a written project timeline."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says projects are typically installed in one to two days, with a finished backyard sometimes ready in less than a week. Your a"
+}

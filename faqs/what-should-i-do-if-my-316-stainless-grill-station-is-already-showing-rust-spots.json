@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-316-stainless-grill-station-is-already-showing-rust-spots",
+  "name": "What should I do if my 316 stainless grill station is already showing rust spots?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my 316 stainless grill station is already showing rust spots?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by documenting the discoloration and stopping the likely source of contamination or moisture. Brown spots may be surface staining, but pitting, roughness, spreading corrosion, or weakened components warrant a qualified inspection before aggressive cleaning. Context: Salt deposits, chlorine cleaners, abrasive tools, carbon-steel particles, and trapped moisture can affect even 316 stainless. A grill station integrated into a larger custom outdoor kitchen may also have hidden areas under trim, hinges, or drip trays that need attention. Key factors: whether the spot is superficial; whether it appears near a pool or chemical storage area; the cleaning products used; and whether water drains properly. Practical guidance: Rinse with fresh water, use a stainless-safe non-abrasive cleaner along the grain, and dry thoroughly. Do not use steel wool, bleach, or chloride-based products. Ask Luxury Outdoor Kitchen and Living to assess recurring staining when the issue involves fabrication, drainage, or replacement parts.",
+        "@type": "Answer",
+        "description": "Rinse the area with fresh water, clean gently with a stainless-safe non-abrasive product along the grain, and dry it. Stop using steel wool, bleach, or chloride cleaners. If spots recur, become rough or pitted, or appear near seams and fasteners, request a professional inspection for trapped salt, contamination, drainage problems, or damaged components."
+      }
+    }
+  ],
+  "description": "Rinse the area with fresh water, clean gently with a stainless-safe non-abrasive product along the grain, and dry it. Stop using steel wool, bleach, or chloride"
+}

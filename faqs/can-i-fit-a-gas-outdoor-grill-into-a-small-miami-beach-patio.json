@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-fit-a-gas-outdoor-grill-into-a-small-miami-beach-patio",
+  "name": "Can I fit a gas outdoor grill into a small Miami Beach patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fit a gas outdoor grill into a small Miami Beach patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill can be designed for a small patio, but the layout must protect circulation and leave enough room to open the lid, work safely, and service the appliance. A smaller grill with efficient prep and storage may be better than squeezing a large unit into the available area.\n\nLuxury Outdoor Kitchen and Living designs around the homeowner’s yard and lifestyle, so the footprint can include only the features used most. Vertical storage, compact counters, and a nearby serving surface can provide function without filling the patio.\n\nKey factors:\n- Patio width and walking routes\n- Lid-opening and work clearance\n- Appliance depth and door swing\n- Need for seating, shade, or storage\n\nMeasure the usable area rather than the entire patio, including doors, steps, pool edges, and utility access. Prioritize cooking, prep, and cleanup before adding decorative features.\n\nA custom plan can keep a compact South Florida patio usable instead of overcrowded.",
+        "@type": "Answer",
+        "description": "Yes, if the layout preserves cooking clearance, lid operation, service access, and safe circulation. Measure the usable patio area around doors, steps, and pool edges, then prioritize the grill, prep surface, and storage before adding larger features."
+      }
+    }
+  ],
+  "description": "Yes, if the layout preserves cooking clearance, lid operation, service access, and safe circulation. Measure the usable patio area around doors, steps, and pool"
+}

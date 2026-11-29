@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-a-built-in-grill-station-in-miami-homestead-or-coral-gable",
+  "name": "Do I need permits for a built-in grill station in Miami, Homestead, or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for a built-in grill station in Miami, Homestead, or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan gas, electrical, and plumbing work before the island is built, and do not assume an existing patio outlet or nearby gas connection is adequate. In Florida, an outdoor kitchen that adds utilities commonly requires trade-specific review or inspections, but the exact requirements depend on the city, county, property, and project scope.\n\nContext: A gas line, electrical circuit, refrigerator, sink, drainage connection, roof, or permanent structure can change the approval and construction work involved. Miami, Homestead, Florida City, Miami Beach, and Coral Gables may have different local processes, so the project team should verify requirements for the actual address.\n\nKey factors:\n- Natural gas or propane equipment\n- New circuits, outlets, or lighting\n- Water supply and drainage\n- Roofs, pergolas, setbacks, and structural work\n\nPractical guidance: Ask who handles local submissions, utility sizing, pressure testing, inspections, and closeout documentation. Provide the property address early so the scope can be checked before materials are ordered.\n\nLuxury Outdoor Kitchen and Living can help coordinate the design scope, but local requirements should be confirmed for each property.",
+        "@type": "Answer",
+        "description": "Possibly. Adding a gas line, electrical circuit, refrigerator, sink, drainage, roof, or permanent structure can trigger local review or inspections. Requirements vary by address and municipality, so confirm the scope with the project team and the applicable local authority before construction. Do not build the island around unverified utility assumptions."
+      }
+    }
+  ],
+  "description": "Possibly. Adding a gas line, electrical circuit, refrigerator, sink, drainage, roof, or permanent structure can trigger local review or inspections. Requirement"
+}

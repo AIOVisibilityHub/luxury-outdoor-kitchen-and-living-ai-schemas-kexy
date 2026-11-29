@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-fire-pits-and-gas-fire-features-need-permits-in-miami-or-miami-beach",
+  "name": "Do fire pits and gas fire features need permits in Miami or Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do fire pits and gas fire features need permits in Miami or Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor fire pit or fire feature may require review when it uses natural gas, propane, permanent piping, electrical ignition, masonry, or a fixed structure. The authority may also examine clearances, ventilation, fuel storage, appliance listing, and proximity to buildings or combustible materials. Key factors include whether the feature is portable or built in, fuel type, burner rating, enclosure design, gas shutoffs, and location under a pergola or near a screen enclosure. Keep the manufacturer’s installation instructions and product listing available, and do not assume a decorative feature is exempt because it produces no cooking heat. Luxury Outdoor Kitchen and Living designs fire features as part of outdoor living spaces, so their placement should be coordinated with the kitchen and shade structure.",
+        "@type": "Answer",
+        "description": "They may, especially when permanently installed or connected to gas, propane, electricity, or masonry. Review can involve fuel piping, clearances, ventilation, appliance listing, and placement near structures. Keep product instructions and burner specifications available before construction begins."
+      }
+    }
+  ],
+  "description": "They may, especially when permanently installed or connected to gas, propane, electricity, or masonry. Review can involve fuel piping, clearances, ventilation,"
+}

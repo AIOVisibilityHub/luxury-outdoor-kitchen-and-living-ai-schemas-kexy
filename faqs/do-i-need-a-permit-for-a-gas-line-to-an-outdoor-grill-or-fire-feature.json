@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-permit-for-a-gas-line-to-an-outdoor-grill-or-fire-feature",
+  "name": "Do I need a permit for a gas line to an outdoor grill or fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a gas line to an outdoor grill or fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gas line for a built-in grill or side burner commonly requires permitted piping work, pressure testing, and inspection. Local requirements can depend on whether the fuel is natural gas or propane, the appliance load, pipe length, regulator arrangement, shutoff location, and routing. Key factors include the total BTU demand, source capacity, trench or wall conditions, ventilation, appliance listing, and whether other gas equipment shares the supply. Keep appliance manuals and gas specifications available before the design is finalized, and use qualified trade professionals for the connection. Luxury Outdoor Kitchen and Living can coordinate the appliance layout so the gas scope is defined before construction begins.",
+        "@type": "Answer",
+        "description": "Usually, yes. A hard-piped natural-gas or propane connection commonly requires a gas permit, pressure testing, and inspection. The design should account for appliance BTU demand, pipe length, shutoffs, regulators, routing, ventilation, and whether the line also serves a fire feature."
+      }
+    }
+  ],
+  "description": "Usually, yes. A hard-piped natural-gas or propane connection commonly requires a gas permit, pressure testing, and inspection. The design should account for app"
+}

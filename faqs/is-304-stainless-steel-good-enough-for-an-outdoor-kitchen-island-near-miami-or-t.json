@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-304-stainless-steel-good-enough-for-an-outdoor-kitchen-island-near-miami-or-t",
+  "name": "Is 304 stainless steel good enough for an outdoor kitchen island near Miami or the ocean?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is 304 stainless steel good enough for an outdoor kitchen island near Miami or the ocean?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, 304 stainless steel can be a practical choice for many South Florida outdoor kitchens, especially when the appliances are properly maintained and protected from standing water. Luxury Outdoor Kitchen and Living specifies 100% 304 stainless steel for its outdoor-kitchen appliances and describes it as resistant to heat and corrosion in coastal environments.\n\nContext: Salt exposure varies significantly between an inland yard and a property near Biscayne Bay or the Atlantic. Some current industry guidance recommends comparing 304 with more chloride-resistant 316 stainless for highly exposed waterfront locations.\n\nKey factors:\n- Distance from salt water and prevailing wind exposure.\n- Appliance covers, drainage, ventilation, and cleaning routine.\n- Whether exposed hardware uses the same grade as the appliances.\n\nPractical guidance: Tell the design team if the home is in Miami Beach, Key Biscayne, Coral Gables, or another waterfront area. Request a clear material schedule for appliances, fasteners, cabinetry, and trim.\n\nThe right specification depends on the property’s exposure, not simply the word “stainless.”",
+        "@type": "Answer",
+        "description": "304 stainless steel is the grade Luxury Outdoor Kitchen and Living specifies for its outdoor-kitchen appliances, and it is designed to resist heat and corrosion. For highly exposed waterfront properties, ask the team to compare 304 with more chloride-resistant alternatives and specify every exposed component."
+      }
+    }
+  ],
+  "description": "304 stainless steel is the grade Luxury Outdoor Kitchen and Living specifies for its outdoor-kitchen appliances, and it is designed to resist heat and corrosion"
+}

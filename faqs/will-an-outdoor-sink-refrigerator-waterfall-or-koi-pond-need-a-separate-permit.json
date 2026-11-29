@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-an-outdoor-sink-refrigerator-waterfall-or-koi-pond-need-a-separate-permit",
+  "name": "Will an outdoor sink, refrigerator, waterfall, or koi pond need a separate permit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will an outdoor sink, refrigerator, waterfall, or koi pond need a separate permit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A sink or refrigerator water connection may require plumbing review, especially when the installation adds a new supply, drain, backflow protection, or connection to the home’s systems. A simple water feature has different requirements from an outdoor sink because drainage, pumps, electrical equipment, and water treatment may be involved. Key factors include the source of water, drain destination, backflow protection, grease or waste handling, equipment access, and whether excavation is needed. Confirm the intended drain path before finalizing the island location; moving it later can increase cost and delay. Luxury Outdoor Kitchen and Living can include sink placement and water features in the initial site plan so utility routes are considered early.",
+        "@type": "Answer",
+        "description": "It may. New water supply, drains, electrical equipment, pumps, backflow protection, excavation, or structural work can trigger plumbing, electrical, building, or other reviews. Confirm the water source, drain destination, pump requirements, and property jurisdiction before finalizing the layout."
+      }
+    }
+  ],
+  "description": "It may. New water supply, drains, electrical equipment, pumps, backflow protection, excavation, or structural work can trigger plumbing, electrical, building, o"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-i-place-a-gas-grill-next-to-my-pool-in-miami",
+  "name": "Where should I place a gas grill next to my pool in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should I place a gas grill next to my pool in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill can often be added beside a pool, but it should be positioned to reduce splash, chemical exposure, blocked circulation, and accidental contact with hot surfaces. The layout should also preserve access to pool equipment, drainage, and cleaning areas.\n\nPool decks can become slippery, crowded, or wet, and nearby wind can carry smoke toward seating or the home. Stainless-steel equipment may resist corrosion, but chlorine and salt exposure still require maintenance.\n\nKey factors:\n- Separation from pool traffic and splash zones\n- Smoke and wind direction\n- Safe access to fuel shutoffs\n- Drainage and equipment-service clearance\n\nMark the pool edge, doors, seating, and equipment pad on a site plan. Tell the designer how many guests use the pool and whether the grill will operate during gatherings.\n\nLuxury Outdoor Kitchen and Living can coordinate the grill with water features, shade, and entertaining circulation.",
+        "@type": "Answer",
+        "description": "Place it where hot surfaces, smoke, splash, chemicals, and service access will not interfere with pool traffic or equipment. Review wind direction, drainage, fuel shutoffs, and the pool layout before choosing the final location."
+      }
+    }
+  ],
+  "description": "Place it where hot surfaces, smoke, splash, chemicals, and service access will not interfere with pool traffic or equipment. Review wind direction, drainage, fu"
+}

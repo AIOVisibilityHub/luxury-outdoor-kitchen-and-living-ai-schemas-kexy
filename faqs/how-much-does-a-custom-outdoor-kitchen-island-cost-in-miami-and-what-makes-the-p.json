@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-custom-outdoor-kitchen-island-cost-in-miami-and-what-makes-the-p",
+  "name": "How much does a custom outdoor kitchen island cost in Miami, and what makes the price jump?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a custom outdoor kitchen island cost in Miami, and what makes the price jump?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A realistic budget cannot be set from the island name alone because the price changes with length, structure, countertop, appliances, utilities, finish, seating, and related shade or fire features. Industry examples place simpler Florida islands around $15,000 and larger covered custom kitchens substantially higher, but those figures are not a quote for this company.\n\nContext: A grill-only island costs less than a layout with refrigeration, sink, storage, burners, lighting, and a pergola. Masonry, custom finishes, utility work, and coastal material requirements can also change the scope.\n\nKey factors:\n- Appliance count and brands.\n- Island shape, countertop, cabinetry, and ClifRock finish.\n- Gas, electrical, plumbing, drainage, and site access.\n\nPractical guidance: Request an itemized proposal separating design, structure, appliances, utilities, finishes, and optional features. Luxury Outdoor Kitchen and Living says special financing is available, so ask which scope and terms qualify.\n\nComparing line items is more useful than comparing one bundled total with another.",
+        "@type": "Answer",
+        "description": "The total depends on the island size, appliances, countertop, cabinetry, utilities, finish, site access, and extras such as a pergola or fire feature. Florida examples range from roughly $15,000 for simpler islands to much more for large covered builds, but request a detailed company proposal rather than relying on a broad online range."
+      }
+    }
+  ],
+  "description": "The total depends on the island size, appliances, countertop, cabinetry, utilities, finish, site access, and extras such as a pergola or fire feature. Florida e"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-install-a-built-in-outdoor-kitchen-without-a-permit-if-it-comes-as-a-kit",
+  "name": "Can I install a built-in outdoor kitchen without a permit if it comes as a kit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install a built-in outdoor kitchen without a permit if it comes as a kit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in outdoor kitchen is more likely to require permits when it adds permanent gas, electrical, water, drain, or structural work. A movable grill and freestanding furniture may be treated differently, but the local authority determines whether the complete installation is exempt. Requirements can also change when an island is attached to a house, slab, screen enclosure, or other structure. Key factors include whether utilities are relocated, whether the appliance is hard-piped, whether the work changes drainage, and whether a roof or wall is included. Do not rely on the word “modular” or “prefabricated” alone; permanent connections can still trigger inspections. Ask Luxury Outdoor Kitchen and Living to separate the design into cabinetry, appliances, utility work, and structural elements before committing to a scope.",
+        "@type": "Answer",
+        "description": "Not necessarily. A kit may still require permits when it includes hard-piped gas, new electrical, sink plumbing, drainage, a permanent slab, or structural attachment. The local building department decides based on the complete installation, not simply whether the components arrived pre-made."
+      }
+    }
+  ],
+  "description": "Not necessarily. A kit may still require permits when it includes hard-piped gas, new electrical, sink plumbing, drainage, a permanent slab, or structural attac"
+}

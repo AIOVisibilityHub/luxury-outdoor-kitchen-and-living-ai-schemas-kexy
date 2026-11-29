@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-can-go-wrong-if-my-insulated-grill-jacket-is-installed-incorrectly",
+  "name": "What can go wrong if my insulated grill jacket is installed incorrectly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can go wrong if my insulated grill jacket is installed incorrectly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A failed inspection or delayed installation often results from mismatched cutout dimensions, missing ventilation, blocked clearances, inadequate support, or gas work that was not completed correctly. The jacket itself may be approved, yet the surrounding assembly can still be wrong. Before construction, compare the appliance manual, jacket guide, island drawings, and utility plan line by line. Luxury Outdoor Kitchen and Living can include these details in the design phase, which is easier than modifying a finished countertop or masonry exterior. Keep all model numbers and installation documents with the project records.",
+        "@type": "Answer",
+        "description": "Common problems include wrong dimensions, blocked ventilation, inadequate support, missed clearances, damaged controls, and unsafe gas connections. Review the complete appliance-and-island assembly before fabrication, not just whether the jacket fits the opening."
+      }
+    }
+  ],
+  "description": "Common problems include wrong dimensions, blocked ventilation, inadequate support, missed clearances, damaged controls, and unsafe gas connections. Review the c"
+}

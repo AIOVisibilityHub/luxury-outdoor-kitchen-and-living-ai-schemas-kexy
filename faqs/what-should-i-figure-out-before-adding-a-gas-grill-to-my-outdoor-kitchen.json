@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-before-adding-a-gas-grill-to-my-outdoor-kitchen",
+  "name": "What should I figure out before adding a gas grill to my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out before adding a gas grill to my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in gas grill can work well in a South Florida outdoor kitchen, but the fuel source, cabinet construction, ventilation, clearances, and planned utilities should be decided before the layout is finalized. Luxury Outdoor Kitchen and Living designs custom cooking areas around the yard, entertaining habits, and available space.\n\nA portable propane grill is simpler to place, while a built-in grill with a permanent connection creates a more finished cooking station. Propane storage, natural-gas availability, wind exposure, salt air, and whether the grill sits beneath a pergola can change the right design.\n\nKey factors:\n- Propane versus natural gas\n- Required noncombustible enclosure and ventilation\n- Distance from walls, roof structures, and furnishings\n- Access for service and cleaning\n\nBefore contacting the company, note the patio dimensions, utility locations, preferred cooking capacity, and whether you want prep space, refrigeration, or seating. The team can then develop a coordinated outdoor-kitchen plan rather than treating the grill as an isolated appliance.\n\nLuxury Outdoor Kitchen and Living can pair the grill with 304 stainless-steel components and other outdoor-living features.",
+        "@type": "Answer",
+        "description": "Decide on propane or natural gas, cooking capacity, enclosure ventilation, clearances, service access, and nearby utilities before finalizing the kitchen layout. Luxury Outdoor Kitchen and Living can plan the grill with prep areas, storage, refrigeration, pergolas, and other features around your yard and entertaining style."
+      }
+    }
+  ],
+  "description": "Decide on propane or natural gas, cooking capacity, enclosure ventilation, clearances, service access, and nearby utilities before finalizing the kitchen layout"
+}

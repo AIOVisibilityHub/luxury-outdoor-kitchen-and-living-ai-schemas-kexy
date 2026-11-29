@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-a-custom-outdoor-kitchen-island-in-miami-homestead-or-cora",
+  "name": "Do I need permits for a custom outdoor kitchen island in Miami, Homestead, or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for a custom outdoor kitchen island in Miami, Homestead, or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Ask the installer to confirm permit and utility requirements for the exact property and scope before work begins. A permanently built island, new electrical circuits, gas, plumbing, or a roof structure may trigger different approvals depending on the local authority; Florida guidance indicates that full kitchens often involve more than one permit category.\n\nContext: Miami, Homestead, Florida City, Miami Beach, and Coral Gables can have different review procedures and site conditions. A freestanding island with no new utilities is treated differently from a permanently constructed island.\n\nKey factors:\n- Masonry or permanent attachment.\n- Natural gas, propane, electrical, plumbing, and lighting.\n- Pergolas, setbacks, flood exposure, and property-specific restrictions.\n\nPractical guidance: Provide the property address and a complete appliance and utility list during the design stage. Ask who prepares drawings, coordinates approvals, and schedules inspections; do not assume a quick installation eliminates those steps.\n\nLuxury Outdoor Kitchen and Living can clarify the project scope, while the applicable local authority determines current requirements.",
+        "@type": "Answer",
+        "description": "Possibly. A permanent island or one connected to gas, electrical, plumbing, lighting, or a roof structure may require approvals, while a movable unit without new utilities may be treated differently. Give the designer your property address and full scope so the applicable local requirements can be checked before construction."
+      }
+    }
+  ],
+  "description": "Possibly. A permanent island or one connected to gas, electrical, plumbing, lighting, or a roof structure may require approvals, while a movable unit without ne"
+}

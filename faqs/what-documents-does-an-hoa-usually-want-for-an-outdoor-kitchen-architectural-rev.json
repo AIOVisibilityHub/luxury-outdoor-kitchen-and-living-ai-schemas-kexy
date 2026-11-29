@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-documents-does-an-hoa-usually-want-for-an-outdoor-kitchen-architectural-rev",
+  "name": "What documents does an HOA usually want for an outdoor kitchen architectural review?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What documents does an HOA usually want for an outdoor kitchen architectural review?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A useful submission typically includes a dimensioned site plan, elevations or renderings, materials and colors, equipment specifications, utility routes, drainage information, contractor credentials, and any required survey or insurance documents. Context: Reviewers need enough information to judge placement, appearance, height, and effects on neighbors and shared property. For a pergola, show whether the louvers retract or remain fixed, its maximum height, mounting method, lighting, and motor location. Key factors: property lines, easements, windows, patios, fences, pool equipment, fire clearances, and access routes. Practical guidance: Include product cut sheets for 304 stainless-steel appliances, ClifRock finishes, water features, and fire elements where relevant, while clearly labeling what is existing and proposed. Luxury Outdoor Kitchen and Living can use the design consultation to turn the homeowner’s ideas into a single concept package. Clear drawings reduce back-and-forth caused by missing dimensions or unspecified finishes.",
+        "@type": "Answer",
+        "description": "Expect a dimensioned site plan, elevations or renderings, materials and colors, equipment details, utility routes, drainage information, and contractor documents. For pergolas and fire features, also show height, mounting, motor location, lighting, clearances, and the relationship to windows, patios, and property lines."
+      }
+    }
+  ],
+  "description": "Expect a dimensioned site plan, elevations or renderings, materials and colors, equipment details, utility routes, drainage information, and contractor document"
+}

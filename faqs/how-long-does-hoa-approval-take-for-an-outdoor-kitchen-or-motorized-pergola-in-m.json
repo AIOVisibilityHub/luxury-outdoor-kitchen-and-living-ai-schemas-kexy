@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-hoa-approval-take-for-an-outdoor-kitchen-or-motorized-pergola-in-m",
+  "name": "How long does HOA approval take for an outdoor kitchen or motorized pergola in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does HOA approval take for an outdoor kitchen or motorized pergola in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no universal review time; the actual schedule depends on the association’s meeting dates, submission cutoff, completeness requirements, and whether revisions are requested. Context: A complete package may be reviewed at the next committee meeting, while an incomplete application can remain pending until missing drawings or specifications arrive. Condo projects may take longer when building management, structural review, or multiple owners are affected. Key factors: monthly meeting frequency, seasonal volume, board versus committee authority, permit coordination, and revision cycles. Practical guidance: Ask for the next submission deadline and expected decision date in writing, then leave room for a revised plan before booking installation. Luxury Outdoor Kitchen and Living describes typical installation as one to two days after the project is ready, but association and permit approvals occur before that construction window. Separate review time from installation time when setting expectations.",
+        "@type": "Answer",
+        "description": "Timing varies with meeting dates, submission deadlines, completeness, revisions, and any condo or building review. Ask for the next cutoff and expected decision date, and allow additional time before scheduling the installation, which is a separate phase from approval."
+      }
+    }
+  ],
+  "description": "Timing varies with meeting dates, submission deadlines, completeness, revisions, and any condo or building review. Ask for the next cutoff and expected decision"
+}

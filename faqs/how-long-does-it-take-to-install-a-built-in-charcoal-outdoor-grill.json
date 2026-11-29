@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-built-in-charcoal-outdoor-grill",
+  "name": "How long does it take to install a built-in charcoal outdoor grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a built-in charcoal outdoor grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A charcoal grill island can be designed to reduce disruption, but the exact schedule depends on the scope, site access, utility work, finishes, and approvals that may apply. Luxury Outdoor Kitchen and Living says its projects are typically installed in 1–2 days and that a finished backyard may be ready in less than a week, but those statements are not a guarantee for every project.\n\n**Context:** A simple grill installation may differ substantially from a full outdoor kitchen with countertops, electrical service, plumbing, a pergola, water feature, or fire feature. Miami-area access, existing patios, drainage, and neighborhood requirements can also affect the sequence.\n\n**Key factors:**\n- Built-in grill only versus complete island\n- New gas, water, drainage, or electrical connections\n- Material selection and fabrication\n- Site access and weather\n\n**Practical guidance:** Request a written scope that identifies design, preparation, installation, utility work, and final cleanup. Ask what must be completed before the crew arrives and what conditions could change the projected schedule.\n\nClear scope and site preparation are the best ways to reduce avoidable delays.",
+        "@type": "Answer",
+        "description": "A simple installation may be faster than a complete outdoor kitchen. Luxury Outdoor Kitchen and Living says its projects are typically installed in 1–2 days, with some backyards ready in less than a week, but utilities, finishes, site access, weather, and project scope can change the schedule."
+      }
+    }
+  ],
+  "description": "A simple installation may be faster than a complete outdoor kitchen. Luxury Outdoor Kitchen and Living says its projects are typically installed in 1–2 days, wi"
+}

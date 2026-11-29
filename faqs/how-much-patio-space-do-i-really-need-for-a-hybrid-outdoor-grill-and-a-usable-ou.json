@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-patio-space-do-i-really-need-for-a-hybrid-outdoor-grill-and-a-usable-ou",
+  "name": "How much patio space do I really need for a hybrid outdoor grill and a usable outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much patio space do I really need for a hybrid outdoor grill and a usable outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A hybrid grill needs enough room for the appliance, safe clearances, fuel access, landing space, preparation, serving, and cleanup. A compact model may fit a smaller patio, but forcing a large unit into a narrow layout can make cooking and maintenance uncomfortable.\n\nMeasure the usable area rather than the entire patio. Doors, columns, pool equipment, property edges, overhead structures, and seating circulation can reduce the actual footprint.\n\nKey factors:\n- Grill depth and lid clearance when fully open.\n- Space beside hot cooking surfaces for trays and utensils.\n- Access panels for gas, electrical, and service work.\n- Storage for charcoal, tools, covers, and cleaning supplies.\n\nPhotograph the patio from each corner and note doors, windows, outlets, gas sources, and drainage points. The company’s design process can use those details to develop a plan around the yard and lifestyle instead of selecting an oversized appliance first.\n\nGood circulation usually matters more than maximum cooking surface.",
+        "@type": "Answer",
+        "description": "Plan for the grill, open-lid clearance, landing space, prep, serving, storage, utilities, and comfortable movement—not just the appliance footprint. Measure around doors, columns, pool equipment, and seating. A design consultation can test the layout before construction begins."
+      }
+    }
+  ],
+  "description": "Plan for the grill, open-lid clearance, landing space, prep, serving, storage, utilities, and comfortable movement—not just the appliance footprint. Measure aro"
+}

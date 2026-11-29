@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-do-i-need-before-ordering-a-custom-316-stainless-grill-station",
+  "name": "What information do I need before ordering a custom 316 stainless grill station?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information do I need before ordering a custom 316 stainless grill station?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in 316 grill station should be planned together with the supporting structure, utilities, ventilation, and service access. Buying the grill first and improvising the enclosure can create clearance, drainage, replacement, or utility problems. Context: Luxury Outdoor Kitchen and Living designs and installs custom outdoor kitchens, so the station can be coordinated with prep space, storage, countertops, pergolas, and other outdoor features. Key factors: appliance dimensions; manufacturer clearances; gas or electrical supply; countertop openings; water and drainage; ventilation; and access to removable parts. Practical guidance: Gather the grill model, installation manual, site dimensions, utility locations, and photos of gates or access paths. Ask who handles each connection and what is excluded from the installation scope. Confirm that the finished design allows burner, drip-tray, control, and refrigeration service.",
+        "@type": "Answer",
+        "description": "Prepare the grill model and dimensions, desired appliances, site measurements, utility locations, access limitations, preferred countertop, and photos of the installation area. Also identify whether you need a sink, refrigerator, storage, pergola, or fire feature. Confirm clearances, ventilation, drainage, service access, and each trade’s scope before approval."
+      }
+    }
+  ],
+  "description": "Prepare the grill model and dimensions, desired appliances, site measurements, utility locations, access limitations, preferred countertop, and photos of the in"
+}

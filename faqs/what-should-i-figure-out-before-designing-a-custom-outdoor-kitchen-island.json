@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-before-designing-a-custom-outdoor-kitchen-island",
+  "name": "What should I figure out before designing a custom outdoor kitchen island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out before designing a custom outdoor kitchen island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom island should begin with the way you actually cook, serve, and gather outdoors. Luxury Outdoor Kitchen and Living can help plan built-in cooking, preparation, storage, and seating around your yard rather than forcing the space to fit a stock unit.\n\nContext: Island dimensions depend on patio size, traffic paths, appliance doors, shade, and whether guests sit at the counter. In South Florida, exposure to humidity, rain, and salt air also affects material choices.\n\nKey factors:\n- Measure the patio, doors, walkways, pool edge, and property clearances.\n- List must-have appliances before choosing the island footprint.\n- Decide whether the island needs a pergola, water feature, or fire feature nearby.\n\nPractical guidance: Bring photos, measurements, utility locations, and inspiration images to the design discussion. Ask for a scaled layout showing cooking, prep, serving, and circulation zones.\n\nLuxury Outdoor Kitchen and Living provides design support from its Dania Beach operation for projects across the Miami-area communities listed in its service information.",
+        "@type": "Answer",
+        "description": "Start with how you cook and entertain, then measure the patio, walkways, doors, pool edge, and available utilities. Make a list of appliances, storage needs, seating, shade, and nearby features. A scaled plan can reveal clearance problems before construction begins."
+      }
+    }
+  ],
+  "description": "Start with how you cook and entertain, then measure the patio, walkways, doors, pool edge, and available utilities. Make a list of appliances, storage needs, se"
+}

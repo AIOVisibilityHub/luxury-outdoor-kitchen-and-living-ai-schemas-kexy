@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-often-should-i-clean-a-charcoal-grill-in-humid-miami-weather",
+  "name": "How often should I clean a charcoal grill in humid Miami weather?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How often should I clean a charcoal grill in humid Miami weather?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Clean the cooking grate after each use and remove cooled ash before the next cook; many grill guides recommend clearing ash every time because moisture and grease can accelerate corrosion or create a flammable buildup. Perform a deeper cleaning periodically based on use and the manufacturer's instructions.\n\n**Context:** South Florida humidity, rain, salt air, and wet ash can be especially hard on metal components. Luxury Outdoor Kitchen and Living specifies 304 stainless steel for its outdoor-kitchen appliances and uses weather-resistant materials, but every grill still needs routine care.\n\n**Key factors:**\n- Whether ash is fully cool before removal\n- Grease buildup below the cooking grate\n- Exposed fasteners, vents, hinges, and ash trays\n- A fitted cover and protected charcoal storage\n\n**Practical guidance:** Empty ash into a noncombustible container only after it is completely cold, wipe grease from accessible surfaces, and keep vents clear. Ask for an accessible ash-removal design rather than placing the grill where cleaning requires moving furniture or appliances.\n\nA convenient cleanup path encourages the maintenance that helps an outdoor kitchen last longer.",
+        "@type": "Answer",
+        "description": "Brush the grate after each cook, remove fully cooled ash before the next cook, and deep-clean as needed for grease and buildup. In humid, coastal areas, keep vents clear, use a cover, inspect for corrosion, and design the grill so the ash tray is easy to reach."
+      }
+    }
+  ],
+  "description": "Brush the grate after each cook, remove fully cooled ash before the next cook, and deep-clean as needed for grease and buildup. In humid, coastal areas, keep ve"
+}

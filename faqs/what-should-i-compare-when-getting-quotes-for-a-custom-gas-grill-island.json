@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-compare-when-getting-quotes-for-a-custom-gas-grill-island",
+  "name": "What should I compare when getting quotes for a custom gas-grill island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when getting quotes for a custom gas-grill island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should ask for a written scope that identifies the grill model, enclosure, countertops, fuel connection, electrical and plumbing work, masonry, finishes, cleanup, testing, and any excluded work. A low initial price may not include utility coordination, site preparation, or future service access.\n\nFor a custom project, compare complete scopes rather than appliance prices alone. Luxury Outdoor Kitchen and Living may also combine the grill with ClifRock masonry, pergolas, fire features, water features, or other outdoor-living elements, each of which changes the project.\n\nKey factors:\n- Exact appliances and material specifications\n- Utility and site-preparation responsibilities\n- Design changes and payment milestones\n- Warranty, maintenance, and completion conditions\n\nAsk how the proposed timeline is calculated and what can delay installation. Keep copies of model numbers, care instructions, warranty terms, and final drawings.\n\nA detailed scope makes competing proposals easier to compare on value and completeness.",
+        "@type": "Answer",
+        "description": "Compare the complete scope: grill model, enclosure, countertops, fuel and utility work, masonry, finishes, site preparation, testing, cleanup, warranty, and exclusions. A written, itemized proposal is more useful than comparing appliance prices alone."
+      }
+    }
+  ],
+  "description": "Compare the complete scope: grill model, enclosure, countertops, fuel and utility work, masonry, finishes, site preparation, testing, cleanup, warranty, and exc"
+}

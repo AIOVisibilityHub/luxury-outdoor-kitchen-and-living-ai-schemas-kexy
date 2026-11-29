@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-use-an-insulated-jacket-to-install-my-freestanding-grill-into-an-island",
+  "name": "Can I use an insulated jacket to install my freestanding grill into an island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use an insulated jacket to install my freestanding grill into an island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A jacket normally does not make a portable or cart-style grill suitable for a built-in installation. Built-in grills have specific cavity, support, ventilation, gas, and service requirements that a cart appliance may not share. Converting an appliance without manufacturer approval can create fit and safety problems. If you are planning a new custom kitchen with Luxury Outdoor Kitchen and Living, choose the built-in grill first and design the cavity around its approved jacket. Do not cut an island opening based on the cart’s exterior measurements.",
+        "@type": "Answer",
+        "description": "Usually not. A cart-style grill may lack the cavity, support, ventilation, and connection provisions required for built-in use. Select an appliance approved for built-in installation and match its jacket and cutout instructions."
+      }
+    }
+  ],
+  "description": "Usually not. A cart-style grill may lack the cavity, support, ventilation, and connection provisions required for built-in use. Select an appliance approved for"
+}

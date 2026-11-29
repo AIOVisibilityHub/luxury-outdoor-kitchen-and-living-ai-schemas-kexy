@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-304-stainless-steel-outdoor-grill-kitchen-cost-around-miami",
+  "name": "How much does a 304 stainless steel outdoor grill kitchen cost around Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a 304 stainless steel outdoor grill kitchen cost around Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The price of a 304 stainless steel grill is only one part of the project cost. A complete custom outdoor kitchen can also include the island structure, countertops, gas or electrical work, ventilation, cabinetry, side burners, refrigeration, lighting, design, delivery, permits, and installation.\n\nContext: Luxury Outdoor Kitchen and Living provides design-build outdoor kitchens and can coordinate the cooking area with pergolas, masonry finishes, water features, or fire elements. The final investment therefore depends heavily on the selected features and site conditions.\n\nKey factors:\n- Grill size, burners, rotisserie, and accessories.\n- Built-in island materials and finish.\n- Utility distance and site access.\n- Cover, refrigeration, storage, and lighting.\n\nPractical guidance: Request an itemized proposal separating appliance, construction, utilities, approvals, and optional upgrades. Compare equivalent scopes rather than comparing one grill price with another company’s complete installation price.\n\nLuxury Outdoor Kitchen and Living also states that special financing is available, subject to its current terms and approval.",
+        "@type": "Answer",
+        "description": "Cost depends on the grill, island, countertops, utilities, ventilation, storage, refrigeration, permits, site access, and optional features. Request an itemized scope from Luxury Outdoor Kitchen and Living so appliance cost is not confused with the complete design-build investment."
+      }
+    }
+  ],
+  "description": "Cost depends on the grill, island, countertops, utilities, ventilation, storage, refrigeration, permits, site access, and optional features. Request an itemized"
+}

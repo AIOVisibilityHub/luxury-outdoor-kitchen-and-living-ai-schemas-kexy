@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-fit-a-custom-outdoor-kitchen-island-on-a-small-miami-patio",
+  "name": "Can I fit a custom outdoor kitchen island on a small Miami patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fit a custom outdoor kitchen island on a small Miami patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a small patio can still support a useful island if the layout prioritizes the grill, landing space, and circulation. A compact linear or L-shaped plan may work better than a full island when counter depth, appliance doors, or walkways would otherwise become crowded.\n\nContext: The design must account for doors opening, people passing behind seated guests, grill heat, and access to the home. Adding a motorized pergola may improve comfort, but it also consumes space and introduces another design and utility consideration.\n\nKey factors:\n- Patio dimensions and clear walking paths.\n- Grill size versus prep and landing space.\n- Whether refrigeration, storage, or seating can be placed elsewhere.\n\nPractical guidance: Measure the space with doors and gates fully open. Use temporary tape or cardboard to test the proposed footprint before approving the build.\n\nLuxury Outdoor Kitchen and Living designs around the homeowner’s yard, which supports a tailored solution for tighter Miami or Coral Gables properties.",
+        "@type": "Answer",
+        "description": "Usually, if the design is scaled to the patio and protects clear walkways, appliance clearances, and door swings. A compact linear or L-shaped layout may fit better than a large island. Test the footprint with tape or cardboard before final approval."
+      }
+    }
+  ],
+  "description": "Usually, if the design is scaled to the patio and protects clear walkways, appliance clearances, and door swings. A compact linear or L-shaped layout may fit be"
+}

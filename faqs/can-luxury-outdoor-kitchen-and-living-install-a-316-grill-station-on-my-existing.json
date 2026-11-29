@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-luxury-outdoor-kitchen-and-living-install-a-316-grill-station-on-my-existing",
+  "name": "Can Luxury Outdoor Kitchen and Living install a 316 grill station on my existing patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can Luxury Outdoor Kitchen and Living install a 316 grill station on my existing patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom station can often be designed for an existing patio, but the slab, drainage, access, utilities, and finished elevations must be checked first. The existing surface may require reinforcement, leveling, openings, or protection before the cabinets and appliances are installed. Context: A retrofit may be paired with a pergola, fire feature, water feature, or ClifRock finish, which can affect weight and water movement. Luxury Outdoor Kitchen and Living’s design process begins by discussing the homeowner’s ideas and planning the space before construction. Key factors: slab condition; slope; settlement; utility routes; gate width; overhead clearance; and proximity to walls or property features. Practical guidance: Provide photos from all sides and identify any known leaks, cracks, buried lines, or prior work. Ask whether demolition, patching, leveling, utility relocation, and cleanup are included. Verify the final counter height and appliance clearances against the existing patio.",
+        "@type": "Answer",
+        "description": "Often, but the patio must be checked for slab condition, slope, drainage, utilities, access, overhead clearance, and finished elevations. Existing cracks, settlement, buried lines, or utility changes may affect scope. Share site photos and request a written plan showing preparation, connections, patching, cleanup, and final clearances."
+      }
+    }
+  ],
+  "description": "Often, but the patio must be checked for slab condition, slope, drainage, utilities, access, overhead clearance, and finished elevations. Existing cracks, settl"
+}

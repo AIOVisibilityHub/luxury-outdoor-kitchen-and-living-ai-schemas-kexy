@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-an-insulated-grill-jacket-protect-a-pergola-or-cabinets-above-the-grill",
+  "name": "Does an insulated grill jacket protect a pergola or cabinets above the grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does an insulated grill jacket protect a pergola or cabinets above the grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A jacket protects the area immediately associated with the grill, but it does not automatically protect a pergola, wall, roof, cabinet, or decorative feature above and behind it. The grill manual may impose separate clearances for the hood, cooking surface, rotisserie, and adjacent construction. This matters when an outdoor kitchen is paired with a motorized pergola or other overhead feature. Luxury Outdoor Kitchen and Living can coordinate the grill location with shade structures and fire features during the design stage. Ask for the complete clearance diagram rather than relying on the jacket’s external dimensions.",
+        "@type": "Answer",
+        "description": "Not automatically. Separate overhead, rear, side, hood, and service clearances may still apply. When combining a grill with a motorized pergola or nearby features, use the appliance manual’s clearance diagram and coordinate the layout before construction."
+      }
+    }
+  ],
+  "description": "Not automatically. Separate overhead, rear, side, hood, and service clearances may still apply. When combining a grill with a motorized pergola or nearby featur"
+}

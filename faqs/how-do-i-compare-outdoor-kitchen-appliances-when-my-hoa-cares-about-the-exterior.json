@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-compare-outdoor-kitchen-appliances-when-my-hoa-cares-about-the-exterior",
+  "name": "How do I compare outdoor kitchen appliances when my HOA cares about the exterior appearance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I compare outdoor kitchen appliances when my HOA cares about the exterior appearance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not select appliances solely by brand, price, or appearance; select a package that fits the approved footprint, utility capacity, weather exposure, and community standards. Context: Built-in grills, refrigerators, sinks, ice makers, burners, storage, and hoods can change dimensions and utility needs. Key factors: 304 stainless steel, ventilation, power, water, drainage, gas or alternative fuel, access panels, and replacement availability. Practical guidance: Finalize the cabinet and appliance schedule before submitting elevations so the association sees the actual size and visible faces. Luxury Outdoor Kitchen and Living builds custom kitchens with 100% 304 stainless-steel appliances, but the selected package still needs to fit the approved layout and finish expectations. Avoid substituting larger equipment after approval without asking whether a revised submission is required.",
+        "@type": "Answer",
+        "description": "Compare appliances by dimensions, visible finish, utility needs, ventilation, weather exposure, access, and replacement fit—not just price or brand. Finalize the cabinet and appliance schedule before review, and ask whether a later size or finish substitution requires revised approval."
+      }
+    }
+  ],
+  "description": "Compare appliances by dimensions, visible finish, utility needs, ventilation, weather exposure, access, and replacement fit—not just price or brand. Finalize th"
+}

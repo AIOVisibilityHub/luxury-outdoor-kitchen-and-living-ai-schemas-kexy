@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-survey-before-getting-permits-for-an-outdoor-kitchen-and-pergola",
+  "name": "Do I need a survey before getting permits for an outdoor kitchen and pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a survey before getting permits for an outdoor kitchen and pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A survey is useful because it shows property lines, structures, setbacks, easements, and sometimes elevation information needed for site planning. Some jurisdictions or project types may require a current survey or site plan, particularly for pergolas, setbacks, additions, or zoning review. Key factors include the age and accuracy of the survey, property additions, lot coverage, easements, and proximity to boundaries. Obtain the most recent survey available and mark the house, patio, pool, utilities, trees, and proposed improvements before design approval. Luxury Outdoor Kitchen and Living can use that information to place the kitchen, pergola, fire feature, and water feature within a coordinated plan.",
+        "@type": "Answer",
+        "description": "Often, a survey or accurate site plan is needed to verify property lines, setbacks, easements, existing structures, and proposed placement. Gather the most recent survey, then mark the house, patio, pool, utilities, and planned features before requesting a permit review."
+      }
+    }
+  ],
+  "description": "Often, a survey or accurate site plan is needed to verify property lines, setbacks, easements, existing structures, and proposed placement. Gather the most rece"
+}

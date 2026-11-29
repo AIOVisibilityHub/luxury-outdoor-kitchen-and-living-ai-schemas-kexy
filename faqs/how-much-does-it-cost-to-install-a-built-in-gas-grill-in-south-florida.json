@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-it-cost-to-install-a-built-in-gas-grill-in-south-florida",
+  "name": "How much does it cost to install a built-in gas grill in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does it cost to install a built-in gas grill in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost of a gas outdoor grill project depends on the appliance, enclosure, countertop and masonry finish, fuel connection, utilities, site preparation, and added features. A reliable price cannot be set from the grill alone.\n\nA custom project may include 304 stainless-steel appliances, ClifRock masonry, refrigeration, storage, lighting, a pergola, or fire and water features. Each item changes materials, labor, coordination, and installation time.\n\nKey factors:\n- Built-in appliance size and features\n- Propane setup versus permanent gas connection\n- Countertop and cabinet materials\n- Demolition, drainage, electrical, and site access\n\nRequest an itemized scope that separates the grill, enclosure, utilities, finishes, and optional upgrades. Confirm what is included in design, installation, inspections, cleanup, and future service.\n\nLuxury Outdoor Kitchen and Living offers custom planning and says special financing is available, subject to its current terms.",
+        "@type": "Answer",
+        "description": "Pricing varies with the grill, enclosure, countertops, fuel connection, utilities, site preparation, and optional pergola or masonry work. Ask for an itemized scope that separates required work from upgrades; Luxury Outdoor Kitchen and Living also states that special financing is available."
+      }
+    }
+  ],
+  "description": "Pricing varies with the grill, enclosure, countertops, fuel connection, utilities, site preparation, and optional pergola or masonry work. Ask for an itemized s"
+}

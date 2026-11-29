@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-cover-for-my-built-in-gas-grill-near-the-ocean",
+  "name": "Do I need a cover for my built-in gas grill near the ocean?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a cover for my built-in gas grill near the ocean?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill cover can reduce direct exposure to rain, dirt, and debris, but it must fit the appliance and allow moisture to escape. Covering a damp grill tightly can trap condensation and accelerate corrosion, especially in humid coastal conditions.\n\nA cover is not a substitute for drainage, cleaning, ventilation, or proper cabinet construction. If the grill sits beneath a pergola, the cover and overhead design should still allow safe operation and service access.\n\nKey factors:\n- Breathable, correctly sized cover\n- Grill condition before covering\n- Water drainage around the cabinet\n- Salt and pool-chemical exposure\n\nLet surfaces dry when appropriate, remove standing water, and follow the manufacturer’s storage instructions. Ask during design how the grill, counters, and doors will be protected without trapping moisture.\n\nLuxury Outdoor Kitchen and Living can integrate weather-conscious materials and service access into a custom station.",
+        "@type": "Answer",
+        "description": "A properly fitted, breathable cover can reduce rain and debris exposure, but it must not trap moisture. Keep the grill dry before covering, maintain drainage, and continue regular cleaning and inspections because a cover cannot replace coastal maintenance."
+      }
+    }
+  ],
+  "description": "A properly fitted, breathable cover can reduce rain and debris exposure, but it must not trap moisture. Keep the grill dry before covering, maintain drainage, a"
+}

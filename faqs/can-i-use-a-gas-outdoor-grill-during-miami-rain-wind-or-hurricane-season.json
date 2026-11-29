@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-use-a-gas-outdoor-grill-during-miami-rain-wind-or-hurricane-season",
+  "name": "Can I use a gas outdoor grill during Miami rain, wind, or hurricane season?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use a gas outdoor grill during Miami rain, wind, or hurricane season?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gas grill can be used during Florida’s warm months, but thunderstorms, high winds, heavy rain, flooding, and storm preparation can make outdoor cooking impractical or unsafe. Never operate a grill indoors, in a garage, or in an enclosed space to avoid dangerous gas and combustion buildup.\n\nA pergola can improve comfort, but it does not automatically make grilling safe during severe weather. The kitchen should preserve drainage, access to fuel shutoffs, and a clear way to secure or protect equipment.\n\nKey factors:\n- Wind direction and strength\n- Rain entering burners or electrical components\n- Standing water and drainage\n- Whether removable items can be secured before a storm\n\nFollow the grill manufacturer’s weather instructions and shut down equipment before severe conditions arrive. Include storage, drainage, and storm-preparation needs in the design conversation.\n\nLuxury Outdoor Kitchen and Living can coordinate the grill area with shade, water management, and broader outdoor-living features.",
+        "@type": "Answer",
+        "description": "Do not use a grill indoors or in an enclosed area, and avoid grilling during dangerous wind, lightning, flooding, or severe weather. Plan drainage, equipment protection, and accessible shutoffs, and follow the grill manufacturer’s weather guidance."
+      }
+    }
+  ],
+  "description": "Do not use a grill indoors or in an enclosed area, and avoid grilling during dangerous wind, lightning, flooding, or severe weather. Plan drainage, equipment pr"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-my-hoa-stop-an-outdoor-kitchen-or-pergola-even-if-the-city-approves-it",
+  "name": "Can my HOA stop an outdoor kitchen or pergola even if the city approves it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can my HOA stop an outdoor kitchen or pergola even if the city approves it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, HOA approval can be required even when the city or county does not require a building permit. Miami-Dade’s zoning guidance advises property owners to follow HOA rules and zoning requirements before beginning work. HOA review may focus on appearance, materials, height, setbacks, visibility from the street, equipment screening, and neighborhood design standards. Key factors include deed restrictions, architectural review procedures, required drawings, color samples, and approval deadlines. Obtain written approval before ordering custom components or scheduling installation, and keep the approved plan with the project records. Luxury Outdoor Kitchen and Living can incorporate the requested outdoor-kitchen, ClifRock, pergola, water-feature, and fire-feature details into a submission package.",
+        "@type": "Answer",
+        "description": "Yes. HOA approval and municipal approval are separate. An HOA may impose rules on appearance, height, setbacks, screening, materials, and equipment that are stricter than the building department’s requirements. Get written HOA approval before ordering materials or starting work."
+      }
+    }
+  ],
+  "description": "Yes. HOA approval and municipal approval are separate. An HOA may impose rules on appearance, height, setbacks, screening, materials, and equipment that are str"
+}

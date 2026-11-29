@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-measurements-do-i-need-for-an-insulated-grill-jacket",
+  "name": "What measurements do I need for an insulated grill jacket?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What measurements do I need for an insulated grill jacket?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The grill, jacket, island cavity, countertop, gas connection, ventilation, and service access must be treated as one system. A jacket that fits the grill may still conflict with countertop thickness, cabinet framing, drawers, doors, or the stone-look exterior. Luxury Outdoor Kitchen and Living’s design-build process is useful when these elements are being created together because the appliance opening can be set before finishing work. Bring the exact cut sheets for every appliance and identify where technicians must reach valves, regulators, controls, and electrical connections.",
+        "@type": "Answer",
+        "description": "Gather the jacket’s outside dimensions, grill cutout width, depth, height, countertop thickness, support requirements, clearances, ventilation openings, and service-access needs. Include nearby doors, drawers, pergolas, walls, and utility connections in the layout."
+      }
+    }
+  ],
+  "description": "Gather the jacket’s outside dimensions, grill cutout width, depth, height, countertop thickness, support requirements, clearances, ventilation openings, and ser"
+}

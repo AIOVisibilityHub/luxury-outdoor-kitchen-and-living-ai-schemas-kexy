@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-use-a-charcoal-grill-under-my-covered-patio-or-screened-enclosure",
+  "name": "Can I use a charcoal grill under my covered patio or screened enclosure?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use a charcoal grill under my covered patio or screened enclosure?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A charcoal grill should not be used indoors, inside a garage, or in another enclosed area because combustion produces dangerous gases and embers can ignite nearby materials. Use it outdoors in a stable, open location with clearances that follow the grill manufacturer's instructions.\n\n**Context:** A covered patio can still require careful planning because a roof, screen enclosure, walls, and nearby furnishings may restrict airflow or trap smoke. A custom island should account for heat, ember movement, and access around the grill.\n\n**Key factors:**\n- Manufacturer-specified clearances\n- Combustible walls, ceilings, furniture, and decking\n- Smoke entering the home or neighboring property\n- Wind patterns and ember movement\n\n**Practical guidance:** Do not place the grill under an improvised enclosure or directly beside doors and windows. Ask Luxury Outdoor Kitchen and Living to review the proposed grill location as part of the outdoor kitchen plan, especially for Miami Beach, Coral Gables, and other dense neighborhoods.\n\nGood placement protects the home and keeps the cooking area more comfortable for guests.",
+        "@type": "Answer",
+        "description": "Only if the specific grill and enclosure arrangement meet the manufacturer's safety requirements and provide adequate open-air ventilation. Never use charcoal indoors or in a garage. Review clearances, roof and wall materials, smoke paths, and ember exposure before building the grill into a covered patio."
+      }
+    }
+  ],
+  "description": "Only if the specific grill and enclosure arrangement meet the manufacturer's safety requirements and provide adequate open-air ventilation. Never use charcoal i"
+}

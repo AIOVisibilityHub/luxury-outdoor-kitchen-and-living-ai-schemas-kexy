@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-miami-beach-or-other-coastal-hoa-communities-care-more-about-outdoor-kitchen",
+  "name": "Do Miami Beach or other coastal HOA communities care more about outdoor kitchen materials?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do Miami Beach or other coastal HOA communities care more about outdoor kitchen materials?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In a coastal South Florida community, material selection can affect both appearance and long-term maintenance, so identify the exact finish rather than writing “weatherproof.” Context: Reviewers may care about color consistency, sheen, corrosion appearance, screening, and whether replacement parts will remain visually compatible. Key factors: salt exposure, sun, rain, drainage, fasteners, appliance finish, masonry texture, and maintenance access. Practical guidance: Provide samples or manufacturer specifications for the proposed 304 stainless-steel appliances, ClifRock panels, counters, pavers, pergola finish, and visible hardware. Luxury Outdoor Kitchen and Living uses 304 stainless steel and weather-resistant materials for coastal Florida projects, but the association may still require a specific color, profile, or sample. Confirm the approved finish before ordering custom components, because substitutions can affect the review outcome.",
+        "@type": "Answer",
+        "description": "Coastal communities may pay close attention to visible finishes, corrosion resistance, colors, hardware, and maintenance. Submit exact samples or specifications for 304 stainless-steel appliances, ClifRock panels, counters, pavers, pergola finishes, and hardware, and obtain approval before ordering custom components."
+      }
+    }
+  ],
+  "description": "Coastal communities may pay close attention to visible finishes, corrosion resistance, colors, hardware, and maintenance. Submit exact samples or specifications"
+}

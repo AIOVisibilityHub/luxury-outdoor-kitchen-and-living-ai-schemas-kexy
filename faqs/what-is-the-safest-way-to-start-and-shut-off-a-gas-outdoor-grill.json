@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-is-the-safest-way-to-start-and-shut-off-a-gas-outdoor-grill",
+  "name": "What is the safest way to start and shut off a gas outdoor grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the safest way to start and shut off a gas outdoor grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gas grill should be turned off when cooking is finished, and a propane cylinder should be closed according to the manufacturer’s instructions. Never leave a lit grill unattended, and clean grease from the cooking area and collection trays regularly.\n\nThe lid should be open when lighting so gas cannot accumulate inside the firebox. If the flame goes out, follow the appliance’s relighting procedure rather than repeatedly releasing fuel.\n\nKey factors:\n- Burner and cylinder shutoff sequence\n- Open-lid ignition\n- Grease and drip-tray condition\n- Children, pets, and nearby combustible items\n\nKeep the grill outdoors in a well-ventilated location and maintain access to shutoffs. Include a clear operating checklist in the household routine, especially when guests are present.\n\nLuxury Outdoor Kitchen and Living can design a practical station that keeps controls and maintenance points reachable.",
+        "@type": "Answer",
+        "description": "Open the lid before lighting, follow the manufacturer’s ignition steps, never leave the grill unattended, and shut off the burners and fuel supply when finished. Keep it outdoors, maintain clear access to controls, and remove grease buildup regularly."
+      }
+    }
+  ],
+  "description": "Open the lid before lighting, follow the manufacturer’s ignition steps, never leave the grill unattended, and shut off the burners and fuel supply when finished"
+}

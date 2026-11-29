@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-an-insulated-grill-jacket-worth-it-if-my-outdoor-island-is-already-noncombust",
+  "name": "Is an insulated grill jacket worth it if my outdoor island is already noncombustible?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is an insulated grill jacket worth it if my outdoor island is already noncombustible?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A jacket may be unnecessary when the grill is installed in a genuinely noncombustible enclosure and the manufacturer permits that configuration. However, noncombustible construction does not eliminate required side, rear, overhead, ventilation, support, or service clearances. A jacket can also affect the island design, so the choice should be made before materials are ordered. Luxury Outdoor Kitchen and Living can compare a jacketed and non-jacketed layout for a custom project and explain the construction tradeoffs. Ask for the appliance-specific basis for either option.",
+        "@type": "Answer",
+        "description": "Not always. If the entire enclosure meets the grill manufacturer’s noncombustible requirements, a jacket may not be needed, but all other clearances and ventilation still apply. Confirm the decision from the appliance manual before omitting it."
+      }
+    }
+  ],
+  "description": "Not always. If the entire enclosure meets the grill manufacturer’s noncombustible requirements, a jacket may not be needed, but all other clearances and ventila"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-should-i-protect-a-304-stainless-steel-grill-during-south-florida-storms-and",
+  "name": "How should I protect a 304 stainless steel grill during South Florida storms and hurricanes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I protect a 304 stainless steel grill during South Florida storms and hurricanes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the installation must account for wind, rain, salt, drainage, and storm exposure. A cover, pergola, or sheltered placement can reduce exposure, but it should not trap moisture or interfere with ventilation and required clearances.\n\nContext: Luxury Outdoor Kitchen and Living builds outdoor spaces for South Florida homeowners, where storm conditions and coastal air can affect appliance placement. A design in Miami or Miami Beach may need different exposure planning from one in a more protected inland yard.\n\nKey factors:\n- Wind direction and water entry into the island.\n- Secure covers and removable components.\n- Drainage paths around cabinets and countertops.\n- Safe shutdown and fuel access during severe weather.\n\nPractical guidance: Ask how the project protects the appliance and island during heavy rain and strong wind, and where removable accessories will be stored. Follow the grill manufacturer’s instructions for fuel shutdown and storm preparation.\n\nStorm planning should be part of the original outdoor-kitchen design.",
+        "@type": "Answer",
+        "description": "Use a secure, breathable cover only when the grill is cool and dry, keep drainage clear, and store removable accessories safely. Ask the designer about wind-driven rain, island water entry, fuel shutdown, and pergola behavior, then follow the manufacturer’s storm instructions."
+      }
+    }
+  ],
+  "description": "Use a secure, breathable cover only when the grill is cool and dry, keep drainage clear, and store removable accessories safely. Ask the designer about wind-dri"
+}

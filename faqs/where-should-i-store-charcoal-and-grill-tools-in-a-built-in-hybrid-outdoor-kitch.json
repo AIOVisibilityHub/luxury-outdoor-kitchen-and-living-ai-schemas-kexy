@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-i-store-charcoal-and-grill-tools-in-a-built-in-hybrid-outdoor-kitch",
+  "name": "Where should I store charcoal and grill tools in a built-in hybrid outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should I store charcoal and grill tools in a built-in hybrid outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A charcoal side needs practical storage for charcoal, starters, tools, ash containers, and protective covers. Storage should remain dry, ventilated as appropriate for the product, and separated from hot surfaces, ignition sources, and areas exposed to routine water intrusion.\n\nIn a custom kitchen, storage planning is especially important because masonry or finished cabinetry can make later changes difficult. Luxury Outdoor Kitchen and Living can incorporate drawers, doors, counters, and access panels into the original layout.\n\nKey factors:\n- Keep fuel away from rain and direct spray.\n- Provide a safe place for cooled ash disposal.\n- Avoid storing fuel where grease or heat can reach it.\n- Leave service access around the grill and connections.\n\nTell the designer whether you use lump charcoal, briquettes, smoking wood, or multiple accessories. The storage plan should reflect those items rather than leaving bags on the patio or blocking service panels.\n\nSmall storage decisions have a large effect on daily usability.",
+        "@type": "Answer",
+        "description": "Plan dry, accessible storage for charcoal, tools, starters, covers, and cooled ash handling. Keep fuel away from heat, grease, ignition sources, and direct rain. During design, include storage and service access near the grill so bags and equipment do not remain on the patio."
+      }
+    }
+  ],
+  "description": "Plan dry, accessible storage for charcoal, tools, starters, covers, and cooled ash handling. Keep fuel away from heat, grease, ignition sources, and direct rain"
+}

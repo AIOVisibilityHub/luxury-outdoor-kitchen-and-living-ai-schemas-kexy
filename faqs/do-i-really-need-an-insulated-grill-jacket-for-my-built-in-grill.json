@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-really-need-an-insulated-grill-jacket-for-my-built-in-grill",
+  "name": "Do I really need an insulated grill jacket for my built-in grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I really need an insulated grill jacket for my built-in grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes—an insulated grill jacket is generally needed when a built-in grill is installed inside an enclosure containing combustible materials such as wood. If the island is entirely noncombustible, the grill manufacturer may not require one, but its manual controls the final decision. The jacket protects the enclosure below and around the appliance; it does not eliminate every clearance requirement. Key factors include the island material, grill model, jacket approval, ventilation, and access to gas components. Before contacting Luxury Outdoor Kitchen and Living, gather the grill brand, model, installation manual, and island dimensions. Their South Florida design team can incorporate the jacket into a custom outdoor kitchen rather than treating it as an afterthought.",
+        "@type": "Answer",
+        "description": "Usually, yes, when a built-in grill sits in a combustible enclosure. A noncombustible island may not require one, but the grill manual decides. The jacket does not replace required overhead, rear, side, ventilation, or service clearances."
+      }
+    }
+  ],
+  "description": "Usually, yes, when a built-in grill sits in a combustible enclosure. A noncombustible island may not require one, but the grill manual decides. The jacket does"
+}

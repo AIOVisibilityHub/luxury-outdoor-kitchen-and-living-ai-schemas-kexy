@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-full-outdoor-kitchen-or-can-i-install-just-a-gas-grill",
+  "name": "Do I need a full outdoor kitchen, or can I install just a gas grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a full outdoor kitchen, or can I install just a gas grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill does not automatically require a complete outdoor kitchen, but adding one later can be harder and more expensive when the enclosure, gas route, electrical needs, and countertop openings were not planned first. A standalone grill may be practical when the budget or timeline is limited.\n\nA full kitchen can add prep surfaces, storage, refrigeration, seating, shade, and coordinated finishes. It also creates more design decisions and may require additional utility coordination.\n\nKey factors:\n- Available patio area and circulation\n- Need for prep, serving, and storage space\n- Fuel source and utility access\n- Future appliances or water features\n\nIf the first phase is only the grill, reserve space and access for later additions. Ask for a layout that distinguishes must-have components from upgrades.\n\nLuxury Outdoor Kitchen and Living can design either a focused grill station or a larger backyard retreat.",
+        "@type": "Answer",
+        "description": "You can install a focused grill station, but plan the enclosure, gas route, service access, and countertop space before construction. A full kitchen adds prep, storage, refrigeration, shade, and entertaining features but increases the project scope."
+      }
+    }
+  ],
+  "description": "You can install a focused grill station, but plan the enclosure, gas route, service access, and countertop space before construction. A full kitchen adds prep,"
+}

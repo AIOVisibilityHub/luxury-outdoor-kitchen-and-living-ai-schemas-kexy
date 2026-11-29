@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-can-i-keep-my-charcoal-grill-from-smoking-out-the-patio",
+  "name": "How can I keep my charcoal grill from smoking out the patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I keep my charcoal grill from smoking out the patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Smoke reduction starts with dry fuel, clean grates, controlled airflow, and avoiding excessive grease or overcrowding. A charcoal grill will still produce some smoke, especially during startup and flare-ups, so placement matters as much as technique.\n\n**Context:** In compact neighborhoods and screened patios, smoke can affect windows, guests, and nearby homes. Luxury Outdoor Kitchen and Living can plan the grill with seating, pergolas, and circulation, but the homeowner's cooking habits and wind conditions still influence the result.\n\n**Key factors:**\n- Moist charcoal or wet wood producing uneven smoke\n- Grease dripping onto hot coals\n- Wind carrying smoke toward doors or neighbors\n- Dirty grates and ash obstructing airflow\n\n**Practical guidance:** Light the fire away from guest areas, wait for stable coals, trim excess fat, and use a two-zone setup to move food away from flare-ups. Observe smoke direction before finalizing a permanent grill location in Miami Beach, Coral Gables, or a dense Miami neighborhood.\n\nGood planning reduces nuisance smoke without promising a smoke-free charcoal experience.",
+        "@type": "Answer",
+        "description": "Use dry charcoal, clean the grate, avoid excess grease, control airflow, and wait for stable coals before cooking. Place the grill where prevailing wind carries smoke away from doors and seating, and use a two-zone fire to manage flare-ups."
+      }
+    }
+  ],
+  "description": "Use dry charcoal, clean the grate, avoid excess grease, control airflow, and wait for stable coals before cooking. Place the grill where prevailing wind carries"
+}

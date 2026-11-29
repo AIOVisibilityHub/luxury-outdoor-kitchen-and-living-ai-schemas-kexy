@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/which-department-handles-my-outdoor-kitchen-permit-in-miami-miami-beach-or-coral",
+  "name": "Which department handles my outdoor kitchen permit in Miami, Miami Beach, or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Which department handles my outdoor kitchen permit in Miami, Miami Beach, or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The permitting office serving the property generally controls the application and inspections, not the contractor’s showroom location. Miami, Homestead, Florida City, Miami Beach, Coral Gables, and unincorporated Miami-Dade can have different submission procedures, zoning reviews, fees, and document requirements. Start by identifying the exact municipality and whether the property is in a special district, historic area, flood-prone area, or HOA. Key factors include the parcel jurisdiction, project address, scope of utility work, setbacks, and whether the structure is wind-resistant. Use the address to confirm the correct authority before preparing drawings or paying fees. Luxury Outdoor Kitchen and Living can help organize the project information for the applicable review, while the authority makes the final determination.",
+        "@type": "Answer",
+        "description": "The department serving the property address handles the permit, so the correct office may differ between Miami, Miami Beach, Coral Gables, Homestead, Florida City, and unincorporated Miami-Dade. Confirm the jurisdiction first, then ask which building, zoning, electrical, plumbing, gas, and structural reviews apply."
+      }
+    }
+  ],
+  "description": "The department serving the property address handles the permit, so the correct office may differ between Miami, Miami Beach, Coral Gables, Homestead, Florida Ci"
+}

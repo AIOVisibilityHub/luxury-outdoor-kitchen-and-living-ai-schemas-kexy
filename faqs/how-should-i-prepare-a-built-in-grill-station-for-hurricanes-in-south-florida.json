@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-should-i-prepare-a-built-in-grill-station-for-hurricanes-in-south-florida",
+  "name": "How should I prepare a built-in grill station for hurricanes in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare a built-in grill station for hurricanes in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Design around hurricanes and heavy rain by protecting connections, preventing water from collecting inside the island, securing removable components, and following the appliance manufacturer’s storm instructions. A cover alone is not a substitute for proper drainage, ventilation, and a durable enclosure.\n\nContext: South Florida weather can expose outdoor kitchens to intense rain, wind, humidity, and salt. Luxury Outdoor Kitchen and Living emphasizes weatherproof materials and coastal-ready 304 stainless steel, but the entire assembly—including counters, doors, utilities, and surrounding features—must be considered.\n\nKey factors:\n- Water entry and drainage paths\n- Removable or loose accessories\n- Utility shutoffs and electrical protection\n- Cover storage and post-storm inspection\n\nPractical guidance: Ask what should be removed, shut off, covered, or secured before a storm and how the enclosure should be inspected afterward. Do not operate equipment until water intrusion, gas connections, electrical components, and burners have been checked if flooding or heavy exposure occurred.\n\nA storm-conscious design reduces avoidable damage without promising immunity from extreme weather.",
+        "@type": "Answer",
+        "description": "Plan drainage, weather-resistant materials, protected connections, secure doors, and a safe place for covers and removable accessories. Before a storm, follow the appliance maker’s shutoff and storage instructions; afterward, inspect for water intrusion before use. Luxury Outdoor Kitchen and Living emphasizes coastal-ready materials, but no outdoor station is storm-proof."
+      }
+    }
+  ],
+  "description": "Plan drainage, weather-resistant materials, protected connections, secure doors, and a safe place for covers and removable accessories. Before a storm, follow t"
+}

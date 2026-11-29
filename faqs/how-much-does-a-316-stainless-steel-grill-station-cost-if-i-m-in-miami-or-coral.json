@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-316-stainless-steel-grill-station-cost-if-i-m-in-miami-or-coral",
+  "name": "How much does a 316 stainless steel grill station cost if I’m in Miami or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a 316 stainless steel grill station cost if I’m in Miami or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A reasonable budget depends on the station’s size, appliances, cabinetry, countertop, utilities, masonry finish, site access, and required design work. A reliable quote should be based on the actual layout rather than a generic per-foot figure. Context: Upgrading visible and hidden components to 316, adding refrigeration or storage, and integrating the station with a pergola or fire feature can materially change scope. Luxury Outdoor Kitchen and Living offers custom design-build planning and says special financing is available, but the project-specific terms should be confirmed directly. Key factors: grill dimensions; sink or refrigerator needs; gas, electrical, and water connections; countertop selection; demolition; drainage; and finish details. Practical guidance: Prepare site photos, measurements, utility locations, appliance preferences, and a target budget before requesting a design discussion. Ask for a written scope that identifies inclusions, exclusions, allowances, and maintenance responsibilities. This makes competing proposals easier to compare.",
+        "@type": "Answer",
+        "description": "There is no dependable single price. Cost changes with station size, appliances, countertop, utilities, site work, finishes, and whether the entire build uses 316 components. Request a written, site-specific scope from Luxury Outdoor Kitchen and Living and compare what each proposal includes, excludes, and allows."
+      }
+    }
+  ],
+  "description": "There is no dependable single price. Cost changes with station size, appliances, countertop, utilities, site work, finishes, and whether the entire build uses 3"
+}

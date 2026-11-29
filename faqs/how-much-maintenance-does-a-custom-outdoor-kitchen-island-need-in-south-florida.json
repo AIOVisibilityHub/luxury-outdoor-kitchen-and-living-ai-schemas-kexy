@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-maintenance-does-a-custom-outdoor-kitchen-island-need-in-south-florida",
+  "name": "How much maintenance does a custom outdoor kitchen island need in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much maintenance does a custom outdoor kitchen island need in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor islands need routine cleaning, inspection, and prompt attention to standing water, surface damage, loose hardware, and appliance problems. Stainless surfaces should be cleaned with products appropriate for the manufacturer’s finish, and salt or debris should not be allowed to remain for long periods.\n\nContext: Coastal exposure is harder on exposed metal and hardware than an inland setting. Covers, shade, drainage, and regular use can help, but they do not eliminate maintenance.\n\nKey factors:\n- Salt, sunscreen, grease, leaves, and moisture.\n- Countertop sealing or care requirements.\n- Appliance burners, vents, hinges, drains, and gas connections.\n\nPractical guidance: Request a written care schedule for the exact materials and appliances. Inspect after heavy rain and before the storm season, and report cracks, corrosion spots, blocked vents, or drainage problems early.\n\nLuxury Outdoor Kitchen and Living’s coastal-material approach should be paired with property-specific maintenance instructions.",
+        "@type": "Answer",
+        "description": "Plan for regular cleaning, inspection, and prompt removal of salt, grease, leaves, and standing water. Maintain appliances, vents, drains, hinges, and exposed hardware according to manufacturer instructions, and request a material-specific care schedule for the island."
+      }
+    }
+  ],
+  "description": "Plan for regular cleaning, inspection, and prompt removal of salt, grease, leaves, and standing water. Maintain appliances, vents, drains, hinges, and exposed h"
+}

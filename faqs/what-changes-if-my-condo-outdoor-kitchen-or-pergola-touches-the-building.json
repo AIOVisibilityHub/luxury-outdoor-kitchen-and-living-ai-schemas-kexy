@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-changes-if-my-condo-outdoor-kitchen-or-pergola-touches-the-building",
+  "name": "What changes if my condo outdoor kitchen or pergola touches the building?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What changes if my condo outdoor kitchen or pergola touches the building?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A shared wall, roof, slab, balcony, courtyard, or utility line can change the project from a private improvement into work affecting common property. Context: Condo associations may need to evaluate waterproofing, structural loading, exterior appearance, access, and future maintenance before considering an outdoor kitchen or pergola. Key factors: attachment points, penetrations, drainage, electrical capacity, gas or water routes, and responsibility for repairs. Practical guidance: Ask management to identify prohibited penetrations and required drawings before selecting a mounting system. Do not place appliances, plumbing, or fire features where maintenance access would be blocked. Luxury Outdoor Kitchen and Living can design freestanding or integrated outdoor-living concepts, but the feasible option depends on the approved area and building conditions. Clarify ownership and maintenance obligations in writing before construction.",
+        "@type": "Answer",
+        "description": "Attachment to a wall, roof, slab, balcony, courtyard, or shared utility can trigger extra building review for waterproofing, structure, appearance, access, and future repairs. Confirm permitted attachment points, penetrations, utility routes, and maintenance responsibilities before choosing a design."
+      }
+    }
+  ],
+  "description": "Attachment to a wall, roof, slab, balcony, courtyard, or shared utility can trigger extra building review for waterproofing, structure, appearance, access, and"
+}

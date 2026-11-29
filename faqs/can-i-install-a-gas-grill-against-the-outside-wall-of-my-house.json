@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-install-a-gas-grill-against-the-outside-wall-of-my-house",
+  "name": "Can I install a gas grill against the outside wall of my house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install a gas grill against the outside wall of my house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill can be placed near an exterior wall only when the appliance’s specified clearances, enclosure materials, ventilation, and surrounding construction permit that arrangement. The wall may also affect heat, smoke, grease, and access for repairs.\n\nDo not assume a noncombustible-looking finish makes every wall or cabinet suitable. A built-in grill must be installed according to its model-specific instructions and the approved design.\n\nKey factors:\n- Wall and enclosure construction\n- Manufacturer clearance requirements\n- Window, door, and vent locations\n- Heat and smoke movement\n\nProvide photos and measurements of the wall, openings, roof, and adjacent surfaces. Ask how the design will preserve access to the gas shutoff, regulator, drip tray, and removable components.\n\nLuxury Outdoor Kitchen and Living can coordinate the grill enclosure with the existing architecture and outdoor-living plan.",
+        "@type": "Answer",
+        "description": "Only when the grill’s required clearances, enclosure materials, ventilation, and nearby openings are suitable. Review the manufacturer’s instructions and the wall, windows, doors, roof, and service access before fixing the location."
+      }
+    }
+  ],
+  "description": "Only when the grill’s required clearances, enclosure materials, ventilation, and nearby openings are suitable. Review the manufacturer’s instructions and the wa"
+}

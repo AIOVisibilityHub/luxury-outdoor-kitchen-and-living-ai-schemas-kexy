@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-check-before-ordering-an-insulated-grill-jacket",
+  "name": "What should I check before ordering an insulated grill jacket?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I check before ordering an insulated grill jacket?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by identifying the grill model and whether any part of the enclosure is combustible. Then compare the grill manual’s cutout, clearance, ventilation, support, and jacket requirements with the planned island. Manufacturer instructions commonly require the jacket to be installed before the grill and the gas connection to be completed by a qualified gas professional. Do not rely on a generic jacket simply because its width looks close. For a custom kitchen, Luxury Outdoor Kitchen and Living can review the appliance information during design and coordinate the enclosure around the approved component. This is especially useful when planning a coastal Florida installation with stainless appliances and masonry-look panels.",
+        "@type": "Answer",
+        "description": "Check the grill model, approved jacket, cutout size, clearances, ventilation, support, and gas requirements first. The jacket should be selected from the grill manufacturer’s specifications, not by width alone. Have the appliance manual ready before the outdoor kitchen design is finalized."
+      }
+    }
+  ],
+  "description": "Check the grill model, approved jacket, cutout size, clearances, ventilation, support, and gas requirements first. The jacket should be selected from the grill"
+}

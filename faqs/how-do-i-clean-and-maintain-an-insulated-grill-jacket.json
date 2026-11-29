@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-clean-and-maintain-an-insulated-grill-jacket",
+  "name": "How do I clean and maintain an insulated grill jacket?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I clean and maintain an insulated grill jacket?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill jacket usually does not need to be removed for routine cleaning, but access to the grill, drip tray, burners, controls, and gas components must remain available. Do not seal the appliance permanently inside the island or block ventilation openings with grease, debris, or stored items. Maintenance instructions come from the grill manufacturer and may vary by model. Luxury Outdoor Kitchen and Living can plan removable access panels and usable service clearances during design. Ask who will handle future appliance removal if the grill needs repair or replacement.",
+        "@type": "Answer",
+        "description": "Keep the jacket and ventilation areas free of grease, debris, and stored items, while following the grill maker’s cleaning instructions. Maintain access to the grill and gas components; do not permanently seal the appliance inside the island."
+      }
+    }
+  ],
+  "description": "Keep the jacket and ventilation areas free of grease, debris, and stored items, while following the grill maker’s cleaning instructions. Maintain access to the"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-roof-pergola-or-enclosure-over-a-hybrid-outdoor-grill-in-florida",
+  "name": "Do I need a roof, pergola, or enclosure over a hybrid outdoor grill in Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a roof, pergola, or enclosure over a hybrid outdoor grill in Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill area should be protected from direct weather without trapping heat and smoke. A roof, pergola, or enclosure can improve comfort, but it must be coordinated with the grill’s clearances, ventilation, drainage, and service requirements.\n\nIn South Florida, shade can reduce heat and sun exposure, while rain protection can reduce direct water contact. However, closed louvers or enclosed walls may change airflow and may not be suitable during cooking.\n\nKey factors:\n- Follow the appliance manufacturer’s overhead-clearance instructions.\n- Keep smoke from entering the home or collecting under a roof.\n- Coordinate lighting, fans, motors, and wiring with the hot zone.\n- Provide drainage so rain does not pool around cabinets.\n\nLuxury Outdoor Kitchen and Living can design motorized louvered or retractable pergolas with the outdoor kitchen, but the selected grill and structure must be reviewed together. Ask how the space should be operated during cooking and severe weather.\n\nComfort features work best when they support, rather than restrict, safe airflow.",
+        "@type": "Answer",
+        "description": "Not always, but shade and rain protection can improve comfort and help protect the kitchen. The structure must still meet grill clearances, ventilation, drainage, wiring, and service requirements. Coordinate the exact appliance with the pergola or roof before construction, and do not trap smoke beneath closed overhead elements."
+      }
+    }
+  ],
+  "description": "Not always, but shade and rain protection can improve comfort and help protect the kitchen. The structure must still meet grill clearances, ventilation, drainag"
+}

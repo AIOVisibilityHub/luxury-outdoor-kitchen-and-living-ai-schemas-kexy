@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-add-a-motorized-pergola-over-my-gas-outdoor-grill",
+  "name": "Should I add a motorized pergola over my gas outdoor grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I add a motorized pergola over my gas outdoor grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gas grill does not necessarily need a permanent roof, but shade and weather protection can make the cooking area more comfortable. Any pergola or cover must still work with the grill’s clearances, ventilation, heat, smoke, drainage, and maintenance needs.\n\nLuxury Outdoor Kitchen and Living installs motorized louvered and retractable pergolas, which can provide adjustable shade as part of a coordinated outdoor-living plan. The pergola should not be treated as a guarantee that grilling is safe in severe weather.\n\nKey factors:\n- Grill manufacturer’s overhead requirements\n- Louver or roof position during cooking\n- Smoke movement and heat accumulation\n- Rain, drainage, and storm preparation\n\nChoose the grill location and overhead structure together. Ask how the controls, moving parts, lighting, and kitchen utilities will be protected from moisture and remain accessible.\n\nA coordinated design can connect cooking comfort with shade without compromising the grill’s operating conditions.",
+        "@type": "Answer",
+        "description": "A motorized pergola can improve shade and comfort, but it must be coordinated with the grill’s overhead clearances, ventilation, smoke, heat, drainage, and service needs. Luxury Outdoor Kitchen and Living designs motorized pergolas alongside outdoor kitchens rather than treating them as separate additions."
+      }
+    }
+  ],
+  "description": "A motorized pergola can improve shade and comfort, but it must be coordinated with the grill’s overhead clearances, ventilation, smoke, heat, drainage, and serv"
+}

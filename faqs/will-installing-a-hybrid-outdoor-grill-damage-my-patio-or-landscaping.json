@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-installing-a-hybrid-outdoor-grill-damage-my-patio-or-landscaping",
+  "name": "Will installing a hybrid outdoor grill damage my patio or landscaping?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will installing a hybrid outdoor grill damage my patio or landscaping?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A hybrid grill can be part of a low-disruption project, but the amount of disruption depends on the existing patio, utility routes, demolition, access, and the number of features being added. Luxury Outdoor Kitchen and Living says its projects typically install in one to two days with little disruption because heavy equipment is not needed, though that does not describe every property.\n\nA new gas line, electrical circuit, water feature, pergola, or masonry finish may require more preparation than placing a freestanding grill. Tight access in Miami Beach or older neighborhoods can also affect staging and delivery.\n\nKey factors:\n- Photograph gates, walkways, walls, landscaping, and existing finishes.\n- Identify where materials and debris can be staged.\n- Ask whether demolition, utility trenching, and restoration are included.\n- Protect pools, plants, doors, and adjacent surfaces during work.\n\nDiscuss access limitations before receiving a final estimate. A clear scope should state what the crew will protect, remove, install, test, and clean.\n\nGood site planning limits surprises even when the build itself is quick.",
+        "@type": "Answer",
+        "description": "It may not, but disruption depends on access, demolition, utility routes, materials, and the project’s features. Luxury Outdoor Kitchen and Living says its typical installation avoids heavy equipment and causes little disruption, yet each site should be assessed. Share photos and access constraints before finalizing the scope."
+      }
+    }
+  ],
+  "description": "It may not, but disruption depends on access, demolition, utility routes, materials, and the project’s features. Luxury Outdoor Kitchen and Living says its typi"
+}

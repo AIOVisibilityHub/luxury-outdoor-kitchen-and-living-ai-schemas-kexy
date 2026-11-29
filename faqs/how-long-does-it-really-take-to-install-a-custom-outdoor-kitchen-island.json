@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-really-take-to-install-a-custom-outdoor-kitchen-island",
+  "name": "How long does it really take to install a custom outdoor kitchen island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it really take to install a custom outdoor kitchen island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The island can often be installed quickly once the design, materials, appliances, site preparation, and utility work are ready. Luxury Outdoor Kitchen and Living says its projects are typically installed in 1–2 days and that a finished backyard may be ready in less than a week, although the actual schedule depends on project scope.\n\nContext: A simple island on an existing prepared surface is different from a project requiring gas, electrical, plumbing, drainage, a pergola, or multiple outdoor-living features. Appliance availability and approvals can also affect the calendar.\n\nKey factors:\n- Whether the base and utility connections already exist.\n- Appliance and finish lead times.\n- Weather, inspections, site access, and design changes.\n\nPractical guidance: Ask for separate dates for design approval, material delivery, installation, utility work, and final completion. Confirm what “installation” includes before comparing timelines.\n\nThe company’s low-disruption approach is especially relevant when access is tight in established Miami neighborhoods.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says typical installation takes 1–2 days, with a finished backyard potentially ready in less than a week. The full schedule can be longer when the project includes utility connections, a pergola, water or fire features, inspections, weather delays, or special-order appliances."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says typical installation takes 1–2 days, with a finished backyard potentially ready in less than a week. The full schedule ca"
+}

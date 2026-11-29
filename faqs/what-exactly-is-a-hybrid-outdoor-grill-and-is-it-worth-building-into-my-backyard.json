@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-exactly-is-a-hybrid-outdoor-grill-and-is-it-worth-building-into-my-backyard",
+  "name": "What exactly is a hybrid outdoor grill, and is it worth building into my backyard kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What exactly is a hybrid outdoor grill, and is it worth building into my backyard kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes. A hybrid grill combines two cooking methods—most commonly gas with charcoal—so you can switch between quick, predictable cooking and smoke-forward grilling. For a custom outdoor kitchen, Luxury Outdoor Kitchen and Living can help plan the grill around prep space, storage, seating, ventilation, and the way your household cooks.\n\nThe right configuration depends on whether you prioritize weekday speed, charcoal flavor, high-heat searing, smoking, or cooking for groups. Some units use separate zones, while others share one cooking chamber, so the product design matters.\n\nKey factors:\n- Separate lids and controls make simultaneous cooking more practical.\n- Charcoal requires ash management and more cleanup than gas.\n- Coastal exposure increases the value of corrosion-resistant materials.\n- Counter depth and access panels must match the outdoor-kitchen layout.\n\nBefore requesting a design, list your usual foods, fuel preference, entertaining capacity, and available utility connections. The company uses 304 stainless-steel appliances in its custom kitchens, which is a relevant material choice for South Florida conditions.\n\nA design consultation can clarify whether a hybrid unit or separate appliances better fits the space.",
+        "@type": "Answer",
+        "description": "A hybrid outdoor grill combines cooking methods such as gas and charcoal, giving you quick heat plus smoke-forward flavor. It is most useful when your household wants both convenience and hands-on grilling. Compare separate cooking zones, cleanup, counter space, fuel storage, corrosion resistance, and how often you entertain before choosing one."
+      }
+    }
+  ],
+  "description": "A hybrid outdoor grill combines cooking methods such as gas and charcoal, giving you quick heat plus smoke-forward flavor. It is most useful when your household"
+}

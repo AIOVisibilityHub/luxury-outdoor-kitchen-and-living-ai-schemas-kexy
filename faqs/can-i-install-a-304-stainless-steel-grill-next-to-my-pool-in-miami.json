@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-install-a-304-stainless-steel-grill-next-to-my-pool-in-miami",
+  "name": "Can I install a 304 stainless steel grill next to my pool in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install a 304 stainless steel grill next to my pool in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A 304 stainless steel grill can work beside a pool, but it should be positioned to limit splash and chemical exposure and to allow water to drain away. The island should also leave enough room for safe cooking, circulation, cleaning, and service.\n\nContext: Luxury Outdoor Kitchen and Living builds outdoor-living spaces that may combine kitchens with water features, fire features, and entertaining areas. Poolside placement in Miami, Homestead, or Florida City should be reviewed for splash patterns, prevailing wind, and access to utilities.\n\nKey factors:\n- Distance from the pool edge and splash zone.\n- Direction of water runoff and drainage.\n- Storage of chemicals away from stainless surfaces.\n- Clear separation from fire features and seating.\n\nPractical guidance: Tell the designer where swimmers, children, guests, and pool equipment move through the yard. Request a plan that protects the grill from direct spray without making the cooking area inconvenient or blocking service access.\n\nThe best location balances convenience with exposure control.",
+        "@type": "Answer",
+        "description": "Yes, but keep it outside the main splash zone, away from stored pool chemicals, and in a location with good drainage and service access. Coordinate the grill with seating, circulation, water features, and required clearances so convenience does not increase corrosion or safety risks."
+      }
+    }
+  ],
+  "description": "Yes, but keep it outside the main splash zone, away from stored pool chemicals, and in a location with good drainage and service access. Coordinate the grill wi"
+}

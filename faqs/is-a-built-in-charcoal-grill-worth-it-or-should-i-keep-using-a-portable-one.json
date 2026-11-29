@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-built-in-charcoal-grill-worth-it-or-should-i-keep-using-a-portable-one",
+  "name": "Is a built-in charcoal grill worth it, or should I keep using a portable one?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a built-in charcoal grill worth it, or should I keep using a portable one?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom charcoal grill is worth considering when the grill will be used often, the homeowner wants a coordinated cooking and entertaining area, and the yard can support the required clearances and access. A portable grill may be better for renters, occasional cooks, or people who expect to move soon.\n\n**Context:** Luxury Outdoor Kitchen and Living designs permanent outdoor-living spaces around the property and lifestyle. A built-in project can coordinate the grill with counters, storage, a pergola, water features, or fire features, but it is less flexible than a movable unit.\n\n**Key factors:**\n- Length of time you expect to remain in the home\n- Frequency and scale of outdoor cooking\n- Desire for integrated storage and counters\n- Budget for permanent construction and maintenance\n\n**Practical guidance:** Compare the full installed cost and daily convenience with the price and flexibility of a quality portable unit. If you may add appliances later, tell the designer early so the island can be planned for expansion.\n\nThe strongest case for a custom installation is regular use combined with a clear long-term backyard plan.",
+        "@type": "Answer",
+        "description": "A built-in grill makes sense for frequent cooking, integrated counters, storage, and a permanent entertaining area. A portable grill may be better for renters, occasional use, or flexibility. Compare the complete installed project with your expected years of use before deciding."
+      }
+    }
+  ],
+  "description": "A built-in grill makes sense for frequent cooking, integrated counters, storage, and a permanent entertaining area. A portable grill may be better for renters,"
+}

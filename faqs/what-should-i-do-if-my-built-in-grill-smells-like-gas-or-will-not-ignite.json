@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-built-in-grill-smells-like-gas-or-will-not-ignite",
+  "name": "What should I do if my built-in grill smells like gas or will not ignite?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my built-in grill smells like gas or will not ignite?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gas leak, persistent gas odor, flame instability, damaged wiring, flooding, or a grill that overheats should be treated as a stop-use issue. Turn off the appliance and fuel supply if it is safe to do so, keep ignition sources away, and contact the appropriate qualified service provider or emergency service when conditions are dangerous.\n\nContext: Outdoor equipment is exposed to weather, insects, grease, and accidental damage. A built-in enclosure can make problems harder to see, so unusual sounds, yellow flames, soot, repeated ignition failure, or water inside the island should not be ignored.\n\nKey factors:\n- Gas smell or suspected connection damage\n- Blocked burners or unstable flames\n- Water intrusion near electrical components\n- Grease accumulation or uncontrolled flare-ups\n\nPractical guidance: Do not test a suspected leak with a flame or keep operating equipment to see whether the problem clears. Document the symptom, appliance model, weather exposure, and any recent work before requesting service.\n\nProper access and documentation make troubleshooting safer and faster.",
+        "@type": "Answer",
+        "description": "Stop using the grill. If safe, shut off the appliance and fuel supply, keep flames and electrical ignition sources away, and contact qualified service or emergency assistance if danger is present. Do not test leaks with a flame. Persistent odors, damaged connections, unstable flames, flooding, or repeated ignition failure require inspection before use."
+      }
+    }
+  ],
+  "description": "Stop using the grill. If safe, shut off the appliance and fuel supply, keep flames and electrical ignition sources away, and contact qualified service or emerge"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-install-a-built-in-grill-station-at-a-miami-rental-property",
+  "name": "Can I install a built-in grill station at a Miami rental property?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install a built-in grill station at a Miami rental property?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill station can be designed for a rental property, but permanent construction should be weighed against owner approval, tenant use, maintenance responsibility, and the property’s long-term plans. A portable solution may be more suitable when the owner cannot authorize utility work or permanent changes.\n\nContext: Built-in stations are fixed to the property and may include gas, electrical, plumbing, masonry, counters, or shade structures. Those additions can create service and replacement obligations that should be assigned clearly before work begins.\n\nKey factors:\n- Written owner authorization\n- Utility and maintenance responsibility\n- Appliance durability and user instructions\n- Insurance and property-management requirements\n\nPractical guidance: Confirm who owns the equipment, who handles repairs, and whether the lease or property rules limit grilling locations or fuel storage. Have the design team assess access and protection if multiple occupants will use the station.\n\nA custom design can still be appropriate when the property owner wants a durable shared amenity.",
+        "@type": "Answer",
+        "description": "Possibly, but obtain written owner approval and clarify responsibility for utilities, cleaning, repairs, fuel, and appliance replacement. Because the station is permanent, confirm property-management, insurance, lease, and community requirements before construction. If approval or long-term control is uncertain, a portable grill may be the safer choice."
+      }
+    }
+  ],
+  "description": "Possibly, but obtain written owner approval and clarify responsibility for utilities, cleaning, repairs, fuel, and appliance replacement. Because the station is"
+}

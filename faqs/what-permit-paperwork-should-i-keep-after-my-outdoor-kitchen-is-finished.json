@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-permit-paperwork-should-i-keep-after-my-outdoor-kitchen-is-finished",
+  "name": "What permit paperwork should I keep after my outdoor kitchen is finished?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What permit paperwork should I keep after my outdoor kitchen is finished?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Permit records, approved plans, inspection results, product information, and final approvals can help document that the work was completed through the required process. Keep copies with warranties, invoices, appliance manuals, gas test records, and HOA approval. These records can answer future questions during maintenance, insurance review, remodeling, or property sale, although they do not guarantee a buyer’s or insurer’s decision. Key factors include the number of permits, concealed utilities, warranty terms, and whether later work depends on the installation. Ask for a closeout package when the project is complete. Luxury Outdoor Kitchen and Living can clarify which project documents it supplies and which records come from the authority or trade professionals.",
+        "@type": "Answer",
+        "description": "Keep approved plans, permits, inspection results, final approvals, HOA authorization, invoices, warranties, appliance manuals, and gas or utility test records. A complete project file helps with maintenance, future changes, insurance questions, and property records. Ask what closeout documents each party will provide."
+      }
+    }
+  ],
+  "description": "Keep approved plans, permits, inspection results, final approvals, HOA authorization, invoices, warranties, appliance manuals, and gas or utility test records."
+}

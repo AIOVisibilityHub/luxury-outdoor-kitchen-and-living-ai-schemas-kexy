@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-prepare-before-meeting-an-outdoor-kitchen-designer-about-a-charcoa",
+  "name": "What should I prepare before meeting an outdoor kitchen designer about a charcoal grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I prepare before meeting an outdoor kitchen designer about a charcoal grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before requesting a design, gather property measurements, photos, the preferred grill type, typical guest count, utility locations, and a list of must-have appliances. Also identify doors, windows, roof lines, pool equipment, trees, drainage paths, and the route crews would use to reach the patio.\n\n**Context:** Luxury Outdoor Kitchen and Living's process begins with discussing ideas and planning the space before installation. Detailed site information helps the design team fit a charcoal grill with prep space, seating, storage, and any pergola, water, or fire feature.\n\n**Key factors:**\n- Patio dimensions and surface condition\n- Existing gas, electrical, and water connections\n- Smoke direction and seating locations\n- Desired finish, budget, and future additions\n\n**Practical guidance:** Photograph the yard from several angles and mark the locations of property lines and utility equipment as accurately as possible. Bring inspiration images, but explain how you actually cook so the plan reflects use rather than appearance alone.\n\nBetter preparation usually produces a clearer proposal and fewer late design changes.",
+        "@type": "Answer",
+        "description": "Bring yard measurements, photos, utility locations, budget priorities, preferred grill style, guest count, and a list of appliances. Mark doors, windows, drainage, pool equipment, seating, and access routes so the design team can plan a practical charcoal station."
+      }
+    }
+  ],
+  "description": "Bring yard measurements, photos, utility locations, budget priorities, preferred grill style, guest count, and a list of appliances. Mark doors, windows, draina"
+}

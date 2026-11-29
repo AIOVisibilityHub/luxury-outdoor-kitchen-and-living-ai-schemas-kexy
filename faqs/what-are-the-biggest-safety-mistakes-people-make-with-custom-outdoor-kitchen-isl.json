@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-are-the-biggest-safety-mistakes-people-make-with-custom-outdoor-kitchen-isl",
+  "name": "What are the biggest safety mistakes people make with custom outdoor kitchen islands?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the biggest safety mistakes people make with custom outdoor kitchen islands?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The island should be planned around safe circulation, appliance clearances, ventilation, heat separation, stable surfaces, and secure utility connections. Do not place a grill where smoke enters the home, blocks a primary walkway, or conflicts with combustible materials or overhead structures.\n\nContext: South Florida projects may also need attention to heavy rain, drainage, humidity, and storm preparation. The exact requirements depend on the appliance manufacturer, site, fuel type, and local review process.\n\nKey factors:\n- Manufacturer clearances and ventilation requirements.\n- Gas shutoff access, electrical protection, and drainage.\n- Stable anchoring and protection of loose accessories before storms.\n\nPractical guidance: Give the designer appliance manuals or exact model numbers before the layout is finalized. Ask how the island will be secured and how water will move away from the base.\n\nA professional plan is especially valuable when the island sits near a pool, home wall, pergola, or fire feature.",
+        "@type": "Answer",
+        "description": "Common problems include inadequate grill clearances, poor ventilation, blocked walkways, standing water, inaccessible shutoffs, and unsecured components. Share appliance models early, confirm manufacturer clearances, plan drainage, and ask how the island will be anchored and coordinated with nearby shade or fire features."
+      }
+    }
+  ],
+  "description": "Common problems include inadequate grill clearances, poor ventilation, blocked walkways, standing water, inaccessible shutoffs, and unsecured components. Share"
+}

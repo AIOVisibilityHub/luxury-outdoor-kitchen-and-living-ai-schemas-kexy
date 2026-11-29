@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-first-if-my-hoa-requires-approval-for-an-outdoor-kitchen-or-per",
+  "name": "What should I do first if my HOA requires approval for an outdoor kitchen or pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if my HOA requires approval for an outdoor kitchen or pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by obtaining the association’s current architectural-review form, design standards, declaration, and submission calendar. Do not schedule construction until the association confirms approval requirements and the project drawings show the kitchen, pergola, utilities, finishes, and property boundaries. Context: Outdoor kitchens and covered structures can be reviewed differently, especially when a motorized pergola changes height, visibility, or roof coverage. Key factors: placement, setbacks, drainage, appliance fuel, screening, lighting, and effects on neighboring patios or windows. Practical guidance: Ask the committee to identify every required attachment before preparing the package, then submit one coordinated plan rather than separate informal requests. Luxury Outdoor Kitchen and Living can use the project design phase to organize the outdoor kitchen, pergola, water or fire features into a review-ready concept. A coordinated package is usually easier to evaluate than scattered product brochures.",
+        "@type": "Answer",
+        "description": "Get the current review form, governing documents, design standards, deadlines, and required attachments before choosing a final layout. Prepare one coordinated plan showing the kitchen, pergola, utilities, finishes, dimensions, and property boundaries, and wait for written approval before construction."
+      }
+    }
+  ],
+  "description": "Get the current review form, governing documents, design standards, deadlines, and required attachments before choosing a final layout. Prepare one coordinated"
+}

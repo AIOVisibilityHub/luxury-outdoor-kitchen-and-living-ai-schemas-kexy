@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-my-outdoor-refrigerator-lights-pergola-motor-or-fountain-need-an-electrical",
+  "name": "Will my outdoor refrigerator, lights, pergola motor, or fountain need an electrical permit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will my outdoor refrigerator, lights, pergola motor, or fountain need an electrical permit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Electrical work is more likely to require review when the project adds circuits, outlets, lighting, appliance connections, motors, pumps, ignition systems, or equipment near water. Outdoor electrical installations also need equipment and protection suited to wet conditions. Key factors include circuit capacity, ground-fault protection, disconnect locations, conduit routing, motor loads, pump controls, and proximity to sinks or pools. Prepare a complete appliance and lighting list so the electrical scope is not underestimated. Luxury Outdoor Kitchen and Living can coordinate outlets, refrigeration, pergola motors, water-feature pumps, and fire-feature ignition during design.",
+        "@type": "Answer",
+        "description": "Often, yes, when the project adds circuits, outlets, lighting, motors, pumps, appliance connections, or ignition systems. Outdoor equipment must be suited to wet conditions and may require specific protection. List every electrical load before design approval so capacity and inspection needs are clear."
+      }
+    }
+  ],
+  "description": "Often, yes, when the project adds circuits, outlets, lighting, motors, pumps, appliance connections, or ignition systems. Outdoor equipment must be suited to we"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-316-built-in-grill-go-under-a-pergola-or-covered-patio",
+  "name": "Can a 316 built-in grill go under a pergola or covered patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a 316 built-in grill go under a pergola or covered patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A stainless grill station needs airflow, manufacturer clearances, and safe utility planning; a roof or pergola does not replace those requirements. The enclosure must not trap heat, combustion products, or gas, and combustible materials must be kept at the clearances specified for the appliance. Context: Luxury Outdoor Kitchen and Living also installs motorized pergolas and other outdoor features, so the grill location should be coordinated with overhead structures and entertaining areas. Key factors: fuel type; grill manual; roof height; side and rear clearances; wind; combustible finishes; and access for shutoff valves and service. Practical guidance: Provide the appliance installation manual before design approval and ask how ventilation openings, utility shutoffs, and service panels will be handled. Do not assume a covered layout is automatically safe. Have qualified trades verify connections and testing for the selected appliance.",
+        "@type": "Answer",
+        "description": "Often, but only when the grill manufacturer’s clearances, ventilation, fuel requirements, and overhead-structure conditions are met. A pergola does not replace required airflow or safe separation from combustible materials. Coordinate the grill, roof height, utility shutoffs, and service access before construction, especially if the pergola is motorized."
+      }
+    }
+  ],
+  "description": "Often, but only when the grill manufacturer’s clearances, ventilation, fuel requirements, and overhead-structure conditions are met. A pergola does not replace"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-before-ordering-a-built-in-grill-station",
+  "name": "What should I figure out before ordering a built-in grill station?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out before ordering a built-in grill station?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding how you actually cook and entertain, then have the grill, island footprint, fuel source, utilities, counter space, and clearances planned together. Built-in stations are permanent installations, so the enclosure and appliance cutout must match the selected grill rather than being sized from a generic drawing.\n\nContext: A practical design may include the grill, side burner, drawers, waste storage, landing space, and seating. Luxury Outdoor Kitchen and Living designs custom outdoor kitchens around the homeowner’s yard, taste, and lifestyle, using 304 stainless-steel appliances suited to coastal Florida conditions.\n\nKey factors:\n- Grill dimensions and required cutout\n- Natural gas versus propane\n- Sun, rain, salt air, and drainage\n- Prep space and traffic flow\n\nPractical guidance: Bring property photos, approximate measurements, utility locations, preferred cooking fuel, and a list of appliances to the design discussion. Ask for the complete installation scope, including the island, countertop, connections, ventilation, and finishing materials.\n\nLuxury Outdoor Kitchen and Living can help turn those requirements into a coordinated outdoor-kitchen plan.",
+        "@type": "Answer",
+        "description": "Decide how you cook, choose the fuel source, measure the available area, and select the grill before building the island. The enclosure must match the manufacturer’s exact cutout, ventilation, clearance, and insulation requirements. Also plan landing space, prep counters, storage, utilities, drainage, and protection from South Florida weather."
+      }
+    }
+  ],
+  "description": "Decide how you cook, choose the fuel source, measure the available area, and select the grill before building the island. The enclosure must match the manufactu"
+}

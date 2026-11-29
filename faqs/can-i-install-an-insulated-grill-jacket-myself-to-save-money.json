@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-install-an-insulated-grill-jacket-myself-to-save-money",
+  "name": "Can I install an insulated grill jacket myself to save money?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install an insulated grill jacket myself to save money?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The safest approach is to handle design and construction as a coordinated project and use qualified professionals for gas work. DIY installation can be risky when it involves lifting a heavy grill, cutting a finished countertop, routing gas, testing for leaks, or confirming clearances. Manufacturer instructions commonly call for professional installation and a final leak check. Luxury Outdoor Kitchen and Living can help plan the custom island, while the appropriate gas professional should complete gas-related work. If you are considering DIY, limit it to tasks clearly allowed by the appliance and jacket instructions.",
+        "@type": "Answer",
+        "description": "Simple assembly may appear manageable, but gas connections, leak testing, structural support, clearances, and countertop work create meaningful risks. Use the manufacturer’s instructions and qualified professionals for gas and installation tasks; compare total project risk with the potential savings."
+      }
+    }
+  ],
+  "description": "Simple assembly may appear manageable, but gas connections, leak testing, structural support, clearances, and countertop work create meaningful risks. Use the m"
+}

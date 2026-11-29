@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-layout-mistakes-should-i-avoid-when-planning-a-316-stainless-outdoor-grill",
+  "name": "What layout mistakes should I avoid when planning a 316 stainless outdoor grill station?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What layout mistakes should I avoid when planning a 316 stainless outdoor grill station?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom grill station is usually easier to live with when the work triangle, counter height, storage, waste handling, and seating are planned before finishes are selected. The goal is not simply fitting a grill; it is creating a practical cooking and hosting zone. Context: Luxury Outdoor Kitchen and Living designs each project around the homeowner’s yard, taste, and lifestyle, with options that can connect cooking to pergolas, fire features, and water features. Key factors: number of cooks; prep space; refrigerator and sink placement; utensil storage; lighting; traffic flow; and distance from indoor food preparation. Practical guidance: Mark where doors open, where people stand, and where hot items will move before approving the layout. Include landing space beside the grill and access to drip trays, burners, shutoffs, and storage. A thoughtful plan can reduce later modifications and make maintenance less disruptive.",
+        "@type": "Answer",
+        "description": "Avoid placing the grill without enough prep and landing space, blocking service panels, trapping heat beneath a roof, locating chemical storage nearby, or forcing guests through the cooking zone. Plan storage, sink and refrigerator positions, lighting, traffic flow, drainage, shutoffs, and access to drip trays and burners before selecting finishes."
+      }
+    }
+  ],
+  "description": "Avoid placing the grill without enough prep and landing space, blocking service panels, trapping heat beneath a roof, locating chemical storage nearby, or forci"
+}

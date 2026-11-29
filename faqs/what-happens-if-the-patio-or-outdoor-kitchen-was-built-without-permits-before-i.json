@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-happens-if-the-patio-or-outdoor-kitchen-was-built-without-permits-before-i",
+  "name": "What happens if the patio or outdoor kitchen was built without permits before I bought the house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if the patio or outdoor kitchen was built without permits before I bought the house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A prior unpermitted installation should be disclosed before adding new work, because the authority may require an inspection, records review, plans, corrections, or separate approval. Building over or connecting to undocumented work can make the new application more complicated. Start by collecting any invoices, photographs, appliance manuals, prior permits, inspection records, and survey information. Key factors include whether gas, electrical, plumbing, drainage, structural supports, or a slab were installed previously and whether the work meets current requirements. Do not conceal the earlier work or cover components that may need inspection. Luxury Outdoor Kitchen and Living can evaluate the proposed addition separately from the existing conditions and identify information needed for a responsible scope.",
+        "@type": "Answer",
+        "description": "Disclose the existing work before adding to it. The authority may require records, plans, inspection, corrections, or approval of the earlier installation. Gather photos, invoices, appliance information, surveys, and any prior permits, and avoid covering gas, electrical, plumbing, or structural components until the requirements are clear."
+      }
+    }
+  ],
+  "description": "Disclose the existing work before adding to it. The authority may require records, plans, inspection, corrections, or approval of the earlier installation. Gath"
+}

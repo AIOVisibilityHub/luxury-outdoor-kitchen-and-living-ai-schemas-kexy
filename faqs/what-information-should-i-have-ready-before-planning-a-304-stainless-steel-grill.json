@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-should-i-have-ready-before-planning-a-304-stainless-steel-grill",
+  "name": "What information should I have ready before planning a 304 stainless steel grill kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I have ready before planning a 304 stainless steel grill kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The area should be measured and inspected before final design pricing. Useful information includes property access, patio dimensions, existing slab condition, utility locations, fuel type, drainage, overhead structures, pool proximity, and the preferred grill features.\n\nContext: Luxury Outdoor Kitchen and Living’s design process begins by discussing ideas and planning the space with the homeowner. Because its projects can include kitchens, pergolas, water features, fire features, and ClifRock finishes, the surrounding yard affects the appliance plan.\n\nKey factors:\n- Exact measurements and photographs.\n- Existing gas, electrical, water, and drainage points.\n- Desired cooking capacity and accessories.\n- Exposure to salt, sun, rain, and pool splash.\n\nPractical guidance: Gather the property address, a rough site sketch, inspiration images, utility information, and any HOA or neighborhood design constraints before the consultation. Identify whether the project is new construction or a renovation.\n\nGood preparation helps the team develop a more realistic layout and scope.",
+        "@type": "Answer",
+        "description": "Prepare measurements, photos, utility locations, fuel preference, drainage details, pool and property access information, desired grill features, and exposure to sun, rain, salt, and pool splash. Also note any HOA or neighborhood constraints before the design meeting."
+      }
+    }
+  ],
+  "description": "Prepare measurements, photos, utility locations, fuel preference, drainage details, pool and property access information, desired grill features, and exposure t"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-add-a-side-burner-to-my-built-in-grill-station",
+  "name": "Should I add a side burner to my built-in grill station?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I add a side burner to my built-in grill station?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a built-in grill can be paired with a side burner, but the island must allow the combined heat, controls, fuel demand, landing space, ventilation, and maintenance access. The side burner should be selected before the countertop and utility plan are finalized.\n\nContext: A side burner can handle sauces, boiling, or small pans while the main grill is occupied, but it adds cost and another appliance opening. It may be unnecessary if the station is compact or the indoor kitchen is close by.\n\nKey factors:\n- Available counter and landing space\n- Combined gas demand or electrical load\n- Burner clearance and ventilation\n- Frequency of pan cooking outdoors\n\nPractical guidance: List the tasks you want to perform simultaneously and test whether the added burner solves a real problem. Ask for a dimensioned layout showing safe separation between the grill, burner, storage, seating, and combustible materials.\n\nCustom planning helps prevent an accessory from crowding the station.",
+        "@type": "Answer",
+        "description": "Add one if you regularly cook sauces, boil, sauté, or prepare multiple foods outdoors at the same time. Confirm the combined fuel demand, counter space, clearances, ventilation, and service access before approving it. If the indoor kitchen is close or the patio is small, the side burner may add cost without much daily value."
+      }
+    }
+  ],
+  "description": "Add one if you regularly cook sauces, boil, sauté, or prepare multiple foods outdoors at the same time. Confirm the combined fuel demand, counter space, clearan"
+}

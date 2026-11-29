@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-approval-to-add-a-charcoal-grill-to-an-outdoor-kitchen-in-miami-dade",
+  "name": "Do I need approval to add a charcoal grill to an outdoor kitchen in Miami-Dade?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need approval to add a charcoal grill to an outdoor kitchen in Miami-Dade?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A charcoal grill usually needs only the grill, a stable noncombustible base, fuel, and a safe ash-handling plan, but a built-in outdoor kitchen may also involve structural work, utilities, lighting, plumbing, or appliances. Whether approvals are needed depends on the exact work and the local authority having jurisdiction.\n\n**Context:** Public Florida outdoor-kitchen guidance indicates that new gas connections and many plumbing or electrical changes commonly require review, while requirements can vary by county and scope. A charcoal-only appliance may have a different process from a full island or covered structure.\n\n**Key factors:**\n- Portable unit versus permanent masonry island\n- New gas, electrical, water, or drainage connections\n- Pergola, roof, structural, or property changes\n- Municipality and neighborhood requirements\n\n**Practical guidance:** Ask for the proposed scope in writing and confirm the applicable requirements with the local building department before construction. Do not assume that the absence of a gas line means the entire project is exempt.\n\nLuxury Outdoor Kitchen and Living can help define the project scope, while local officials determine required approvals.",
+        "@type": "Answer",
+        "description": "It depends on the scope. A portable charcoal grill differs from a permanent island, and new gas, plumbing, electrical, structural, or covered-patio work may trigger local review. Confirm the project with the applicable Miami-Dade or municipal building department before construction."
+      }
+    }
+  ],
+  "description": "It depends on the scope. A portable charcoal grill differs from a permanent island, and new gas, plumbing, electrical, structural, or covered-patio work may tri"
+}

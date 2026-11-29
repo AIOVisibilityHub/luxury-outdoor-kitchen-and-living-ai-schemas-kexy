@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/if-my-island-has-clifrock-or-stone-look-panels-do-i-still-need-an-insulated-gril",
+  "name": "If my island has ClifRock or stone-look panels, do I still need an insulated grill jacket?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "If my island has ClifRock or stone-look panels, do I still need an insulated grill jacket?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A masonry-look finish does not automatically mean the entire island is noncombustible. The underlying frame, cabinet components, adhesive, countertop substrate, and nearby trim may still affect the grill’s clearance classification. Luxury Outdoor Kitchen and Living uses ClifRock masonry panels and can build the surrounding design around a specific appliance, but the actual assembly should be reviewed rather than judged by the exterior appearance. Ask which layers sit within the grill’s clearance zone and whether the manufacturer requires a jacket or additional protection.",
+        "@type": "Answer",
+        "description": "Possibly. A stone-look exterior does not prove that the framing or interior components are noncombustible. Review every layer inside the clearance zone against the grill manual before deciding whether a jacket is required."
+      }
+    }
+  ],
+  "description": "Possibly. A stone-look exterior does not prove that the framing or interior components are noncombustible. Review every layer inside the clearance zone against"
+}

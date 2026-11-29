@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-hybrid-outdoor-grill-kitchen-cost-around-miami-and-what-makes-th",
+  "name": "How much does a hybrid outdoor grill kitchen cost around Miami, and what makes the price jump?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a hybrid outdoor grill kitchen cost around Miami, and what makes the price jump?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A hybrid grill may cost more than a single-fuel grill because it combines additional burners, fire-management components, controls, and installation requirements. The total project price also includes cabinetry, countertops, utilities, ventilation, finish materials, delivery, and site conditions—not just the appliance.\n\nLuxury Outdoor Kitchen and Living states that special financing is available, but an exact price requires a project-specific plan. A Miami Beach installation may differ from one in Homestead because access, existing utilities, exposure, and finish expectations can vary.\n\nKey factors:\n- Appliance brand, size, and number of cooking zones.\n- Propane versus natural-gas or electrical connection work.\n- Countertop, masonry, ClifRock finish, storage, and refrigeration choices.\n- Site access, demolition, drainage, and required coordination.\n\nRequest an itemized scope separating the grill, structure, utilities, finishes, and optional features. Decide whether you need a complete outdoor kitchen now or a phased layout that leaves room for later additions.\n\nA clear scope is more useful than comparing one headline appliance price with another.",
+        "@type": "Answer",
+        "description": "The price depends on the grill, cooking zones, cabinetry, countertops, fuel connections, electrical work, finishes, access, and optional features. Luxury Outdoor Kitchen and Living offers special financing, but a reliable figure requires an itemized design-build scope for your property and selected appliance."
+      }
+    }
+  ],
+  "description": "The price depends on the grill, cooking zones, cabinetry, countertops, fuel connections, electrical work, finishes, access, and optional features. Luxury Outdoo"
+}

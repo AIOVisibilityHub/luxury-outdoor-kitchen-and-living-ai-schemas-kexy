@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-even-install-an-outdoor-kitchen-or-pergola-if-i-live-in-a-miami-condo",
+  "name": "Can I even install an outdoor kitchen or pergola if I live in a Miami condo?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I even install an outdoor kitchen or pergola if I live in a Miami condo?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Eligibility depends on the association’s documents, the location of the improvement, and whether the work affects common elements or the building exterior. A detached outdoor kitchen may receive different treatment from a balcony installation, rooftop feature, shared courtyard, or structure attached to a condo building. Context: Condo owners often need additional building-management review because walls, slabs, waterproofing, utility risers, roofs, and exterior appearance may not be controlled solely by the unit owner. Key factors: exclusive-use areas, structural attachment, utility connections, visibility from common areas, and access for maintenance. Practical guidance: Ask whether the proposed site is part of your unit, a limited common element, or association property before commissioning detailed plans. Luxury Outdoor Kitchen and Living can first discuss whether the concept is more suitable for a private yard, terrace, or other approved outdoor area. Confirm eligibility before paying for engineering, appliances, or custom fabrication.",
+        "@type": "Answer",
+        "description": "Maybe, but eligibility depends on the condo documents, the exact outdoor area, structural attachment, utility connections, and visibility from common property. Confirm whether the space is yours, a limited common element, or association property before developing final plans."
+      }
+    }
+  ],
+  "description": "Maybe, but eligibility depends on the condo documents, the exact outdoor area, structural attachment, utility connections, and visibility from common property."
+}

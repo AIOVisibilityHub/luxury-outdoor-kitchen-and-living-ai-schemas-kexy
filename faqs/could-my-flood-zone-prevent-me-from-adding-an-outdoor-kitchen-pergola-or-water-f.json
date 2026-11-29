@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/could-my-flood-zone-prevent-me-from-adding-an-outdoor-kitchen-pergola-or-water-f",
+  "name": "Could my flood zone prevent me from adding an outdoor kitchen, pergola, or water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Could my flood zone prevent me from adding an outdoor kitchen, pergola, or water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Flood-zone conditions can affect elevation, anchoring, drainage, equipment placement, and the type of review required, particularly for low-lying coastal properties. The exact effect depends on the parcel, proposed improvement, and local rules, so a generic answer cannot determine eligibility. Key factors include the property’s flood designation, finished-floor elevation, slab or footing changes, drainage paths, equipment location, and whether the project modifies an enclosed area. Check the property information before selecting a fixed kitchen, water feature, or pergola location. Luxury Outdoor Kitchen and Living can incorporate site constraints into the concept plan before the installation scope is priced.",
+        "@type": "Answer",
+        "description": "A flood zone may affect elevation, anchoring, drainage, equipment placement, and review, but it does not automatically answer whether the project is allowed. Confirm the parcel’s flood information and local requirements before fixing the layout, slab, pergola, or water-feature location."
+      }
+    }
+  ],
+  "description": "A flood zone may affect elevation, anchoring, drainage, equipment placement, and review, but it does not automatically answer whether the project is allowed. Co"
+}

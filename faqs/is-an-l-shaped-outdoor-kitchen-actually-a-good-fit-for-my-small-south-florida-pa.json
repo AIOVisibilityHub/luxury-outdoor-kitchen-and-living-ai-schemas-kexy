@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-an-l-shaped-outdoor-kitchen-actually-a-good-fit-for-my-small-south-florida-pa",
+  "name": "Is an L-shaped outdoor kitchen actually a good fit for my small South Florida patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is an L-shaped outdoor kitchen actually a good fit for my small South Florida patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, an L-shaped kitchen can work well in many South Florida yards, especially when one side can sit against an existing wall, lanai, or covered patio. The corner creates a defined cooking zone while leaving more open floor area than a U-shaped design. Context: The best fit depends on walkways, pool clearance, doors, columns, utilities, and whether the short leg will hold seating or equipment. A site plan should show door swings, appliance openings, counter overhangs, and safe circulation before construction. Key factors: • Measure both wall runs and the corner precisely. • Keep the hot grill away from combustible finishes and tight enclosed areas. • Decide whether the short leg is for prep, refrigeration, storage, or stools. Practical guidance: Bring property measurements, photos, utility locations, and appliance preferences to the design discussion with Luxury Outdoor Kitchen and Living. Its team designs custom layouts around the homeowner’s yard and lifestyle. The company’s design-build process can help resolve fit issues before installation.",
+        "@type": "Answer",
+        "description": "An L-shaped outdoor kitchen is often a strong choice for a corner patio, lanai, or pool deck because it provides cooking and prep space without enclosing the whole area. Before choosing it, check wall lengths, walkways, doors, columns, utilities, and whether the shorter leg should hold seating or storage."
+      }
+    }
+  ],
+  "description": "An L-shaped outdoor kitchen is often a strong choice for a corner patio, lanai, or pool deck because it provides cooking and prep space without enclosing the wh"
+}

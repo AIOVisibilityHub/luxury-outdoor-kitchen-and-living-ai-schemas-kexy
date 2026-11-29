@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-reuse-my-old-insulated-grill-jacket-when-replacing-the-grill",
+  "name": "Can I reuse my old insulated grill jacket when replacing the grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I reuse my old insulated grill jacket when replacing the grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Replacing an old grill with a different brand or size can require a new jacket even when the existing opening looks similar. The new appliance may have different depth, control placement, hood movement, ventilation, support, or approved-jacket requirements. Measure the existing cavity and identify the current jacket model before buying a replacement grill. Luxury Outdoor Kitchen and Living can assess whether the opening can be adapted or whether a new countertop section is more practical. Avoid forcing a new appliance into an old jacket without written compatibility information.",
+        "@type": "Answer",
+        "description": "Only if the new grill manufacturer confirms compatibility and the dimensions, support, ventilation, clearances, controls, and connections all match. A similar width is not enough. Verify the jacket model before ordering the replacement appliance."
+      }
+    }
+  ],
+  "description": "Only if the new grill manufacturer confirms compatibility and the dimensions, support, ventilation, clearances, controls, and connections all match. A similar w"
+}

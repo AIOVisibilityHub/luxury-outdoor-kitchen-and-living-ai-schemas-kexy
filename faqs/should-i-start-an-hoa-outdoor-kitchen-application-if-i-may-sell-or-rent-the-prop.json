@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-start-an-hoa-outdoor-kitchen-application-if-i-may-sell-or-rent-the-prop",
+  "name": "Should I start an HOA outdoor kitchen application if I may sell or rent the property soon?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I start an HOA outdoor kitchen application if I may sell or rent the property soon?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A rental or resale timeline makes early document collection especially important because the project may outlast the transaction or require disclosure to a new owner. Context: A pending application, conditional approval, denied plan, or uncompleted installation can affect scheduling and expectations between seller, buyer, tenant, association, and contractor. Key factors: who owns the improvement, who pays for revisions, transfer of approvals, warranty documents, maintenance duties, and access for installation. Practical guidance: Put responsibility for the application, construction, payments, and future maintenance in writing before work begins. If a property is being sold, provide the buyer with the approved plans and conditions rather than relying on verbal assurances. Luxury Outdoor Kitchen and Living can design a project around the property’s intended use, but the homeowner should confirm that the improvement fits the transaction timeline. Delay custom ordering until ownership and approval responsibilities are clear.",
+        "@type": "Answer",
+        "description": "Start only after clarifying who owns the improvement, pays for revisions, controls the application, and handles future maintenance. Keep written approval, plans, conditions, warranties, and access requirements together so a buyer, tenant, association, and contractor are working from the same information."
+      }
+    }
+  ],
+  "description": "Start only after clarifying who owns the improvement, pays for revisions, controls the application, and handles future maintenance. Keep written approval, plans"
+}

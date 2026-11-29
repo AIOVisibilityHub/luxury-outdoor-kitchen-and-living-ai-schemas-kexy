@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-check-after-a-hurricane-or-heavy-storm-before-using-my-charcoal-gr",
+  "name": "What should I check after a hurricane or heavy storm before using my charcoal grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I check after a hurricane or heavy storm before using my charcoal grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "After a storm, do not relight the grill until the appliance, vents, grate, lid, ash area, fuel, and surrounding island are dry and free of debris. Remove wet ash only when fully cold, inspect for corrosion or damage, and replace any component that no longer operates correctly.\n\n**Context:** South Florida weather can bring heavy rain, windblown debris, and salt exposure. Luxury Outdoor Kitchen and Living designs coastal-oriented outdoor spaces, but storm preparation and post-storm inspection remain part of normal ownership.\n\n**Key factors:**\n- Water trapped in ash or the firebox\n- Blocked vents and flue paths\n- Loose lids, hinges, handles, or fasteners\n- Damage to nearby electrical, gas, or water equipment\n\n**Practical guidance:** Photograph damage before cleanup if warranty or service questions may arise, and follow the appliance manufacturer's inspection instructions. Secure movable accessories before storms and keep charcoal dry in a protected location.\n\nA written storm checklist can prevent a rushed restart after severe weather.",
+        "@type": "Answer",
+        "description": "Wait until the grill and surrounding area are dry, remove debris, check vents, inspect the lid and fasteners, and confirm ash is cold before disposal. Do not relight a damaged appliance; follow the manufacturer's inspection guidance and arrange service if components are loose or corroded."
+      }
+    }
+  ],
+  "description": "Wait until the grill and surrounding area are dry, remove debris, check vents, inspect the lid and fasteners, and confirm ash is cold before disposal. Do not re"
+}

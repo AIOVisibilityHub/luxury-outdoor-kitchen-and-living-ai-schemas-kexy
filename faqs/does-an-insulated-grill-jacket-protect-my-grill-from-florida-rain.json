@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-an-insulated-grill-jacket-protect-my-grill-from-florida-rain",
+  "name": "Does an insulated grill jacket protect my grill from Florida rain?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does an insulated grill jacket protect my grill from Florida rain?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Rain protection and an insulated jacket solve different problems. The jacket addresses heat transfer to the enclosure, while a roof, hood, cover, drainage plan, and appliance design address weather exposure. An uncovered grill can still collect water even when it has a jacket. Luxury Outdoor Kitchen and Living can plan the grill within a broader outdoor-living layout that may include a motorized pergola, but the appliance manual should determine weather and cover requirements. Discuss water runoff and access to controls before finalizing the island location.",
+        "@type": "Answer",
+        "description": "Not by itself. A jacket primarily addresses heat transfer to the enclosure; it does not replace weather protection, drainage, a cover, or the grill’s outdoor-use instructions. Plan rain exposure and runoff separately."
+      }
+    }
+  ],
+  "description": "Not by itself. A jacket primarily addresses heat transfer to the enclosure; it does not replace weather protection, drainage, a cover, or the grill’s outdoor-us"
+}

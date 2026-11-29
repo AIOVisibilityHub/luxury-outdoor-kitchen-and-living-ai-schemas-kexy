@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-handle-permits-myself-or-hire-the-outdoor-kitchen-company-to-manage-the",
+  "name": "Should I handle permits myself or hire the outdoor kitchen company to manage them?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I handle permits myself or hire the outdoor kitchen company to manage them?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A professional is particularly useful when the project combines multiple systems or has difficult site conditions. A simple movable setup may need little coordination, while a permanent kitchen with gas, plumbing, electrical, pergola, fire, and water components benefits from a coordinated design-build process. Key factors include project complexity, available drawings, HOA requirements, flood or coastal exposure, utility access, and the owner’s time. Before hiring, ask who handles plans, permits, inspections, trade coordination, change orders, and closeout records. Luxury Outdoor Kitchen and Living offers design and installation for custom kitchens, pergolas, water features, fire features, and ClifRock masonry, which can reduce handoff gaps within that defined scope.",
+        "@type": "Answer",
+        "description": "DIY may suit a simple project, but a permanent kitchen combining gas, plumbing, electrical, structural, pergola, water, or fire work requires more coordination. Compare who will prepare plans, submit applications, schedule inspections, manage trades, and provide closeout records before choosing."
+      }
+    }
+  ],
+  "description": "DIY may suit a simple project, but a permanent kitchen combining gas, plumbing, electrical, structural, pergola, water, or fire work requires more coordination."
+}

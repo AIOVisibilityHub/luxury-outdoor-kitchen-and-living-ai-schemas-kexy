@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-inspect-monthly-on-a-316-stainless-steel-grill-station",
+  "name": "What should I inspect monthly on a 316 stainless steel grill station?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I inspect monthly on a 316 stainless steel grill station?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A coastal grill station should be checked for both visible condition and hidden moisture or salt accumulation. The inspection should include seams, welds, fasteners, hinges, drawer tracks, burners, grates, drip trays, cabinet bottoms, drainage paths, and ventilation openings. Context: Salt can remain beneath covers and in areas that rain does not reach, while grease and standing water can compound the issue. Luxury Outdoor Kitchen and Living can help identify maintenance access during the original custom design. Key factors: surface staining; pitting; loose hardware; blocked drains; rust transfer; grease buildup; cover condition; and corrosion near dissimilar metals. Practical guidance: Use photographs and a checklist during monthly reviews, with a deeper cleaning after severe weather or heavy use. Replace damaged parts with compatible materials rather than adding random metals. If corrosion returns after cleaning, investigate the source instead of repeatedly polishing the surface.",
+        "@type": "Answer",
+        "description": "Check panels, seams, welds, fasteners, hinges, drawer tracks, burners, grates, drip trays, cabinet bottoms, drains, vents, and cover condition. Look for brown staining, pits, trapped grease, loose hardware, and standing water. Clean and dry the station, then address recurring corrosion at its source rather than only polishing it."
+      }
+    }
+  ],
+  "description": "Check panels, seams, welds, fasteners, hinges, drawer tracks, burners, grates, drip trays, cabinet bottoms, drains, vents, and cover condition. Look for brown s"
+}

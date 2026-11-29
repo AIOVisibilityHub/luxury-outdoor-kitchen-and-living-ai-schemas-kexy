@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-living-near-the-coast-in-miami-beach-change-outdoor-kitchen-permit-requirem",
+  "name": "Does living near the coast in Miami Beach change outdoor kitchen permit requirements?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does living near the coast in Miami Beach change outdoor kitchen permit requirements?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal exposure can affect material selection and the design details that reviewers or owners expect, but corrosion-resistant materials do not eliminate permit requirements. The company specifies 304 stainless steel for outdoor-kitchen appliances and weatherproof panels for South Florida conditions. Key factors include salt exposure, wind loads, water intrusion, drainage, fastener selection, equipment protection, and maintenance access. For a coastal property, disclose proximity to the water and review the product specifications before ordering. Luxury Outdoor Kitchen and Living can design around coastal-ready materials while the applicable authority determines structural and permit requirements.",
+        "@type": "Answer",
+        "description": "Coastal location can affect wind, corrosion, drainage, attachment, and product-selection considerations, but it does not create one universal permit rule. Confirm requirements with the property’s authority and disclose coastal exposure. Luxury Outdoor Kitchen and Living specifies 304 stainless-steel appliances and weather-resistant panels for its outdoor designs."
+      }
+    }
+  ],
+  "description": "Coastal location can affect wind, corrosion, drainage, attachment, and product-selection considerations, but it does not create one universal permit rule. Confi"
+}

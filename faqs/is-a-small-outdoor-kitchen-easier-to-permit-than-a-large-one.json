@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-small-outdoor-kitchen-easier-to-permit-than-a-large-one",
+  "name": "Is a small outdoor kitchen easier to permit than a large one?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a small outdoor kitchen easier to permit than a large one?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A small outdoor kitchen may still need permits if its utilities are permanent, even when the island itself is compact. Conversely, a larger decorative island without utility changes may follow a different review path. Size alone is not the deciding factor. Key factors include gas, electrical, plumbing, drainage, slab work, roof coverage, structural attachment, and changes to the home’s systems. Describe the complete installation rather than asking only whether the cabinets need a permit. Luxury Outdoor Kitchen and Living can distinguish the cabinetry and ClifRock finish from the utility and structural portions of the project.",
+        "@type": "Answer",
+        "description": "Not always. A small island with hard-piped gas, new electrical, plumbing, or a roof can require more review than a larger decorative island without utility changes. The deciding factors are the complete scope, connections, attachments, drainage, and local jurisdiction—not just the footprint."
+      }
+    }
+  ],
+  "description": "Not always. A small island with hard-piped gas, new electrical, plumbing, or a roof can require more review than a larger decorative island without utility chan"
+}

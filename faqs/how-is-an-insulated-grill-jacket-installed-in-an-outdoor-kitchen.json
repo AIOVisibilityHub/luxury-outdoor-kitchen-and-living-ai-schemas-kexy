@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-is-an-insulated-grill-jacket-installed-in-an-outdoor-kitchen",
+  "name": "How is an insulated grill jacket installed in an outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is an insulated grill jacket installed in an outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Installation usually involves placing the jacket into the prepared cavity, leveling and securing it, then lowering the compatible grill into the jacket without trapping hoses or damaging controls. The grill manual still governs clearances above, behind, and beside the appliance. Gas connections and leak testing should be handled by a qualified gas professional, while the enclosure should provide ventilation and service access. Luxury Outdoor Kitchen and Living builds the jacket into the broader island plan, so the countertop, cabinetry, appliance opening, and masonry finish can be coordinated together. Confirm the sequence before fabrication because changing the cavity later can affect the countertop and surrounding ClifRock finish.",
+        "@type": "Answer",
+        "description": "The jacket goes into the prepared cavity first, followed by the compatible grill. It must be level, supported, and sized to the manufacturer’s cutout. Gas work, leak testing, ventilation, and all remaining clearances still require attention."
+      }
+    }
+  ],
+  "description": "The jacket goes into the prepared cavity first, followed by the compatible grill. It must be level, supported, and sized to the manufacturer’s cutout. Gas work,"
+}

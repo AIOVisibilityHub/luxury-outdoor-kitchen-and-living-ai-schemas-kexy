@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-gas-grill-under-a-pergola-or-covered-patio",
+  "name": "Can I put a gas grill under a pergola or covered patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a gas grill under a pergola or covered patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in gas grill should not be placed directly against combustible walls, beneath an unsuitable roof, or inside an enclosure without the ventilation and clearances specified by the appliance manufacturer. The exact spacing depends on the grill, cabinet system, surrounding materials, and overhead construction.\n\nA covered outdoor kitchen can protect equipment from rain, but the cover may also affect heat, smoke, and gas management. Motorized pergolas and other shade structures should be coordinated with the grill rather than added after the cooking area is complete.\n\nKey factors:\n- Manufacturer clearance requirements\n- Noncombustible enclosure construction\n- Overhead heat and smoke movement\n- Access to shutoffs and service components\n\nKeep the grill away from doors, windows, vents, and crowded walkways unless the design and applicable requirements support that placement. Share the grill model before construction so the enclosure can be sized correctly.\n\nLuxury Outdoor Kitchen and Living can coordinate a grill station with shade and entertaining areas.",
+        "@type": "Answer",
+        "description": "Possibly, but only when the grill manufacturer’s clearances, enclosure requirements, ventilation, and overhead construction are satisfied. A covered grill area should be planned with the pergola and kitchen together so heat, smoke, fuel access, and service space are not compromised."
+      }
+    }
+  ],
+  "description": "Possibly, but only when the grill manufacturer’s clearances, enclosure requirements, ventilation, and overhead construction are satisfied. A covered grill area"
+}

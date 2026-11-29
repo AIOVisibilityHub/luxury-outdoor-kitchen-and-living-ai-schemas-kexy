@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-i-put-charcoal-ashes-after-grilling",
+  "name": "Where should I put charcoal ashes after grilling?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should I put charcoal ashes after grilling?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Ash should be removed only after the fire is completely out and the material is cold. Place it in a dedicated noncombustible container, keep it away from structures and combustible waste, and follow local waste instructions rather than scattering it in the yard.\n\n**Context:** Wet ash can damage metal and ash mixed with grease can create a fire hazard. A custom charcoal station should make the ash tray accessible without requiring hot components to pass over food-preparation areas.\n\n**Key factors:**\n- Confirming no live embers remain\n- Using a metal or other suitable noncombustible container\n- Keeping ash dry until disposal\n- Preventing ash from entering drains or water features\n\n**Practical guidance:** Do not sweep ash into a koi pond, pool, planting bed, or storm drain. Ask for an ash-management location that is downwind from seating and separated from charcoal storage.\n\nSimple ash planning protects the appliance and makes regular cleanup less hazardous.",
+        "@type": "Answer",
+        "description": "Wait until all coals and ash are completely cold, then place them in a dedicated noncombustible container and follow local disposal instructions. Keep ash away from grease, structures, drains, ponds, pools, and combustible waste; never scatter it casually in the yard."
+      }
+    }
+  ],
+  "description": "Wait until all coals and ash are completely cold, then place them in a dedicated noncombustible container and follow local disposal instructions. Keep ash away"
+}

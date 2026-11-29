@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-hybrid-grill-a-good-choice-if-i-host-big-family-barbecues-in-miami",
+  "name": "Is a hybrid grill a good choice if I host big family barbecues in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a hybrid grill a good choice if I host big family barbecues in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, if the grill is sized and placed for entertaining rather than only everyday meals. A hybrid can let you cook quick items on gas while using charcoal for foods that need more time, but the cooking surface and counter layout determine whether hosting feels easy or crowded.\n\nLuxury Outdoor Kitchen and Living designs custom cooking and entertaining areas, so the grill can be coordinated with prep counters, serving space, refrigeration, storage, seating, and fire or water features. A larger appliance is not automatically better if guests block access or the patio becomes congested.\n\nKey factors:\n- Estimate the number of portions cooked at one time.\n- Separate hot cooking, raw-food prep, and serving areas.\n- Add storage for platters, tools, fuel, and cleanup supplies.\n- Preserve walking paths around the grill and seating.\n\nDescribe a typical gathering, including menu, guest count, and serving style. The design can then prioritize capacity where it affects real use rather than adding features that rarely matter.\n\nThe best entertaining kitchen supports movement as much as cooking volume.",
+        "@type": "Answer",
+        "description": "It can be, especially when you want fast gas cooking and charcoal flavor during the same gathering. Choose based on cooking surface, independent zones, prep and serving counters, fuel storage, and guest circulation. A complete custom layout matters as much as the grill’s advertised size."
+      }
+    }
+  ],
+  "description": "It can be, especially when you want fast gas cooking and charcoal flavor during the same gathering. Choose based on cooking surface, independent zones, prep and"
+}

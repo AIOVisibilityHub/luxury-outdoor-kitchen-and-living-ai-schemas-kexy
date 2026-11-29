@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-salt-air-make-a-304-stainless-steel-grill-rust-in-miami-beach",
+  "name": "Can salt air make a 304 stainless steel grill rust in Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can salt air make a 304 stainless steel grill rust in Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, 304 stainless steel can discolor or pit near the ocean, around pools, or wherever salt and chemicals remain on the surface. The risk is higher with direct spray, poor drainage, uncovered placement, and infrequent rinsing, but the material is still commonly used for outdoor cooking equipment.\n\nContext: Miami Beach and waterfront properties generally face more chloride exposure than inland neighborhoods such as parts of Homestead or Florida City. Luxury Outdoor Kitchen and Living can account for exposure when locating the kitchen and selecting cover, finishes, and adjacent features.\n\nKey factors:\n- Ocean distance and prevailing wind.\n- Pool splash and cleaning chemicals.\n- Whether rain can rinse the appliance naturally.\n- Surface finish and maintenance access.\n\nPractical guidance: Ask for a site-specific placement review and compare 304 with 316 if the grill will be highly exposed. Plan regular fresh-water rinsing and ensure the island does not trap water behind or below the appliance.\n\nMaterial selection and placement should be considered together.",
+        "@type": "Answer",
+        "description": "Yes. 304 stainless steel resists corrosion but can stain or pit when salt, pool chemicals, grease, or moisture remain on it. Waterfront and open-ocean locations need more frequent rinsing, thorough drying, cover, drainage, and possibly a comparison with 316 stainless steel."
+      }
+    }
+  ],
+  "description": "Yes. 304 stainless steel resists corrosion but can stain or pit when salt, pool chemicals, grease, or moisture remain on it. Waterfront and open-ocean locations"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-stop-my-built-in-grill-from-rusting-in-miami-s-salty-air",
+  "name": "How do I stop my built-in grill from rusting in Miami’s salty air?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I stop my built-in grill from rusting in Miami’s salty air?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Regular cleaning and a fitted cover help, but the most important protection is a design that prevents standing water and allows air movement. In coastal areas, use the manufacturer’s stainless-steel cleaning guidance and remove salt, grease, and residue before they accumulate.\n\nContext: Luxury Outdoor Kitchen and Living uses 304 stainless steel for its outdoor-kitchen appliances and weather-focused materials for South Florida projects. Even corrosion-resistant steel can develop surface discoloration or corrosion if exposed to salt deposits, harsh chemicals, trapped moisture, or neglected grease.\n\nKey factors:\n- Salt-air exposure and location near the coast\n- Drainage and island ventilation\n- Cover fit and moisture retention\n- Cleaning products and frequency\n\nPractical guidance: Inspect seams, fasteners, burners, drip trays, and the enclosure regularly. Avoid steel wool and cleaners that can damage the finish, and investigate rust spots or water intrusion rather than covering them up.\n\nA coastal material plan is especially useful for Miami Beach and waterfront properties.",
+        "@type": "Answer",
+        "description": "Use 304 stainless steel, keep the station dry and ventilated, remove salt and grease regularly, and use a breathable fitted cover. Good drainage matters as much as the metal grade. Inspect seams, fasteners, burners, and the enclosure for trapped moisture, and follow the appliance maker’s approved cleaning instructions."
+      }
+    }
+  ],
+  "description": "Use 304 stainless steel, keep the station dry and ventilated, remove salt and grease regularly, and use a breathable fitted cover. Good drainage matters as much"
+}

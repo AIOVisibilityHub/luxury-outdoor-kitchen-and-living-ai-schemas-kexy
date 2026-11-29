@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-maintenance-does-a-hybrid-outdoor-grill-need-in-humid-south-florida-weather",
+  "name": "What maintenance does a hybrid outdoor grill need in humid South Florida weather?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What maintenance does a hybrid outdoor grill need in humid South Florida weather?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A hybrid grill usually needs more care than a gas-only appliance because charcoal creates ash, grease, and residue in addition to normal cooking buildup. The exact schedule depends on use, weather exposure, and the manufacturer’s instructions.\n\nRoutine care should include emptying cooled ash, cleaning grates and grease areas, checking burners and ignition, inspecting seals, and washing exterior surfaces with suitable products. In coastal South Florida, periodic rinsing can help remove salt deposits, but standing water should not remain inside cabinets or components.\n\nKey factors:\n- Never clean or remove ash while it is still hot.\n- Keep charcoal dry and away from ignition sources.\n- Inspect gas hoses, connections, and burner openings.\n- Avoid abrasive cleaners that can damage stainless finishes.\n\nAsk the installer where access panels, drip trays, shutoffs, and serviceable parts are located. Luxury Outdoor Kitchen and Living can incorporate storage and access into the custom kitchen plan rather than leaving maintenance as an afterthought.\n\nA realistic care routine protects the investment better than occasional deep cleaning alone.",
+        "@type": "Answer",
+        "description": "Expect more maintenance than with a gas-only grill because charcoal adds ash and residue. Clean cooled ash, grease areas, grates, burners, and drip trays; inspect hoses and ignition; rinse salt deposits without leaving standing water; and follow the appliance manual for approved cleaners and service intervals."
+      }
+    }
+  ],
+  "description": "Expect more maintenance than with a gas-only grill because charcoal adds ash and residue. Clean cooled ash, grease areas, grates, burners, and drip trays; inspe"
+}

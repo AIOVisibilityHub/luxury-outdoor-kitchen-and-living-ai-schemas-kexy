@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-get-hoa-approval-for-an-outdoor-kitchen-if-my-backyard-or-condo-terrace-is",
+  "name": "Can I get HOA approval for an outdoor kitchen if my backyard or condo terrace is very small?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I get HOA approval for an outdoor kitchen if my backyard or condo terrace is very small?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Limited outdoor space does not automatically rule out an approved project, but it makes proportion, access, and visibility more important. Context: A compact kitchen, retractable pergola, freestanding cart, or reduced feature package may preserve the intended use while avoiding crowded setbacks or blocked paths. Key factors: minimum working clearances, door swings, utility access, sightlines, drainage, neighboring windows, and whether the improvement is permanent. Practical guidance: Prioritize the features used most often, show the full circulation path, and avoid designing right up to boundaries without confirming the association’s requirements. Luxury Outdoor Kitchen and Living can tailor a backyard retreat around the available yard rather than forcing a standard layout. A smaller coordinated plan is often easier to review and maintain than an oversized collection of features.",
+        "@type": "Answer",
+        "description": "Possibly. A compact kitchen, retractable pergola, or reduced feature package may fit better than a full outdoor room. Prioritize essential uses, show working and service clearances, preserve circulation, and confirm placement, visibility, drainage, and boundary requirements before finalizing the design."
+      }
+    }
+  ],
+  "description": "Possibly. A compact kitchen, retractable pergola, or reduced feature package may fit better than a full outdoor room. Prioritize essential uses, show working an"
+}

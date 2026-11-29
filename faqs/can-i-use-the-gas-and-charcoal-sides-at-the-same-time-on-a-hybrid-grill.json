@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-use-the-gas-and-charcoal-sides-at-the-same-time-on-a-hybrid-grill",
+  "name": "Can I use the gas and charcoal sides at the same time on a hybrid grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use the gas and charcoal sides at the same time on a hybrid grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Often, a hybrid grill can run both cooking zones at once, but that depends entirely on the model. Separate lids, burners, fireboxes, ventilation paths, and control systems are stronger indicators than the word “hybrid” in a product name.\n\nSome units let you sear on gas while cooking over charcoal simultaneously; others make you choose one fuel at a time or limit the combination for safety and heat management. Product instructions should control the final answer.\n\nKey factors:\n- Confirm independent controls and manufacturer-approved simultaneous use.\n- Check total heat output and available cooking area.\n- Review clearance requirements around combustible surfaces.\n- Plan exhaust and overhead protection around the actual appliance.\n\nBring the exact model or specification sheet to the design discussion. Luxury Outdoor Kitchen and Living can then coordinate appliance dimensions with the counter, cabinetry, pergola, and surrounding entertaining area.\n\nNever assume two fuel sources may operate together without written manufacturer guidance.",
+        "@type": "Answer",
+        "description": "Sometimes, but not every hybrid grill permits simultaneous use. Look for separate controls, independent cooking zones, and explicit manufacturer approval. Before installation, verify heat clearances, ventilation, fuel connections, and counter dimensions using the exact model’s specifications."
+      }
+    }
+  ],
+  "description": "Sometimes, but not every hybrid grill permits simultaneous use. Look for separate controls, independent cooking zones, and explicit manufacturer approval. Befor"
+}

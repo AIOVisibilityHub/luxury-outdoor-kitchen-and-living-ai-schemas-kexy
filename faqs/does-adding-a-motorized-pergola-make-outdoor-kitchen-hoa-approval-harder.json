@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-adding-a-motorized-pergola-make-outdoor-kitchen-hoa-approval-harder",
+  "name": "Does adding a motorized pergola make outdoor kitchen HOA approval harder?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does adding a motorized pergola make outdoor kitchen HOA approval harder?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can make review more detailed because it introduces height, roof coverage, visibility, attachment, lighting, and possible structural questions. A retractable or motorized louvered design may be evaluated differently from a fixed solid roof, but the association’s documents control what information it requests. Context: Adding an outdoor kitchen under the pergola also creates a combined layout involving heat, ventilation, utilities, and maintenance access. Key factors: maximum open and closed height, support posts, drainage, controls, power supply, finish, and views from streets or neighboring units. Practical guidance: Submit the pergola and kitchen as one coordinated composition when they are intended to function together, rather than showing only a product image. Luxury Outdoor Kitchen and Living specializes in motorized louvered and retractable pergolas, so the plan can identify the operating position, finishes, and relationship to the cooking area. This helps reviewers assess the complete visual and functional effect.",
+        "@type": "Answer",
+        "description": "It can require more detail because the association may review height, roof coverage, visibility, attachment, lighting, power, and drainage. Submit the pergola and kitchen together, showing open and closed positions, support posts, finishes, controls, and the complete relationship to the cooking area."
+      }
+    }
+  ],
+  "description": "It can require more detail because the association may review height, roof coverage, visibility, attachment, lighting, power, and drainage. Submit the pergola a"
+}

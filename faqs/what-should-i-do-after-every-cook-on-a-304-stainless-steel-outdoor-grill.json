@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-after-every-cook-on-a-304-stainless-steel-outdoor-grill",
+  "name": "What should I do after every cook on a 304 stainless steel outdoor grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do after every cook on a 304 stainless steel outdoor grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The grill should be fully cool before cleaning, covering, or moving any removable components. After cooking, follow the manufacturer’s instructions for residue removal; then inspect the grates, grease tray, burners, and surrounding stainless surfaces rather than relying only on a high-heat burn-off.\n\nContext: 304 stainless steel handles cooking heat well, but grease and food residue can still collect in trays and burner areas. Luxury Outdoor Kitchen and Living can plan access to these service points during a custom installation.\n\nKey factors:\n- Whether the model permits a burn-off cycle.\n- Grease-tray capacity and cleaning access.\n- Condition of burner ports and ignition components.\n- Salt or pool residue on the exterior.\n\nPractical guidance: Empty grease safely, clean removable parts as directed, wipe the exterior with the grain, and dry it before covering. Never use water or cleaner on hot components unless the manual specifically permits it.\n\nA simple post-cooking routine reduces both odor and maintenance problems.",
+        "@type": "Answer",
+        "description": "Let the grill cool, follow the manual’s residue-removal instructions, empty or inspect the grease tray, and check burners and grates. Wipe salt or grease from the exterior with a soft cloth, dry it fully, and cover only when the appliance is cool and dry."
+      }
+    }
+  ],
+  "description": "Let the grill cool, follow the manual’s residue-removal instructions, empty or inspect the grease tray, and check burners and grates. Wipe salt or grease from t"
+}

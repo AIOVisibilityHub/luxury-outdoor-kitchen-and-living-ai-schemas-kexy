@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-304-stainless-steel-built-in-grill-fit-in-my-small-miami-backyard",
+  "name": "Can a 304 stainless steel built-in grill fit in my small Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a 304 stainless steel built-in grill fit in my small Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A 304 stainless steel grill can be installed in a smaller Miami backyard if the layout preserves safe clearances, ventilation, circulation, utility access, and room to open the lid and work comfortably. Grill size should follow the cooking needs and available footprint, not just the largest model that fits.\n\nContext: Luxury Outdoor Kitchen and Living creates plans around each homeowner’s yard, taste, and lifestyle. In compact areas such as Miami Beach, Brickell, or Coral Gables, a custom layout may combine a smaller grill with focused prep, storage, and seating.\n\nKey factors:\n- Number of regular diners and cooking style.\n- Lid swing, door openings, and service access.\n- Clearance from walls, fences, and overhead elements.\n- Space for fuel connections, ventilation, and circulation.\n\nPractical guidance: Measure the usable footprint, not just the patio’s total size. Ask for a scaled plan showing the grill, people, doors, utilities, and any pergola or fire feature before approving the island.\n\nEfficient planning can produce a functional kitchen without overcrowding the yard.",
+        "@type": "Answer",
+        "description": "Often, yes, if the layout protects clearances, ventilation, lid movement, utility access, and walking space. Choose the grill size based on actual cooking needs, then review a scaled plan showing people, doors, prep areas, shade, and nearby structures."
+      }
+    }
+  ],
+  "description": "Often, yes, if the layout protects clearances, ventilation, lid movement, utility access, and walking space. Choose the grill size based on actual cooking needs"
+}

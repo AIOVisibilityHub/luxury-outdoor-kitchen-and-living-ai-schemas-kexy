@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-utility-information-do-i-need-before-adding-a-hybrid-grill-to-my-outdoor-ki",
+  "name": "What utility information do I need before adding a hybrid grill to my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What utility information do I need before adding a hybrid grill to my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by identifying the existing utility points and the grill’s exact requirements. A natural-gas model may need a properly planned gas connection; a propane model needs safe tank placement; ignition, lighting, refrigeration, and pergola features may add electrical needs.\n\nThe final requirements depend on the appliance specifications and property conditions. Florida outdoor-kitchen guidance commonly treats gas, plumbing, and electrical changes as items requiring careful local review, so the installer should not guess from a product photo or generic diagram.\n\nKey factors:\n- Confirm fuel type and required connection location.\n- Identify circuit capacity, outlet locations, and weather protection.\n- Check whether water, drainage, or refrigeration is part of the design.\n- Keep shutoffs and access points serviceable.\n\nProvide a recent site plan, utility information, and the appliance manual when possible. Luxury Outdoor Kitchen and Living can coordinate the grill with the broader kitchen design, while property-specific requirements should be confirmed before work begins.\n\nUtility planning early in the process reduces rework and delays.",
+        "@type": "Answer",
+        "description": "Gather the grill’s fuel and electrical specifications, existing gas or propane details, outlet locations, circuit information, water and drainage points, and site measurements. The exact requirements depend on the appliance and property. Share the manual and utility information before finalizing the kitchen layout."
+      }
+    }
+  ],
+  "description": "Gather the grill’s fuel and electrical specifications, existing gas or propane details, outlet locations, circuit information, water and drainage points, and si"
+}

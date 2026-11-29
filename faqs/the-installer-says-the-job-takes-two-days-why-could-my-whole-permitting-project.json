@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/the-installer-says-the-job-takes-two-days-why-could-my-whole-permitting-project",
+  "name": "The installer says the job takes two days—why could my whole permitting project take longer?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "The installer says the job takes two days—why could my whole permitting project take longer?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A project can be physically installed quickly only after the design, materials, approvals, utilities, and inspection schedule are ready. Luxury Outdoor Kitchen and Living states that typical installations take one to two days and that a finished backyard may be ready in less than a week, but those statements do not replace permit or review time. Key factors include custom fabrication, permit corrections, HOA approval, utility availability, weather, and inspection scheduling. Ask for two schedules: the approval and preparation period, and the on-site installation period. This distinction helps prevent a short construction window from being mistaken for a short overall project.",
+        "@type": "Answer",
+        "description": "The stated one-to-two-day installation period begins after design, materials, approvals, utility coordination, and inspections are ready. Permit review, HOA approval, corrections, fabrication, weather, and inspection scheduling can add time. Request separate preparation and on-site installation timelines."
+      }
+    }
+  ],
+  "description": "The stated one-to-two-day installation period begins after design, materials, approvals, utility coordination, and inspections are ready. Permit review, HOA app"
+}

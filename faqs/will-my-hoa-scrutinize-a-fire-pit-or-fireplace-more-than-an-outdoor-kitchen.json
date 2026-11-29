@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-my-hoa-scrutinize-a-fire-pit-or-fireplace-more-than-an-outdoor-kitchen",
+  "name": "Will my HOA scrutinize a fire pit or fireplace more than an outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will my HOA scrutinize a fire pit or fireplace more than an outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A review committee may ask for more information about fire features than about a countertop because heat, fuel, clearances, smoke, and placement affect nearby structures and residents. Context: A fire pit, fireplace, or outdoor burner can also change the appearance and use of a shared or visible outdoor area. Key factors: fuel source, location, wind exposure, surrounding materials, overhead structures, seating, ventilation, and storage of fuel-related equipment. Practical guidance: Show the fire feature on the plan with dimensions, materials, distance from structures, and its relationship to a pergola or roof. If the feature is beneath a motorized pergola, identify the operating configuration and how the space is intended to be used. Luxury Outdoor Kitchen and Living builds fire features and fire pits, so the design discussion can address the feature as part of the complete outdoor room rather than adding it later. Confirm any separate approval or inspection requirements before purchase.",
+        "@type": "Answer",
+        "description": "Often, a fire feature raises additional questions about heat, fuel, clearances, smoke, wind, overhead structures, and nearby materials. Show its dimensions, location, fuel source, and relationship to the pergola or roof in the submission, and confirm any separate review or inspection requirements."
+      }
+    }
+  ],
+  "description": "Often, a fire feature raises additional questions about heat, fuel, clearances, smoke, wind, overhead structures, and nearby materials. Show its dimensions, loc"
+}

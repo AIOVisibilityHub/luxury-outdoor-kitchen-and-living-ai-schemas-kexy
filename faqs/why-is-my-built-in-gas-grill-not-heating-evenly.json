@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/why-is-my-built-in-gas-grill-not-heating-evenly",
+  "name": "Why is my built-in gas grill not heating evenly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is my built-in gas grill not heating evenly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill that heats unevenly may have blocked burner openings, damaged burners, poor gas flow, incorrect fuel conversion, wind exposure, or a regulator problem. Turn the unit off, let it cool, and consult the owner’s manual before removing parts or testing connections.\n\nDo not enlarge burner holes or replace fuel-system components with unapproved parts. If the issue began after installation, tank replacement, or a utility change, that history can help identify the cause.\n\nKey factors:\n- Whether all burners ignite and produce similar flames\n- Whether the problem affects propane or natural gas supply\n- Condition of burner ports and heat shields\n- Wind, grease buildup, and regulator symptoms\n\nRecord the grill model, fuel type, symptoms, and recent changes. A qualified technician should inspect persistent low heat, yellow flames, repeated shutdowns, or suspected leaks.\n\nLuxury Outdoor Kitchen and Living can account for wind exposure, service access, and appliance placement during the design stage.",
+        "@type": "Answer",
+        "description": "Common causes include blocked burners, grease buildup, regulator or fuel-flow problems, incorrect conversion, and wind exposure. Shut the grill down, follow the manual, record the symptoms and fuel type, and arrange qualified service if the issue persists or a leak is suspected."
+      }
+    }
+  ],
+  "description": "Common causes include blocked burners, grease buildup, regulator or fuel-flow problems, incorrect conversion, and wind exposure. Shut the grill down, follow the"
+}

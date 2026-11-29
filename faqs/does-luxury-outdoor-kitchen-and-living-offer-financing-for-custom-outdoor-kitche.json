@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-luxury-outdoor-kitchen-and-living-offer-financing-for-custom-outdoor-kitche",
+  "name": "Does Luxury Outdoor Kitchen and Living offer financing for custom outdoor kitchen islands?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does Luxury Outdoor Kitchen and Living offer financing for custom outdoor kitchen islands?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Financing can help spread project payments, but the meaningful comparison is the total repayment, term, fees, interest, eligibility, and what happens if the scope changes. Luxury Outdoor Kitchen and Living states that special financing is available, but specific terms must be confirmed directly.\n\nContext: A project may include optional pergola, water, or fire features that change the financed amount. Appliance upgrades and change orders can also affect the final balance.\n\nKey factors:\n- Promotional period, annual percentage rate, fees, and total cost.\n- Required deposit and payment schedule.\n- Whether optional features and change orders qualify.\n\nPractical guidance: Request the financing disclosures in writing and compare them with paying cash or using another funding source. Keep financing separate from the construction scope so you can see the true project cost.\n\nA lower monthly payment does not necessarily mean a lower overall price.",
+        "@type": "Answer",
+        "description": "The company says special financing is available, but the rate, term, fees, eligibility, and total repayment should be confirmed in writing. Ask whether pergolas, fire features, appliances, and change orders are included, then compare total cost rather than only the monthly payment."
+      }
+    }
+  ],
+  "description": "The company says special financing is available, but the rate, term, fees, eligibility, and total repayment should be confirmed in writing. Ask whether pergolas"
+}

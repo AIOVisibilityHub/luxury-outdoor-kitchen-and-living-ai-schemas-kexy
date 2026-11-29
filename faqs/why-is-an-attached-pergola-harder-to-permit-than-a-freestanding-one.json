@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/why-is-an-attached-pergola-harder-to-permit-than-a-freestanding-one",
+  "name": "Why is an attached pergola harder to permit than a freestanding one?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is an attached pergola harder to permit than a freestanding one?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola attached to a house or screen enclosure usually deserves more scrutiny than a freestanding decorative structure because the connection transfers wind and structural forces. The local authority may request engineered details, attachment information, a survey, setbacks, and inspections. Miami-area guidance identifies pergolas as structures that can remain subject to zoning even when certain building-code exemptions apply. Key factors include roof type, anchors, ledger connections, wind exposure, existing framing, drainage, and electrical power for motors or lighting. Photograph the attachment area and provide the existing structure’s drawings if available. Luxury Outdoor Kitchen and Living can plan a motorized pergola around the existing patio and home rather than treating it as an isolated product.",
+        "@type": "Answer",
+        "description": "An attached pergola affects the existing structure and must transfer wind and other forces through its connection. Review may require attachment details, structural information, setbacks, a survey, and inspections. Provide photos and existing drawings before finalizing the motorized pergola design."
+      }
+    }
+  ],
+  "description": "An attached pergola affects the existing structure and must transfer wind and other forces through its connection. Review may require attachment details, struct"
+}

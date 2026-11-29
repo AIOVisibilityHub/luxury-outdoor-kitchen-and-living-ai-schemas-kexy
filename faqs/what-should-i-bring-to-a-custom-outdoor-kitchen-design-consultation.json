@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-bring-to-a-custom-outdoor-kitchen-design-consultation",
+  "name": "What should I bring to a custom outdoor kitchen design consultation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I bring to a custom outdoor kitchen design consultation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A useful initial consultation should cover your goals, measurements, photos, appliance preferences, utilities, access, budget range, and desired completion window. The more complete the information, the less likely the layout will need major revisions later.\n\nContext: The project may involve a custom island, pergola, water feature, fire feature, or ClifRock finish. Each addition affects space, utilities, coordination, maintenance, and possibly approvals.\n\nKey factors:\n- Site photos, dimensions, property access, and existing patio information.\n- Appliance models, fuel preference, seating, storage, and shade needs.\n- Budget priorities and features that are optional rather than essential.\n\nPractical guidance: Bring inspiration images and a written “must have” list. Point out flood-prone areas, salt exposure, previous contractor problems, and any utility limitations at the first discussion.\n\nLuxury Outdoor Kitchen and Living’s design support is most effective when the household’s actual routines are clearly described.",
+        "@type": "Answer",
+        "description": "Bring site photos, measurements, gate and access dimensions, utility locations, appliance preferences, inspiration images, a budget range, and a must-have list. Also disclose salt exposure, drainage concerns, prior work, and whether you want a pergola, water feature, or fire feature."
+      }
+    }
+  ],
+  "description": "Bring site photos, measurements, gate and access dimensions, utility locations, appliance preferences, inspiration images, a budget range, and a must-have list."
+}

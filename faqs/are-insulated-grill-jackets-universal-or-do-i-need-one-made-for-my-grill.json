@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/are-insulated-grill-jackets-universal-or-do-i-need-one-made-for-my-grill",
+  "name": "Are insulated grill jackets universal, or do I need one made for my grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are insulated grill jackets universal, or do I need one made for my grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The correct jacket should match the grill’s brand, model, dimensions, and approval requirements. Compare the internal opening and external dimensions, countertop thickness, support requirements, ventilation, access panels, finish, and warranty—not only the nominal grill width. A jacket from another manufacturer may not fit the burner box, controls, hood, or gas connection correctly. Luxury Outdoor Kitchen and Living can account for these measurements while designing a custom island with 304 stainless-steel appliances and a weather-resistant exterior. Provide the exact appliance cut sheet before the layout is finalized to reduce expensive changes.",
+        "@type": "Answer",
+        "description": "Most jackets are appliance-specific or approved only for certain grill families. Compare the model number, cutout, depth, height, support, ventilation, controls, hood, and gas connections. A similar-looking jacket may still be unsuitable."
+      }
+    }
+  ],
+  "description": "Most jackets are appliance-specific or approved only for certain grill families. Compare the model number, cutout, depth, height, support, ventilation, controls"
+}

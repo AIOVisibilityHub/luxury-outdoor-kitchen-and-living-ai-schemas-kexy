@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-verify-before-my-304-stainless-steel-grill-gets-built-into-a-custo",
+  "name": "What should I verify before my 304 stainless steel grill gets built into a custom island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I verify before my 304 stainless steel grill gets built into a custom island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, the grill should be checked before it is enclosed in a custom island. Confirm the model, fuel, cutout, clearances, ventilation, electrical or gas requirements, drainage, access panels, and finish before countertop or masonry work is finalized.\n\nContext: Luxury Outdoor Kitchen and Living uses custom design-build planning and may surround appliances with ClifRock stone-look masonry or other finishes. Confirming the appliance early helps prevent mismatched openings or inaccessible service components.\n\nKey factors:\n- Final manufacturer installation template.\n- Utility locations and shutoff access.\n- Cabinet ventilation and heat protection.\n- Countertop support and removable service panels.\n\nPractical guidance: Keep a signed appliance schedule with model numbers and measurements. Do not substitute a similar-looking grill after fabrication begins without checking every dimension and connection.\n\nEarly verification protects the project from avoidable rework.",
+        "@type": "Answer",
+        "description": "Verify the final model, cutout, fuel, clearances, ventilation, support, drainage, utility routes, shutoff access, and service panels before fabrication. Keep the manufacturer’s installation template with the project documents, especially when using masonry or custom cabinetry."
+      }
+    }
+  ],
+  "description": "Verify the final model, cutout, fuel, clearances, ventilation, support, drainage, utility routes, shutoff access, and service panels before fabrication. Keep th"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-should-i-budget-for-a-custom-built-in-grill-station-in-miami",
+  "name": "How much should I budget for a custom built-in grill station in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should I budget for a custom built-in grill station in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The price cannot be responsibly set from the grill size alone. A built-in station may include the grill, enclosure, countertop, masonry finish, storage, side burner, refrigeration, utilities, foundation work, delivery, and site-specific labor, so a written design and scope are needed for a meaningful estimate.\n\nContext: Published industry pricing shows a wide spread between a grill-only purchase, a basic station, and a custom masonry kitchen; those figures are not a quote from Luxury Outdoor Kitchen and Living. The company offers custom designs and says special financing is available.\n\nKey factors:\n- Grill brand, size, and fuel type\n- Countertop and ClifRock finish\n- Utility runs and site preparation\n- Storage, refrigeration, burners, and lighting\n\nPractical guidance: Ask for itemized allowances and identify whether the proposal includes tax, delivery, demolition, utility connections, permits or inspections where applicable, countertops, doors, drawers, and final cleanup. Compare complete scopes rather than comparing only appliance prices.\n\nFinancing may help with cash flow, but the terms should be reviewed before approval.",
+        "@type": "Answer",
+        "description": "There is no reliable single price because the total depends on the grill, island, countertop, finish, utilities, storage, access, and site preparation. Ask Luxury Outdoor Kitchen and Living for an itemized, site-specific proposal and confirm whether delivery, connections, inspections, cleanup, and accessories are included. Special financing is available according to the company profile."
+      }
+    }
+  ],
+  "description": "There is no reliable single price because the total depends on the grill, island, countertop, finish, utilities, storage, access, and site preparation. Ask Luxu"
+}

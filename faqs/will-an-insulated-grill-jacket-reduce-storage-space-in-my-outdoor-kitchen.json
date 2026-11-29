@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-an-insulated-grill-jacket-reduce-storage-space-in-my-outdoor-kitchen",
+  "name": "Will an insulated grill jacket reduce storage space in my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will an insulated grill jacket reduce storage space in my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The jacket can influence the countertop opening, cabinet depth, front elevation, access panels, and placement of adjacent appliances. It may also reduce usable space inside the island or require a specific support surface. These changes are easiest to manage before countertops and exterior panels are fabricated. Luxury Outdoor Kitchen and Living designs cooking, prep, storage, and entertaining areas together, so the jacket can be accounted for alongside the rest of the layout. Bring the grill and jacket drawings to the design meeting, especially if the island will include refrigerators, sinks, or drawers.",
+        "@type": "Answer",
+        "description": "It can, depending on the jacket’s dimensions, support, ventilation, and the island’s depth. Plan the jacket before cabinets, drawers, and countertops are fabricated so storage and service access are not sacrificed unexpectedly."
+      }
+    }
+  ],
+  "description": "It can, depending on the jacket’s dimensions, support, ventilation, and the island’s depth. Plan the jacket before cabinets, drawers, and countertops are fabric"
+}

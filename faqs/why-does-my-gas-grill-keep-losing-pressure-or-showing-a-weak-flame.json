@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/why-does-my-gas-grill-keep-losing-pressure-or-showing-a-weak-flame",
+  "name": "Why does my gas grill keep losing pressure or showing a weak flame?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does my gas grill keep losing pressure or showing a weak flame?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gas grill can lose performance when the propane cylinder is nearly empty, the regulator limits flow, burner ports are blocked, or the fuel system is not matched to the appliance. Natural-gas grills can have different supply requirements, so fuel type and appliance specifications matter.\n\nA built-in enclosure can make troubleshooting harder if access panels or shutoffs were omitted. The design should allow inspection without dismantling finished counters or masonry.\n\nKey factors:\n- Propane pressure and cylinder condition\n- Natural-gas supply and line sizing\n- Regulator and hose condition\n- Burner cleanliness and ventilation\n\nRecord whether the grill is newly installed, whether all burners are affected, and whether the problem changes after a tank replacement. Stop using the appliance if you smell gas or observe abnormal flames.\n\nLuxury Outdoor Kitchen and Living can plan accessible utility areas around custom grill installations.",
+        "@type": "Answer",
+        "description": "Possible causes include a low propane supply, regulator or hose problems, blocked burner ports, or a fuel-system mismatch. Note the fuel type and symptoms, stop if you smell gas or see abnormal flames, and have persistent problems checked by a qualified professional."
+      }
+    }
+  ],
+  "description": "Possible causes include a low propane supply, regulator or hose problems, blocked burner ports, or a fuel-system mismatch. Note the fuel type and symptoms, stop"
+}

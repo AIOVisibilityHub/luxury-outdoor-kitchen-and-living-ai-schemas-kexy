@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-a-charcoal-grill-go-in-a-small-miami-or-coral-gables-backyard",
+  "name": "Where should a charcoal grill go in a small Miami or Coral Gables backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should a charcoal grill go in a small Miami or Coral Gables backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, charcoal cooking can produce smoke and embers, so the grill should be positioned with the home's openings, seating, roof, screens, fences, and neighboring properties in mind. The exact safe placement depends on the appliance instructions and the specific site.\n\n**Context:** Dense areas such as Miami Beach, Brickell, Coral Gables, and older neighborhoods may have tighter yards and more nearby windows or structures. Luxury Outdoor Kitchen and Living can plan the grill with the rest of the outdoor living area, but the final arrangement must respect site conditions and applicable requirements.\n\n**Key factors:**\n- Wind direction and changing weather\n- Nearby doors, windows, and air intakes\n- Roofs, screens, fences, and combustible furnishings\n- Neighbor proximity and guest circulation\n\n**Practical guidance:** Observe the yard during different weather conditions and show the designer where smoke currently travels. Do not assume a screen enclosure or pergola automatically makes a location appropriate for charcoal.\n\nA careful layout can improve comfort while keeping the grill central to the entertaining space.",
+        "@type": "Answer",
+        "description": "Place it in an open, stable area away from doors, windows, air intakes, combustible materials, and crowded guest paths. Review wind, roof and screen conditions, neighboring proximity, and manufacturer clearances before finalizing a small-yard layout."
+      }
+    }
+  ],
+  "description": "Place it in an open, stable area away from doors, windows, air intakes, combustible materials, and crowded guest paths. Review wind, roof and screen conditions,"
+}

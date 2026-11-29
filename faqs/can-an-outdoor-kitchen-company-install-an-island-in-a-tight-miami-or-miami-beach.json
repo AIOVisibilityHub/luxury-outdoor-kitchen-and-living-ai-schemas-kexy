@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-an-outdoor-kitchen-company-install-an-island-in-a-tight-miami-or-miami-beach",
+  "name": "Can an outdoor kitchen company install an island in a tight Miami or Miami Beach backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an outdoor kitchen company install an island in a tight Miami or Miami Beach backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A tight-access backyard does not automatically rule out a custom island, particularly when the installation method does not require heavy equipment. Luxury Outdoor Kitchen and Living says its projects typically use little disruption and no heavy equipment, but the site must still be evaluated.\n\nContext: Gates, stairs, overhead wires, narrow side yards, fragile pavers, landscaping, and pool decks can affect delivery and installation. Existing surfaces may need protection even for a short project.\n\nKey factors:\n- Narrowest gate and walkway dimensions.\n- Appliance, countertop, panel, and material handling.\n- Protection for pavers, landscaping, walls, pools, and doors.\n\nPractical guidance: Send access photos and measurements before the site visit. Ask how materials enter, where they are staged, and what protection and cleanup are included.\n\nEarly access planning can prevent a design that looks ideal but cannot be installed efficiently.",
+        "@type": "Answer",
+        "description": "Often, but access must be checked before the design is finalized. Measure gates, stairs, side yards, and overhead obstructions, and disclose fragile pavers, landscaping, walls, and pool areas. Luxury Outdoor Kitchen and Living says its typical installation uses little disruption and no heavy equipment."
+      }
+    }
+  ],
+  "description": "Often, but access must be checked before the design is finalized. Measure gates, stairs, side yards, and overhead obstructions, and disclose fragile pavers, lan"
+}

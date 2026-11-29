@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-utilities-are-needed-for-a-custom-316-stainless-outdoor-grill-station",
+  "name": "What utilities are needed for a custom 316 stainless outdoor grill station?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What utilities are needed for a custom 316 stainless outdoor grill station?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill station should not be approved until its gas, electrical, water, and drainage requirements are clearly assigned. The correct connection depends on the appliance, fuel type, site utilities, and local project conditions; a designer cannot safely infer these from a photo alone. Context: A custom station may include refrigeration, lighting, a sink, or water features, increasing coordination needs. Luxury Outdoor Kitchen and Living’s design-build process can help organize the layout, while qualified trades should complete and test the relevant connections. Key factors: natural gas versus propane; circuit load; shutoff location; GFCI protection where applicable; water pressure; drain route; and access for future service. Practical guidance: Supply existing utility plans and identify buried lines before excavation. Ask for a responsibility matrix showing who supplies, connects, tests, and maintains each utility. Do not operate a new appliance until required connections and manufacturer checks are complete.",
+        "@type": "Answer",
+        "description": "Requirements vary by grill and accessories, but may include natural gas or propane, electrical power, water, drainage, lighting, refrigeration, and ventilation. Provide utility locations and appliance manuals early. Confirm shutoffs, circuit needs, drain routing, testing, and each trade’s responsibility before construction begins."
+      }
+    }
+  ],
+  "description": "Requirements vary by grill and accessories, but may include natural gas or propane, electrical power, water, drainage, lighting, refrigeration, and ventilation."
+}

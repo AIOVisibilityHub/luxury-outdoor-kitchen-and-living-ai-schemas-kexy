@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-an-insulated-grill-jacket-under-a-covered-patio-or-pergola",
+  "name": "Do I need an insulated grill jacket under a covered patio or pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need an insulated grill jacket under a covered patio or pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A covered patio can still require an insulated jacket if the grill enclosure contains combustible materials. The roof or pergola changes overhead exposure and weather conditions, but it does not change the grill’s basic built-in requirements. Review the appliance manual for overhead clearances and ventilation, particularly under a fixed roof or motorized louvered pergola. Luxury Outdoor Kitchen and Living can coordinate the cooking island and shade structure as one design, helping prevent conflicts between the open hood and overhead elements. Do not assume a roof makes the jacket unnecessary.",
+        "@type": "Answer",
+        "description": "Possibly. A roof or pergola does not remove the need for a jacket when combustible construction is within the grill’s specified zone, and overhead clearances still apply. Check the grill manual before placing the appliance under cover."
+      }
+    }
+  ],
+  "description": "Possibly. A roof or pergola does not remove the need for a jacket when combustible construction is within the grill’s specified zone, and overhead clearances st"
+}

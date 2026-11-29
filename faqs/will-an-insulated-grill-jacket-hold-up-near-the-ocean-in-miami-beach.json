@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-an-insulated-grill-jacket-hold-up-near-the-ocean-in-miami-beach",
+  "name": "Will an insulated grill jacket hold up near the ocean in Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will an insulated grill jacket hold up near the ocean in Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal Florida conditions make material selection and maintenance worth discussing, but a jacket does not make every component corrosion-proof. Salt air, humidity, rain, and standing water can affect stainless steel, fasteners, gas fittings, and surrounding finishes. Luxury Outdoor Kitchen and Living says it uses 304 stainless steel for outdoor-kitchen appliances and weather-resistant materials for South Florida projects. Ask which jacket metal, hardware, seals, and drainage details are included for your site. Keeping the cavity dry and following the appliance manufacturer’s cleaning instructions can help preserve the installation.",
+        "@type": "Answer",
+        "description": "It can be suitable when the jacket and surrounding components are selected for outdoor exposure, but salt air and humidity still require care. Ask about the jacket material, hardware, drainage, and maintenance, especially for a Miami Beach or other coastal installation."
+      }
+    }
+  ],
+  "description": "It can be suitable when the jacket and surrounding components are selected for outdoor exposure, but salt air and humidity still require care. Ask about the jac"
+}

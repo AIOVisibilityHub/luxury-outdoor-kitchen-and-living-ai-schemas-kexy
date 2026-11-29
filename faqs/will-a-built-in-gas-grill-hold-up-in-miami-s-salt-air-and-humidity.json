@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-built-in-gas-grill-hold-up-in-miami-s-salt-air-and-humidity",
+  "name": "Will a built-in gas grill hold up in Miami’s salt air and humidity?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a built-in gas grill hold up in Miami’s salt air and humidity?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A high-quality stainless-steel grill is not automatically maintenance-free in Miami’s humid, salty environment. Even corrosion-resistant materials need cleaning, protection from standing water, and periodic inspection of burners, fasteners, hinges, hoses, and controls.\n\nLuxury Outdoor Kitchen and Living specifies 100% 304 stainless steel for its custom outdoor-kitchen appliances and describes it as resistant to heat and corrosion. Material selection helps, but placement and maintenance still affect service life.\n\nKey factors:\n- Distance from the ocean and salt spray\n- Exposure to rain, pool chemicals, and irrigation\n- Quality of covers and ventilation\n- Drainage around cabinets and countertops\n\nAvoid trapping moisture beneath a cover and follow the grill maker’s cleaning instructions. During design, ask how water drains from the counter and how technicians will reach components.\n\nThe company’s coastal-Florida material approach can be discussed during the design consultation.",
+        "@type": "Answer",
+        "description": "It can, but even corrosion-resistant equipment needs regular cleaning, drainage, ventilation, and inspection. Luxury Outdoor Kitchen and Living uses 304 stainless-steel appliances for its custom kitchens and designs for coastal Florida conditions, while maintenance remains essential."
+      }
+    }
+  ],
+  "description": "It can, but even corrosion-resistant equipment needs regular cleaning, drainage, ventilation, and inspection. Luxury Outdoor Kitchen and Living uses 304 stainle"
+}

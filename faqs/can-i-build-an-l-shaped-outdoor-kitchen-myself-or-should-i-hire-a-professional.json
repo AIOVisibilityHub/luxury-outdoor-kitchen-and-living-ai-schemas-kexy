@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-build-an-l-shaped-outdoor-kitchen-myself-or-should-i-hire-a-professional",
+  "name": "Can I build an L-shaped outdoor kitchen myself, or should I hire a professional?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build an L-shaped outdoor kitchen myself, or should I hire a professional?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional design-build help is especially useful when the L includes masonry, multiple utilities, custom appliances, a pergola, water, or fire features. A simple movable grill setup may be suitable for DIY, but a permanent integrated kitchen requires tighter coordination. Context: Luxury Outdoor Kitchen and Living handles design and installation and says its projects are typically installed in one to two days, with a finished backyard potentially ready in less than a week; actual timing depends on scope and site readiness. Key factors: • Count trades and utility connections. • Assess whether the slab, drainage, access, and finishes are ready. • Consider who will handle coordination, inspections, appliance installation, and corrections. Practical guidance: DIY the concept, measurements, and appliance priorities if desired, but have permanent utility and structural work reviewed by qualified professionals. Request a written sequence from design through final testing. Speed claims should be confirmed for the specific project rather than assumed.",
+        "@type": "Answer",
+        "description": "DIY may suit a movable grill or simple cabinets, but permanent masonry, gas, electrical, plumbing, custom appliances, pergolas, and water or fire features benefit from coordinated professional work. Luxury Outdoor Kitchen and Living says typical installations take one to two days, subject to scope and site readiness."
+      }
+    }
+  ],
+  "description": "DIY may suit a movable grill or simple cabinets, but permanent masonry, gas, electrical, plumbing, custom appliances, pergolas, and water or fire features benef"
+}

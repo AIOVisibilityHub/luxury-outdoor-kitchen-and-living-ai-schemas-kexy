@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-to-cure-a-new-outdoor-pizza-oven-before-i-use-it",
+  "name": "Do I need to cure a new outdoor pizza oven before I use it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to cure a new outdoor pizza oven before I use it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A new oven should be started and cured according to the manufacturer’s instructions, especially if it contains masonry or a stone cooking floor. Gradual initial heating can help reduce thermal shock and reveal installation issues before normal high-temperature use.\n\nContext: Rushing the first fire, using excessive heat, or exposing a damp masonry oven to sudden high temperatures may contribute to cracking or poor performance. The manufacturer’s schedule is more reliable than a generic routine.\n\nKey factors:\n- Oven construction and moisture content.\n- First-fire temperature and duration.\n- Weather during installation and initial use.\n- Signs of cracking, smoke leakage, or uneven heating.\n\nPractical guidance: Keep the manual with the project records and ask who is responsible for startup instructions after installation. Do not cook at maximum temperature until the curing process is complete and the oven behaves as expected.\n\nA careful first use protects the investment from avoidable thermal stress.",
+        "@type": "Answer",
+        "description": "Many masonry or stone-based ovens require gradual curing before normal high-temperature cooking, but the exact schedule is manufacturer-specific. Follow the manual, start with controlled fires, and watch for unusual cracking, smoke leakage, or uneven heating."
+      }
+    }
+  ],
+  "description": "Many masonry or stone-based ovens require gradual curing before normal high-temperature cooking, but the exact schedule is manufacturer-specific. Follow the man"
+}

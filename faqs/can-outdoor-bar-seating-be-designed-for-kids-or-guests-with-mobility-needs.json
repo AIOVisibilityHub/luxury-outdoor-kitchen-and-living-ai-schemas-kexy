@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-outdoor-bar-seating-be-designed-for-kids-or-guests-with-mobility-needs",
+  "name": "Can outdoor bar seating be designed for kids or guests with mobility needs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can outdoor bar seating be designed for kids or guests with mobility needs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A bar can be designed for children, older adults, or guests with mobility limitations, but those needs should be stated before the counter height, stool type, and circulation are finalized. Some households may benefit from a lower serving area, stools with backs and arms, wider paths, or a nearby dining-height surface. Key factors include transfer space, stable footing, reach ranges, lighting, threshold changes, and whether guests need to move between the house and pool. Do not assume a tall bar works for everyone who will use it. Share household and guest needs with the design team so they can be considered alongside the kitchen and patio layout.",
+        "@type": "Answer",
+        "description": "Yes, but comfort and access must be addressed before construction. Consider stable stools with backs, a suitable counter height, wider circulation, lighting, slip-conscious surfaces, and possibly a lower serving area or nearby dining table. Tell the design team who will use the space so those needs shape the layout."
+      }
+    }
+  ],
+  "description": "Yes, but comfort and access must be addressed before construction. Consider stable stools with backs, a suitable counter height, wider circulation, lighting, sl"
+}

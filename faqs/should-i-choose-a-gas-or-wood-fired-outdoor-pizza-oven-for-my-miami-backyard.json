@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-a-gas-or-wood-fired-outdoor-pizza-oven-for-my-miami-backyard",
+  "name": "Should I choose a gas or wood-fired outdoor pizza oven for my Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose a gas or wood-fired outdoor pizza oven for my Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Gas is usually simpler for quick, repeatable cooking, while wood provides smoke and live-fire character but requires more preparation, ash handling, and wood storage. Neither is automatically best for every Miami, Homestead, or Coral Gables property.\n\nContext: Gas models may need a properly sized connection or propane storage, while wood-fired ovens need a safe chimney arrangement and a place to store dry fuel. A gas oven may suit frequent weeknight use; wood may suit homeowners who enjoy tending the fire.\n\nKey factors:\n- Desired heat-up speed and cooking routine.\n- Availability and location of gas service.\n- Smoke, ash, and neighborhood comfort.\n- Space for wood storage and outdoor ventilation.\n\nPractical guidance: Tell the designer how often the oven will be used, what foods will be cooked, and whether convenience or fire experience matters more. Luxury Outdoor Kitchen and Living can compare the oven choice with the rest of the custom cooking layout before construction begins.\n\nChoose the fuel around the way the patio will actually be used.",
+        "@type": "Answer",
+        "description": "Choose gas for easier startup and consistent heat; choose wood for smoke flavor and a hands-on fire experience. Compare heat-up time, fuel storage, ash cleanup, chimney needs, smoke, and available utility connections before selecting an oven."
+      }
+    }
+  ],
+  "description": "Choose gas for easier startup and consistent heat; choose wood for smoke flavor and a hands-on fire experience. Compare heat-up time, fuel storage, ash cleanup,"
+}

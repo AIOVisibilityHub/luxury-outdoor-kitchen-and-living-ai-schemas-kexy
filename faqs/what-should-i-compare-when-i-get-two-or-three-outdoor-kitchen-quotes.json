@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-compare-when-i-get-two-or-three-outdoor-kitchen-quotes",
+  "name": "What should I compare when I get two or three outdoor kitchen quotes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when I get two or three outdoor kitchen quotes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should compare proposals by scope and materials, not by the lowest total alone. Galley Outdoor Kitchens’ proposal should be evaluated for appliance brands and grades, ClifRock or other finishes, countertop details, utility work, installation method, schedule, and exclusions. Context: Two quotes can look similar while including very different levels of storage, electrical work, gas work, drainage, or site preparation. A lower price may omit work that becomes a later change order. Key factors: - Exact appliance models and dimensions - Structural and finish specifications - Utility connection responsibilities - Warranty, maintenance, and cleanup terms Practical guidance: Give each contractor the same written wish list and request comparable alternates. Ask what is excluded and how changes are priced after approval. Galley Outdoor Kitchens can be considered fairly when the proposal is compared on complete deliverables rather than headline price.",
+        "@type": "Answer",
+        "description": "Compare complete scope, not just price. Check appliance models, stainless-steel grade, masonry or ClifRock finish, countertops, utility work, drainage, installation, schedule, exclusions, warranty terms, and change-order pricing. Give every contractor the same wish list so the proposals are genuinely comparable."
+      }
+    }
+  ],
+  "description": "Compare complete scope, not just price. Check appliance models, stainless-steel grade, masonry or ClifRock finish, countertops, utility work, drainage, installa"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-fire-feature-in-the-corner-of-my-l-shaped-outdoor-kitchen",
+  "name": "Can I put a fire feature in the corner of my L-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a fire feature in the corner of my L-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature can complement an L-shaped kitchen when it is physically separated from cooking equipment, seating, combustible materials, and circulation paths. It should be planned as a distinct heat and fuel zone rather than squeezed into the corner. Context: Luxury Outdoor Kitchen and Living builds fire features and fire pits, but the correct placement depends on the property, fuel source, wind, nearby structures, and intended use. Key factors: • Keep heat and flame away from the grill, pergola components, doors, and overhangs. • Coordinate fuel, shutoffs, ignition, and service access. • Consider smoke and wind direction around seating. Practical guidance: Ask for the fire feature’s clearances, operating instructions, and maintenance plan in writing. Review how it will affect pool routes and emergency access. If space is limited, a separate fire element may be safer and more comfortable than adding flame at the L corner.",
+        "@type": "Answer",
+        "description": "Usually, the fire feature should be treated as a separate heat and fuel zone, not placed tightly beside the grill or under crowded cabinetry. Review clearances, fuel, wind, smoke, seating, pergola materials, shutoffs, service access, and the property’s specific conditions."
+      }
+    }
+  ],
+  "description": "Usually, the fire feature should be treated as a separate heat and fuel zone, not placed tightly beside the grill or under crowded cabinetry. Review clearances,"
+}

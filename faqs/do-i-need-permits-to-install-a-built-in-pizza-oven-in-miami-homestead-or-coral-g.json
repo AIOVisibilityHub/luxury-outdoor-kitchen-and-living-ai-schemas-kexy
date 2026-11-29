@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-to-install-a-built-in-pizza-oven-in-miami-homestead-or-coral-g",
+  "name": "Do I need permits to install a built-in pizza oven in Miami, Homestead, or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits to install a built-in pizza oven in Miami, Homestead, or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You may need approvals or licensed utility work when the project adds a permanent structure, gas line, electrical circuit, plumbing, or other regulated construction. The exact requirements vary by municipality and project scope, so confirm them for the property before work starts.\n\nContext: Miami, Miami Beach, Coral Gables, Homestead, and Florida City may apply different review processes. A countertop appliance using an existing safe connection is not the same project as a built-in oven with new gas, electrical, masonry, or roof work.\n\nKey factors:\n- Fuel type and whether a new gas line is needed.\n- Structural island, countertop, pergola, or roof work.\n- Electrical ignition, lighting, outlets, or controls.\n- Property-specific conditions and local review requirements.\n\nPractical guidance: Ask for a written scope showing which trades and approvals may be involved, and provide the property address early. Luxury Outdoor Kitchen and Living can incorporate the oven into a design-build plan, but local requirements should be confirmed before construction begins.\n\nProject scope determines the approval path more than the word “pizza oven.”",
+        "@type": "Answer",
+        "description": "Possibly, especially when the project includes a permanent island, gas line, electrical work, plumbing, pergola, roof, or structural construction. Requirements vary by municipality and scope, so confirm them for the property address before work begins."
+      }
+    }
+  ],
+  "description": "Possibly, especially when the project includes a permanent island, gas line, electrical work, plumbing, pergola, roof, or structural construction. Requirements"
+}

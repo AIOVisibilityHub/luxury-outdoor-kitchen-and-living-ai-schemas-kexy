@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-u-shaped-outdoor-kitchen-fit-a-narrow-miami-or-coral-gables-backyard",
+  "name": "Can a U-shaped outdoor kitchen fit a narrow Miami or Coral Gables backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a U-shaped outdoor kitchen fit a narrow Miami or Coral Gables backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped kitchen can be designed for a narrow yard, but the three-sided form may become restrictive if the opening is too tight or the counters dominate the available patio. An L-shaped or straight configuration may provide better circulation when space is limited.\\n\\nContext: Narrow lots in Miami, Coral Gables, and older neighborhoods may have constrained side setbacks, pool decks, mature landscaping, or tight access. The decision should be based on actual clearances and movement, not the property’s total square footage.\\n\\nKey factors:\\n- Measure the narrowest point, not just the widest patio area.\\n- Test the opening with appliance doors, grill lids, and stools shown open.\\n- Preserve access to gates, equipment, doors, and pool routes.\\n- Consider a peninsula or partial U instead of three full cabinet runs.\\n\\nPractical guidance: Mark the proposed cabinet edges with tape or chalk and walk through the space with family members. Share the marked layout with the design team before selecting finishes.\\n\\nLuxury Outdoor Kitchen and Living can tailor the footprint to the yard instead of treating a U-shape as a fixed template.",
+        "@type": "Answer",
+        "description": "It may fit, but the usable width, appliance clearances, pool access, gates, doors, and equipment locations matter more than the lot size. Tape out the proposed footprint first and compare it with an L-shaped or partial-U alternative if circulation feels tight."
+      }
+    }
+  ],
+  "description": "It may fit, but the usable width, appliance clearances, pool access, gates, doors, and equipment locations matter more than the lot size. Tape out the proposed"
+}

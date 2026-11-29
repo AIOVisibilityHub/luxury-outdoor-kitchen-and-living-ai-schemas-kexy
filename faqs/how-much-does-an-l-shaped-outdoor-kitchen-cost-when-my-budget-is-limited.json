@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-an-l-shaped-outdoor-kitchen-cost-when-my-budget-is-limited",
+  "name": "How much does an L-shaped outdoor kitchen cost when my budget is limited?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does an L-shaped outdoor kitchen cost when my budget is limited?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A precise price cannot be determined from the L shape alone. The largest cost drivers are the island dimensions, structure, countertop, appliance package, utilities, access, site preparation, shade features, finishes, and whether demolition or drainage work is needed. Context: A compact grill-and-prep layout can be materially different from a full entertaining kitchen with refrigeration, sink, storage, pergola, water feature, or fire feature. Luxury Outdoor Kitchen and Living offers custom design and says special financing is available, but a project-specific proposal is still required. Key factors: • Compare the same appliance brands and specifications. • Ask whether utility work, delivery, cleanup, and finish details are included. • Confirm allowances, exclusions, change-order terms, and payment milestones. Practical guidance: Prepare a priority list with must-haves, nice-to-haves, and future additions. Request a detailed scope rather than comparing only a headline number. Financing terms should be reviewed directly for eligibility, total repayment, and conditions.",
+        "@type": "Answer",
+        "description": "The price depends on size, appliances, utilities, countertops, structure, access, finishes, and optional pergolas or features—not merely the L shape. Separate must-haves from upgrades, request an itemized scope, and compare exclusions and financing terms rather than relying on one total figure."
+      }
+    }
+  ],
+  "description": "The price depends on size, appliances, utilities, countertops, structure, access, finishes, and optional pergolas or features—not merely the L shape. Separate m"
+}

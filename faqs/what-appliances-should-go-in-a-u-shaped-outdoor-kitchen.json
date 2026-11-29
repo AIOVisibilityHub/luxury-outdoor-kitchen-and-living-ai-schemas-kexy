@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-appliances-should-go-in-a-u-shaped-outdoor-kitchen",
+  "name": "What appliances should go in a U-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What appliances should go in a U-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped outdoor kitchen can include a built-in grill, refrigerator, burners, sink, storage, trash pullout, ice maker, or serving counter, depending on space and utility access. The right appliance mix depends on how you cook, how many people you host, and whether the kitchen supplements or replaces an indoor kitchen.\\n\\nContext: Luxury Outdoor Kitchen and Living specifies built-in cooking and entertaining areas with appliances made from 100% 304 stainless steel, which the company describes as resistant to heat and corrosion in coastal environments. Adding every appliance can reduce counter space and increase utility complexity.\\n\\nKey factors:\\n- Prioritize the grill, prep surface, cold storage, and waste handling first.\\n- Confirm gas, electrical, water, and drainage needs for each appliance.\\n- Leave landing space beside heat-producing appliances.\\n- Consider whether a bar counter should replace one appliance bank.\\n\\nPractical guidance: Write down your normal meal preparation sequence and entertaining habits before the design meeting. The company’s design support can translate that routine into a practical three-sided layout.\\n\\nChoosing fewer, better-placed appliances often produces a more usable kitchen than filling every cabinet opening.",
+        "@type": "Answer",
+        "description": "Start with the appliances you use most: usually a built-in grill, refrigerator, prep area, and storage. Add burners, a sink, ice maker, or trash pullout only after confirming space, utility access, landing areas, and the counter room needed for comfortable food preparation."
+      }
+    }
+  ],
+  "description": "Start with the appliances you use most: usually a built-in grill, refrigerator, prep area, and storage. Add burners, a sink, ice maker, or trash pullout only af"
+}

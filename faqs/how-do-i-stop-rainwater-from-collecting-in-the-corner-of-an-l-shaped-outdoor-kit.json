@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-stop-rainwater-from-collecting-in-the-corner-of-an-l-shaped-outdoor-kit",
+  "name": "How do I stop rainwater from collecting in the corner of an L-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I stop rainwater from collecting in the corner of an L-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Rainwater should be managed with slope, sealed transitions, appropriate counter edges, and a layout that does not direct water toward the house or appliance openings. The L corner and any wall connection deserve particular attention because water can collect where two runs meet. Context: South Florida’s heavy rain and humidity make drainage and moisture control part of the design, not an afterthought. Key factors: • Coordinate counter slope and drip edges. • Keep doors, vents, outlets, and service openings protected without trapping moisture. • Check nearby roof runoff, downspouts, drains, and pool splash. Practical guidance: Ask Luxury Outdoor Kitchen and Living to explain how water moves around the island and where runoff exits. Inspect seams, caulked joints, doors, and countertop transitions during the project. Do not block an existing drain or rely on sealant alone to correct poor grading.",
+        "@type": "Answer",
+        "description": "Plan drainage before construction with proper grading, counter edges, sealed transitions, roof-runoff control, and protected appliance openings. Check the L corner, wall connection, nearby drains, downspouts, and pool splash, and make sure the design does not direct water toward the home."
+      }
+    }
+  ],
+  "description": "Plan drainage before construction with proper grading, counter edges, sealed transitions, roof-runoff control, and protected appliance openings. Check the L cor"
+}

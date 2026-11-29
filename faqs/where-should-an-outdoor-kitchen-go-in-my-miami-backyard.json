@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-an-outdoor-kitchen-go-in-my-miami-backyard",
+  "name": "Where should an outdoor kitchen go in my Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should an outdoor kitchen go in my Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor kitchens are usually more comfortable when placed close enough to the home for convenient access but far enough from doors and windows to manage smoke, heat, and traffic. Galley Outdoor Kitchens can evaluate the relationship between the kitchen, patio, pool, pergola, and existing house. Context: The best location depends on wind, sun, utility access, grade, drainage, and how guests move through the property. A distant location may be attractive but can increase infrastructure and carrying distances. Key factors: - Wind and smoke direction - Distance to indoor kitchen and service doors - Existing slab and utility paths - Shade, pool access, and drainage Practical guidance: Observe the yard at different times of day and note where smoke would travel. Mark the route for food, guests, equipment service, and waste removal. Galley Outdoor Kitchens can compare locations before the final footprint is chosen.",
+        "@type": "Answer",
+        "description": "Choose a location by balancing home access, smoke and heat, sun, wind, utilities, drainage, pool traffic, shade, and service access. Observe the yard at different times and mark food and guest routes. Galley Outdoor Kitchens can compare feasible locations before the layout is finalized."
+      }
+    }
+  ],
+  "description": "Choose a location by balancing home access, smoke and heat, sun, wind, utilities, drainage, pool traffic, shade, and service access. Observe the yard at differe"
+}

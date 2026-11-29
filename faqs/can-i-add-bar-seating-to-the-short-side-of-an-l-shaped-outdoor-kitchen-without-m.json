@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-bar-seating-to-the-short-side-of-an-l-shaped-outdoor-kitchen-without-m",
+  "name": "Can I add bar seating to the short side of an L-shaped outdoor kitchen without making the patio feel crowded?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add bar seating to the short side of an L-shaped outdoor kitchen without making the patio feel crowded?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An L-shaped kitchen can create a useful social edge, but bar seating should not reduce the working aisle or block appliance doors. The overhang, stool position, traffic direction, and height all need to be planned together. Context: Seating on the short leg may be convenient, while seating at the corner can create knee conflicts and crowd the cook. Key factors: • Confirm the counter overhang and support method. • Leave room for stools to pull out without obstructing circulation. • Keep seating separated from grill heat, smoke, and grease. Practical guidance: Mark stool footprints on the patio and test the route from the house to the pool or yard. Ask Luxury Outdoor Kitchen and Living to show the seating leg in plan and elevation views, including the corner transition. A smaller seating area may provide better comfort than a continuous counter that makes the kitchen feel cramped.",
+        "@type": "Answer",
+        "description": "Yes, but the seating leg must preserve the working aisle, appliance door swings, and routes to the house or pool. Test stool footprints on the patio, keep seats away from grill heat and smoke, and review the counter overhang and corner transition before construction."
+      }
+    }
+  ],
+  "description": "Yes, but the seating leg must preserve the working aisle, appliance door swings, and routes to the house or pool. Test stool footprints on the patio, keep seats"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-the-grill-refrigerator-sink-and-prep-space-go-in-an-l-shaped-outdoo",
+  "name": "Where should the grill, refrigerator, sink, and prep space go in an L-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should the grill, refrigerator, sink, and prep space go in an L-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan the L around work sequence rather than simply filling two walls. A practical arrangement usually keeps the grill near prep space, places refrigeration where guests can reach it without crossing the hot zone, and reserves one leg for serving or seating. Context: The right order changes with the homeowner’s cooking habits, whether a sink is included, and where guests enter from. A corner can also create an awkward dead zone if the cabinet depth and door clearances are not coordinated. Key factors: • Keep frequently used items within easy reach of the primary prep surface. • Avoid placing a refrigerator door where it blocks the main walkway. • Use the short leg for storage or seating only if it preserves comfortable passage. Practical guidance: Ask Luxury Outdoor Kitchen and Living to compare at least two appliance arrangements before choosing finishes. Confirm door swings, corner access, ventilation, and counter landing space in the final plan. Thoughtful layout planning matters more than maximizing the number of appliances.",
+        "@type": "Answer",
+        "description": "Arrange the L by cooking sequence: grill near prep space, refrigeration where guests can reach it easily, and cleanup equipment where it does not interrupt cooking. Check appliance door swings, corner access, landing space, ventilation, and walkway clearance before approving the plan."
+      }
+    }
+  ],
+  "description": "Arrange the L by cooking sequence: grill near prep space, refrigeration where guests can reach it easily, and cleanup equipment where it does not interrupt cook"
+}

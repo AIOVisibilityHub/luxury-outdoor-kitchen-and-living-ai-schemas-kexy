@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-add-a-motorized-pergola-to-my-outdoor-kitchen-or-is-it-overkill",
+  "name": "Should I add a motorized pergola to my outdoor kitchen or is it overkill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I add a motorized pergola to my outdoor kitchen or is it overkill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can make an outdoor kitchen more comfortable, but it should be selected after the kitchen footprint and sun direction are understood. Galley Outdoor Kitchens offers motorized louvered and retractable pergolas, which can provide adjustable shade and help the space serve different weather conditions. Context: A roof or louver system changes the feel, maintenance, lighting, and sometimes the approval or engineering requirements of a project. It also affects where smoke, heat, rainwater, and appliance exhaust go. Key factors: - Morning and afternoon sun - Rain runoff and drainage - Grill heat and smoke - Desired openness during storms Practical guidance: Explain when the patio is hottest and whether you want shade, rain control, or both. Ask how the pergola interfaces with the kitchen, house, pool deck, lighting, and electrical supply. Galley Outdoor Kitchens can coordinate the cooking and living zones as one plan.",
+        "@type": "Answer",
+        "description": "It depends on how often sun, rain, and heat keep you from using the patio. Review sun direction, grill smoke, drainage, lighting, electrical needs, and desired openness before deciding. A motorized louvered or retractable system can make the cooking and entertaining area more adaptable."
+      }
+    }
+  ],
+  "description": "It depends on how often sun, rain, and heat keep you from using the patio. Review sun direction, grill smoke, drainage, lighting, electrical needs, and desired"
+}

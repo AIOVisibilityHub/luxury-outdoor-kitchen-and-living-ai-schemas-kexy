@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-clearance-does-an-outdoor-pizza-oven-need-from-my-house-and-pergola",
+  "name": "How much clearance does an outdoor pizza oven need from my house and pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much clearance does an outdoor pizza oven need from my house and pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pizza oven should sit on a stable, noncombustible surface with the manufacturer’s required clearances from combustible materials, overhead structures, and nearby furniture. It also needs a suitable chimney or venting arrangement when the model requires one.\n\nContext: Covered patios and pergolas need special attention because overhead materials can collect heat or smoke. The exact clearance is model-specific, so a generic distance should not replace the installation manual.\n\nKey factors:\n- Whether the oven is wood, pellet, gas, or electric.\n- Roof, pergola, fence, wall, and cabinet materials.\n- Chimney termination and prevailing wind.\n- Access for fuel, cooking, cleaning, and emergency shutoff.\n\nPractical guidance: Do not finalize the location from a product photo alone. Provide the model manual and site measurements so Luxury Outdoor Kitchen and Living can assess how the oven fits with a pergola, counters, seating, and the home.\n\nSafe placement should be resolved before the countertop is ordered.",
+        "@type": "Answer",
+        "description": "Use the exact clearances in the oven manufacturer’s installation instructions and keep the unit on a stable, noncombustible base. Covered patios require extra review of overhead materials, chimney routing, smoke, and heat. The final layout should be checked before construction."
+      }
+    }
+  ],
+  "description": "Use the exact clearances in the oven manufacturer’s installation instructions and keep the unit on a stable, noncombustible base. Covered patios require extra r"
+}

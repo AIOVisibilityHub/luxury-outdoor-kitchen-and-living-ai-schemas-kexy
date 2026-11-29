@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-keep-the-corner-of-an-l-shaped-outdoor-kitchen-from-becoming-wasted-spa",
+  "name": "How do I keep the corner of an L-shaped outdoor kitchen from becoming wasted space?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I keep the corner of an L-shaped outdoor kitchen from becoming wasted space?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The corner should be treated as a working component, not leftover space. Depending on the structure, it may hold accessible storage, a diagonal cabinet, a blind-corner solution, or a service opening, but it should not block appliance doors or utilities. Context: Deep corners can become difficult to reach, especially when both legs contain drawers or large equipment. Key factors: • Test hand reach and door interference at the corner. • Keep shutoffs and service panels accessible. • Avoid placing the most frequently used items in a dead zone. Practical guidance: Ask Luxury Outdoor Kitchen and Living to label corner storage and show how it opens in a drawing or sample. Use the corner for less frequently accessed items only when access remains practical. A slightly shorter run can be more functional than maximizing every available inch.",
+        "@type": "Answer",
+        "description": "Plan the corner as storage or service space and test its access before construction. Check drawer and appliance interference, keep utility shutoffs reachable, and avoid placing everyday items deep inside a blind corner. A shorter, accessible run can outperform a larger but awkward layout."
+      }
+    }
+  ],
+  "description": "Plan the corner as storage or service space and test its access before construction. Check drawer and appliance interference, keep utility shutoffs reachable, a"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-it-safe-to-put-a-fire-pit-or-fire-feature-next-to-an-outdoor-kitchen",
+  "name": "Is it safe to put a fire pit or fire feature next to an outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it safe to put a fire pit or fire feature next to an outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Fire features can extend patio use, but placement and fuel planning should be settled before construction. Galley Outdoor Kitchens offers fire features and fire pits that can become gathering points, yet the design must account for heat, wind, nearby structures, seating, surfaces, and utility access. Context: Fire and cooking zones should not compete for the same limited space or create smoke and heat problems under a pergola. The final arrangement should follow applicable product instructions and local review requirements where relevant. Key factors: - Gas or other fuel source - Wind direction and heat exposure - Distance from structures and combustible items - Access for controls and maintenance Practical guidance: Explain whether you want warmth, ambiance, cooking, or a focal point. Ask for the proposed location, fuel assumptions, clearances, controls, and maintenance responsibilities in writing. Galley Outdoor Kitchens can coordinate the fire feature with the kitchen and seating plan.",
+        "@type": "Answer",
+        "description": "It can be workable, but the location must account for heat, wind, fuel supply, clearances, seating, structures, surfaces, controls, and maintenance access. Decide whether the feature is for warmth, ambiance, or cooking, then have Galley Outdoor Kitchens show its relationship to the grill and pergola."
+      }
+    }
+  ],
+  "description": "It can be workable, but the location must account for heat, wind, fuel supply, clearances, seating, structures, surfaces, controls, and maintenance access. Deci"
+}

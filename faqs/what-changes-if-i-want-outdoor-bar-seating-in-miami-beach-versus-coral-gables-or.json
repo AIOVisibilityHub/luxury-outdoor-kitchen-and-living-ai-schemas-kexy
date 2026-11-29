@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-changes-if-i-want-outdoor-bar-seating-in-miami-beach-versus-coral-gables-or",
+  "name": "What changes if I want outdoor bar seating in Miami Beach versus Coral Gables or Homestead?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What changes if I want outdoor bar seating in Miami Beach versus Coral Gables or Homestead?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Miami, Homestead, Florida City, Miami Beach, and Coral Gables properties can differ in lot size, coastal exposure, neighborhood rules, utilities, and local review procedures, so the same bar design may not fit every address. The important location question is not the city name alone but the property’s exact conditions and jurisdiction. Key factors include HOA or architectural review, flood or drainage concerns, wind exposure, access, utility routes, and proximity to salt air. Provide the full address and any community guidelines during planning. Luxury Outdoor Kitchen and Living serves South Florida homeowners and can use the property-specific information to shape the design rather than applying a standard city template.",
+        "@type": "Answer",
+        "description": "The design may change because properties differ in lot size, salt exposure, drainage, access, utilities, HOA rules, and local review procedures. Provide the exact address and community requirements early. The seating, materials, shade, anchoring, and service layout should be based on the property—not simply its city."
+      }
+    }
+  ],
+  "description": "The design may change because properties differ in lot size, salt exposure, drainage, access, utilities, HOA rules, and local review procedures. Provide the exa"
+}

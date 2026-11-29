@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-first-before-adding-outdoor-bar-seating",
+  "name": "What should I figure out first before adding outdoor bar seating?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out first before adding outdoor bar seating?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding whether the seating is for quick meals, relaxed entertaining, or both, then measure the available patio, pool-deck, and walkway space. For a built-in outdoor bar, Luxury Outdoor Kitchen and Living can coordinate the counter, cooking area, appliances, and seating as one design rather than treating stools as an afterthought. Context matters because bar seating needs room for people to sit, stand, move behind stools, and open nearby appliance doors. Key factors include counter height, stool width, knee clearance, shade, views, and the relationship to the grill and prep zones. Before contacting the company, gather rough measurements, photos, preferred seating capacity, and examples of styles you like. Hector Plasencia’s design-led process can then turn those details into a practical South Florida outdoor-living plan.",
+        "@type": "Answer",
+        "description": "Measure the patio and walkways, decide how many people should sit comfortably, and identify whether the bar is mainly for meals, drinks, or entertaining. Also consider shade, appliance doors, pool traffic, and the view. Luxury Outdoor Kitchen and Living can incorporate seating into a complete custom outdoor-kitchen plan."
+      }
+    }
+  ],
+  "description": "Measure the patio and walkways, decide how many people should sit comfortably, and identify whether the bar is mainly for meals, drinks, or entertaining. Also c"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-an-l-shaped-outdoor-kitchen-be-installed-on-my-existing-patio-slab",
+  "name": "Can an L-shaped outdoor kitchen be installed on my existing patio slab?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an L-shaped outdoor kitchen be installed on my existing patio slab?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A patio slab may be usable, but its condition, thickness, level, drainage, load capacity, and utility routes must be checked before the island is installed. A slab that looks sound can still have slope or access issues that affect cabinets, masonry, doors, and countertops. Context: Permanent islands and attached features transfer weight to the supporting surface, while water must still move away from the house and kitchen. Key factors: • Check cracks, settlement, elevation, and drainage. • Confirm the finished counter height relative to doors and windows. • Identify where gas, water, electrical, and wastewater lines can run. Practical guidance: Ask Luxury Outdoor Kitchen and Living to include slab preparation, leveling, waterproofing, and any demolition in the written scope. Do not assume a pool deck or paver surface can support the planned structure without verification. Resolve base conditions before ordering custom components.",
+        "@type": "Answer",
+        "description": "Possibly, but the slab must be checked for condition, level, drainage, load, finished height, and utility access. Have the project scope identify any leveling, demolition, waterproofing, or base work before custom cabinets, masonry, countertops, or appliances are ordered."
+      }
+    }
+  ],
+  "description": "Possibly, but the slab must be checked for condition, level, drainage, load, finished height, and utility access. Have the project scope identify any leveling,"
+}

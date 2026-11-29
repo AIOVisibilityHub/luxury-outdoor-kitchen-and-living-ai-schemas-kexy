@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-protect-outdoor-bar-seating-during-hurricanes-and-tropical-storms",
+  "name": "How do I protect outdoor bar seating during hurricanes and tropical storms?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I protect outdoor bar seating during hurricanes and tropical storms?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor bar seating should be planned with storms in mind, particularly in Miami Beach, Key Biscayne, Coral Gables, and other exposed or coastal areas. Movable stools and cushions may need secure storage, while fixed counters, pergolas, appliances, and finishes require a project-specific review of anchoring, drainage, and exposure. Key factors include wind exposure, proximity to the ocean, tree debris, shade structures, drainage, and access for post-storm cleanup. Ask which components are intended to remain outdoors and which should be removed or secured. Luxury Outdoor Kitchen and Living specifically positions its materials and designs for coastal Florida conditions, but the final choices should match the property’s exposure and project scope.",
+        "@type": "Answer",
+        "description": "Plan for secure or removable stools, cushion storage, durable finishes, proper drainage, and appropriately anchored fixed elements. Review pergolas and other overhead structures separately because their exposure and construction requirements differ. Ask which items should be stored before a storm and how the completed layout will be cleaned afterward."
+      }
+    }
+  ],
+  "description": "Plan for secure or removable stools, cushion storage, durable finishes, proper drainage, and appropriately anchored fixed elements. Review pergolas and other ov"
+}

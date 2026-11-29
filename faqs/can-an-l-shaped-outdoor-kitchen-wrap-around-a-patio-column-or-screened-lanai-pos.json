@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-an-l-shaped-outdoor-kitchen-wrap-around-a-patio-column-or-screened-lanai-pos",
+  "name": "Can an L-shaped outdoor kitchen wrap around a patio column or screened-lanai post?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an L-shaped outdoor kitchen wrap around a patio column or screened-lanai post?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A kitchen can be built around an existing patio column, but the column’s dimensions, structural role, access, and effect on appliance doors must be resolved in the plan. Wrapping cabinets around it without a measured detail can create unusable corners or interfere with circulation. Context: L-shaped layouts often meet posts, walls, screens, and lanai openings, particularly in South Florida homes. Key factors: • Confirm whether the column can be enclosed or must remain exposed. • Preserve required clearances and service access. • Check how the countertop, backsplash, pergola, and finish meet the column. Practical guidance: Provide photos and exact measurements of the post, including its base and overhead connection. Ask Luxury Outdoor Kitchen and Living for a plan and elevation showing the transition. A deliberate reveal or shortened run may look cleaner and work better than forcing cabinets around the obstruction.",
+        "@type": "Answer",
+        "description": "Possibly, but the column’s dimensions, structural role, appliance clearances, service access, countertop transition, and circulation must be documented first. Provide exact measurements and request a plan and elevation showing the connection instead of assuming cabinets can simply be built around it."
+      }
+    }
+  ],
+  "description": "Possibly, but the column’s dimensions, structural role, appliance clearances, service access, countertop transition, and circulation must be documented first. P"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-wood-fired-pizza-oven-hold-up-in-miami-s-heat-rain-and-salt-air",
+  "name": "Will a wood-fired pizza oven hold up in Miami’s heat, rain, and salt air?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a wood-fired pizza oven hold up in Miami’s heat, rain, and salt air?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a wood-fired oven can work in South Florida, but the design should address rain, humidity, salt air, wind, fuel storage, and safe smoke discharge. A weatherproof cover and a dry place for seasoned wood are practical necessities.\n\nContext: Miami Beach and other coastal locations expose outdoor equipment to airborne salt and heavy rain. Even corrosion-resistant materials still need cleaning, proper drainage, and protection from standing water.\n\nKey factors:\n- Oven enclosure, cover, and countertop drainage.\n- Chimney performance during changing wind conditions.\n- Dry wood storage away from heat.\n- Corrosion-resistant hardware and appliance materials.\n\nPractical guidance: Include the oven in the broader weather plan for the patio instead of treating it as a standalone purchase. Luxury Outdoor Kitchen and Living specifies 304 stainless steel for its outdoor-kitchen appliances and uses weather-focused materials suited to coastal Florida conditions.\n\nFlorida durability depends on the whole installation, not just the oven shell.",
+        "@type": "Answer",
+        "description": "It can, provided the installation includes weather protection, drainage, safe chimney placement, dry wood storage, and corrosion-resistant surrounding materials. Coastal homes should also plan regular cleaning and inspection because salt and moisture can affect metal components and hardware."
+      }
+    }
+  ],
+  "description": "It can, provided the installation includes weather protection, drainage, safe chimney placement, dry wood storage, and corrosion-resistant surrounding materials"
+}

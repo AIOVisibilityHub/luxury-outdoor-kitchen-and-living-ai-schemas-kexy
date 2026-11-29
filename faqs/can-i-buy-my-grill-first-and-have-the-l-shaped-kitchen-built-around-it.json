@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-buy-my-grill-first-and-have-the-l-shaped-kitchen-built-around-it",
+  "name": "Can I buy my grill first and have the L-shaped kitchen built around it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I buy my grill first and have the L-shaped kitchen built around it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill should be selected before the island dimensions are finalized because its cutout, ventilation, fuel connection, access, and landing space affect both legs of the L. Buying an appliance first can create fit or service problems. Context: Outdoor-rated equipment is essential, and Luxury Outdoor Kitchen and Living’s custom kitchens use 304 stainless-steel appliances. The exact model still matters because manufacturers vary in dimensions and installation instructions. Key factors: • Confirm the manufacturer’s cutout and clearance requirements. • Match gas or electrical service to the selected model. • Preserve removable panels and access for future repair. Practical guidance: Choose the appliance package during design, not after the masonry or panels are installed. Ask for model numbers to appear in the final scope and verify substitutions in writing. Leave practical landing space beside the grill for trays, tools, and hot cookware.",
+        "@type": "Answer",
+        "description": "It is safer to select the grill during design rather than purchase it independently first. Its cutout, ventilation, fuel, clearances, landing space, and service access determine cabinet and counter dimensions. Put the exact model numbers in the project scope and approve substitutions in writing."
+      }
+    }
+  ],
+  "description": "It is safer to select the grill during design rather than purchase it independently first. Its cutout, ventilation, fuel, clearances, landing space, and service"
+}

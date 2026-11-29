@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-kind-of-wood-or-fuel-should-i-use-in-an-outdoor-pizza-oven",
+  "name": "What kind of wood or fuel should I use in an outdoor pizza oven?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What kind of wood or fuel should I use in an outdoor pizza oven?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wood-fired oven generally needs dry, untreated, properly seasoned firewood approved for the appliance; painted, treated, or contaminated wood should not be burned. Gas and pellet ovens require the specified fuel and compatible connections.\n\nContext: Fuel quality affects smoke, heat, flavor, ash, and residue. Storing wood too close to the oven creates a separate fire risk, while damp wood can make startup slower and produce more smoke.\n\nKey factors:\n- Fuel type permitted by the manufacturer.\n- Wood moisture and storage location.\n- Safe distance from the heat source.\n- Local smoke sensitivity and neighboring properties.\n\nPractical guidance: Design a ventilated, dry storage area that remains outside the oven’s required clearance zone. Ask the installation team where fuel, tools, extinguishing equipment, and hot ash will be handled after cooking.\n\nFuel storage is a design detail, not an afterthought.",
+        "@type": "Answer",
+        "description": "Use only the fuel specified by the oven manufacturer. Wood-fired units generally need dry, untreated, seasoned wood stored safely away from heat; gas and pellet models need their approved fuel and connections. Do not burn painted, treated, or contaminated wood."
+      }
+    }
+  ],
+  "description": "Use only the fuel specified by the oven manufacturer. Wood-fired units generally need dry, untreated, seasoned wood stored safely away from heat; gas and pellet"
+}

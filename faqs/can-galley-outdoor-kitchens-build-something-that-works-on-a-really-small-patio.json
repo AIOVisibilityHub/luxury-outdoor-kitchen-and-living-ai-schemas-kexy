@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-galley-outdoor-kitchens-build-something-that-works-on-a-really-small-patio",
+  "name": "Can Galley Outdoor Kitchens build something that works on a really small patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can Galley Outdoor Kitchens build something that works on a really small patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Galley Outdoor Kitchens can design a kitchen around a small patio, but the final layout depends on clearances, appliance dimensions, ventilation, access, and utility locations. A narrow run with a grill, work surface, and storage may be more practical than adding features that make the space difficult to use. Context: Miami Beach, Coral Gables, and older Miami properties may have compact yards or established landscaping that limit expansion. The design should preserve walking paths and access to the home. Key factors: - Patio width and door swings - Grill and refrigerator clearances - Seating versus prep space - Existing pool, landscaping, or walls Practical guidance: Measure the usable hardscape, not just the entire yard, and photograph utility connection points. Ask for two layouts if space is tight: one focused on cooking and one focused on entertaining. Galley Outdoor Kitchens can prioritize the features you use most.",
+        "@type": "Answer",
+        "description": "Possibly. A compact outdoor kitchen can use a straight run or focused grill station, but appliance clearances, utility access, doors, walkways, and seating must be checked first. Measure the usable patio and identify the features you use most before requesting a design."
+      }
+    }
+  ],
+  "description": "Possibly. A compact outdoor kitchen can use a straight run or focused grill station, but appliance clearances, utility access, doors, walkways, and seating must"
+}

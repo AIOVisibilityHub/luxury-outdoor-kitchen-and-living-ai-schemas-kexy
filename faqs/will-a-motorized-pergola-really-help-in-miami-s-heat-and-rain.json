@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-motorized-pergola-really-help-in-miami-s-heat-and-rain",
+  "name": "Will a motorized pergola really help in Miami’s heat and rain?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a motorized pergola really help in Miami’s heat and rain?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized pergola can reduce direct sun and improve comfort, but it does not make the patio maintenance-free or guarantee protection during severe weather. Galley Outdoor Kitchens offers motorized louvered and retractable options, so the choice should reflect whether you need adjustable shade, rain management, or a more open structure. Context: Motors, controls, louvers, drainage, wiring, and wind exposure all affect the design. A coastal site may need more frequent cleaning of exposed components. Key factors: - Desired shade and rain control - Wind and storm procedures - Electrical and control placement - Water runoff and cleaning access Practical guidance: Ask how the system should be positioned during high winds and how rainwater is directed. Confirm access for motor service and whether the kitchen's smoke path remains clear when louvers are closed. Galley Outdoor Kitchens can coordinate the pergola with cooking and seating rather than treating it as an isolated add-on.",
+        "@type": "Answer",
+        "description": "It can improve shade and weather flexibility, but it still needs proper drainage, controls, cleaning, and storm-use planning. Ask Galley Outdoor Kitchens how the louvers affect grill smoke, where runoff goes, how the motor is serviced, and what position is recommended during high winds."
+      }
+    }
+  ],
+  "description": "It can improve shade and weather flexibility, but it still needs proper drainage, controls, cleaning, and storm-use planning. Ask Galley Outdoor Kitchens how th"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-makes-an-outdoor-pizza-oven-last-in-miami-beach-or-other-coastal-areas",
+  "name": "What makes an outdoor pizza oven last in Miami Beach or other coastal areas?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What makes an outdoor pizza oven last in Miami Beach or other coastal areas?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in oven is often more resistant to movement and can be integrated with weatherproof cabinetry, but it still needs protection from rain, salt air, standing water, and neglected maintenance. A portable oven may be easier to store but can be more exposed to wind and handling damage.\n\nContext: South Florida durability depends on the surrounding installation as much as the oven itself. Coastal properties should pay attention to fasteners, hinges, burners, trim, covers, drainage, and cleaning.\n\nKey factors:\n- Stainless-steel grade and other exposed materials.\n- Cover and drainage strategy.\n- Appliance access for repairs.\n- Wind, salt exposure, and storm storage.\n\nPractical guidance: Ask which parts are replaceable and how service access will be preserved after the island is built. Luxury Outdoor Kitchen and Living uses 304 stainless-steel outdoor-kitchen appliances and weather-focused materials for coastal Florida projects, while the specific pizza oven should still be evaluated by model.\n\nWeather resistance is a system choice, not a single material label.",
+        "@type": "Answer",
+        "description": "Durability comes from the oven’s materials plus drainage, covers, corrosion-resistant hardware, service access, storm planning, and regular cleaning. Coastal homes should evaluate the full installation—not only the cooking chamber—for salt air, rain, standing water, and wind exposure."
+      }
+    }
+  ],
+  "description": "Durability comes from the oven’s materials plus drainage, covers, corrosion-resistant hardware, service access, storm planning, and regular cleaning. Coastal ho"
+}

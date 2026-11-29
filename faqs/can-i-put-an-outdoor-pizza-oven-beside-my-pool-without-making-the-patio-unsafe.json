@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-an-outdoor-pizza-oven-beside-my-pool-without-making-the-patio-unsafe",
+  "name": "Can I put an outdoor pizza oven beside my pool without making the patio unsafe?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put an outdoor pizza oven beside my pool without making the patio unsafe?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor pizza oven may be used near a pool, but it should be separated from wet traffic, splashing, slippery surfaces, and crowded walkways. The cooking zone needs a stable, noncombustible base and enough room for safe movement with hot tools.\n\nContext: Pool decks often combine bare feet, water, children, and guests, which increases the importance of clear circulation. A location that looks convenient from the patio may place the hot opening directly beside a busy path.\n\nKey factors:\n- Distance from the pool edge and splash zone.\n- Slip-resistant, level flooring.\n- Heat-safe landing space and tool storage.\n- Visibility without placing guests in front of the oven.\n\nPractical guidance: Mark the pool traffic path, seating, and service route before choosing the oven position. Luxury Outdoor Kitchen and Living can coordinate the cooking area with water features, fire features, shade, and entertaining zones so they do not compete for the same circulation space.\n\nPoolside convenience should not come at the expense of separation and footing.",
+        "@type": "Answer",
+        "description": "You can, if the oven sits on a stable, noncombustible base away from splash zones and busy walkways. Preserve slip-resistant footing, hot-tool landing space, fuel clearance, and a clear separation between swimmers, guests, and the oven opening."
+      }
+    }
+  ],
+  "description": "You can, if the oven sits on a stable, noncombustible base away from splash zones and busy walkways. Preserve slip-resistant footing, hot-tool landing space, fu"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-galley-outdoor-kitchens-fix-or-rebuild-an-outdoor-kitchen-left-unfinished-by",
+  "name": "Can Galley Outdoor Kitchens fix or rebuild an outdoor kitchen left unfinished by another contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can Galley Outdoor Kitchens fix or rebuild an outdoor kitchen left unfinished by another contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A prior contractor's poor work does not automatically prevent a new project, but the existing construction should be inspected before anything is covered, connected, or reused. Galley Outdoor Kitchens should know what was installed, what failed, and whether drawings, invoices, appliance manuals, or warranty information exist. Context: Hidden problems may include uneven foundations, blocked utilities, drainage issues, unsafe connections, or inadequate access for service. Reusing defective work can cost more than correcting it first. Key factors: - Condition of the slab and structure - Existing gas, electrical, water, and drainage - Moisture, corrosion, and settlement - Ownership of appliances and materials Practical guidance: Photograph defects and gather all prior documentation before the site visit. Ask for a written assessment distinguishing reusable, repairable, and replacement work. Galley Outdoor Kitchens can then price a clean correction plan instead of assuming the old installation is sound.",
+        "@type": "Answer",
+        "description": "It may be possible, but the existing slab, structure, utilities, drainage, appliances, and materials should be inspected first. Gather photos, invoices, plans, manuals, and warranty records. Request a written distinction between reusable, repairable, and replacement work before approving a rebuild."
+      }
+    }
+  ],
+  "description": "It may be possible, but the existing slab, structure, utilities, drainage, appliances, and materials should be inspected first. Gather photos, invoices, plans,"
+}

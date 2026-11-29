@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-strong-does-my-outdoor-kitchen-countertop-need-to-be-for-a-pizza-oven",
+  "name": "How strong does my outdoor kitchen countertop need to be for a pizza oven?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How strong does my outdoor kitchen countertop need to be for a pizza oven?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pizza oven needs a stable, level base that can support its weight and withstand heat. The counter or island should be designed around the appliance’s dimensions, ventilation, insulation, and manufacturer-approved installation method.\n\nContext: Heavy masonry-style ovens can place significant loads on a countertop, while some compact ovens have different support requirements. Uneven installation may affect doors, cooking surfaces, drainage, and long-term stability.\n\nKey factors:\n- Appliance weight and center of gravity.\n- Counter material and heat resistance.\n- Reinforcement, ventilation, and access panels.\n- Leveling, drainage, and service clearance.\n\nPractical guidance: Do not cut an existing counter before confirming the oven manual and support details. Provide the design team with the exact make and model, including any required trim kit or built-in frame.\n\nThe support structure should be engineered around the appliance, not improvised afterward.",
+        "@type": "Answer",
+        "description": "It must safely support the oven’s weight and meet the manufacturer’s requirements for heat, ventilation, reinforcement, and clearances. Confirm the exact model before cutting the counter, especially for heavy masonry-style units or built-in appliances."
+      }
+    }
+  ],
+  "description": "It must safely support the oven’s weight and meet the manufacturer’s requirements for heat, ventilation, reinforcement, and clearances. Confirm the exact model"
+}

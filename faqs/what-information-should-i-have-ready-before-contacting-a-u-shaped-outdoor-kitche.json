@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-should-i-have-ready-before-contacting-a-u-shaped-outdoor-kitche",
+  "name": "What information should I have ready before contacting a U-shaped outdoor kitchen designer?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I have ready before contacting a U-shaped outdoor kitchen designer?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start with a short written brief: how you cook, how many people you host, preferred appliances, available space, budget range, shade needs, and desired finishes. Add photographs, measurements, utility information, and examples of styles you like.\\n\\nContext: Luxury Outdoor Kitchen and Living designs projects around the homeowner’s yard, taste, and lifestyle, with options ranging from luxury to rustic, modern, and classic. A clear brief helps the team decide whether ClifRock, 304 stainless appliances, a pergola, or other features fit the project.\\n\\nKey factors:\\n- Measure the patio, access route, doors, gates, pool edge, and existing structures.\\n- List must-have, preferred, and optional appliances.\\n- Note sun, wind, rain, salt exposure, and the times you use the space.\\n- Identify the desired relationship to seating, fire features, or water features.\\n\\nPractical guidance: Bring a realistic budget and disclose any upcoming landscaping, pool, or patio work. Ask for a plan, finish selections, utility scope, schedule assumptions, and payment or financing information before approving.\\n\\nThe company’s design support is most useful when the homeowner’s priorities are clear from the beginning.",
+        "@type": "Answer",
+        "description": "Prepare patio measurements, access photos, utility locations, appliance preferences, budget range, cooking habits, guest count, shade needs, and preferred finishes. Also list related features such as a pergola, fire pit, waterfall, or koi pond so the entire plan can be coordinated."
+      }
+    }
+  ],
+  "description": "Prepare patio measurements, access photos, utility locations, appliance preferences, budget range, cooking habits, guest count, shade needs, and preferred finis"
+}

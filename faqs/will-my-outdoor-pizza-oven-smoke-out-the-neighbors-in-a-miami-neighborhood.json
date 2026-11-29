@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-my-outdoor-pizza-oven-smoke-out-the-neighbors-in-a-miami-neighborhood",
+  "name": "Will my outdoor pizza oven smoke out the neighbors in a Miami neighborhood?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will my outdoor pizza oven smoke out the neighbors in a Miami neighborhood?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor pizza oven is not automatically a problem for neighbors, but smoke, noise, glare, traffic, and late-night cooking can create friction. Wood-fired models require more attention to smoke direction and fuel quality than many gas models.\n\nContext: Dense areas such as Miami Beach, Coral Gables, Brickell, and Coconut Grove may place patios closer to neighboring homes, windows, balconies, or shared boundaries. The design should account for wind and where exhaust travels.\n\nKey factors:\n- Wood versus gas operation.\n- Chimney position and prevailing wind.\n- Distance from neighboring windows and seating.\n- Cooking hours and ash or fuel storage.\n\nPractical guidance: Discuss the oven’s location before construction and avoid placing the exhaust toward a neighbor’s outdoor area. For close-set properties, compare a lower-smoke operating option with a wood-fired setup based on the household’s priorities.\n\nConsider the surrounding homes as part of the site plan.",
+        "@type": "Answer",
+        "description": "It can create problems if the chimney, fuel, wind direction, or cooking hours are poorly planned. In dense neighborhoods, compare gas and wood options, position exhaust away from nearby windows and patios, and account for local property conditions before installation."
+      }
+    }
+  ],
+  "description": "It can create problems if the chimney, fuel, wind direction, or cooking hours are poorly planned. In dense neighborhoods, compare gas and wood options, position"
+}

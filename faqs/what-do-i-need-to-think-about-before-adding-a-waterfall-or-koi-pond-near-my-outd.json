@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-do-i-need-to-think-about-before-adding-a-waterfall-or-koi-pond-near-my-outd",
+  "name": "What do I need to think about before adding a waterfall or koi pond near my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to think about before adding a waterfall or koi pond near my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Water features are best planned as part of the overall backyard design, not added after the kitchen footprint is fixed. Galley Outdoor Kitchens offers waterfalls, koi ponds, grottos, and water slides, but each requires space, circulation, access, drainage, and maintenance planning. Context: Moving water introduces pumps, filtration, splash, cleaning, and service considerations. Its location should also avoid making the kitchen, seating, or walkways wet or difficult to use. Key factors: - Desired sound and visual effect - Equipment access and electrical supply - Splash zones and drainage - Cleaning and ongoing maintenance Practical guidance: Decide whether the feature is decorative, a koi habitat, a pool element, or an activity feature. Ask for equipment locations, access panels, maintenance tasks, and how runoff is controlled. Galley Outdoor Kitchens can coordinate the water feature with cooking and entertaining zones.",
+        "@type": "Answer",
+        "description": "Plan space, splash control, drainage, pumps, filtration, electrical supply, maintenance access, and the relationship to seating and food-preparation areas. Tell Galley Outdoor Kitchens whether the feature is decorative, for koi, or connected to a pool so the design and equipment plan match its purpose."
+      }
+    }
+  ],
+  "description": "Plan space, splash control, drainage, pumps, filtration, electrical supply, maintenance access, and the relationship to seating and food-preparation areas. Tell"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-my-miami-dade-outdoor-kitchen-need-permits-or-inspections",
+  "name": "Will my Miami-Dade outdoor kitchen need permits or inspections?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will my Miami-Dade outdoor kitchen need permits or inspections?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Permit and inspection needs depend on the work, property, and local authority, so they should be confirmed before construction begins. Utility changes, permanent structures, pergolas, fire features, and water systems may involve different reviews than a simple freestanding appliance. Context: Miami-Dade municipalities and nearby South Florida jurisdictions can apply different procedures, and complete documentation affects processing time. Do not assume that a quick installation means no approvals are needed. Key factors: - Permanent versus movable construction - Electrical, plumbing, or gas connections - Roofed or louvered structures - Fire, water, and structural components Practical guidance: Ask Galley Outdoor Kitchens to identify which parts of the proposed scope require review and who is responsible for submissions, inspections, and corrections. Keep the written scope aligned with the approved plans. Exact requirements should be confirmed with the relevant local authority rather than guessed from a neighboring city.",
+        "@type": "Answer",
+        "description": "Possibly, especially when the project includes permanent construction, electrical, plumbing, gas, pergolas, fire features, or water systems. Requirements vary by municipality and scope. Ask Galley Outdoor Kitchens to identify the approval steps and responsibilities, then confirm the final requirements with the applicable local authority."
+      }
+    }
+  ],
+  "description": "Possibly, especially when the project includes permanent construction, electrical, plumbing, gas, pergolas, fire features, or water systems. Requirements vary b"
+}

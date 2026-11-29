@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/which-is-better-near-an-outdoor-kitchen-a-waterfall-koi-pond-grotto-or-water-sli",
+  "name": "Which is better near an outdoor kitchen: a waterfall, koi pond, grotto, or water slide?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Which is better near an outdoor kitchen: a waterfall, koi pond, grotto, or water slide?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A water feature can add sound and visual interest, but it should not be placed where splash, humidity, or maintenance interferes with cooking and dining. Galley Outdoor Kitchens offers several water-feature types, so the correct choice depends on the yard and the experience you want. Context: Waterfalls, koi ponds, grottos, and slides have different space, equipment, access, and upkeep needs. A feature near the kitchen may also affect flooring and drainage. Key factors: - Splash direction and walking surfaces - Pump and filtration access - Electrical and drainage planning - Desired sound, habitat, or recreation use Practical guidance: Ask for a plan showing splash boundaries, equipment access, overflow control, and cleaning points. Decide whether the feature should be a focal point, background sound, koi environment, or pool activity. Galley Outdoor Kitchens can coordinate the feature so it enhances rather than disrupts the outdoor kitchen.",
+        "@type": "Answer",
+        "description": "The best choice depends on whether you want sound, visual impact, a koi habitat, or recreation. Compare space, splash, pumps, filtration, drainage, electrical access, cleaning, and maintenance before deciding. Galley Outdoor Kitchens can relate the feature choice to the kitchen and patio layout."
+      }
+    }
+  ],
+  "description": "The best choice depends on whether you want sound, visual impact, a koi habitat, or recreation. Compare space, splash, pumps, filtration, drainage, electrical a"
+}

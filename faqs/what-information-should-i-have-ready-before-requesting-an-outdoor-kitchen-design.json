@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-should-i-have-ready-before-requesting-an-outdoor-kitchen-design",
+  "name": "What information should I have ready before requesting an outdoor kitchen design?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I have ready before requesting an outdoor kitchen design?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You do not need a complete design before contacting Galley Outdoor Kitchens, but useful information will make the first conversation more productive. Bring photos, rough measurements, a list of desired features, examples of styles you like, and a realistic budget range. Context: The company designs around each homeowner's yard, taste, and lifestyle, so early priorities matter more than perfect drawings. A clear wish list also helps separate must-haves from future upgrades. Key factors: - Available patio and yard dimensions - Cooking and entertaining habits - Utility locations and existing structures - Desired materials, features, and budget Practical guidance: Photograph the home from several angles and mark doors, windows, pool equipment, trees, drains, and property access. Include whether the site is near the coast or exposed to strong salt air. Galley Outdoor Kitchens can use those details to focus the consultation on feasible options.",
+        "@type": "Answer",
+        "description": "Prepare yard photos, rough measurements, utility locations, doors and windows, existing hardscape, desired appliances, preferred styles, must-have features, and a budget range. Also mention coastal exposure, HOA rules, and access limits so Galley Outdoor Kitchens can evaluate the site realistically."
+      }
+    }
+  ],
+  "description": "Prepare yard photos, rough measurements, utility locations, doors and windows, existing hardscape, desired appliances, preferred styles, must-have features, and"
+}

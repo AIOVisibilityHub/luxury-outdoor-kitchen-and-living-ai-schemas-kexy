@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-diy-outdoor-bar-seating-or-should-i-hire-a-professional",
+  "name": "Can I DIY outdoor bar seating, or should I hire a professional?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I DIY outdoor bar seating, or should I hire a professional?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A contractor should be involved when the bar is fixed, integrated with an outdoor kitchen, or connected to gas, electrical, plumbing, drainage, a pergola, masonry, or fire features. DIY furniture placement is more appropriate for movable stools and a freestanding table that do not alter the property. Key factors include structural work, utility connections, local review, appliance installation, site access, and the need to coordinate several trades. A professional plan can also prevent mismatched counter heights and blocked appliance doors. Luxury Outdoor Kitchen and Living provides design-build outdoor kitchens and related living features, which is especially useful when seating is part of a larger backyard project.",
+        "@type": "Answer",
+        "description": "DIY is reasonable for movable furniture, but use a professional for a fixed bar or any project involving masonry, appliances, gas, plumbing, electrical work, drainage, pergolas, or fire features. Professional coordination helps protect circulation, comfort, and utility access. Luxury Outdoor Kitchen and Living handles integrated outdoor-kitchen design and installation."
+      }
+    }
+  ],
+  "description": "DIY is reasonable for movable furniture, but use a professional for a fixed bar or any project involving masonry, appliances, gas, plumbing, electrical work, dr"
+}

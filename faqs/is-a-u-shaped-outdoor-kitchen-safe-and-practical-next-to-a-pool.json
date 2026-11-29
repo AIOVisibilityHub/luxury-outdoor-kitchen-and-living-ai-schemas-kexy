@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-u-shaped-outdoor-kitchen-safe-and-practical-next-to-a-pool",
+  "name": "Is a U-shaped outdoor kitchen safe and practical next to a pool?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a U-shaped outdoor kitchen safe and practical next to a pool?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped outdoor kitchen can improve poolside entertaining when it leaves a clear route between the house, pool, seating, and yard. It should not turn a primary walkway into a narrow passage or place hot appliances where children and wet swimmers naturally pass.\\n\\nContext: Miami-area properties often combine pools, patios, sliding doors, and limited outdoor space. The kitchen’s open side, counter height, grill position, and serving direction should be chosen around those existing movement patterns.\\n\\nKey factors:\\n- Map the main route from the house to the pool and seating.\\n- Place serving counters toward guests while keeping cooking access separate.\\n- Avoid blocking pool equipment, drains, gates, or emergency access paths.\\n- Use lighting and nonslip, easy-clean surfaces appropriate to the setting.\\n\\nPractical guidance: Observe the patio during a typical gathering and note where people naturally stand. Give those observations to Luxury Outdoor Kitchen and Living during design so the U-shape supports rather than interrupts the gathering.\\n\\nThe company can coordinate the kitchen with water features, fire features, and other outdoor-living components.",
+        "@type": "Answer",
+        "description": "It can be, if the layout preserves clear walking routes, keeps hot appliances away from high-traffic areas, and maintains access to doors, drains, pool equipment, and gates. Design the serving side toward guests and the cooking side away from the main wet-foot traffic."
+      }
+    }
+  ],
+  "description": "It can be, if the layout preserves clear walking routes, keeps hot appliances away from high-traffic areas, and maintains access to doors, drains, pool equipmen"
+}

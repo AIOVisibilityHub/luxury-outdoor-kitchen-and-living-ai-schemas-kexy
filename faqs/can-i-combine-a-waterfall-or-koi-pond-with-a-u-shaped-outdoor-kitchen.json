@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-combine-a-waterfall-or-koi-pond-with-a-u-shaped-outdoor-kitchen",
+  "name": "Can I combine a waterfall or koi pond with a U-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I combine a waterfall or koi pond with a U-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but a water feature should be planned so splash, humidity, overflow, and service access do not compromise the kitchen. The best location depends on whether the feature is decorative, pool-connected, or intended as a major focal point.\\n\\nContext: Luxury Outdoor Kitchen and Living builds waterfalls, koi ponds, grottos, and water slides. A U-shaped kitchen already has several corners and service zones, so placing water too close to appliances, outlets, cabinets, or food preparation can create avoidable maintenance issues.\\n\\nKey factors:\\n- Direct splash and overflow away from counters, cabinets, and walkways.\\n- Preserve access to pumps, filters, drains, and electrical components.\\n- Coordinate sound, sightlines, lighting, and seating with the kitchen opening.\\n- Choose surfaces that can be cleaned without damaging finishes.\\n\\nPractical guidance: Mark the desired visual focal point and the location of existing drainage before design begins. Ask for a combined plan showing water movement, service access, and the kitchen’s work zones.\\n\\nThe company can coordinate water features with a custom kitchen and broader backyard retreat.",
+        "@type": "Answer",
+        "description": "Yes, if splash, overflow, drainage, electrical access, and equipment servicing are planned carefully. Keep water features away from food-preparation surfaces and appliance service zones, and show both systems on one coordinated outdoor-living plan."
+      }
+    }
+  ],
+  "description": "Yes, if splash, overflow, drainage, electrical access, and equipment servicing are planned carefully. Keep water features away from food-preparation surfaces an"
+}

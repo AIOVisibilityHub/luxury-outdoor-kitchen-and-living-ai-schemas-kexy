@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-can-i-tell-whether-an-outdoor-kitchen-contractor-s-past-work-is-actually-goo",
+  "name": "How can I tell whether an outdoor kitchen contractor’s past work is actually good?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether an outdoor kitchen contractor’s past work is actually good?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A completed outdoor kitchen should be evaluated by function and finish, not only by how it looks in photographs. Galley Outdoor Kitchens presents customer testimonials and describes a design-build process led by Hector Plasencia, so prospective clients should still request project-specific information. Context: A useful portfolio comparison shows similar climate exposure, footprint, finish, appliance complexity, and site constraints. Testimonials alone may not answer questions about maintenance or long-term performance. Key factors: - Similarity to your property's conditions - Quality of seams, corners, and appliance fit - Drainage and utility integration - Owner experience after installation Practical guidance: Ask to see examples resembling your desired style and scope, and request references where appropriate. During a visit, inspect finish consistency, access panels, countertop transitions, and how the kitchen connects to the patio. Galley Outdoor Kitchens can show how its design approach translates to different South Florida yards.",
+        "@type": "Answer",
+        "description": "Review projects with similar climate exposure, size, finish, appliances, and site constraints. Look closely at seams, corners, appliance fit, drainage, access panels, and utility integration—not just photos. Ask Galley Outdoor Kitchens for comparable examples and project-specific references where available."
+      }
+    }
+  ],
+  "description": "Review projects with similar climate exposure, size, finish, appliances, and site constraints. Look closely at seams, corners, appliance fit, drainage, access p"
+}

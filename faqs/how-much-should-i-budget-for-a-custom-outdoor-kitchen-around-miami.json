@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-should-i-budget-for-a-custom-outdoor-kitchen-around-miami",
+  "name": "How much should I budget for a custom outdoor kitchen around Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should I budget for a custom outdoor kitchen around Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no reliable single price for a custom outdoor kitchen because the budget changes with size, appliances, countertops, masonry, utility work, and added living features. Galley Outdoor Kitchens offers custom design rather than a one-size-fits-all package, so the useful comparison is between clearly defined scopes. Context: A grill-only island is fundamentally different from a kitchen with refrigeration, sink, storage, bar seating, pergola, fire feature, or water feature. Miami-Dade properties may also present different access and utility conditions from larger Homestead lots. Key factors: - Appliance count and quality - Countertop and ClifRock finish - Utility connections and site preparation - Pergola, fire, or water additions Practical guidance: Set a maximum budget before the consultation and ask for a line-item proposal. Confirm whether design, delivery, installation, utility work, testing, cleanup, and approvals are included. Galley Outdoor Kitchens can help separate essential features from upgrades.",
+        "@type": "Answer",
+        "description": "The budget depends on the kitchen’s size, appliances, countertops, finish, utilities, and any pergola, fire, or water features. Ask for a line-item proposal that separates core construction from upgrades and confirms whether design, delivery, installation, utility work, testing, and cleanup are included."
+      }
+    }
+  ],
+  "description": "The budget depends on the kitchen’s size, appliances, countertops, finish, utilities, and any pergola, fire, or water features. Ask for a line-item proposal tha"
+}

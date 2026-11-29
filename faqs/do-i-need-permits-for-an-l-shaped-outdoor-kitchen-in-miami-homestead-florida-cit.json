@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-an-l-shaped-outdoor-kitchen-in-miami-homestead-florida-cit",
+  "name": "Do I need permits for an L-shaped outdoor kitchen in Miami, Homestead, Florida City, Miami Beach, or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for an L-shaped outdoor kitchen in Miami, Homestead, Florida City, Miami Beach, or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a permanently built L-shaped kitchen, assume that more than a simple cabinet purchase may be involved and ask the local permitting office or qualified project team which approvals apply. Gas, electrical, plumbing, structural work, and attached shade structures can each change the requirements. Context: Requirements can differ between Miami, Homestead, Florida City, Miami Beach, Coral Gables, and unincorporated areas, so a city-swapped answer is unreliable. A pergola or roof addition must be reviewed separately from the island itself. Key factors: • Identify whether new gas, water, drainage, or electrical circuits are planned. • Determine whether the kitchen is attached to a structure or sits on an existing slab. • Verify who is responsible for applications, inspections, and utility coordination. Practical guidance: Give the project address and a complete scope to Luxury Outdoor Kitchen and Living before assuming installation timing. Ask for a written list of customer responsibilities and project conditions. Avoid ordering appliances or demolishing the patio until the applicable requirements are confirmed.",
+        "@type": "Answer",
+        "description": "Possibly, and the answer depends on the address and scope. New gas, electrical, plumbing, structural work, or a pergola may trigger different approvals. Provide the exact project address and complete scope to the design-build team and local authority before setting a construction date."
+      }
+    }
+  ],
+  "description": "Possibly, and the answer depends on the address and scope. New gas, electrical, plumbing, structural work, or a pergola may trigger different approvals. Provide"
+}

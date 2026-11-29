@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-a-previous-contractor-built-my-outdoor-kitchen-badly",
+  "name": "What should I do if a previous contractor built my outdoor kitchen badly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if a previous contractor built my outdoor kitchen badly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A previous contractor’s work should be evaluated before anything is covered, connected, or reused. Document the existing island, slab, wiring, plumbing, gas work, appliance cutouts, and drainage, then ask for a written determination of what can safely remain. Context: A bad prior experience often involves hidden utility defects, incorrect dimensions, water intrusion, or inaccessible service points. Key factors: • Photograph conditions before demolition. • Request testing of utilities and inspection of the base. • Separate correction work from the new L-shaped scope and pricing. Practical guidance: Share contracts, drawings, warranties, invoices, and photos if available, but do not rely on undocumented assumptions. Ask Luxury Outdoor Kitchen and Living to identify exclusions and unknown conditions in the proposal. Reusing sound work may save time, while rebuilding questionable sections can reduce future failures.",
+        "@type": "Answer",
+        "description": "Document the existing island, slab, utilities, appliance openings, drainage, and hidden access before changing anything. Ask for testing and a written assessment of what can be reused, what must be corrected, and how correction work differs from the new L-shaped kitchen scope."
+      }
+    }
+  ],
+  "description": "Document the existing island, slab, utilities, appliance openings, drainage, and hidden access before changing anything. Ask for testing and a written assessmen"
+}

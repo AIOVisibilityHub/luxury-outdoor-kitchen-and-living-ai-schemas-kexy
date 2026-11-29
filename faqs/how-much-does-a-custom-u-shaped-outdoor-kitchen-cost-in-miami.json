@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-custom-u-shaped-outdoor-kitchen-cost-in-miami",
+  "name": "How much does a custom U-shaped outdoor kitchen cost in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a custom U-shaped outdoor kitchen cost in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost cannot be determined responsibly from the U-shape alone. Price changes with the footprint, appliance package, countertop and masonry choices, utility work, site preparation, shade structure, fire or water features, and finish level.\\n\\nContext: A U-shaped design generally uses more cabinetry and countertop than a straight run, while its three-sided arrangement may reduce walking between stations. Luxury Outdoor Kitchen and Living offers custom design-build work and states that special financing is available, but the business profile does not provide a standard project price.\\n\\nKey factors:\\n- Separate base construction, appliances, finishes, utilities, and optional features.\\n- Identify whether the existing slab can support the planned installation.\\n- Compare identical appliance and material specifications between proposals.\\n- Ask how changes after approval affect the total.\\n\\nPractical guidance: Prepare a target budget, must-have list, and wish list before the design consultation. Request a written scope that identifies exclusions such as utility upgrades, permits, demolition, or drainage work when applicable.\\n\\nA detailed site-specific proposal is more reliable than an online average for a Miami-area property.",
+        "@type": "Answer",
+        "description": "There is no dependable single price because a U-shaped kitchen varies by size, appliances, masonry, countertops, utilities, site preparation, and add-ons. Ask for a site-specific written scope and separate the base kitchen from pergolas, fire features, water features, and utility work."
+      }
+    }
+  ],
+  "description": "There is no dependable single price because a U-shaped kitchen varies by size, appliances, masonry, countertops, utilities, site preparation, and add-ons. Ask f"
+}

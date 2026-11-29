@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-waterfall-or-koi-pond-be-combined-with-an-l-shaped-outdoor-kitchen",
+  "name": "Can a waterfall or koi pond be combined with an L-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a waterfall or koi pond be combined with an L-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A water feature can be part of the broader outdoor-living plan, but it should not compromise kitchen drainage, appliance access, electrical safety, or walkway width. Waterfalls, koi ponds, grottos, and slides require separate equipment and maintenance planning. Context: Luxury Outdoor Kitchen and Living lists these water features among its specialties, while an L-shaped kitchen already creates a defined corner and traffic pattern. Key factors: • Separate splash zones from countertops, outlets, refrigeration, and cooking surfaces. • Plan pumps, filtration, access panels, and service routes. • Account for sound, humidity, child safety, and routine cleaning. Practical guidance: Show the kitchen and water feature together on one site plan rather than designing them independently. Ask what access is needed to maintain pumps and filters without dismantling the kitchen. Keep the entertaining route clear between the house, kitchen, pool, and seating.",
+        "@type": "Answer",
+        "description": "Yes, but keep splash, pumps, filtration, outlets, appliance openings, and service access coordinated. Luxury Outdoor Kitchen and Living builds waterfalls and koi ponds as well as custom kitchens. Use one site plan to protect walkways, drainage, equipment access, and the kitchen’s working area."
+      }
+    }
+  ],
+  "description": "Yes, but keep splash, pumps, filtration, outlets, appliance openings, and service access coordinated. Luxury Outdoor Kitchen and Living builds waterfalls and ko"
+}

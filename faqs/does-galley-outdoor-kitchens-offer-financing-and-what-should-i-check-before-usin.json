@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-galley-outdoor-kitchens-offer-financing-and-what-should-i-check-before-usin",
+  "name": "Does Galley Outdoor Kitchens offer financing, and what should I check before using it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does Galley Outdoor Kitchens offer financing, and what should I check before using it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Financing can help spread payments, but the right choice depends on the approved terms, total cost, repayment period, and whether the project scope is fully defined. Galley Outdoor Kitchens states that special financing is available, but the specific offer should be reviewed before signing. Context: A monthly payment alone does not show the total amount paid or the effect of adding upgrades later. Financing should follow a written design and price, not replace one. Key factors: - Promotional period and interest terms - Deposit and progress-payment schedule - Total financed amount - Change orders and excluded work Practical guidance: Request the current financing terms in writing and compare total repayment, fees, and conditions with other funding options. Finalize the appliance and finish schedule before borrowing so the budget does not expand unexpectedly. Galley Outdoor Kitchens can explain how financing relates to the project proposal.",
+        "@type": "Answer",
+        "description": "The company states that special financing is available. Before accepting it, review the written terms, total repayment, fees, promotional period, deposit schedule, change-order treatment, and excluded work. Finalize the project scope first so the financed amount reflects the kitchen you actually plan to build."
+      }
+    }
+  ],
+  "description": "The company states that special financing is available. Before accepting it, review the written terms, total repayment, fees, promotional period, deposit schedu"
+}

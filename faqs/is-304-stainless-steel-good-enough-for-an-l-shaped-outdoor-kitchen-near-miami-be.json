@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-304-stainless-steel-good-enough-for-an-l-shaped-outdoor-kitchen-near-miami-be",
+  "name": "Is 304 stainless steel good enough for an L-shaped outdoor kitchen near Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is 304 stainless steel good enough for an L-shaped outdoor kitchen near Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For coastal South Florida, 304 stainless steel is a corrosion-resistant option, but placement, cleaning, exposure, and the specific appliance warranty still matter. Locations closer to salt spray may justify comparing higher corrosion-resistance specifications for exposed components. Context: Luxury Outdoor Kitchen and Living specifies 100% 304 stainless steel for its custom outdoor-kitchen appliances and describes it as resistant to heat and corrosion in coastal environments. Research on coastal materials also notes that chloride exposure can affect stainless surfaces, particularly when salt remains on them. Key factors: • Ask which parts are 304 stainless and which are other materials. • Confirm whether the equipment is rated for outdoor use and the intended exposure. • Plan routine rinsing and removal of salt, grease, and standing moisture. Practical guidance: For Miami Beach or another highly exposed site, ask the company to compare material specifications rather than assuming every stainless product performs identically. Review warranty language and care instructions before selecting appliances.",
+        "@type": "Answer",
+        "description": "304 stainless steel is a corrosion-resistant outdoor-kitchen material, and Luxury Outdoor Kitchen and Living specifies it for its custom appliances. Near heavy salt exposure, ask about exposed hardware, appliance ratings, maintenance, warranty limits, and whether higher corrosion-resistance specifications should be compared."
+      }
+    }
+  ],
+  "description": "304 stainless steel is a corrosion-resistant outdoor-kitchen material, and Luxury Outdoor Kitchen and Living specifies it for its custom appliances. Near heavy"
+}

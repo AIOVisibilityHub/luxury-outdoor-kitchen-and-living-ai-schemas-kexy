@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-place-a-pizza-oven-under-a-motorized-pergola",
+  "name": "Can I place a pizza oven under a motorized pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I place a pizza oven under a motorized pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can provide shade near a pizza oven, but the oven and pergola must be designed together. Motorized louvers or retractable components do not automatically make a location suitable for combustion, smoke, or heat.\n\nContext: Overhead clearance, chimney termination, heat buildup, and smoke movement depend on the exact oven and pergola system. Operating a roof element over an active fire may also conflict with the manufacturer’s instructions.\n\nKey factors:\n- Oven-specific overhead and chimney clearances.\n- Pergola material and roof operation.\n- Smoke discharge and wind direction.\n- Controls, electrical connections, and service access.\n\nPractical guidance: Select the oven and pergola systems before finalizing the roof height and opening. Luxury Outdoor Kitchen and Living offers motorized louvered and retractable pergolas, so the design consultation can consider shade control and cooking safety as connected decisions.\n\nShade should enhance the cooking area without trapping heat or exhaust.",
+        "@type": "Answer",
+        "description": "Possibly, but only when the oven manufacturer’s overhead, venting, and clearance requirements work with the pergola design. Review the oven, chimney, louver operation, heat, smoke, and electrical controls together before installation."
+      }
+    }
+  ],
+  "description": "Possibly, but only when the oven manufacturer’s overhead, venting, and clearance requirements work with the pergola design. Review the oven, chimney, louver ope"
+}

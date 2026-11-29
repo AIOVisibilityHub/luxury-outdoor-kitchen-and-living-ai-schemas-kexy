@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-countertop-pizza-oven-better-than-a-built-in-one-for-my-patio",
+  "name": "Is a countertop pizza oven better than a built-in one for my patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a countertop pizza oven better than a built-in one for my patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A movable countertop oven generally costs less and offers flexibility, while a built-in oven creates a cleaner, integrated kitchen but requires more planning and installation. The better choice depends on whether the patio is temporary, finished, or intended as a permanent entertaining area.\n\nContext: Built-in work can involve a reinforced base, countertop opening, clearances, utility connections, and chimney planning. A portable unit may avoid some construction but can still need a safe, noncombustible location and weather protection.\n\nKey factors:\n- Budget and permanence of the outdoor kitchen.\n- Available counter support and working space.\n- Storage, cover, and protection between uses.\n- Fuel source and access to utilities.\n\nPractical guidance: If the kitchen is being designed from scratch, select the appliance before the countertop is fabricated. If the patio is still evolving, a temporary setup may let the household test the cooking routine before committing to masonry or cabinetry.\n\nThe installation format should match the stage of the outdoor project.",
+        "@type": "Answer",
+        "description": "A countertop oven usually offers lower commitment and easier relocation; a built-in oven provides a more integrated appearance and can be designed into the complete kitchen. Compare support, clearances, fuel, storage, weather protection, service access, and future remodeling before deciding."
+      }
+    }
+  ],
+  "description": "A countertop oven usually offers lower commitment and easier relocation; a built-in oven provides a more integrated appearance and can be designed into the comp"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-first-if-i-want-an-l-shaped-outdoor-kitchen-but-have-no-idea-wh",
+  "name": "What should I do first if I want an L-shaped outdoor kitchen but have no idea where to start?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if I want an L-shaped outdoor kitchen but have no idea where to start?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by measuring the proposed area and identifying every fixed feature, including doors, windows, columns, pool edges, drains, meters, and existing outlets. Then list the appliances and activities you want the kitchen to support. Context: L-shaped plans work best when the corner is intentional rather than forced around an obstruction. Luxury Outdoor Kitchen and Living begins with design discussions and develops a plan around the homeowner’s yard, taste, and lifestyle. Key factors: • Record length, depth, and ceiling height at several points. • Photograph access routes and existing utility connections. • Separate cooking, preparation, cleanup, serving, and seating needs. Practical guidance: Make a simple sketch and mark the grill, refrigerator, sink, storage, and serving side before requesting a proposal. Ask how the design will handle drainage, weather exposure, appliance ventilation, and future maintenance. Early planning reduces expensive changes after the island is built.",
+        "@type": "Answer",
+        "description": "Measure the patio, photograph fixed features, mark utilities, and list the appliances and activities you want. A useful first sketch shows the grill, refrigerator, sink, storage, seating, walkways, and serving area so a designer can test whether the L shape truly fits."
+      }
+    }
+  ],
+  "description": "Measure the patio, photograph fixed features, mark utilities, and list the appliances and activities you want. A useful first sketch shows the grill, refrigerat"
+}

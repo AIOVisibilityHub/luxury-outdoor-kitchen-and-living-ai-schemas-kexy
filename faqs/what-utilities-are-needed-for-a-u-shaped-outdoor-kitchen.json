@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-utilities-are-needed-for-a-u-shaped-outdoor-kitchen",
+  "name": "What utilities are needed for a U-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What utilities are needed for a U-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding whether the kitchen will use propane, natural gas, electricity, or a combination, then identify the existing service locations and the appliance requirements. Utility routing should be settled before cabinets, counters, masonry, or a pergola are finalized.\\n\\nContext: A U-shape can place appliances on three sides, which may increase the distance between connection points and complicate access to shutoffs or service panels. The actual requirements depend on the selected equipment and the property’s existing infrastructure.\\n\\nKey factors:\\n- List the required gas, electrical, water, and drainage connections.\\n- Keep shutoffs accessible after the kitchen is finished.\\n- Avoid routing utilities where future cabinet or slab work could damage them.\\n- Confirm whether the existing patio and service capacity are adequate.\\n\\nPractical guidance: Provide recent utility information, photos of the patio, and the preferred appliance list during design. Ask for the utility scope and any owner-provided work to be clearly identified in the proposal.\\n\\nLuxury Outdoor Kitchen and Living can plan custom kitchen elements around the site rather than treating utilities as an afterthought.",
+        "@type": "Answer",
+        "description": "Depending on the appliances, you may need gas, electricity, water, drainage, lighting, and an accessible shutoff plan. Confirm utility locations and service capacity before construction because a three-sided layout can make routing and future service more complicated."
+      }
+    }
+  ],
+  "description": "Depending on the appliances, you may need gas, electricity, water, drainage, lighting, and an accessible shutoff plan. Confirm utility locations and service cap"
+}

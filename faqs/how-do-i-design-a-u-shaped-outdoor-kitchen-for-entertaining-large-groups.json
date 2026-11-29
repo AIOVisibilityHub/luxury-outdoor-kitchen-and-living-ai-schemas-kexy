@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-design-a-u-shaped-outdoor-kitchen-for-entertaining-large-groups",
+  "name": "How do I design a U-shaped outdoor kitchen for entertaining large groups?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I design a U-shaped outdoor kitchen for entertaining large groups?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped kitchen can serve as an outdoor entertaining area, but it should not be designed solely around a large grill. Plan for preparation, refrigeration, serving, waste, seating, lighting, and a clear route through the patio.\\n\\nContext: The three-sided arrangement can create a natural service boundary, with the open side facing dining or pool seating. A raised counter may separate guests from cooking while keeping food and drinks close, but excessive cabinetry can reduce openness.\\n\\nKey factors:\\n- Choose the main guest-facing direction before placing appliances.\\n- Add landing space for trays, platters, and drinks.\\n- Consider a refrigerator or ice storage near the serving side.\\n- Coordinate shade, lighting, and fire or water features with the gathering area.\\n\\nPractical guidance: List the number of guests, typical menu, and preferred seating style. Share those details with the design team so the kitchen supports the way the patio is actually used.\\n\\nLuxury Outdoor Kitchen and Living can combine cooking infrastructure with broader outdoor-living features.",
+        "@type": "Answer",
+        "description": "Place the open side toward guests, reserve generous prep and serving space, and keep refrigeration, drinks, and waste handling convenient. Coordinate seating, shade, lighting, and any fire or water feature so guests do not block the cooking and service zones."
+      }
+    }
+  ],
+  "description": "Place the open side toward guests, reserve generous prep and serving space, and keep refrigeration, drinks, and waste handling convenient. Coordinate seating, s"
+}

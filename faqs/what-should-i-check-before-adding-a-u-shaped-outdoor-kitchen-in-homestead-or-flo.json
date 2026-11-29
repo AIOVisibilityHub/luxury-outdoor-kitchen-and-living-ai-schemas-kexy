@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-check-before-adding-a-u-shaped-outdoor-kitchen-in-homestead-or-flo",
+  "name": "What should I check before adding a U-shaped outdoor kitchen in Homestead or Florida City?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I check before adding a U-shaped outdoor kitchen in Homestead or Florida City?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For an existing home in Homestead, Florida City, or another South Florida community, begin with a site review that considers the patio, access, utilities, drainage, trees, pool, and proposed features. Do not assume a prefabricated island will fit or perform well on the existing surface.\\n\\nContext: Larger lots may offer more room for a U-shape, but soil, irrigation, landscaping, detached structures, and long utility runs can affect the plan. Coastal exposure, heavy rain, and storm preparation remain relevant even farther inland.\\n\\nKey factors:\\n- Document the property with measurements and wide-angle photos.\\n- Identify irrigation, pool, septic, drainage, and utility routes before excavation or anchoring.\\n- Decide whether the kitchen belongs near the house, pool, or entertainment area.\\n- Ask about access for materials and protection of existing landscaping.\\n\\nPractical guidance: Provide a property sketch and a list of planned appliances before the consultation. Request that site assumptions and any required preparation be included in the scope.\\n\\nLuxury Outdoor Kitchen and Living can plan a custom U-shaped kitchen around the existing backyard rather than a generic footprint.",
+        "@type": "Answer",
+        "description": "Check the patio or slab, drainage, irrigation, pool and utility lines, trees, access, and the distance from the house or entertaining area. Share measurements and photos before design so the kitchen can be fitted to the actual property and site conditions."
+      }
+    }
+  ],
+  "description": "Check the patio or slab, drainage, irrigation, pool and utility lines, trees, access, and the distance from the house or entertaining area. Share measurements a"
+}

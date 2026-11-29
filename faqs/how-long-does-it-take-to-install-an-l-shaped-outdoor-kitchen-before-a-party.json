@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-an-l-shaped-outdoor-kitchen-before-a-party",
+  "name": "How long does it take to install an L-shaped outdoor kitchen before a party?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install an L-shaped outdoor kitchen before a party?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Installation may be quick once the design, materials, appliances, site, and utility work are ready, but the full schedule can be longer if approvals, fabrication, demolition, weather, or inspections are involved. Luxury Outdoor Kitchen and Living says projects are typically installed in one to two days and that a finished backyard may be ready in less than a week. Context: Those statements should be treated as typical examples, not a guarantee for every L-shaped kitchen. Key factors: • Confirm whether the slab, utilities, appliances, and access are ready. • Ask whether pergolas, water features, fire features, and custom finishes follow a separate sequence. • Identify weather and inspection contingencies. Practical guidance: Request a milestone schedule with design approval, material delivery, installation, testing, and final cleanup. Ask what could delay the start and who communicates changes. Do not schedule a major event until the project team confirms completion and usable appliance operation.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days, with a finished backyard potentially ready in less than a week. Your schedule may change with design complexity, utilities, approvals, custom materials, weather, inspections, pergolas, or water and fire features."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days, with a finished backyard potentially ready in less than a week."
+}

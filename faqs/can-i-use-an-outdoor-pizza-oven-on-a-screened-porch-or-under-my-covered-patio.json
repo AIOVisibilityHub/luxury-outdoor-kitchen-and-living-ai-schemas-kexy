@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-use-an-outdoor-pizza-oven-on-a-screened-porch-or-under-my-covered-patio",
+  "name": "Can I use an outdoor pizza oven on a screened porch or under my covered patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use an outdoor pizza oven on a screened porch or under my covered patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Keep an outdoor pizza oven outside in an open, properly ventilated area unless the specific appliance is explicitly rated and installed for indoor use. A garage, enclosed porch, tent, or screened room may not provide adequate protection from combustion gases.\n\nContext: Wood, pellet, and gas combustion can produce carbon monoxide and smoke. Screens may reduce airflow, and a roof can trap heat or exhaust depending on the layout.\n\nKey factors:\n- The appliance’s outdoor-use rating.\n- Open-air ventilation and chimney design.\n- Nearby doors, windows, vents, and air intakes.\n- Clearance from combustible walls and roof materials.\n\nPractical guidance: Keep the oven away from enclosed structures and follow the manufacturer’s instructions rather than improvising a hood or vent. For a covered outdoor kitchen, have the entire oven-and-roof arrangement reviewed as one design.\n\nAn attractive enclosure is not automatically a safe cooking location.",
+        "@type": "Answer",
+        "description": "Only if the appliance manufacturer permits that setting and the design provides the required clearances, ventilation, and chimney arrangement. Do not use a fuel-burning outdoor oven in a garage, enclosed porch, tent, or other poorly ventilated space."
+      }
+    }
+  ],
+  "description": "Only if the appliance manufacturer permits that setting and the design provides the required clearances, ventilation, and chimney arrangement. Do not use a fuel"
+}

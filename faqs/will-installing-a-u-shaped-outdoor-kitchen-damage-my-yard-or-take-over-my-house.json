@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-installing-a-u-shaped-outdoor-kitchen-damage-my-yard-or-take-over-my-house",
+  "name": "Will installing a U-shaped outdoor kitchen damage my yard or take over my house for weeks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will installing a U-shaped outdoor kitchen damage my yard or take over my house for weeks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped outdoor kitchen can be installed with relatively little disruption when the project is designed for efficient access and does not require major demolition or utility reconstruction. The amount of disruption still depends on the property and the chosen scope.\\n\\nContext: Luxury Outdoor Kitchen and Living says its installations generally use no heavy equipment and are typically completed in one to two days. Tight gates, stairs, fragile landscaping, occupied homes, slab repairs, and additional outdoor features can change the preparation required.\\n\\nKey factors:\\n- Measure gate widths and identify the path from delivery area to patio.\\n- Protect pool surfaces, landscaping, doors, and finished flooring.\\n- Confirm where materials, packaging, and removed items will be staged.\\n- Ask whether gas, water, or electrical service must be temporarily interrupted.\\n\\nPractical guidance: Send access photos from the street, driveway, gate, and patio before the site visit. Remove fragile items and secure pets and children during active installation.\\n\\nA clear access plan helps the company preserve its low-disruption installation approach.",
+        "@type": "Answer",
+        "description": "The company says its typical installation uses no heavy equipment and takes one to two days, but site access, demolition, slab work, utilities, weather, and added features can affect disruption. Share gate, driveway, landscaping, and patio photos before scheduling."
+      }
+    }
+  ],
+  "description": "The company says its typical installation uses no heavy equipment and takes one to two days, but site access, demolition, slab work, utilities, weather, and add"
+}

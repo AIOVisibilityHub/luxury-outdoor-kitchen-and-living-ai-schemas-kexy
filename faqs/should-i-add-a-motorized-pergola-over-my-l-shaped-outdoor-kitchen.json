@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-add-a-motorized-pergola-over-my-l-shaped-outdoor-kitchen",
+  "name": "Should I add a motorized pergola over my L-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I add a motorized pergola over my L-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can make the L-shaped kitchen more usable by adding adjustable shade, but it also introduces structure, drainage, controls, maintenance, and storm-preparation considerations. It should be designed with the kitchen rather than attached afterward. Context: Luxury Outdoor Kitchen and Living installs motorized louvered and retractable pergolas, which can help define an outdoor living area. The correct size and position depend on grill smoke, house openings, pool views, furniture, and wind exposure. Key factors: • Coordinate posts with both kitchen legs and walkways. • Confirm louver operation, water discharge, power, and maintenance access. • Ask how the system should be positioned before severe weather. Practical guidance: Review a combined plan showing the island, pergola posts, opening direction, lighting, and furniture. Confirm the scope includes controls and any required structural review. A smaller pergola placed correctly may perform better than one that crowds the kitchen or blocks airflow.",
+        "@type": "Answer",
+        "description": "A motorized pergola can improve shade and define the outdoor room, but it must be coordinated with grill smoke, airflow, posts, drainage, power, furniture, and storm preparation. Luxury Outdoor Kitchen and Living installs motorized pergolas; review the combined kitchen-and-pergola plan before approval."
+      }
+    }
+  ],
+  "description": "A motorized pergola can improve shade and define the outdoor room, but it must be coordinated with grill smoke, airflow, posts, drainage, power, furniture, and"
+}

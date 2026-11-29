@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-fast-can-my-outdoor-kitchen-actually-be-installed-in-south-florida",
+  "name": "How fast can my outdoor kitchen actually be installed in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How fast can my outdoor kitchen actually be installed in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A project may be installed quickly once the design, materials, appliances, utilities, and required approvals are ready, but the overall schedule depends on scope and site conditions. Galley Outdoor Kitchens says typical installations take 1–2 days and that a finished backyard may be ready in less than a week. Context: Those statements should be treated as planning guidance, not a promise for every kitchen, pergola, water feature, or fire feature. Custom fabrication, utility work, inspections, weather, material availability, and site access can extend the schedule. Key factors: - Kitchen size and masonry finish - Appliance availability - Electrical, plumbing, or gas work - Added pergolas, water, or fire features Practical guidance: Request a written timeline with design, ordering, installation, testing, cleanup, and any approval steps separated. Ask what could delay the work and which decisions must be finalized before ordering. Galley Outdoor Kitchens can give a more useful estimate after reviewing the complete scope.",
+        "@type": "Answer",
+        "description": "Galley Outdoor Kitchens says typical installations take 1–2 days, with a finished backyard potentially ready in less than a week. Your actual schedule may change with custom finishes, appliances, utility work, approvals, weather, pergolas, water features, or fire features, so request a written project timeline."
+      }
+    }
+  ],
+  "description": "Galley Outdoor Kitchens says typical installations take 1–2 days, with a finished backyard potentially ready in less than a week. Your actual schedule may chang"
+}

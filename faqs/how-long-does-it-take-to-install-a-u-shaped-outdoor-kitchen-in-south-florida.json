@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-u-shaped-outdoor-kitchen-in-south-florida",
+  "name": "How long does it take to install a U-shaped outdoor kitchen in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a U-shaped outdoor kitchen in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped kitchen can be completed quickly when the design, materials, appliances, site, and utility work are ready, but the total project schedule depends on more than installation days. Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days, with a finished backyard potentially ready in less than a week.\\n\\nContext: Custom layouts may require design approval, material ordering, utility coordination, site preparation, inspections where applicable, and delivery scheduling. A pergola, water feature, fire feature, or difficult access can add steps.\\n\\nKey factors:\\n- Confirm whether appliances and finish materials are in stock.\\n- Ask which work occurs before the installation crew arrives.\\n- Identify weather, access, utility, and inspection dependencies.\\n- Clarify when the project is considered complete.\\n\\nPractical guidance: Request a written sequence with design approval, ordering, site preparation, installation, testing, and final walkthrough. Avoid scheduling a party until appliance operation and any outstanding work are confirmed.\\n\\nThe company’s low-disruption installation approach may suit homeowners who want a faster backyard transformation, subject to site conditions.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says its installations are typically completed in one to two days, with a finished backyard potentially ready in less than a week. The overall schedule can change with design approvals, material availability, utility work, weather, access, and added pergola or water features."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says its installations are typically completed in one to two days, with a finished backyard potentially ready in less than a w"
+}

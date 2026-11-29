@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-my-outdoor-pizza-oven-need-a-chimney-or-special-venting",
+  "name": "Does my outdoor pizza oven need a chimney or special venting?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does my outdoor pizza oven need a chimney or special venting?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A chimney may be necessary for wood, pellet, and some gas pizza ovens, but the required design varies by appliance. The chimney must discharge smoke and combustion products safely while meeting the manufacturer’s height, clearance, and termination requirements.\n\nContext: A roof, pergola, wall, window, or neighboring property can change the best route. Wind can also push smoke toward seating areas or the home even when the oven is otherwise correctly installed.\n\nKey factors:\n- Oven fuel and factory venting requirements.\n- Roof and overhead structure location.\n- Windows, doors, HVAC intakes, and property boundaries.\n- Cleanout and future service access.\n\nPractical guidance: Include chimney routing in the first site plan, not after the counter and pergola are complete. Share roof heights, openings, and the selected appliance manual so the design can address smoke and heat together.\n\nVenting should be planned before construction locks in the footprint.",
+        "@type": "Answer",
+        "description": "Many wood, pellet, and some gas ovens require model-specific venting, while others have different exhaust arrangements. Review the installation manual and plan the route around roofs, pergolas, windows, HVAC intakes, walls, wind, and future maintenance access."
+      }
+    }
+  ],
+  "description": "Many wood, pellet, and some gas ovens require model-specific venting, while others have different exhaust arrangements. Review the installation manual and plan"
+}

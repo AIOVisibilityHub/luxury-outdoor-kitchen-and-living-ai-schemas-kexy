@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-my-existing-patio-support-a-built-in-outdoor-pizza-oven",
+  "name": "Can my existing patio support a built-in outdoor pizza oven?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can my existing patio support a built-in outdoor pizza oven?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume an existing patio can support a built-in pizza oven without inspection. The base, slab, countertop, drainage, clearances, utility routes, and access path all need to suit the selected appliance.\n\nContext: Existing patios may have hidden utilities, limited reinforcement, uneven surfaces, water-management issues, or narrow access. A heavy oven can also change loads on a counter or island that was designed for lighter equipment.\n\nKey factors:\n- Slab and counter condition.\n- Appliance weight and heat requirements.\n- Drainage and standing-water risk.\n- Access for delivery, installation, repairs, and replacement.\n\nPractical guidance: Provide measurements, photos, and any prior patio or utility plans before receiving a final recommendation. A site review can identify whether the oven belongs on the existing surface, a new island, or a separate supported base.\n\nExisting construction should be verified before it becomes the foundation of the new design.",
+        "@type": "Answer",
+        "description": "Maybe, but the patio, slab, counter, drainage, access, and utility routes must be checked against the oven’s weight and installation requirements. Share photos, measurements, and existing plans before choosing a built-in model or cutting the counter."
+      }
+    }
+  ],
+  "description": "Maybe, but the patio, slab, counter, drainage, access, and utility routes must be checked against the oven’s weight and installation requirements. Share photos,"
+}

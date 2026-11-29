@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/when-is-a-u-shaped-outdoor-kitchen-a-bad-choice",
+  "name": "When is a U-shaped outdoor kitchen a bad choice?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is a U-shaped outdoor kitchen a bad choice?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should be cautious about a U-shaped design if it blocks a required walkway, crowds the patio, conflicts with a pool or door, lacks utility access, or leaves no practical service route. The issue is not the shape itself but whether the layout fits the property and lifestyle.\\n\\nContext: A U-shape concentrates useful work areas but uses space on three sides. In compact Miami-area yards, that can reduce openness or make appliance doors, stools, and guests compete for the same aisle.\\n\\nKey factors:\\n- Check the opening and aisle with all doors and lids shown open.\\n- Confirm access to utilities, drains, gates, pool equipment, and walls.\\n- Consider maintenance access behind or beneath appliances.\\n- Compare a partial U, peninsula, L-shape, or straight run before deciding.\\n\\nPractical guidance: Tape the full footprint on the ground and test a normal cooking routine. Ask the design team to explain what would be gained and lost with each alternative.\\n\\nLuxury Outdoor Kitchen and Living can adapt the design to the yard rather than insisting on one layout.",
+        "@type": "Answer",
+        "description": "It may be a poor choice when the patio is narrow, traffic is heavy, appliance doors conflict, maintenance access is limited, or the three sides consume too much open space. Test a taped layout and compare a partial U, L-shape, or straight run."
+      }
+    }
+  ],
+  "description": "It may be a poor choice when the patio is narrow, traffic is heavy, appliance doors conflict, maintenance access is limited, or the three sides consume too much"
+}

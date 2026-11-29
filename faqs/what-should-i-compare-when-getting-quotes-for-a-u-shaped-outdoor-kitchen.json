@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-compare-when-getting-quotes-for-a-u-shaped-outdoor-kitchen",
+  "name": "What should I compare when getting quotes for a U-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when getting quotes for a U-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should compare proposals by scope, materials, appliance specifications, structural base, utility work, site protection, schedule, warranty, and change-order terms—not by the lowest headline price. Two U-shaped kitchens with similar photos may have very different underlying construction.\\n\\nContext: Luxury Outdoor Kitchen and Living offers a custom design-build process, 304 stainless-steel appliances, ClifRock masonry, pergolas, fire features, and water features. Those options make an itemized comparison especially important.\\n\\nKey factors:\\n- Request cabinet dimensions, appliance models, countertop material, and finish details.\\n- Confirm whether demolition, slab preparation, utility connections, drainage, and cleanup are included.\\n- Ask who coordinates design, installation, testing, and follow-up service.\\n- Compare financing terms separately from the project price.\\n\\nPractical guidance: Give every bidder the same appliance list, site information, and desired features. Ask each company to identify assumptions and exclusions in writing before approval.\\n\\nA transparent scope makes it easier to compare the company’s custom proposal with alternatives.",
+        "@type": "Answer",
+        "description": "Compare the complete scope: footprint, cabinet and countertop materials, appliance models, base and anchoring, utilities, drainage, site protection, installation, cleanup, warranty, and change terms. Require itemized proposals so a low initial price does not hide missing work."
+      }
+    }
+  ],
+  "description": "Compare the complete scope: footprint, cabinet and countertop materials, appliance models, base and anchoring, utilities, drainage, site protection, installatio"
+}

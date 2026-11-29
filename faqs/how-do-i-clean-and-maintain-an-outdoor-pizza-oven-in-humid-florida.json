@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-clean-and-maintain-an-outdoor-pizza-oven-in-humid-florida",
+  "name": "How do I clean and maintain an outdoor pizza oven in humid Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I clean and maintain an outdoor pizza oven in humid Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Clean the oven after it has cooled, using the method approved by the manufacturer. For many wood-fired units, this means brushing ash and burnt debris from the cooking floor rather than using soap or water on a hot stone.\n\nContext: Ash, grease, and food residue can affect cooking and smoke. Gas connections, door seals, hinges, chimney parts, and masonry surfaces should also be checked periodically, especially in humid or salt-air environments.\n\nKey factors:\n- Fuel type and the oven’s cleaning instructions.\n- Whether the stone or floor is removable.\n- Ash and grease buildup.\n- Corrosion, cracks, blocked vents, or damaged seals.\n\nPractical guidance: Keep a dedicated brush, ash tool, heat-resistant gloves, and a covered storage spot for accessories near the oven. Avoid aggressive chemicals and never pour water onto a hot cooking surface unless the manufacturer specifically permits it.\n\nSimple, consistent cleaning is easier than correcting neglected buildup.",
+        "@type": "Answer",
+        "description": "Let the oven cool, then brush away ash and baked-on food according to the manufacturer’s instructions; avoid soap or water on a hot stone. Inspect the chimney, seals, gas connections, hardware, and exterior regularly, and protect the unit from rain and salt air."
+      }
+    }
+  ],
+  "description": "Let the oven cool, then brush away ash and baked-on food according to the manufacturer’s instructions; avoid soap or water on a hot stone. Inspect the chimney,"
+}

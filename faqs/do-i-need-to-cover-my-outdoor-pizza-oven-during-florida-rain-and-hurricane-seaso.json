@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-to-cover-my-outdoor-pizza-oven-during-florida-rain-and-hurricane-seaso",
+  "name": "Do I need to cover my outdoor pizza oven during Florida rain and hurricane season?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to cover my outdoor pizza oven during Florida rain and hurricane season?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A cover helps protect the oven from rain, UV exposure, leaves, and salt-laden moisture, but it must be used only when the unit is fully cool and dry. A cover does not replace drainage, ventilation, or routine inspection.\n\nContext: Trapped moisture can create its own problems, especially in humid South Florida. The cover should fit the appliance, allow appropriate airflow when stored, and not contact hot surfaces.\n\nKey factors:\n- Material and fit of the cover.\n- Time needed for complete cool-down.\n- Drainage around the base and countertop.\n- Coastal exposure and frequency of storms.\n\nPractical guidance: Ask how the cover will be stored during cooking and whether the island design prevents water from collecting beneath the oven. For a built-in installation, include weather protection and service access in the initial plan rather than adding them later.\n\nThe cover is one part of a complete moisture-control plan.",
+        "@type": "Answer",
+        "description": "Yes, a properly fitted cover can reduce exposure to rain, sun, leaves, and salt moisture, but use it only after the oven is completely cool and dry. Plan drainage, ventilation, secure storage, and storm protection for the entire outdoor kitchen—not just the oven."
+      }
+    }
+  ],
+  "description": "Yes, a properly fitted cover can reduce exposure to rain, sun, leaves, and salt moisture, but use it only after the oven is completely cool and dry. Plan draina"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-space-do-i-need-for-a-u-shaped-outdoor-kitchen",
+  "name": "How much space do I need for a U-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much space do I need for a U-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped kitchen usually needs more width and depth than an L-shaped or straight-line design, so measure the entire working zone before choosing it. The exact footprint depends on cabinet depth, appliance sizes, counter overhangs, corner construction, and the clear passage through the open side.\\n\\nContext: A design may fit on paper but feel cramped once refrigerator doors, grill lids, stools, and people are added. In South Florida yards, pool equipment, sliding doors, existing slabs, and drainage can reduce the practical space.\\n\\nKey factors:\\n- Record the patio’s length, width, and finished elevations.\\n- Mark doors, gates, windows, columns, drains, utilities, and property features.\\n- Include room for someone to stand behind a seated guest or open appliance.\\n- Check whether the U should be attached to a wall or remain freestanding.\\n\\nPractical guidance: Use a simple tape measure and photographs to document the site before requesting a design. Luxury Outdoor Kitchen and Living can use that information to determine whether a U-shaped plan or a more open configuration better suits the property.\\n\\nA measured design review is more useful than choosing dimensions from an inspiration photo.",
+        "@type": "Answer",
+        "description": "You need enough room for three cabinet runs, appliance door and grill-lid clearances, counter overhangs, and a comfortable passage through the open side. Measure the patio, pool edge, doors, gates, utilities, and drainage before deciding whether a U-shape will feel open or crowded."
+      }
+    }
+  ],
+  "description": "You need enough room for three cabinet runs, appliance door and grill-lid clearances, counter overhangs, and a comfortable passage through the open side. Measur"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-my-miami-backyard-has-a-narrow-gate-and-no-access-for-heavy-equipment",
+  "name": "What if my Miami backyard has a narrow gate and no access for heavy equipment?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if my Miami backyard has a narrow gate and no access for heavy equipment?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If the house or pool blocks the delivery route, the design should be adapted before materials arrive. Measure gates, turns, steps, low branches, overhead wires, and the path from street to patio, then discuss whether components can be carried through or assembled on site. Context: Luxury Outdoor Kitchen and Living says its installations require little disruption and no heavy equipment, but access still affects labor, staging, and risk. Key factors: • Record the narrowest gate and highest obstruction. • Protect pavers, landscaping, pool surfaces, walls, and finished flooring. • Identify where materials and packaging can be staged. Practical guidance: Send current access photos and dimensions during the design phase. Ask how the team handles tight access and what property protection is included. A modular or panel-based approach may reduce disruption, but the proposed method should be confirmed for the specific yard.",
+        "@type": "Answer",
+        "description": "Measure gates, turns, steps, overhead obstructions, and the route to the patio before design approval. Luxury Outdoor Kitchen and Living says its installations use little disruption and no heavy equipment, but access photos and dimensions still help the team plan staging, protect surfaces, and choose an appropriate installation method."
+      }
+    }
+  ],
+  "description": "Measure gates, turns, steps, overhead obstructions, and the route to the patio before design approval. Luxury Outdoor Kitchen and Living says its installations"
+}

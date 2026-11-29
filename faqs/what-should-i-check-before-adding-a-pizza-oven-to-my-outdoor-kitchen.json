@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-check-before-adding-a-pizza-oven-to-my-outdoor-kitchen",
+  "name": "What should I check before adding a pizza oven to my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I check before adding a pizza oven to my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in pizza oven can be a strong fit when the outdoor kitchen has a stable, noncombustible counter and enough clearance from walls, roofs, furniture, and fencing. The correct placement depends on the oven model, fuel, chimney design, and whether the area is open or covered.\n\nContext: Wood, pellet, and gas ovens produce combustion gases and should remain outdoors in a properly ventilated setting. Manufacturer clearances take priority over general rules, especially beneath a pergola or near a home.\n\nKey factors:\n- Oven dimensions, weight, and required counter support.\n- Fuel source and whether gas, electrical, or plumbing work is needed.\n- Chimney exit, overhead materials, wind direction, and seating locations.\n- Salt-air exposure in Miami Beach and other coastal areas.\n\nPractical guidance: Bring the appliance specifications, yard photos, utility locations, and any existing outdoor-kitchen drawings to the design consultation. Luxury Outdoor Kitchen and Living can coordinate the pizza oven with custom cooking, prep, shade, and entertaining areas rather than treating it as a separate appliance.\n\nThe right design starts with the oven model and the conditions around its proposed location.",
+        "@type": "Answer",
+        "description": "Check the oven’s dimensions, weight, fuel, required clearances, chimney route, counter support, and distance from combustible materials. In Miami-area yards, also consider salt air, rain, wind, and whether the oven will sit beneath a pergola. Share the appliance specifications and site photos before finalizing the layout."
+      }
+    }
+  ],
+  "description": "Check the oven’s dimensions, weight, fuel, required clearances, chimney route, counter support, and distance from combustible materials. In Miami-area yards, al"
+}

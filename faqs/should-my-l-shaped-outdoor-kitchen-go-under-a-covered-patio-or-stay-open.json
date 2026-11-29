@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-my-l-shaped-outdoor-kitchen-go-under-a-covered-patio-or-stay-open",
+  "name": "Should my L-shaped outdoor kitchen go under a covered patio or stay open?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should my L-shaped outdoor kitchen go under a covered patio or stay open?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A covered location can improve comfort and protect the kitchen from direct sun and rain, but it does not automatically solve smoke, ventilation, moisture, or wind exposure. The grill still needs appropriate clearances and an outdoor-rated installation. Context: A motorized pergola may provide adjustable shade, while an open layout can offer better airflow; the best choice depends on the roof, prevailing wind, house openings, and cooking style. Key factors: • Review grill manufacturer clearances and ventilation requirements. • Keep smoke from drifting toward doors, windows, seating, or neighbors. • Coordinate pergola posts, louvers, lighting, and appliance access before finalizing the L. Practical guidance: Ask Luxury Outdoor Kitchen and Living to show the grill zone under both open and shaded conditions. If a motorized pergola is included, confirm how controls, drainage, maintenance, and storm positioning will be handled. Shade should support the kitchen rather than trap heat and smoke.",
+        "@type": "Answer",
+        "description": "A covered patio or motorized pergola can improve shade and comfort, but the grill still needs outdoor-rated installation, clearances, airflow, and smoke control. Compare sun, rain, prevailing wind, doors, windows, pergola drainage, and storm positioning before choosing the location."
+      }
+    }
+  ],
+  "description": "A covered patio or motorized pergola can improve shade and comfort, but the grill still needs outdoor-rated installation, clearances, airflow, and smoke control"
+}

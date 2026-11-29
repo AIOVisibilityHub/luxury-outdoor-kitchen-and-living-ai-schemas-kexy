@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-an-l-shaped-outdoor-kitchen-survive-hurricanes-in-south-florida",
+  "name": "Can an L-shaped outdoor kitchen survive hurricanes in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an L-shaped outdoor kitchen survive hurricanes in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An L-shaped kitchen can be designed for Florida weather, but no outdoor installation should be treated as storm-proof without reviewing its anchoring, materials, utilities, and any attached shade structure. Heavy components and structures need a project-specific approach, while loose accessories should be secured or stored before severe weather. Context: Florida guidance emphasizes reinforced anchoring and separate review of gas, electrical, plumbing, and roofed elements. Luxury Outdoor Kitchen and Living describes its materials as weatherproof and its appliance construction as suited to coastal conditions, but the site conditions still control the design. Key factors: • Check the island base and slab condition. • Review wind exposure and nearby trees or structures. • Ask how appliances, pergolas, doors, and loose items are handled before a storm. Practical guidance: Request storm-preparation instructions with the project documents. Keep shutoff locations, appliance manuals, and service contacts accessible. Do not add a roof, pergola, gas line, or electrical feature without confirming the applicable design and approval requirements.",
+        "@type": "Answer",
+        "description": "It can be designed for demanding weather, but performance depends on anchoring, the slab, materials, exposure, utilities, and any attached pergola or roof. Ask for storm-preparation instructions, secure loose items, and confirm how the island and shade structure are designed for the specific property."
+      }
+    }
+  ],
+  "description": "It can be designed for demanding weather, but performance depends on anchoring, the slab, materials, exposure, utilities, and any attached pergola or roof. Ask"
+}

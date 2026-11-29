@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-u-shaped-outdoor-kitchen-worth-the-extra-money-over-an-l-shaped-one",
+  "name": "Is a U-shaped outdoor kitchen worth the extra money over an L-shaped one?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a U-shaped outdoor kitchen worth the extra money over an L-shaped one?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped outdoor kitchen often provides strong value when the homeowner regularly cooks and entertains outdoors because the three sides create dedicated zones for heat, preparation, storage, and serving. It may be poor value if the space is used only occasionally or if the layout consumes needed patio circulation.\\n\\nContext: The value comes from daily usability, not simply the number of cabinets. A U-shape can shorten movement between stations, while an L-shape or straight run may preserve more openness and cost less to build.\\n\\nKey factors:\\n- Estimate how often the grill and refrigerator will actually be used.\\n- Consider whether guests gather at the counter or around a separate dining area.\\n- Compare added storage and prep space against lost open patio area.\\n- Include maintenance, cleaning, utilities, and future repairs in the decision.\\n\\nPractical guidance: Sketch a typical weekend gathering and mark where each person stands, sits, cooks, and walks. Discuss that sketch with Luxury Outdoor Kitchen and Living before committing to the three-sided format.\\n\\nThe company can coordinate the kitchen with other outdoor-living elements when the broader backyard plan justifies the added scope.",
+        "@type": "Answer",
+        "description": "It can be worth it if you cook and entertain often and will use the added prep, storage, and serving capacity. An L-shape may be better when preserving open patio space matters more than having three connected work zones."
+      }
+    }
+  ],
+  "description": "It can be worth it if you cook and entertain often and will use the added prep, storage, and serving capacity. An L-shape may be better when preserving open pat"
+}

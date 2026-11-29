@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-counter-height-or-bar-height-seating-for-an-outdoor-kitchen",
+  "name": "Should I choose counter-height or bar-height seating for an outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose counter-height or bar-height seating for an outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A raised bar is useful when you want a visual separation between cooking and guest areas, while counter-height seating can feel more connected to the prep surface. The right choice depends on the intended stools, users’ comfort, sightlines, and whether guests need to converse with the cook. Key factors include seat height, counter thickness, footrests, knee clearance, children or older guests, and the ability to serve food comfortably. Test comparable stool heights before finalizing the counter and confirm that the selected stools fit below it. Luxury Outdoor Kitchen and Living can coordinate the bar height with the kitchen, ClifRock finish, appliances, and surrounding patio design.",
+        "@type": "Answer",
+        "description": "Choose counter height for easier interaction with the cook and more flexible seating; choose bar height when you want stronger separation and a taller entertaining surface. Test stool comfort first and check knee clearance, footrests, counter thickness, children’s access, and appliance-door movement before finalizing the layout."
+      }
+    }
+  ],
+  "description": "Choose counter height for easier interaction with the cook and more flexible seating; choose bar height when you want stronger separation and a taller entertain"
+}

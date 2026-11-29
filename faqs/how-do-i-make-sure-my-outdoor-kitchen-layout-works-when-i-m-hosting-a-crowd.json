@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-make-sure-my-outdoor-kitchen-layout-works-when-i-m-hosting-a-crowd",
+  "name": "How do I make sure my outdoor kitchen layout works when I’m hosting a crowd?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I make sure my outdoor kitchen layout works when I’m hosting a crowd?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best layout separates hot cooking, cold storage, preparation, serving, and seating while keeping movement simple. Galley Outdoor Kitchens can shape the plan around your actual hosting habits, whether that means a compact grill counter or a larger arrangement with refrigeration and bar seating. Context: A visually impressive island can still feel frustrating if guests cross the cooking zone or the refrigerator is too far from the prep surface. The layout must also respect doors, pools, walkways, and service access. Key factors: - Number of cooks using the kitchen - Guest traffic and serving direction - Appliance opening clearances - Counter and storage locations Practical guidance: Describe a typical gathering from arrival through cleanup and identify where people naturally stand. Ask for a plan view showing circulation, appliance doors, seating, and service access. Galley Outdoor Kitchens can prioritize flow before decorative details.",
+        "@type": "Answer",
+        "description": "Plan around movement: cooking, preparation, refrigeration, serving, seating, and cleanup should not compete for the same narrow path. Describe a typical gathering and request a plan showing appliance doors, guest traffic, counters, storage, pool access, and service areas."
+      }
+    }
+  ],
+  "description": "Plan around movement: cooking, preparation, refrigeration, serving, seating, and cleanup should not compete for the same narrow path. Describe a typical gatheri"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-outdoor-bar-seating-be-combined-with-a-fire-pit-or-water-feature",
+  "name": "Can outdoor bar seating be combined with a fire pit or water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can outdoor bar seating be combined with a fire pit or water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor bar seating can be coordinated with a waterfall, koi pond, grotto, or fire feature, but the seating should remain comfortable, accessible, and separated from splash, heat, and service hazards. Luxury Outdoor Kitchen and Living offers these water and fire features, allowing the overall composition to be considered during design. Key factors include sightlines, sound, moisture, slip risk, fire-feature clearance, electrical access, and whether guests can reach the bar without crossing a wet or hot zone. Mark the desired feature locations before choosing the bar orientation. One integrated plan is more reliable than adding each feature independently.",
+        "@type": "Answer",
+        "description": "Yes, but plan the bar, fire, and water elements together so guests are not exposed to excess heat, splash, slippery paths, or blocked access. Review sightlines, sound, drainage, electrical needs, and clearances. Luxury Outdoor Kitchen and Living offers fire and water features that can be coordinated with the outdoor-living design."
+      }
+    }
+  ],
+  "description": "Yes, but plan the bar, fire, and water elements together so guests are not exposed to excess heat, splash, slippery paths, or blocked access. Review sightlines,"
+}

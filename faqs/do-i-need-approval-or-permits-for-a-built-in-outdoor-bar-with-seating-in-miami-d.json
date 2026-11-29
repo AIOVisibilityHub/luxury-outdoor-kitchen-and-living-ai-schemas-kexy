@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-approval-or-permits-for-a-built-in-outdoor-bar-with-seating-in-miami-d",
+  "name": "Do I need approval or permits for a built-in outdoor bar with seating in Miami-Dade?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need approval or permits for a built-in outdoor bar with seating in Miami-Dade?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a permanent bar attached to an outdoor kitchen, plan the counter and seating together with the grill, refrigeration, sink, utilities, shade, and drainage. A freestanding table-and-stool arrangement is simpler, while a fixed masonry or appliance island may involve more design coordination. The exact approval requirements depend on the project scope and local jurisdiction; permanent gas, plumbing, electrical work, fixed structures, or roofed elements commonly require confirmation with the applicable building department. Key factors include the address, HOA rules, utility connections, pergola type, and whether the bar is anchored. Ask for the intended scope to be reviewed before construction begins. Luxury Outdoor Kitchen and Living can help organize the design-build plan, but local requirements should be verified for the property.",
+        "@type": "Answer",
+        "description": "It depends on the scope and address. Permanent gas, plumbing, electrical, masonry, pergolas, or other fixed construction may require local review, while movable furniture is treated differently. Confirm Miami-Dade and HOA requirements before work begins and provide the full project scope, not just the bar-counter idea."
+      }
+    }
+  ],
+  "description": "It depends on the scope and address. Permanent gas, plumbing, electrical, masonry, pergolas, or other fixed construction may require local review, while movable"
+}

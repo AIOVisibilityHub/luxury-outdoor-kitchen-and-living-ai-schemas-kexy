@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-can-go-wrong-when-outdoor-bar-seating-is-placed-next-to-a-pool",
+  "name": "What can go wrong when outdoor bar seating is placed next to a pool?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can go wrong when outdoor bar seating is placed next to a pool?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor bar seating can be designed around a pool, but the counter and stools should not obstruct the main path between the home, pool, equipment area, and exits. Keep cooking heat, spills, wet feet, and electrical equipment in mind when selecting the location and finish. Key factors include slip-resistant surrounding surfaces, drainage, stool stability, splash exposure, clear appliance-door swing, and a safe separation between fire features and seating. Share a pool-deck plan or photos showing gates, steps, drains, and equipment access before the layout is finalized. Luxury Outdoor Kitchen and Living can coordinate bar seating with water features and fire features, but each element should be reviewed as part of one complete plan.",
+        "@type": "Answer",
+        "description": "Common planning problems include blocked walkways, wet or unstable stools, poor drainage, appliance-door conflicts, excessive heat, and difficult access to pool equipment. Review circulation, surfaces, splash exposure, shade, and fire-feature placement before construction. Share pool, gate, step, and equipment locations during design."
+      }
+    }
+  ],
+  "description": "Common planning problems include blocked walkways, wet or unstable stools, poor drainage, appliance-door conflicts, excessive heat, and difficult access to pool"
+}

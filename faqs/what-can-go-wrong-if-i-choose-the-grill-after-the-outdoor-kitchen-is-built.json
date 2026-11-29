@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-can-go-wrong-if-i-choose-the-grill-after-the-outdoor-kitchen-is-built",
+  "name": "What can go wrong if I choose the grill after the outdoor kitchen is built?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can go wrong if I choose the grill after the outdoor kitchen is built?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill should be planned around safe clearances, fuel supply, ventilation, and access for service rather than inserted into an existing counter opening. Galley Outdoor Kitchens can design the appliance opening and surrounding prep space as part of the complete kitchen. Context: Grill heat, smoke, wind, overhead structures, and nearby doors or windows all affect placement. The right arrangement also leaves room to set down hot food and work safely. Key factors: - Appliance dimensions and manufacturer clearances - Gas or electrical supply - Smoke direction and pergola placement - Noncombustible surfaces and service access Practical guidance: Provide the desired grill model before finalizing the island dimensions. Ask who coordinates utility connections and how the appliance can be removed for repair. Galley Outdoor Kitchens can integrate the grill with storage, counters, and the wider patio layout.",
+        "@type": "Answer",
+        "description": "The opening may not fit, clearances may be inadequate, utilities may be misplaced, or service access may be blocked. Select the appliance early and confirm its dimensions, fuel requirements, heat clearances, ventilation needs, and removal path before the island is finalized."
+      }
+    }
+  ],
+  "description": "The opening may not fit, clearances may be inadequate, utilities may be misplaced, or service access may be blocked. Select the appliance early and confirm its"
+}

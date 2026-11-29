@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-it-cost-to-add-a-pizza-oven-to-an-outdoor-kitchen-in-south-florida",
+  "name": "How much does it cost to add a pizza oven to an outdoor kitchen in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does it cost to add a pizza oven to an outdoor kitchen in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The final price depends on the oven, fuel system, base or island, countertop, chimney or venting, utility work, accessories, weather protection, and site complexity. A meaningful estimate requires the appliance model and a site-specific scope rather than a generic per-oven figure.\n\nContext: A portable countertop oven and a built-in oven can have very different installed costs. Adding a pergola, sink, refrigerator, fire feature, water feature, or masonry finish can also change the overall project without changing the oven itself.\n\nKey factors:\n- Built-in versus freestanding installation.\n- Gas, electrical, propane, pellet, or wood requirements.\n- Countertop and structural support.\n- Access, demolition, drainage, and finish materials.\n\nPractical guidance: Request an itemized scope separating the oven, construction, utilities, finish, accessories, and optional features. Luxury Outdoor Kitchen and Living offers custom design-build planning and special financing, so discuss priorities before comparing proposals.\n\nAn itemized scope makes competing estimates easier to understand.",
+        "@type": "Answer",
+        "description": "There is no reliable single price because the total depends on the oven, fuel, base, countertop, chimney, utilities, access, finishes, and optional outdoor-living features. Request an itemized, site-specific scope instead of comparing appliance prices alone."
+      }
+    }
+  ],
+  "description": "There is no reliable single price because the total depends on the oven, fuel, base, countertop, chimney, utilities, access, finishes, and optional outdoor-livi"
+}

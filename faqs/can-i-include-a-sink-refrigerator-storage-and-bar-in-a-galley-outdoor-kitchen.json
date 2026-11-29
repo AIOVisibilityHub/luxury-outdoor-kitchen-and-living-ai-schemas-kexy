@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-include-a-sink-refrigerator-storage-and-bar-in-a-galley-outdoor-kitchen",
+  "name": "Can I include a sink, refrigerator, storage, and bar in a Galley outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I include a sink, refrigerator, storage, and bar in a Galley outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, Galley Outdoor Kitchens can include refrigeration, sinks, storage, and entertaining surfaces when the site supports the required utilities. The appliance mix should follow how you cook and host, not simply fill every available cabinet opening. Context: Refrigeration and sinks add convenience but may require electrical, water, drainage, or other utility planning. A larger appliance package also increases cost, maintenance, and space requirements. Key factors: - Frequency of outdoor cooking - Need for ice, beverages, or food storage - Sink location and drainage - Counter space around hot appliances Practical guidance: List what you currently carry between the indoor kitchen and patio. Ask for an appliance schedule showing dimensions, power or fuel needs, ventilation considerations, and service access. Galley Outdoor Kitchens can help prioritize the equipment that will actually reduce trips indoors.",
+        "@type": "Answer",
+        "description": "Yes, if the layout and utilities support them. Decide which items solve real problems—such as carrying drinks, washing tools, or storing food—then confirm appliance dimensions, electrical needs, water and drainage, service access, and counter space in the proposal."
+      }
+    }
+  ],
+  "description": "Yes, if the layout and utilities support them. Decide which items solve real problems—such as carrying drinks, washing tools, or storing food—then confirm appli"
+}

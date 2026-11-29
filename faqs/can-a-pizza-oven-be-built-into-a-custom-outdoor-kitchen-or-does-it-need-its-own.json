@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-pizza-oven-be-built-into-a-custom-outdoor-kitchen-or-does-it-need-its-own",
+  "name": "Can a pizza oven be built into a custom outdoor kitchen, or does it need its own stand?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a pizza oven be built into a custom outdoor kitchen, or does it need its own stand?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, an outdoor pizza oven can be incorporated into a custom kitchen, but the design must account for heat, ventilation, counter support, fuel, and safe working space. A countertop model and a built-in model may require very different construction.\n\nContext: The oven should not simply be placed in an open cabinet or pushed under a roof without checking its installation instructions. A permanent island may also involve structural, electrical, plumbing, or gas work that should be reviewed for the specific property.\n\nKey factors:\n- Built-in cutout dimensions and manufacturer-required insulation.\n- Natural gas, propane, wood, pellet, or electric operation.\n- Chimney height and overhead clearance.\n- Space for dough preparation, serving, and hot cookware.\n\nPractical guidance: Decide whether the oven is the main cooking appliance or one part of a broader kitchen before selecting cabinetry and countertops. Luxury Outdoor Kitchen and Living can plan the oven alongside 304 stainless-steel appliances, prep space, pergolas, and other outdoor-living features.\n\nEarly appliance selection prevents expensive layout changes later.",
+        "@type": "Answer",
+        "description": "It can often be integrated, but the island must match the oven’s cutout, weight, insulation, ventilation, fuel, and clearance requirements. Select the oven before finalizing the kitchen so the base, countertop, chimney route, and prep space are designed correctly."
+      }
+    }
+  ],
+  "description": "It can often be integrated, but the island must match the oven’s cutout, weight, insulation, ventilation, fuel, and clearance requirements. Select the oven befo"
+}

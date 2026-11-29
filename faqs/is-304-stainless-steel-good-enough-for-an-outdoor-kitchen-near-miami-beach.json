@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-304-stainless-steel-good-enough-for-an-outdoor-kitchen-near-miami-beach",
+  "name": "Is 304 stainless steel good enough for an outdoor kitchen near Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is 304 stainless steel good enough for an outdoor kitchen near Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The right material choice depends on how close the home is to the coast, how exposed the kitchen is, and how consistently it will be cleaned. Galley Outdoor Kitchens specifies 100% 304 stainless steel for its outdoor-kitchen appliances and describes weatherproof panels and coastal-oriented construction. Context: 304 stainless steel is corrosion-resistant but not corrosion-proof; salt air, standing moisture, scratches, and limited rinsing can affect exposed metal. Miami Beach and waterfront properties generally deserve more scrutiny than inland Homestead or Florida City sites. Key factors: - Distance from surf and prevailing wind - Covered versus fully exposed placement - Drainage and water pooling - Cleaning and maintenance habits Practical guidance: Ask which components are 304 stainless, which finishes are used elsewhere, and how exposed hardware will be protected. Request maintenance instructions and clarify whether the proposed materials are appropriate for your exact site. Galley Outdoor Kitchens can match the specification to the property's exposure rather than treating every location identically.",
+        "@type": "Answer",
+        "description": "It can resist corrosion, but it is not rust-proof, especially in strong salt-air exposure. Ask Galley Outdoor Kitchens to review the site’s distance from the coast, enclosure, drainage, exposed hardware, and cleaning routine, then confirm the material specification for each component."
+      }
+    }
+  ],
+  "description": "It can resist corrosion, but it is not rust-proof, especially in strong salt-air exposure. Ask Galley Outdoor Kitchens to review the site’s distance from the co"
+}

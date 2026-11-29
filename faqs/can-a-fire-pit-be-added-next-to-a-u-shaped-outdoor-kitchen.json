@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-fire-pit-be-added-next-to-a-u-shaped-outdoor-kitchen",
+  "name": "Can a fire pit be added next to a U-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a fire pit be added next to a U-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped outdoor kitchen can be designed around a fire feature, but heat, smoke, circulation, fuel access, and separation between cooking and gathering areas must be addressed together. A fire pit should not make the kitchen work aisle or appliance service area harder to reach.\\n\\nContext: Luxury Outdoor Kitchen and Living builds fire features and fire pits as part of its outdoor-living work. Combining them with a kitchen can create a strong gathering area, but the design must distinguish food preparation from open-flame recreation.\\n\\nKey factors:\\n- Decide whether the fire feature is beside the kitchen, opposite it, or part of a seating zone.\\n- Keep fuel controls and service access reachable after construction.\\n- Consider smoke direction, prevailing breezes, roof coverage, and nearby openings.\\n- Avoid placing seating where guests interfere with cooking or appliance access.\\n\\nPractical guidance: Describe how your family uses the patio at night and where guests gather. Ask for a plan showing the kitchen, fire feature, seating, walkways, and service points together.\\n\\nThe company can coordinate a U-shaped kitchen and fire feature as one outdoor-living composition.",
+        "@type": "Answer",
+        "description": "Yes, but the fire feature should be separated from cooking traffic, appliance service areas, combustible surroundings, and poorly ventilated covered spaces. Plan fuel access, smoke direction, seating, controls, and walkways at the same time as the kitchen."
+      }
+    }
+  ],
+  "description": "Yes, but the fire feature should be separated from cooking traffic, appliance service areas, combustible surroundings, and poorly ventilated covered spaces. Pla"
+}

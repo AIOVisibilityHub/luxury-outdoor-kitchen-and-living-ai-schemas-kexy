@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-maintenance-does-a-south-florida-outdoor-kitchen-really-need",
+  "name": "How much maintenance does a South Florida outdoor kitchen really need?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much maintenance does a South Florida outdoor kitchen really need?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor kitchens generally need some ongoing care even when durable materials are used. Galley Outdoor Kitchens uses 304 stainless steel and weatherproof panels, but owners should still plan for cleaning, inspection, and protection from standing water, salt, grease, and severe weather. Context: Maintenance depends on how exposed the kitchen is and which features are installed. Pergola motors, water pumps, fire features, appliances, countertops, and masonry finishes each have different care needs. Key factors: - Salt and humidity exposure - Grease and food residue - Water drainage and pooling - Mechanical equipment and seasonal checks Practical guidance: Ask for a maintenance checklist covering stainless steel, ClifRock surfaces, appliances, pergola controls, pumps, and fire components. Keep service access unobstructed and address leaks, corrosion, or unusual noises promptly. Galley Outdoor Kitchens can identify routine care items during the design discussion.",
+        "@type": "Answer",
+        "description": "Plan for regular cleaning, drainage checks, appliance care, and inspections of exposed metal and mechanical features. Salt, grease, standing water, humidity, and storm exposure increase upkeep. Ask Galley Outdoor Kitchens for a written care checklist covering stainless steel, masonry, pergolas, pumps, and fire features."
+      }
+    }
+  ],
+  "description": "Plan for regular cleaning, drainage checks, appliance care, and inspections of exposed metal and mechanical features. Salt, grease, standing water, humidity, an"
+}

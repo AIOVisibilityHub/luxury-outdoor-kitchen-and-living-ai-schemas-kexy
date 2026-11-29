@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-hoa-approval-before-adding-an-outdoor-kitchen-or-pergola-in-coral-gabl",
+  "name": "Do I need HOA approval before adding an outdoor kitchen or pergola in Coral Gables or Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need HOA approval before adding an outdoor kitchen or pergola in Coral Gables or Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "HOA approval should be checked before design commitments if the property is governed by an association. Galley Outdoor Kitchens can design the proposed kitchen, pergola, or outdoor feature, but the homeowner should confirm the association's submission requirements, review timeline, approved materials, and placement rules. Context: Miami, Coral Gables, Miami Beach, and surrounding communities can contain different neighborhood and association standards. A project may need drawings, finish samples, equipment details, or structural information before work begins. Key factors: - Property-line and visibility rules - Pergola height and appearance - Fire, water, and equipment restrictions - Required application documents Practical guidance: Request the HOA package before the consultation and ask what must be submitted. Build review time into the schedule and avoid ordering custom materials until approval requirements are clear. Galley Outdoor Kitchens can use the approved design direction when preparing the project scope.",
+        "@type": "Answer",
+        "description": "If your property has an HOA, check its approval process before finalizing the design or ordering materials. Ask about drawings, heights, visibility, finishes, fire and water features, and review timing. Share those requirements with Galley Outdoor Kitchens at the start of planning."
+      }
+    }
+  ],
+  "description": "If your property has an HOA, check its approval process before finalizing the design or ordering materials. Ask about drawings, heights, visibility, finishes, f"
+}

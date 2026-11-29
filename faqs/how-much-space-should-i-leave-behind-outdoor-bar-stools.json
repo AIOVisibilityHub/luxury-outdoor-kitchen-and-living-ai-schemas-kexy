@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-space-should-i-leave-behind-outdoor-bar-stools",
+  "name": "How much space should I leave behind outdoor bar stools?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much space should I leave behind outdoor bar stools?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A bar should leave enough room for guests to sit, stand, pass behind stools, and access the cooking or service area without collisions. The exact dimensions depend on stool size, counter depth, whether traffic passes behind guests, and how doors and drawers open. Rather than relying on one universal measurement, create a scaled layout using the actual stools and appliances selected. Key factors include knee clearance, footrests, end clearances, wheelchair or mobility access, and the number of guests served. Ask the design team to show circulation paths before approving the plan. Luxury Outdoor Kitchen and Living can coordinate the seating with custom appliances and the rest of the backyard retreat.",
+        "@type": "Answer",
+        "description": "Leave enough room for seated guests, people passing behind them, and appliance doors to open safely. The required clearance changes with stool depth, counter design, traffic, and accessibility needs. Use a scaled plan with the actual stools and appliances, then review every walkway before approving construction."
+      }
+    }
+  ],
+  "description": "Leave enough room for seated guests, people passing behind them, and appliance doors to open safely. The required clearance changes with stool depth, counter de"
+}

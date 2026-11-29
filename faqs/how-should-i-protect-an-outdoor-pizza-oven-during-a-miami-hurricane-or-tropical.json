@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-should-i-protect-an-outdoor-pizza-oven-during-a-miami-hurricane-or-tropical",
+  "name": "How should I protect an outdoor pizza oven during a Miami hurricane or tropical storm?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I protect an outdoor pizza oven during a Miami hurricane or tropical storm?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pizza oven should be secured against movement, protected from wind-driven rain, and checked according to the manufacturer’s storm instructions. Loose accessories, fuel containers, covers, and removable components may need separate storage before severe weather.\n\nContext: The safest response depends on whether the oven is portable, built into a masonry island, connected to gas, or located beneath a pergola. A built-in unit may need inspection after a storm even if it appears undamaged.\n\nKey factors:\n- Anchoring and structural support.\n- Gas shutoff or propane-cylinder handling.\n- Chimney, roof, and flashing condition.\n- Water intrusion, cracks, corrosion, and electrical components.\n\nPractical guidance: Ask for a storm-preparation checklist before installation and keep the appliance manual accessible. After severe weather, do not relight the oven until gas connections, electrical parts, chimney components, and the cooking chamber have been inspected.\n\nStorm planning should be part of the original design conversation.",
+        "@type": "Answer",
+        "description": "Follow the oven manufacturer’s storm instructions, secure or store loose parts, protect the unit from wind-driven rain, and shut off fuel safely. After a storm, inspect the base, chimney, gas or electrical connections, cracks, and water intrusion before using the oven."
+      }
+    }
+  ],
+  "description": "Follow the oven manufacturer’s storm instructions, secure or store loose parts, protect the unit from wind-driven rain, and shut off fuel safely. After a storm,"
+}

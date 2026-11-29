@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-a-pizza-oven-go-in-relation-to-my-grill-sink-and-outdoor-refrigerat",
+  "name": "Where should a pizza oven go in relation to my grill, sink, and outdoor refrigerator?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should a pizza oven go in relation to my grill, sink, and outdoor refrigerator?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pizza oven can be placed near a grill, but the layout needs separate hot zones, safe landing space, adequate counter clearance, and a workflow that prevents people from crossing in front of open flames. Heat-producing appliances should not be crowded together without checking each manufacturer’s requirements.\n\nContext: The oven opening, grill lid, fuel controls, and serving area can compete for the same space. A poorly arranged kitchen may feel cramped even when every appliance technically fits.\n\nKey factors:\n- Heat and clearance requirements for each appliance.\n- Counter space for hot pans and pizza peels.\n- Fuel shutoffs and service access.\n- Guest circulation and children’s distance from the cooking zone.\n\nPractical guidance: Group cooking appliances by task but preserve a clear preparation and serving path. Luxury Outdoor Kitchen and Living can plan the pizza oven with custom prep areas, 304 stainless-steel appliances, shade, and seating so the cooking line works during gatherings.\n\nA good appliance layout reduces both crowding and unnecessary movement.",
+        "@type": "Answer",
+        "description": "Place it where the cooking, prep, serving, and cleanup paths work without crowding the hot opening or forcing guests through the cooking zone. Check each appliance’s clearances, leave heat-safe landing space, and preserve access to gas, electrical, plumbing, and service components."
+      }
+    }
+  ],
+  "description": "Place it where the cooking, prep, serving, and cleanup paths work without crowding the hot opening or forcing guests through the cooking zone. Check each applia"
+}

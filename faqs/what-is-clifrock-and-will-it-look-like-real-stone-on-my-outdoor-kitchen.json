@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-is-clifrock-and-will-it-look-like-real-stone-on-my-outdoor-kitchen",
+  "name": "What is ClifRock, and will it look like real stone on my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is ClifRock, and will it look like real stone on my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A ClifRock finish can provide a natural-stone appearance while using a panel masonry system modeled on real stone. Galley Outdoor Kitchens identifies Hector Plasencia as the company’s listed ClifRock installer and uses the system for stone-look outdoor structures. Context: The finish choice affects appearance, texture, weight, installation method, repairs, and the way the kitchen relates to the home or pool deck. It is not automatically the best fit for every architectural style. Key factors: - Desired stone color and texture - Matching existing walls or pavers - Exposure to rain, sun, and salt air - Access for installation and future service Practical guidance: Look at full-size samples or completed examples, not only small photographs. Ask how corners, appliance openings, seams, stains, and future repairs will be handled. Galley Outdoor Kitchens can help coordinate the masonry appearance with the kitchen's proportions and surrounding hardscape.",
+        "@type": "Answer",
+        "description": "ClifRock is a panel masonry system whose molds are modeled on real stone, creating stone-like texture and color. Ask to review samples or completed work and discuss corners, appliance openings, weather exposure, cleaning, and future repairs before approving the finish."
+      }
+    }
+  ],
+  "description": "ClifRock is a panel masonry system whose molds are modeled on real stone, creating stone-like texture and color. Ask to review samples or completed work and dis"
+}

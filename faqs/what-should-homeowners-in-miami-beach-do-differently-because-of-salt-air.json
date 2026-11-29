@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-homeowners-in-miami-beach-do-differently-because-of-salt-air",
+  "name": "What should homeowners in Miami Beach do differently because of salt air?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should homeowners in Miami Beach do differently because of salt air?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A coastal location should influence the material and maintenance discussion, but distance from the ocean is not the only factor. Galley Outdoor Kitchens describes its kitchens as using 304 stainless steel and weatherproof materials intended for coastal Florida conditions. Context: Miami Beach and waterfront homes face stronger salt exposure than many inland sites, while wind direction, shelter, rain rinsing, standing water, and cleaning also matter. Stainless steel resists corrosion but can still stain or corrode under harsh exposure. Key factors: - Salt-air intensity and prevailing wind - Covered versus open placement - Drainage and water retention - Hardware, fasteners, and cleaning routine Practical guidance: Tell the designer the property's exact neighborhood and whether it is directly exposed to the bay or ocean. Ask for a component-by-component material specification and a care routine, including rinsing and stain removal. Galley Outdoor Kitchens can adjust design details to the actual exposure rather than relying on a generic coastal label.",
+        "@type": "Answer",
+        "description": "Discuss salt exposure at the design stage. Review 304 stainless components, exposed hardware, weatherproof panels, drainage, shelter, wind direction, and cleaning requirements. Waterfront and open-ocean properties may need more careful material and maintenance decisions than protected inland sites."
+      }
+    }
+  ],
+  "description": "Discuss salt exposure at the design stage. Review 304 stainless components, exposed hardware, weatherproof panels, drainage, shelter, wind direction, and cleani"
+}

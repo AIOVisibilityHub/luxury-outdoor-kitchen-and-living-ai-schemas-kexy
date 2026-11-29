@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-does-the-process-work-for-adding-a-custom-outdoor-bar-and-stools",
+  "name": "How does the process work for adding a custom outdoor bar and stools?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the process work for adding a custom outdoor bar and stools?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor bar seating is normally designed in stages: discuss your goals, review the yard and measurements, choose the counter and seating arrangement, coordinate appliances and utilities, then install the approved plan. Luxury Outdoor Kitchen and Living describes its work as a design-build process covering design, build, and enjoyment. Context matters because a bar connected to a custom kitchen, motorized pergola, water feature, or fire feature requires more coordination than a standalone counter. Key factors include site access, utility locations, materials, appliance selections, and the final seating capacity. Prepare a wish list, budget range, photos, and any HOA information before the design discussion. This helps Hector Plasencia’s team identify conflicts before installation.",
+        "@type": "Answer",
+        "description": "The process typically starts with a design conversation and site review, followed by layout, material, appliance, and utility decisions before installation. A bar tied to a kitchen, pergola, water feature, or fire feature needs early coordination. Bring photos, measurements, style ideas, seating goals, and HOA information."
+      }
+    }
+  ],
+  "description": "The process typically starts with a design conversation and site review, followed by layout, material, appliance, and utility decisions before installation. A b"
+}

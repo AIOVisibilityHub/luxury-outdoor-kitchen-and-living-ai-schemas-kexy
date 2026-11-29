@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-a-bar-or-seating-area-to-a-u-shaped-outdoor-kitchen",
+  "name": "Can I add a bar or seating area to a U-shaped outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add a bar or seating area to a U-shaped outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A U-shaped kitchen can include a bar or raised serving counter, but the counter should be planned with the working zones and circulation rather than added to every side. A full bar may reduce prep space and make the opening feel tighter.\\n\\nContext: The best location depends on whether guests sit at the kitchen, gather around a dining table, or move between a pool and fire feature. Counter height, stool clearance, overhang, lighting, and appliance placement all affect comfort.\\n\\nKey factors:\\n- Choose seated dining, standing service, or a combination.\\n- Preserve landing space beside the grill and prep sink.\\n- Avoid placing stools where appliance doors or walkways conflict.\\n- Coordinate the counter with views, shade, and the home’s architecture.\\n\\nPractical guidance: Count the number of regular guests and measure the chairs or stools you plan to use. Ask the design team to show the seating and appliance doors open in the same plan.\\n\\nLuxury Outdoor Kitchen and Living can balance cooking, serving, and entertaining within a custom U-shaped design.",
+        "@type": "Answer",
+        "description": "Yes, but seating should not crowd the work aisle or block appliance doors. Decide whether you want seated dining, standing service, or both, then reserve space for stool clearance, grill landing areas, prep space, and the main patio walkway."
+      }
+    }
+  ],
+  "description": "Yes, but seating should not crowd the work aisle or block appliance doors. Decide whether you want seated dining, standing service, or both, then reserve space"
+}

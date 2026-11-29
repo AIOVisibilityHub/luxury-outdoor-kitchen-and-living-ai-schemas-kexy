@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-happens-if-my-retractable-pergola-is-damaged-by-a-storm",
+  "name": "What happens if my retractable pergola is damaged by a storm?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if my retractable pergola is damaged by a storm?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If a retractable pergola is damaged, begin by making the area safe and photographing the roof, frame, controls, fasteners, and surrounding property before attempting repairs. Do not operate bent tracks, damaged louvers, torn fabric, or exposed wiring. The warranty may distinguish between manufacturing defects, installation issues, ordinary wear, corrosion, and storm or impact damage, so keep the contract, product information, maintenance records, and storm documentation. Ask in advance who inspects damage, whether emergency service is available, and which parts are excluded. A clear warranty explanation is more useful than a broad verbal promise.",
+        "@type": "Answer",
+        "description": "Make the area safe, stop operating damaged components, and photograph the roof, frame, controls, and surrounding property. Review the warranty for defect, installation, corrosion, wear, and storm exclusions, and ask who handles inspection and emergency service."
+      }
+    }
+  ],
+  "description": "Make the area safe, stop operating damaged components, and photograph the roof, frame, controls, and surrounding property. Review the warranty for defect, insta"
+}

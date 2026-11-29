@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-grill-and-full-outdoor-kitchen-under-a-motorized-pergola",
+  "name": "Can I put a grill and full outdoor kitchen under a motorized pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a grill and full outdoor kitchen under a motorized pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A kitchen under a pergola can work well, but the structure, ventilation, clearances, drainage, and appliance specifications must be designed together. A louvered roof does not automatically make every grill or cooking appliance suitable for enclosed or partially covered use.\n\nContext: Heat, smoke, grease, rain, and wind interact differently under a fixed or adjustable roof. The pergola may also need electrical controls, structural review, and water-management details.\n\nKey factors:\n- Appliance manufacturer clearances\n- Louver position and ventilation\n- Grease, smoke, and heat movement\n- Roof drainage and electrical protection\n\nPractical guidance: Provide appliance model information before the pergola design is finalized. Ask for a cross-section or elevation showing grill clearance, louver operation, lighting, and drainage.\n\nLuxury Outdoor Kitchen and Living can coordinate its motorized pergola and kitchen offerings within one plan.",
+        "@type": "Answer",
+        "description": "Often, but the kitchen and pergola must be designed together. Confirm appliance clearances, ventilation, louver operation, heat and smoke movement, drainage, electrical controls, and structural requirements before approving the layout."
+      }
+    }
+  ],
+  "description": "Often, but the kitchen and pergola must be designed together. Confirm appliance clearances, ventilation, louver operation, heat and smoke movement, drainage, el"
+}

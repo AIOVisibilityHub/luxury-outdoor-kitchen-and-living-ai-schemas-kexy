@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-materials-hold-up-best-for-fire-and-water-features-near-miami-beach-or-the",
+  "name": "What materials hold up best for fire and water features near Miami Beach or the coast?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What materials hold up best for fire and water features near Miami Beach or the coast?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal Florida conditions make corrosion resistance a design priority, especially for exposed hardware, burners, fasteners, cabinetry, and outdoor-kitchen components. Luxury Outdoor Kitchen and Living specifies 304 stainless steel for its outdoor-kitchen appliances and describes weatherproof panel materials for South Florida projects. Context: 304 stainless steel is resistant to heat and corrosion, but no material is maintenance-free in salt air. Rinsing residue, covering equipment, and correcting standing water still matter. Key factors: • Distance from the ocean and prevailing wind • Exposure to pool chemicals and salt spray • Drainage and ventilation • Finish and replacement-part availability. Practical guidance: Ask which components are 304 stainless steel, which are coated or masonry-based, and how each will be maintained. Request details on fasteners, burner covers, water-line fittings, and service access. The company’s ClifRock masonry capability can provide a stone-look finish while the internal equipment remains accessible for care.",
+        "@type": "Answer",
+        "description": "Use components selected for heat, moisture, salt exposure, and pool-chemical conditions, with corrosion-resistant metal, weather-conscious masonry, proper drainage, and replaceable service parts. Luxury Outdoor Kitchen and Living uses 304 stainless steel for its outdoor-kitchen appliances and weatherproof panel materials for coastal projects."
+      }
+    }
+  ],
+  "description": "Use components selected for heat, moisture, salt exposure, and pool-chemical conditions, with corrosion-resistant metal, weather-conscious masonry, proper drain"
+}

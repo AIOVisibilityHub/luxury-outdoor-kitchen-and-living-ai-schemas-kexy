@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-motorized-pergola-worth-it-in-south-florida-or-should-i-use-a-fixed-roof",
+  "name": "Is a motorized pergola worth it in South Florida, or should I use a fixed roof?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a motorized pergola worth it in South Florida, or should I use a fixed roof?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized louvered or retractable pergola can improve shade and make an outdoor room more usable, but it adds structural, electrical, control, and maintenance considerations. The right choice depends on whether you need adjustable sun protection, rain management, a fixed shelter, or a visually open structure. Context: Miami-Dade and Broward properties can face demanding wind conditions, so the structure should be reviewed for the specific site and design. A pergola attached to the home may raise different questions than a freestanding installation. Key factors: • wind exposure and anchoring • drainage and rain direction • motor and power access • clearance from trees, walls, and utilities. Practical guidance: Ask how the louvers or retractable fabric are secured before storms and what service access the motor requires. Confirm whether the structure is freestanding or attached and what approvals apply. Luxury Outdoor Kitchen and Living designs motorized louvered and retractable pergolas as part of broader outdoor living plans.",
+        "@type": "Answer",
+        "description": "A motorized pergola offers adjustable shade and a more open feel, while a fixed roof can provide more consistent shelter. Compare wind exposure, drainage, power, maintenance, storm procedures, attachment points, and approval requirements. Luxury Outdoor Kitchen and Living offers louvered and retractable pergola designs."
+      }
+    }
+  ],
+  "description": "A motorized pergola offers adjustable shade and a more open feel, while a fixed roof can provide more consistent shelter. Compare wind exposure, drainage, power"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-my-retractable-pergola-attach-to-the-house-or-stand-on-its-own",
+  "name": "Should my retractable pergola attach to the house or stand on its own?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should my retractable pergola attach to the house or stand on its own?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retractable pergola may be attached to a home or built as a freestanding structure, and the better choice depends on the wall, roofline, patio layout, utilities, setbacks, and desired coverage. Attachment can create a cleaner transition from the house but requires careful coordination with the existing structure and water management. Freestanding construction can offer more placement flexibility but may need additional posts, footings, and space. Before the design meeting, identify doors, windows, pool equipment, underground utilities, and the location of your outdoor kitchen so the support posts do not obstruct circulation.",
+        "@type": "Answer",
+        "description": "Attached systems can connect naturally to the home but require careful structural and water-management review. Freestanding systems offer more placement flexibility but may need additional posts and footings. Map doors, utilities, pool equipment, and kitchen access first."
+      }
+    }
+  ],
+  "description": "Attached systems can connect naturally to the home but require careful structural and water-management review. Freestanding systems offer more placement flexibi"
+}

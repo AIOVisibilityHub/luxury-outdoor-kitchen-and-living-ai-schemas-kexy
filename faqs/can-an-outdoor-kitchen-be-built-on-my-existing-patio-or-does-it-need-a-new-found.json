@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-an-outdoor-kitchen-be-built-on-my-existing-patio-or-does-it-need-a-new-found",
+  "name": "Can an outdoor kitchen be built on my existing patio, or does it need a new foundation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an outdoor kitchen be built on my existing patio, or does it need a new foundation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should not assume that an existing patio can support every planned feature. The design team should inspect its condition, slope, drainage, elevations, access, and ability to accommodate the proposed kitchen, pergola, water feature, or fire element.\n\nContext: Adding utilities, heavy finishes, a masonry-look island, or a covered structure can expose problems that were not visible during ordinary patio use. Water management is especially important in rainy South Florida conditions.\n\nKey factors:\n- Cracks, settlement, slope, and surface drainage\n- Load and attachment requirements\n- Utility routes and underground conflicts\n- Pool edges, walls, gates, and property access\n\nPractical guidance: Photograph cracks and low spots before the consultation and disclose prior repairs or flooding. Ask whether the proposal includes repairs, a new base, drainage work, or structural review.\n\nA site-specific design helps avoid building an expensive kitchen on an unsuitable surface.",
+        "@type": "Answer",
+        "description": "Sometimes, but the patio must be checked for condition, slope, drainage, utilities, access, and the loads created by the planned features. Ask whether repairs, a new base, drainage improvements, or structural review are included before construction begins."
+      }
+    }
+  ],
+  "description": "Sometimes, but the patio must be checked for condition, slope, drainage, utilities, access, and the loads created by the planned features. Ask whether repairs,"
+}

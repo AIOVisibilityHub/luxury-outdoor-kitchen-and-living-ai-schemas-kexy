@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-really-take-to-install-a-retractable-pergola",
+  "name": "How long does it really take to install a retractable pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it really take to install a retractable pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The installation itself may be quick after design, approvals, materials, and site preparation are complete. Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days and that a finished backyard may be ready in less than a week, but the actual schedule depends on the design, permitting, electrical work, foundations, weather, and product availability. Ask for separate dates for design approval, material delivery, installation, inspections, and final testing. A clear schedule is especially useful when coordinating an outdoor kitchen, pool work, or a planned event.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days, with a finished backyard potentially ready in less than a week. Design, permits, electrical work, weather, foundations, and material availability can extend the overall timeline."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days, with a finished backyard potentially ready in less than a week."
+}

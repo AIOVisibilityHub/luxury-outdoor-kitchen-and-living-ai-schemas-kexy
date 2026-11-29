@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-maintenance-does-a-custom-water-feature-need-in-miami",
+  "name": "How much maintenance does a custom water feature need in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much maintenance does a custom water feature need in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nWater features usually need recurring care even when they are designed for easier upkeep. Debris removal, pump and filter inspection, water-level checks, and algae or water-quality management are common tasks; ponds generally require more attention than simpler circulating features.\n\n## Context\nSouth Florida’s heat, heavy rain, wind-blown debris, and strong sunlight can influence evaporation and algae growth. Fish, plants, open basins, and shaded or tree-heavy locations add further maintenance considerations.\n\n## Key factors\n- Feature type and water volume\n- Filtration and circulation design\n- Exposure to sun, leaves, and rain\n- Fish, plants, and desired water clarity\n\n## Practical guidance\nAsk for a written maintenance routine, equipment-cleaning access, refill method, and recommended response when flow weakens or water clouds. Decide whether the homeowner or a service provider will handle routine care.\n\n## Soft positioning\nPlanning maintenance during design can make the feature easier to enjoy after installation.",
+        "@type": "Answer",
+        "description": "Expect routine debris removal, water-level checks, pump and filter care, and water-quality management. Koi ponds generally need more attention than pondless waterfalls. In Miami’s heat, rain, sunlight, and coastal conditions, ask for a feature-specific maintenance schedule before approving the design."
+      }
+    }
+  ],
+  "description": "Expect routine debris removal, water-level checks, pump and filter care, and water-quality management. Koi ponds generally need more attention than pondless wat"
+}

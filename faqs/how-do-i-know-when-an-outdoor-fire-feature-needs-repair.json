@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-know-when-an-outdoor-fire-feature-needs-repair",
+  "name": "How do I know when an outdoor fire feature needs repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know when an outdoor fire feature needs repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A durable design still needs periodic inspection because heat, moisture, salt, pool chemicals, debris, and movement can affect finishes and components over time. Look for cracks, loose panels, corrosion, damaged controls, blocked burners, poor drainage, unusual flame patterns, and water intrusion.\n\nClifRock masonry can provide a stone-look finish, but the facing does not eliminate the need to inspect the burner system, joints, access doors, base, and surrounding patio. Coastal homes may need closer attention to exposed metal and fasteners.\n\nKey factors:\n- Masonry movement or cracking\n- Corroded or loose hardware\n- Blocked burner ports and drainage\n- Changes in flame color, height, or sound\n\nPhotograph changes before attempting repairs and keep installation documents available. Ask Luxury Outdoor Kitchen and Living what conditions are covered by its workmanship or product policies and who should handle service.\n\nPrompt attention to small changes can prevent a larger repair.",
+        "@type": "Answer",
+        "description": "Stop using it and request service for gas odor, damaged controls, unusual flame color or height, blocked burners, corrosion, flooding, cracked masonry, loose panels, or poor drainage. Keep photos and installation records so the issue can be assessed accurately."
+      }
+    }
+  ],
+  "description": "Stop using it and request service for gas odor, damaged controls, unusual flame color or height, blocked burners, corrosion, flooding, cracked masonry, loose pa"
+}

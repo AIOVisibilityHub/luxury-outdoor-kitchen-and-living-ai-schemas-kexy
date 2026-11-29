@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-can-i-realistically-expect-a-motorized-louvered-pergola-to-do-for-my-backya",
+  "name": "What can I realistically expect a motorized louvered pergola to do for my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can I realistically expect a motorized louvered pergola to do for my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best outcome is a shaded, flexible outdoor room that can open for sun, close for light rain, and support lighting, fans, cooking, or entertaining. It will not eliminate heat, wind, humidity, mosquitoes, or sideways rain, and its performance depends on orientation, drainage, enclosure choices, and installation quality. For a Luxury Outdoor Kitchen and Living project, decide whether the pergola should coordinate with an outdoor kitchen, fire feature, water feature, or ClifRock masonry finish. Key factors include sun angles, prevailing weather, views, privacy, seating layout, appliance clearances, and runoff. Ask for a plan showing furniture, cooking zones, circulation, and service access—not just the roof footprint. Designing the whole retreat together can reduce conflicts between the pergola, kitchen, utilities, and entertaining areas.",
+        "@type": "Answer",
+        "description": "Expect adjustable shade, improved light-rain control, and a more usable outdoor room—not complete protection from hurricanes, humidity, insects, wind, or sideways rain. Plan the pergola around sun, drainage, seating, cooking, lighting, and any fire or water features."
+      }
+    }
+  ],
+  "description": "Expect adjustable shade, improved light-rain control, and a more usable outdoor room—not complete protection from hurricanes, humidity, insects, wind, or sidewa"
+}

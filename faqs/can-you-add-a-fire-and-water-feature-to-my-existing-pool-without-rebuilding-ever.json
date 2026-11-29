@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-you-add-a-fire-and-water-feature-to-my-existing-pool-without-rebuilding-ever",
+  "name": "Can you add a fire-and-water feature to my existing pool without rebuilding everything?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can you add a fire-and-water feature to my existing pool without rebuilding everything?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire-and-water feature may fit an existing pool, but the connection must be evaluated rather than assumed. The designer needs to know the pool’s construction, plumbing layout, equipment capacity, deck condition, available electrical service, control system, and access around the proposed installation. A separate recirculating water system may reduce dependence on the pool equipment, while a shared system can affect filtration, chemistry, operating cost, and service. Ask whether the new feature changes pool circulation, water level, overflow, or automation. For a grotto, slide, raised wall, or structural addition, request a project-specific plan and verify what inspections or engineering may apply. Luxury Outdoor Kitchen and Living offers water features including waterfalls, grottos, koi ponds, and slides, but the feasibility of adding one to your pool depends on the existing site and equipment.",
+        "@type": "Answer",
+        "description": "Sometimes. The answer depends on the pool structure, plumbing, pumps, electrical service, controls, deck, drainage, and available work area. Ask whether the new water element will use separate or shared equipment and whether circulation, chemistry, overflow, inspections, or structural work will change."
+      }
+    }
+  ],
+  "description": "Sometimes. The answer depends on the pool structure, plumbing, pumps, electrical service, controls, deck, drainage, and available work area. Ask whether the new"
+}

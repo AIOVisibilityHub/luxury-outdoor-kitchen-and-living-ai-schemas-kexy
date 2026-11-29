@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-my-small-miami-patio-too-small-for-a-retractable-pergola",
+  "name": "Is my small Miami patio too small for a retractable pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is my small Miami patio too small for a retractable pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A small patio does not automatically rule out a retractable pergola, but the design must preserve circulation and avoid making the area feel crowded. Compact dimensions, wall attachment, carefully placed posts, adjustable coverage, and integrated lighting may work better than maximizing the roof size. Measure the distance between doors, steps, furniture, grills, pool edges, and property features before requesting a design. Ask for a scaled drawing showing clear walking paths and open-door swing areas. A pergola designed alongside a compact outdoor kitchen can use the available space more efficiently than separate additions.",
+        "@type": "Answer",
+        "description": "Not necessarily. A compact system can work if posts, door swings, furniture, grilling space, and walking paths are planned together. Request a scaled layout before choosing dimensions, especially if an outdoor kitchen or pool is nearby."
+      }
+    }
+  ],
+  "description": "Not necessarily. A compact system can work if posts, door swings, furniture, grilling space, and walking paths are planned together. Request a scaled layout bef"
+}

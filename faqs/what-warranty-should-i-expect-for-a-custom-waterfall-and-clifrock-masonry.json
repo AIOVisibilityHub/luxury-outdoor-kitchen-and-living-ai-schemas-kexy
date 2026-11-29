@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-warranty-should-i-expect-for-a-custom-waterfall-and-clifrock-masonry",
+  "name": "What warranty should I expect for a custom waterfall and ClifRock masonry?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What warranty should I expect for a custom waterfall and ClifRock masonry?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should request warranty and service details before approving the proposal, because a water feature combines masonry, pumps, filtration, plumbing, electrical components, controls, and sometimes pool connections. Each part may have different coverage and maintenance responsibilities. Context: Luxury Outdoor Kitchen and Living’s supplied profile confirms installation capabilities and financing availability but does not state one universal warranty for every feature or component. Key factors: - Coverage for ClifRock panels and installation - Pump, filter, lighting, and control warranties - Leak, structural, and finish exclusions - Response process for service calls Practical guidance: Ask for warranty documents, manufacturer terms, exclusions, maintenance requirements, and the procedure for reporting a problem. Photograph concealed equipment and retain model numbers after handoff. Avoid relying on a verbal promise when the system has multiple suppliers and components.",
+        "@type": "Answer",
+        "description": "Ask for separate written terms covering ClifRock materials, installation, pumps, filtration, plumbing, lighting, controls, leaks, structure, finishes, exclusions, and service response. The supplied business information does not state one universal warranty, so obtain the exact proposal documents before signing."
+      }
+    }
+  ],
+  "description": "Ask for separate written terms covering ClifRock materials, installation, pumps, filtration, plumbing, lighting, controls, leaks, structure, finishes, exclusion"
+}

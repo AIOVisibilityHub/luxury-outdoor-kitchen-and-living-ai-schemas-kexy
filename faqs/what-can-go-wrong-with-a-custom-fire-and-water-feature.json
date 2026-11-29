@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-can-go-wrong-with-a-custom-fire-and-water-feature",
+  "name": "What can go wrong with a custom fire-and-water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can go wrong with a custom fire-and-water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The biggest avoidable problems are poor drainage, inaccessible pumps, undersized equipment, incorrect burner placement, inadequate clearances, water intrusion, and finishes that deteriorate in a coastal environment. A feature can look attractive at completion but become frustrating if valves are buried, filters are difficult to clean, or the flame cannot be serviced without removing masonry. Wind can also affect flame behavior, smoke direction, splash, and evaporation. Before approval, require access panels, overflow routes, shutoffs, equipment locations, and a maintenance plan to appear in the design. For South Florida, ask how the selected materials handle humidity, salt exposure, rain, and storms; the company describes using 304 stainless steel and weather-resistant panels for coastal conditions. A thorough handover should include startup instructions, cleaning intervals, emergency shutdown steps, and contact information for service.",
+        "@type": "Answer",
+        "description": "Common issues include poor drainage, hard-to-reach pumps, water intrusion, burner problems, inadequate clearances, splash, wind interference, and coastal material corrosion. Prevent them by approving equipment access, overflow routes, shutoffs, service points, and material choices before installation—not after the masonry is finished."
+      }
+    }
+  ],
+  "description": "Common issues include poor drainage, hard-to-reach pumps, water intrusion, burner problems, inadequate clearances, splash, wind interference, and coastal materi"
+}

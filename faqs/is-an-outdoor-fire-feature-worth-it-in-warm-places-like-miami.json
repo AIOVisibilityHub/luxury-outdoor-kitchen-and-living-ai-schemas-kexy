@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-an-outdoor-fire-feature-worth-it-in-warm-places-like-miami",
+  "name": "Is an outdoor fire feature worth it in warm places like Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is an outdoor fire feature worth it in warm places like Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature can add useful shoulder-season comfort and a focal point, but its value depends on how often you will use it and whether the location supports comfortable seating. In South Florida, the benefit may be less about heating a cold climate and more about creating a gathering area on breezy evenings.\n\nThe feature is more likely to earn its space when it is visible from the kitchen, positioned around natural conversation, and easy to start and shut down. It can be less useful when placed far from the house, exposed to strong wind, or separated from the main entertaining route.\n\nKey factors:\n- Expected use throughout the year\n- Seating distance and conversation layout\n- Startup, cleanup, and fuel convenience\n- Integration with lighting, shade, or water features\n\nTrack how you currently use the patio at night and where guests naturally gather. Share those observations during design instead of choosing a fire feature solely from a photo.\n\nGood placement usually creates more value than simply choosing a larger flame.",
+        "@type": "Answer",
+        "description": "It can be worthwhile when it creates a comfortable gathering area for breezy evenings, improves patio use, and fits naturally beside the outdoor kitchen or seating. Measure value by expected use, convenience, placement, maintenance, and how well it works with shade and lighting."
+      }
+    }
+  ],
+  "description": "It can be worthwhile when it creates a comfortable gathering area for breezy evenings, improves patio use, and fits naturally beside the outdoor kitchen or seat"
+}

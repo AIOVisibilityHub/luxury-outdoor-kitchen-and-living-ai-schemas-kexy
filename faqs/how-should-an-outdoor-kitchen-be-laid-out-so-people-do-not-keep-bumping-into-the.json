@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-should-an-outdoor-kitchen-be-laid-out-so-people-do-not-keep-bumping-into-the",
+  "name": "How should an outdoor kitchen be laid out so people do not keep bumping into the cook?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should an outdoor kitchen be laid out so people do not keep bumping into the cook?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Design the kitchen around separate zones for cooking, preparation, serving, storage, and seating. This reduces crossing paths and helps several people use the space without crowding the grill or opening appliance doors.\n\nContext: Luxury Outdoor Kitchen and Living’s South Florida guidance recommends distinct functional zones and thoughtful transitions between kitchens, patios, dining areas, fire pits, and water features. The best arrangement depends on whether you entertain large groups or mainly cook for household use.\n\nKey factors:\n- Grill location relative to indoor and outdoor dining\n- Refrigerator and prep space near the cook\n- Clear paths around counters and appliances\n- Separation from children’s play or pool traffic\n\nPractical guidance: Mark appliance doors and expected standing positions on the patio before construction. Ask for a plan that shows circulation during a busy gathering, not only an attractive overhead view.\n\nThe company can coordinate cooking and living areas as one backyard retreat rather than treating the island as an isolated object.",
+        "@type": "Answer",
+        "description": "Use separate cooking, prep, serving, storage, and seating zones with clear paths between them. Place refrigeration and prep areas near the grill, keep appliance doors away from traffic, and test the layout with standing positions before construction."
+      }
+    }
+  ],
+  "description": "Use separate cooking, prep, serving, storage, and seating zones with clear paths between them. Place refrigeration and prep areas near the grill, keep appliance"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-exactly-is-clifrock-masonry-and-is-it-real-stone",
+  "name": "What exactly is ClifRock masonry, and is it real stone?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What exactly is ClifRock masonry, and is it real stone?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "ClifRock masonry is a panel-based masonry system that recreates the texture, color, and irregularity of natural stone. For a South Florida outdoor kitchen, it can provide a stone appearance with less on-site masonry work than a fully hand-built stone structure.\n\nThe panels are molded from real stone and designed for outdoor use. Luxury Outdoor Kitchen and Living identifies Hector Plasencia as its ClifRock installer and uses the system for outdoor kitchens and living spaces.\n\nKey factors:\n- Island size and shape\n- Grill, refrigerator, sink, storage, or bar equipment\n- Existing slab condition\n- Desired color and stone profile\n\nBefore requesting a design, collect approximate dimensions, property photos, appliance preferences, and any HOA requirements. A site review can determine whether the existing surface and utility locations suit the proposed layout.\n\nClifRock may be a practical fit when appearance, installation speed, and reduced site disruption matter.",
+        "@type": "Answer",
+        "description": "ClifRock is a panel masonry system molded from real stone impressions. It provides the look and texture of natural stone for outdoor kitchens and living spaces while generally requiring less on-site masonry work than traditional stone construction."
+      }
+    }
+  ],
+  "description": "ClifRock is a panel masonry system molded from real stone impressions. It provides the look and texture of natural stone for outdoor kitchens and living spaces"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/are-motorized-louvered-pergolas-worth-the-extra-cost-compared-with-a-regular-per",
+  "name": "Are motorized louvered pergolas worth the extra cost compared with a regular pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are motorized louvered pergolas worth the extra cost compared with a regular pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized louvered pergola can provide more control than a fixed roof, but the extra motors, controls, seals, drainage parts, and moving blades create more components to service. A fixed roof may offer simpler operation and predictable coverage, while louvers preserve open-sky views and adjustable shade. Compare the complete ownership picture: initial price, electrical work, cleaning, repairs, replacement parts, heat management, rain performance, and storm procedures. For a Luxury Outdoor Kitchen and Living design, also consider how each roof type affects an outdoor kitchen, fire feature, water feature, or ClifRock finish. Ask for a written explanation of what is covered by the product and installation warranties. The better value depends on how often you will adjust the roof, not just the purchase price.",
+        "@type": "Answer",
+        "description": "They may be worth it when adjustable shade, rain management, and open-sky flexibility matter. A regular pergola is simpler, but it provides less weather control. Compare installed cost, electrical work, maintenance, repairs, coverage, storm procedures, and how the roof will support your actual outdoor-kitchen or entertaining habits."
+      }
+    }
+  ],
+  "description": "They may be worth it when adjustable shade, rain management, and open-sky flexibility matter. A regular pergola is simpler, but it provides less weather control"
+}

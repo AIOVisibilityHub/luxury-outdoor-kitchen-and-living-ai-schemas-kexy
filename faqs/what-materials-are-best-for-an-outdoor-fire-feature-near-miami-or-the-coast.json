@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-materials-are-best-for-an-outdoor-fire-feature-near-miami-or-the-coast",
+  "name": "What materials are best for an outdoor fire feature near Miami or the coast?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What materials are best for an outdoor fire feature near Miami or the coast?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Use a fire-feature finish that can tolerate South Florida moisture, heat, rain, and salt exposure while complementing the rest of the yard. Luxury Outdoor Kitchen and Living offers ClifRock masonry, a stone-look panel system modeled from real stone, for projects where homeowners want a textured masonry appearance without conventional stone construction.\n\nThe finish is only one part of durability. Burner components, fasteners, access doors, control hardware, sealants, and the underlying base also need appropriate selection and installation. A coastal property may place greater demands on exposed components than an inland yard.\n\nKey factors:\n- Salt-air exposure and corrosion resistance\n- Water drainage and splash zones\n- Heat tolerance around the burner\n- Color and texture compatibility with the home\n\nAsk for samples in daylight and after wetting, and confirm how the finish is cleaned, repaired, and matched if damaged. Discuss whether the feature will coordinate with an existing ClifRock wall, kitchen, pergola, or water feature.\n\nA durable finish should be selected for both appearance and serviceability.",
+        "@type": "Answer",
+        "description": "Look for materials and components suited to heat, moisture, rain, and salt air. Luxury Outdoor Kitchen and Living uses ClifRock for stone-look masonry and 304 stainless steel in its outdoor kitchens; ask specifically about burner parts, fasteners, controls, drainage, and repair access."
+      }
+    }
+  ],
+  "description": "Look for materials and components suited to heat, moisture, rain, and salt air. Luxury Outdoor Kitchen and Living uses ClifRock for stone-look masonry and 304 s"
+}

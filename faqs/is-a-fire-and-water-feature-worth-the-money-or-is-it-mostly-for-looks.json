@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-fire-and-water-feature-worth-the-money-or-is-it-mostly-for-looks",
+  "name": "Is a fire-and-water feature worth the money, or is it mostly for looks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a fire-and-water feature worth the money, or is it mostly for looks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The strongest value comes from planning the feature around how the yard is actually used rather than choosing the most elaborate combination. Fire can create a gathering point and extend cooler-evening use, while moving water can add sound, movement, and a visual focal point. A simpler fire bowl and water wall may deliver the desired atmosphere with fewer pumps, controls, and service points than a large pond or grotto. Compare purchase cost, fuel use, pump electricity, cleaning, repairs, and access for future replacement parts. Also consider whether the feature competes with cooking space, dining, children’s play areas, or pool circulation. Luxury Outdoor Kitchen and Living designs outdoor spaces around the homeowner’s yard, taste, and lifestyle, so bring examples of how you entertain and identify which effect matters most before selecting the scope.",
+        "@type": "Answer",
+        "description": "It can provide both atmosphere and function: fire creates a gathering area, while moving water adds sound and visual interest. Whether it is worthwhile depends on how often you entertain, the space consumed, ongoing pump and fuel costs, maintenance access, and whether a simpler design would meet the same goal."
+      }
+    }
+  ],
+  "description": "It can provide both atmosphere and function: fire creates a gathering area, while moving water adds sound and visual interest. Whether it is worthwhile depends"
+}

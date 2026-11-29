@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-covered-outdoor-kitchen-get-too-hot-in-miami-summers",
+  "name": "Will a covered outdoor kitchen get too hot in Miami summers?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a covered outdoor kitchen get too hot in Miami summers?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a covered outdoor kitchen can be comfortable in summer, but the structure must be designed for heat, rain, airflow, and the appliances underneath it. Shade reduces direct sun, while open sides, a suitable layout, and proper appliance ventilation help prevent trapped heat and smoke. Context: A pergola is not the same as a fully enclosed outdoor room, and each provides different rain and wind protection. Motorized louvers can adjust openness, but they still require storm planning and maintenance. Key factors: • roof or louver configuration • cross-ventilation • grill clearance and exhaust • afternoon sun and rain direction. Practical guidance: Test the intended seating and cooking zones at different times of day before finalizing the design. Ask how the roof handles runoff and how appliances remain accessible for service. Luxury Outdoor Kitchen and Living can combine a kitchen with motorized louvered or retractable pergola designs.",
+        "@type": "Answer",
+        "description": "It can stay comfortable when shade, airflow, appliance clearances, roof design, and sun direction are planned together. A pergola, motorized louvers, or retractable cover offers different levels of protection. Review ventilation, runoff, afternoon heat, and service access before selecting the structure."
+      }
+    }
+  ],
+  "description": "It can stay comfortable when shade, airflow, appliance clearances, roof design, and sun direction are planned together. A pergola, motorized louvers, or retract"
+}

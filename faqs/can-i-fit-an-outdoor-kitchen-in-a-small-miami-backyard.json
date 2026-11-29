@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-fit-an-outdoor-kitchen-in-a-small-miami-backyard",
+  "name": "Can I fit an outdoor kitchen in a small Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fit an outdoor kitchen in a small Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor kitchen can be built on many properties, but the best layout depends on usable setbacks, slab condition, drainage, utility access, overhead clearance, and local or HOA requirements. A small yard does not automatically rule out a kitchen; it may call for a compact linear layout, a smaller appliance package, or a combined cooking and serving counter. Context: Narrow lots in Miami, Coral Gables, or older neighborhoods may have limited access for materials and equipment. Water features and pergolas require additional space and may affect circulation. Key factors: • clearances around heat-producing appliances • walking paths and seating • stormwater flow • access for installation and future repairs. Practical guidance: Measure the available area and photograph gates, walls, overhead wires, existing slabs, and utility connections. Discuss what should be built now versus added later. Luxury Outdoor Kitchen and Living can design around the yard rather than assuming a standard footprint.",
+        "@type": "Answer",
+        "description": "Often, yes, but the layout must account for appliance clearances, walking paths, drainage, utilities, access, and local requirements. A compact linear kitchen or phased plan may work better than a full island. Measure gates, slabs, overhead obstructions, and the usable footprint before design."
+      }
+    }
+  ],
+  "description": "Often, yes, but the layout must account for appliance clearances, walking paths, drainage, utilities, access, and local requirements. A compact linear kitchen o"
+}

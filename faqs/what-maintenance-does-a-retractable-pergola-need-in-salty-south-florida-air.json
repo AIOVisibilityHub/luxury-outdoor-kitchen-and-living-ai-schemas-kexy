@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-maintenance-does-a-retractable-pergola-need-in-salty-south-florida-air",
+  "name": "What maintenance does a retractable pergola need in salty South Florida air?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What maintenance does a retractable pergola need in salty South Florida air?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Maintenance is usually manageable, but it should not be ignored in a humid, salty environment. Keep tracks, louvers, drains, and moving parts free of leaves and debris; rinse exposed surfaces as appropriate; inspect fasteners and seals; and follow the motor and fabric-cleaning instructions. Near Biscayne Bay or the Atlantic, salt buildup can make regular rinsing more important than at an inland property. Ask the installer for a written maintenance schedule, recommended cleaning products, lubrication guidance, and service contacts. A pergola over an outdoor kitchen also needs attention to grease, smoke, and food residue that may affect nearby surfaces.",
+        "@type": "Answer",
+        "description": "Keep tracks, louvers, drains, and moving parts clear, rinse salt and debris as recommended, and follow the system’s motor or fabric-care instructions. Ask for a written maintenance schedule, especially if the pergola is near the coast or an outdoor kitchen."
+      }
+    }
+  ],
+  "description": "Keep tracks, louvers, drains, and moving parts clear, rinse salt and debris as recommended, and follow the system’s motor or fabric-care instructions. Ask for a"
+}

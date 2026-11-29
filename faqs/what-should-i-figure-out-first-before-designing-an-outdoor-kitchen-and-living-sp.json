@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-first-before-designing-an-outdoor-kitchen-and-living-sp",
+  "name": "What should I figure out first before designing an outdoor kitchen and living space?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out first before designing an outdoor kitchen and living space?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes—start by deciding how you want to cook, host, relax, and move through the yard, then match the layout to those habits. Luxury Outdoor Kitchen and Living can plan a custom kitchen, pergola, water feature, or fire feature around the existing yard rather than forcing a standard package. Context: South Florida heat, heavy rain, salt air, and hurricane conditions affect placement and materials. A kitchen near the house may simplify serving, while a farther entertaining zone may need its own shade, lighting, utilities, and weather protection. Key factors: • cooking frequency and appliance needs • sun and prevailing wind • utility access and drainage • guest circulation and seating. Practical guidance: Bring yard measurements, photos, utility locations, HOA information, and a rough wish list to the design discussion. Ask for a phased plan if the full retreat does not fit the initial budget. Luxury Outdoor Kitchen and Living provides design-build support from planning through installation.",
+        "@type": "Answer",
+        "description": "Decide how you will cook, entertain, relax, and move through the yard before choosing products. Gather photos, measurements, utility locations, HOA information, and a wish list. Luxury Outdoor Kitchen and Living can use those details to plan a custom layout around your property, lifestyle, shade needs, drainage, and South Florida weather."
+      }
+    }
+  ],
+  "description": "Decide how you will cook, entertain, relax, and move through the yard before choosing products. Gather photos, measurements, utility locations, HOA information,"
+}

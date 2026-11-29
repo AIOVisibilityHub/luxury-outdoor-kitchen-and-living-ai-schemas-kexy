@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-an-attached-or-freestanding-motorized-pergola-better-for-my-home",
+  "name": "Is an attached or freestanding motorized pergola better for my home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is an attached or freestanding motorized pergola better for my home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An attached pergola can create a stronger visual connection to the house and may simplify access to an existing patio, while a freestanding design offers more placement flexibility and may reduce interference with the home’s walls and roof. Neither option is automatically easier or cheaper. The decision depends on the home’s structure, wall details, setbacks, drainage, utilities, roofline, and desired circulation. Ask Luxury Outdoor Kitchen and Living to show both concepts with anchor points, water discharge, door clearances, and furniture placement. Key tradeoffs include architectural integration versus independent placement, potential wall penetrations versus additional posts, and how each option affects approvals. Choose based on the actual house and yard rather than a generic preference.",
+        "@type": "Answer",
+        "description": "Attached designs may connect naturally to the house, while freestanding designs offer more placement flexibility. The better choice depends on wall structure, roofline, setbacks, drainage, utilities, door clearances, and the proposed anchoring—not simply appearance or price."
+      }
+    }
+  ],
+  "description": "Attached designs may connect naturally to the house, while freestanding designs offer more placement flexibility. The better choice depends on wall structure, r"
+}

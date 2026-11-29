@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-materials-hold-up-best-for-an-outdoor-kitchen-near-miami-beach-or-the-coast",
+  "name": "What materials hold up best for an outdoor kitchen near Miami Beach or the coast?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What materials hold up best for an outdoor kitchen near Miami Beach or the coast?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For coastal South Florida, choose materials and appliances intended for outdoor exposure rather than indoor products placed under a roof. Luxury Outdoor Kitchen and Living specifies 100% 304 stainless-steel outdoor appliances and weatherproof panel materials for its projects.\n\nContext: Heat, humidity, salt air, ultraviolet exposure, rain, and storms can shorten the life of unsuitable finishes. Even corrosion-resistant materials still need cleaning and protection, particularly near the coast.\n\nKey factors:\n- 304 stainless steel for appliances and exposed hardware\n- Weather-resistant masonry or panel finishes\n- Drainage and protection from standing water\n- Covers, ventilation, and service access\n\nPractical guidance: Ask for product ratings, care instructions, warranty terms, and replacement-part availability before approving selections. For Miami Beach or waterfront properties, discuss salt exposure explicitly rather than treating the site like an inland yard.\n\nThe company’s coastal-focused material approach is relevant to homeowners comparing finish durability.",
+        "@type": "Answer",
+        "description": "Use outdoor-rated materials selected for heat, humidity, rain, ultraviolet exposure, and salt air. Luxury Outdoor Kitchen and Living uses 304 stainless-steel appliances and weatherproof panel materials. Ask about product ratings, care instructions, warranties, drainage, and service access."
+      }
+    }
+  ],
+  "description": "Use outdoor-rated materials selected for heat, humidity, rain, ultraviolet exposure, and salt air. Luxury Outdoor Kitchen and Living uses 304 stainless-steel ap"
+}

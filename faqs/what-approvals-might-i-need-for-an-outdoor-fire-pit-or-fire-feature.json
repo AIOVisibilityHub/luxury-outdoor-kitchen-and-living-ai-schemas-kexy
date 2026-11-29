@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-approvals-might-i-need-for-an-outdoor-fire-pit-or-fire-feature",
+  "name": "What approvals might I need for an outdoor fire pit or fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What approvals might I need for an outdoor fire pit or fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire pit or fire feature should be planned as a utility and safety feature, not only as a decorative object. The review may depend on fuel type, gas routing, electrical controls, location, clearances, surface materials, overhead structures, and community restrictions. Context: Adding a fire feature under or near a pergola can create additional coordination questions, and local requirements vary. Key factors: • Natural gas, propane, or another fuel source • Distance from structures, openings, and property lines • Ignition, shutoff, ventilation, and control locations • HOA rules on visible flames and operating hours Practical guidance: Tell the designer whether the feature is freestanding, integrated into a kitchen, or paired with a pergola. Luxury Outdoor Kitchen and Living can coordinate fire features with the seating and entertaining plan while identifying the information that must be confirmed for the site.",
+        "@type": "Answer",
+        "description": "A fire feature may require review of its fuel source, gas or electrical connections, location, clearances, controls, and relationship to structures or a pergola. HOA rules may also restrict visible flames or placement. Define the feature early so it can be coordinated with the kitchen, seating, utilities, and local review."
+      }
+    }
+  ],
+  "description": "A fire feature may require review of its fuel source, gas or electrical connections, location, clearances, controls, and relationship to structures or a pergola"
+}

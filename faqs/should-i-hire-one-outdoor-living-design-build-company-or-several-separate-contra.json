@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-hire-one-outdoor-living-design-build-company-or-several-separate-contra",
+  "name": "Should I hire one outdoor living design-build company or several separate contractors?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I hire one outdoor living design-build company or several separate contractors?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A design-build company can reduce coordination gaps because the design, materials, installation, and feature integration are planned through one project team. That advantage matters when an outdoor kitchen shares space with a pergola, water feature, fire feature, lighting, or utility work.\n\nContext: Separate vendors may offer specialized expertise, but the homeowner must resolve dimensions, schedules, responsibility for damage, and transitions between completed elements. The best choice depends on project complexity, budget, and how much coordination you want to manage.\n\nKey factors:\n- Number of trades and vendors\n- Who prepares the complete layout\n- Warranty and service responsibility\n- Utility and finish transitions\n\nPractical guidance: Ask for one scope document showing exclusions, subcontractors, utility responsibilities, approvals, change-order rules, and final cleanup. Compare coordination clarity rather than simply counting the number of companies.\n\nLuxury Outdoor Kitchen and Living’s one-stop model is particularly relevant for integrated backyard projects.",
+        "@type": "Answer",
+        "description": "One design-build team can simplify coordination when the project combines a kitchen, pergola, water feature, fire feature, and utilities. Separate specialists may work for smaller scopes, but compare who owns layout conflicts, schedules, warranties, changes, cleanup, and final responsibility."
+      }
+    }
+  ],
+  "description": "One design-build team can simplify coordination when the project combines a kitchen, pergola, water feature, fire feature, and utilities. Separate specialists m"
+}

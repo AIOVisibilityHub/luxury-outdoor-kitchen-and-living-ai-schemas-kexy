@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-changes-when-designing-an-outdoor-kitchen-beside-a-pool-in-miami",
+  "name": "What changes when designing an outdoor kitchen beside a pool in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What changes when designing an outdoor kitchen beside a pool in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A poolside outdoor kitchen can work well when wet-foot traffic, slippery surfaces, splash, heat, utility access, and guest circulation are addressed together. The kitchen should support the pool area without blocking equipment access or creating a congested path between the house, pool, and seating. Context: A wet environment increases the importance of slip-resistant surfaces, drainage, protected electrical components, and easy-clean finishes. Fire features and grills also need careful placement around people, structures, and combustible materials. Key factors: • distance from the pool edge • non-slip flooring and drainage • appliance heat and ventilation • safe paths for children and guests. Practical guidance: Map the route from the indoor kitchen to the pool and identify where wet guests will walk. Keep service access and shutoffs outside the busiest traffic zone. Luxury Outdoor Kitchen and Living can combine cooking, shade, fire, and water elements into one coordinated plan.",
+        "@type": "Answer",
+        "description": "Poolside designs need extra attention to wet-foot traffic, slip resistance, drainage, splash, electrical protection, appliance heat, and clear paths. Keep equipment access and shutoffs away from crowded routes. Map movement between the house, pool, kitchen, and seating before fixing the layout."
+      }
+    }
+  ],
+  "description": "Poolside designs need extra attention to wet-foot traffic, slip resistance, drainage, splash, electrical protection, appliance heat, and clear paths. Keep equip"
+}

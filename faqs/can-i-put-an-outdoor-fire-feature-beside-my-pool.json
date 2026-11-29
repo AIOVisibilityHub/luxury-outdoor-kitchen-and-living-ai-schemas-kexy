@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-an-outdoor-fire-feature-beside-my-pool",
+  "name": "Can I put an outdoor fire feature beside my pool?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put an outdoor fire feature beside my pool?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature can be placed near a pool, but it should be positioned so people can move safely between the pool, seating, and house without passing too close to the flame or controls. The design also needs to account for splashing, wet surfaces, drainage, wind, and access to service components.\n\nPool decks often have limited usable space, and reflective water can make flame visibility different from a dry patio. In Miami Beach, Coral Gables, or other dense neighborhoods, neighboring views and property layout may also influence the best orientation.\n\nKey factors:\n- Walking paths and slip hazards\n- Splashing and water exposure\n- Wind across the pool surface\n- Clear access for maintenance\n\nShare the pool plan, deck dimensions, screen enclosure, and preferred seating arrangement during design. Do not place furniture, towels, plants, or decorations where they could obstruct controls or approach the flame.\n\nA coordinated pool-and-fire layout makes the feature more enjoyable and easier to manage.",
+        "@type": "Answer",
+        "description": "Yes, but the layout must protect walking paths, keep controls accessible, account for splashing and wet surfaces, and respect the feature’s required clearances. Provide the pool-deck plan and screen-enclosure dimensions so the design can address wind, drainage, and movement around the flame."
+      }
+    }
+  ],
+  "description": "Yes, but the layout must protect walking paths, keep controls accessible, account for splashing and wet surfaces, and respect the feature’s required clearances."
+}

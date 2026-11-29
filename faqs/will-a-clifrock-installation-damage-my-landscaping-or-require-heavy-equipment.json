@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-clifrock-installation-damage-my-landscaping-or-require-heavy-equipment",
+  "name": "Will a ClifRock installation damage my landscaping or require heavy equipment?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a ClifRock installation damage my landscaping or require heavy equipment?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fast panel installation does not mean every project is free from disruption. The main installation may take one to two days, but demolition, concrete work, utility preparation, deliveries, inspections, appliance hookup, and weather can add activity before or after that phase.\n\nThe company says its method needs little heavy equipment and typically causes limited property disruption. Actual access conditions in a tight Miami, Coral Gables, or Miami Beach lot may still affect staging and material movement.\n\nKey factors:\n- Distance from street to backyard\n- Gates, stairs, landscaping, and pool access\n- Demolition or slab preparation\n- Utility and inspection timing\n\nPhotograph the access route and disclose narrow gates, elevators, fragile landscaping, irrigation lines, and neighbor restrictions. Ask how the crew will protect paving, screens, plants, and finished surfaces.\n\nPlanning access early helps preserve the low-disruption benefit of the system.",
+        "@type": "Answer",
+        "description": "The company says ClifRock projects usually need little heavy equipment and create limited disruption, but access, demolition, slab preparation, deliveries, and utilities still matter. Disclose narrow gates, stairs, pool decks, irrigation, fragile plants, and neighbor restrictions before scheduling."
+      }
+    }
+  ],
+  "description": "The company says ClifRock projects usually need little heavy equipment and create limited disruption, but access, demolition, slab preparation, deliveries, and"
+}

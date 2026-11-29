@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-a-custom-grotto-or-waterfall-to-an-existing-pool",
+  "name": "Can I add a custom grotto or waterfall to an existing pool?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add a custom grotto or waterfall to an existing pool?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA water feature can often be added to an existing pool, but the pool’s structure, plumbing, circulation, electrical capacity, finish, and available deck space must be assessed first. A pool-connected grotto, slide, or raised waterfall may require more coordination than a separate feature.\n\n## Context\nThe design must account for water balance, flow, splash, access, drainage, and how the addition affects surrounding surfaces. Existing defects or outdated equipment may need attention before new work proceeds.\n\n## Key factors\n- Pool shell and surrounding deck condition\n- Existing pump, filter, and electrical capacity\n- Required water level and return paths\n- Structural support and access\n\n## Practical guidance\nProvide the pool’s age, equipment information, prior repair history, photos, and any available plans. Ask whether the new feature will use existing equipment or require independent pumps and controls.\n\n## Soft positioning\nLuxury Outdoor Kitchen and Living can evaluate the feature within a larger backyard improvement plan.",
+        "@type": "Answer",
+        "description": "Often, but the existing pool shell, deck, plumbing, circulation, electrical capacity, drainage, and equipment must be evaluated first. Share pool plans, equipment details, age, repair history, and photos so the design team can identify compatibility issues before proposing a pool-connected feature."
+      }
+    }
+  ],
+  "description": "Often, but the existing pool shell, deck, plumbing, circulation, electrical capacity, drainage, and equipment must be evaluated first. Share pool plans, equipme"
+}

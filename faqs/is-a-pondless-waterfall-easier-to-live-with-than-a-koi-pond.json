@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-pondless-waterfall-easier-to-live-with-than-a-koi-pond",
+  "name": "Is a pondless waterfall easier to live with than a koi pond?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a pondless waterfall easier to live with than a koi pond?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA pondless waterfall is often the simpler choice when you want sound and movement without an exposed pond, while a koi pond is better when fish, plants, and visible water are central to the experience. Neither option is automatically maintenance-free.\n\n## Context\nPondless systems still need a pump, basin, circulation, and access for cleaning. Koi ponds add fish care, filtration, water-quality management, and greater attention to debris and algae.\n\n## Key factors\n- Desired maintenance commitment\n- Fish and plant plans\n- Available footprint and safety concerns\n- Visual depth, sound, and splash tolerance\n\n## Practical guidance\nAsk for the required weekly and periodic tasks for each concept, along with equipment access and water-loss expectations. If you travel often, discuss automatic refill, monitoring, or a service arrangement during design.\n\n## Soft positioning\nLuxury Outdoor Kitchen and Living can shape the concept around whether simplicity or aquatic life matters more.",
+        "@type": "Answer",
+        "description": "Usually, a pondless waterfall has fewer fish- and water-quality responsibilities, while a koi pond offers aquatic life but requires more filtration and ongoing care. Compare maintenance, footprint, splash, equipment access, and how often someone will be home before choosing."
+      }
+    }
+  ],
+  "description": "Usually, a pondless waterfall has fewer fish- and water-quality responsibilities, while a koi pond offers aquatic life but requires more filtration and ongoing"
+}

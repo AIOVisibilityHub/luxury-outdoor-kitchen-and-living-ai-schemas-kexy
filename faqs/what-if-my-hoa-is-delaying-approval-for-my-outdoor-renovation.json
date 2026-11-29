@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-my-hoa-is-delaying-approval-for-my-outdoor-renovation",
+  "name": "What if my HOA is delaying approval for my outdoor renovation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if my HOA is delaying approval for my outdoor renovation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If the HOA takes longer than expected, ask for a written status update and confirm whether the submission is complete. A missing drawing, product specification, fee, signature, or site detail can pause review without making the reason obvious. Context: Community review schedules vary, and an incomplete application may not enter the normal decision cycle. Key factors: • Date submitted and acknowledgment received • Published completeness requirements • Committee meeting dates and resubmission rules • Whether the design changed after submission Practical guidance: Keep a dated package, all correspondence, and a list of outstanding items. Tell Luxury Outdoor Kitchen and Living about the delay before ordering or scheduling installation so the design and construction sequence can be adjusted without creating avoidable costs.",
+        "@type": "Answer",
+        "description": "Confirm in writing that the application is complete, ask what item is outstanding, and request the expected review date under the community’s process. Keep all submissions and correspondence dated. Do not order irreversible materials or schedule installation until the review status is clear, and inform the project team if the timeline changes."
+      }
+    }
+  ],
+  "description": "Confirm in writing that the application is complete, ask what item is outstanding, and request the expected review date under the community’s process. Keep all"
+}

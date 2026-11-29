@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-know-an-outdoor-kitchen-design-build-company-is-actually-qualified",
+  "name": "How do I know an outdoor kitchen design-build company is actually qualified?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know an outdoor kitchen design-build company is actually qualified?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Choose a design-build company by verifying the actual scope, relevant experience, material specifications, project process, credentials, references, and post-installation support. Do not rely only on polished photos or a low initial estimate.\n\nContext: Luxury Outdoor Kitchen and Living is led by Hector Plasencia and states that the company has more than 30 years of outdoor-kitchen experience. The supplied business profile identifies a Broward County specialty contractor license, but homeowners should still confirm current credentials and applicability to their project.\n\nKey factors:\n- Written scope and exclusions\n- Outdoor-rated products and warranties\n- Utility, approval, and inspection responsibilities\n- References for similar South Florida projects\n\nPractical guidance: Ask who will be on site, how changes are priced, how service requests are handled, and what documentation you receive at completion. Compare proposals line by line.\n\nA clear process and verifiable project details are more useful than generic claims of luxury quality.",
+        "@type": "Answer",
+        "description": "Check the written scope, outdoor product ratings, warranties, relevant project references, utility responsibilities, approval process, and current credentials. Luxury Outdoor Kitchen and Living is led by Hector Plasencia and states more than 30 years of outdoor-kitchen experience; verify details for your specific project."
+      }
+    }
+  ],
+  "description": "Check the written scope, outdoor product ratings, warranties, relevant project references, utility responsibilities, approval process, and current credentials."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-safety-features-should-i-look-for-in-a-built-in-outdoor-fire-pit",
+  "name": "What safety features should I look for in a built-in outdoor fire pit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What safety features should I look for in a built-in outdoor fire pit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A quality fire feature should offer a stable flame, dependable ignition, accessible shutoff, appropriate burner protection, and a layout that keeps people and combustible items at a safe distance. The exact safety features depend on the appliance and fuel type, so the manufacturer’s instructions should control the installation.\n\nOutdoor conditions can make operation less predictable. Gusts, rain, wet surfaces, pool splashing, leaves, and salt buildup may affect ignition or maintenance, particularly in exposed Miami Beach or coastal yards.\n\nKey factors:\n- Ignition and flame-sensing system\n- Accessible fuel shutoff\n- Wind protection without blocking ventilation\n- Drainage and removable service panels\n\nAsk for a demonstration of startup, shutdown, emergency shutoff, cleaning, and what to do if ignition fails. Keep the area clear of furniture, décor, vegetation, fuel containers, and stored materials.\n\nA proper handoff should leave you confident about both ordinary use and an unexpected problem.",
+        "@type": "Answer",
+        "description": "Look for dependable ignition, accessible shutoff controls, stable flame performance, appropriate burner protection, drainage, service access, and clear manufacturer instructions. Ask the installer to demonstrate startup, shutdown, emergency shutoff, cleaning, and ignition-failure procedures."
+      }
+    }
+  ],
+  "description": "Look for dependable ignition, accessible shutoff controls, stable flame performance, appropriate burner protection, drainage, service access, and clear manufact"
+}

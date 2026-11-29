@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-buy-a-portable-fire-pit-or-have-a-custom-one-built",
+  "name": "Should I buy a portable fire pit or have a custom one built?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I buy a portable fire pit or have a custom one built?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom feature is usually justified when the fire pit must fit a specific patio, coordinate with an outdoor kitchen, match ClifRock masonry, or integrate with seating, water, shade, or pool elements. A prefabricated unit may be the better choice when portability, lower commitment, or a short-term solution matters more.\n\nCustom construction offers more control over dimensions, finish, fuel routing, controls, and sightlines, but it can involve more planning and a higher project cost. A portable unit may be easier to move but often provides fewer design and storage options.\n\nKey factors:\n- Property layout and available space\n- Desired permanence and resale flexibility\n- Finish matching and built-in seating\n- Service access and future replacement\n\nBring inspiration photos, measurements, budget priorities, and any existing patio plans to the consultation. Ask for both the practical benefits and limitations of a built-in design before committing.\n\nThe right choice is the one that fits your use pattern, not necessarily the most elaborate option.",
+        "@type": "Answer",
+        "description": "Choose portable when flexibility, storage, or a lower commitment matters most. Choose custom when you want a coordinated built-in design, permanent fuel connections, ClifRock masonry, integrated seating, or a feature that fits a specific pool, patio, or outdoor-kitchen layout."
+      }
+    }
+  ],
+  "description": "Choose portable when flexibility, storage, or a lower commitment matters most. Choose custom when you want a coordinated built-in design, permanent fuel connect"
+}

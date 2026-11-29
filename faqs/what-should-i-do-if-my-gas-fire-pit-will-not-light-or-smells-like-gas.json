@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-gas-fire-pit-will-not-light-or-smells-like-gas",
+  "name": "What should I do if my gas fire pit will not light or smells like gas?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my gas fire pit will not light or smells like gas?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A failed ignition should be treated as a reason to stop and follow the appliance’s instructions rather than repeatedly attempting to light the feature. Turn controls off, allow any accumulated fuel to dissipate as directed, and move away if you smell gas or suspect a leak.\n\nDo not bypass safety controls, alter burner components, or continue operation after damage, flooding, unusual flames, or storm impact. A qualified service professional should diagnose recurring ignition problems, damaged lines, valves, regulators, or electrical components.\n\nKey factors:\n- Whether gas odor is present\n- Ignition clicks without flame\n- Burner obstruction or wet components\n- Recent rain, flooding, or maintenance\n\nAsk the installer for the exact shutdown and service procedure at handoff, and keep the model and serial information accessible. Do not relight until the cause has been identified and the system is confirmed safe.\n\nA clear response plan protects people and equipment when the feature does not behave normally.",
+        "@type": "Answer",
+        "description": "Stop trying to ignite it, turn the controls off, and follow the appliance’s emergency instructions. If you smell gas, move away and contact the appropriate emergency or fuel-service provider. Do not bypass safety controls or relight after flooding or damage until the system is checked."
+      }
+    }
+  ],
+  "description": "Stop trying to ignite it, turn the controls off, and follow the appliance’s emergency instructions. If you smell gas, move away and contact the appropriate emer"
+}

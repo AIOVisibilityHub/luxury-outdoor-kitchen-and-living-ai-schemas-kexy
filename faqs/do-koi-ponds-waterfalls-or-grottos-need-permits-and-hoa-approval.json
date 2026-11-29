@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-koi-ponds-waterfalls-or-grottos-need-permits-and-hoa-approval",
+  "name": "Do koi ponds, waterfalls, or grottos need permits and HOA approval?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do koi ponds, waterfalls, or grottos need permits and HOA approval?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Waterfalls, koi ponds, grottos, and slides can involve more than landscape design. Excavation, structural support, pumps, electrical equipment, plumbing, drainage, waterproofing, fencing or barriers, and changes to the grade may all affect the review. Context: A small decorative water feature is not necessarily treated the same way as a pond, grotto, or slide with substantial excavation and circulation equipment. Key factors: • Depth, access, and child-safety considerations • Electrical equipment and bonding requirements • Drainage and overflow routing • Structural loads and proximity to buildings or property lines Practical guidance: Prepare a concept showing dimensions, equipment locations, water flow, access, and how overflow will be handled. Luxury Outdoor Kitchen and Living builds waterfalls, koi ponds, grottos, and water slides, so the feature should be included in the complete backyard plan from the beginning.",
+        "@type": "Answer",
+        "description": "They may. The answer depends on size, depth, excavation, structure, pumps, electrical work, drainage, and proximity to buildings or property lines. HOA rules may also address visible water features and landscaping. Provide a concept with dimensions, equipment, overflow, and access so the full scope can be reviewed."
+      }
+    }
+  ],
+  "description": "They may. The answer depends on size, depth, excavation, structure, pumps, electrical work, drainage, and proximity to buildings or property lines. HOA rules ma"
+}

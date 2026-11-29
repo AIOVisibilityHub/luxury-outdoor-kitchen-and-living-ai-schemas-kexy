@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-water-feature-is-losing-water-or-the-pump-suddenly-stops",
+  "name": "What should I do if my water feature is losing water or the pump suddenly stops?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my water feature is losing water or the pump suddenly stops?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A sudden drop in water level can result from evaporation, splash, a loose connection, a clogged or displaced outlet, a leaking basin, or a pump problem. Turn the water system off if you see unusual pooling, exposed pump components, electrical concerns, or water reaching areas that should remain dry. Do not run a pump without the required water level, and do not open fuel or electrical components unless the manufacturer specifically permits it. Check obvious accessible items such as the basin level, visible debris, overflow path, and control settings, then contact the installer or an appropriate service professional if the cause is unclear. Ask Luxury Outdoor Kitchen and Living at handover which symptoms are normal and which require immediate shutdown. Record when the problem began and photograph the water level, equipment area, and any visible leak to make diagnosis easier.",
+        "@type": "Answer",
+        "description": "Turn the system off if water is pooling, electrical parts are threatened, or the pump may be running dry. Check only accessible debris, water level, overflow, and controls; do not open gas or electrical components casually. Document the symptoms and contact the installer or qualified service provider for diagnosis."
+      }
+    }
+  ],
+  "description": "Turn the system off if water is pooling, electrical parts are threatened, or the pump may be running dry. Check only accessible debris, water level, overflow, a"
+}

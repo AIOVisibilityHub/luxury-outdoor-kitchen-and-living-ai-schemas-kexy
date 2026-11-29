@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-an-outdoor-kitchen-go-in-relation-to-my-house-pool-and-patio",
+  "name": "Where should an outdoor kitchen go in relation to my house, pool, and patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should an outdoor kitchen go in relation to my house, pool, and patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor kitchen should be placed where it supports cooking and entertaining without creating unnecessary travel, smoke, glare, or heat problems. A location near the house can simplify food service and utilities, while a poolside or garden location may create a stronger destination but require longer utility runs. Context: Sun direction, wind, drainage, existing trees, property access, and views can change the best position. Refrigeration, prep space, seating, and trash storage also affect circulation. Key factors: • distance from the indoor kitchen • prevailing wind and appliance ventilation • shade and afternoon sun • access for construction and repairs. Practical guidance: Mark likely cooking, serving, seating, and guest paths before finalizing the footprint. Avoid placing heat-producing appliances where smoke or radiant heat will collect beneath a roof. Luxury Outdoor Kitchen and Living can plan the kitchen around the yard’s layout and the homeowner’s entertaining habits.",
+        "@type": "Answer",
+        "description": "Place it where cooking, serving, seating, and guest movement feel natural while accounting for sun, wind, drainage, views, utilities, and appliance heat. Near the house may reduce travel, while a poolside location may create a destination. Mark traffic paths and afternoon shade before deciding."
+      }
+    }
+  ],
+  "description": "Place it where cooking, serving, seating, and guest movement feel natural while accounting for sun, wind, drainage, views, utilities, and appliance heat. Near t"
+}

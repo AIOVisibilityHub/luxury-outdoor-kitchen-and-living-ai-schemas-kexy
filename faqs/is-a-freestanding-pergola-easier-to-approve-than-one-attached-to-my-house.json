@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-freestanding-pergola-easier-to-approve-than-one-attached-to-my-house",
+  "name": "Is a freestanding pergola easier to approve than one attached to my house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a freestanding pergola easier to approve than one attached to my house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An attached pergola or outdoor kitchen can create more review issues than a freestanding installation because it may affect the home’s structure, roofline, wall openings, drainage, and exterior appearance. The attachment method should be established by the design and reviewed with the applicable requirements before installation. Context: In a coastal or storm-exposed setting, anchoring and water management deserve particular attention. Key factors: • Attachment points and structural support • Roof, gutter, and wall conditions • Wind exposure and drainage • HOA rules for additions and visible changes Practical guidance: Provide photographs of the wall, roof edge, patio, and nearby utilities, and do not rely on a generic installation detail. Luxury Outdoor Kitchen and Living can compare attached and freestanding motorized pergola concepts as part of the overall backyard design.",
+        "@type": "Answer",
+        "description": "It may be, because an attached pergola can affect the structure, roofline, drainage, wall openings, and exterior appearance. Freestanding designs can still require review for anchoring, setbacks, utilities, and HOA visibility. Compare both options using the actual site, and confirm the preferred design before ordering."
+      }
+    }
+  ],
+  "description": "It may be, because an attached pergola can affect the structure, roofline, drainage, wall openings, and exterior appearance. Freestanding designs can still requ"
+}

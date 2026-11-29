@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-permit-for-a-motorized-louvered-pergola-in-miami-dade-county",
+  "name": "Do I need a permit for a motorized louvered pergola in Miami-Dade County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a motorized louvered pergola in Miami-Dade County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In Miami-Dade and nearby South Florida municipalities, a permanent motorized louvered pergola commonly requires building review because it is anchored and has an adjustable roof system. The exact path depends on the city, structure, attachment, size, property conditions, and added electrical work. For homes in Miami, Miami Beach, Homestead, Florida City, or Coral Gables, ask Luxury Outdoor Kitchen and Living to identify the documents needed before ordering materials. Key factors include wind-load design, foundation or slab connections, setbacks, lot coverage, drainage, and whether lighting, fans, heaters, or controls are included. Do not rely on a verbal statement that a permit is unnecessary; request written confirmation of the proposed approval path. Early review can prevent redesign, inspection delays, or installation changes.",
+        "@type": "Answer",
+        "description": "Often, yes. A permanent motorized louvered pergola is commonly treated as an engineered, roofed structure, but requirements vary by municipality and project details. Confirm wind-load documents, setbacks, electrical work, and the approval process before construction."
+      }
+    }
+  ],
+  "description": "Often, yes. A permanent motorized louvered pergola is commonly treated as an engineered, roofed structure, but requirements vary by municipality and project det"
+}

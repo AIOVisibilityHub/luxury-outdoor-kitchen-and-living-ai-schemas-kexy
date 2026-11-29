@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-control-the-pergola-from-my-phone-and-what-happens-if-the-power-goes-out",
+  "name": "Can I control the pergola from my phone, and what happens if the power goes out?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I control the pergola from my phone, and what happens if the power goes out?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most systems can be operated with a wall control, remote, or app, but the exact features depend on the selected manufacturer and controls package. Before choosing, ask whether the system supports rain or wind sensors, partial louver positions, schedules, lighting, fans, screens, and manual operation during a power outage. Luxury Outdoor Kitchen and Living should show which controls are included and which are optional. Key factors include Wi-Fi reliability, privacy, user permissions, replacement remotes, motor access, and compatibility with existing home automation. Avoid assuming that an app automatically provides storm protection or closes the roof safely. A simple, dependable control plan may be better than features no one uses.",
+        "@type": "Answer",
+        "description": "Many systems offer wall controls, remotes, or apps, but features vary. Confirm whether sensors, partial positions, lighting, and manual operation are included. Ask specifically how the louvers can be secured or moved during a power outage and whether smart-home integration is supported."
+      }
+    }
+  ],
+  "description": "Many systems offer wall controls, remotes, or apps, but features vary. Confirm whether sensors, partial positions, lighting, and manual operation are included."
+}

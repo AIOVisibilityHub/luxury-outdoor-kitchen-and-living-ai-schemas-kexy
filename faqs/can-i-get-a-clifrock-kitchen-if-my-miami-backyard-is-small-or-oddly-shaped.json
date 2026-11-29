@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-get-a-clifrock-kitchen-if-my-miami-backyard-is-small-or-oddly-shaped",
+  "name": "Can I get a ClifRock kitchen if my Miami backyard is small or oddly shaped?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I get a ClifRock kitchen if my Miami backyard is small or oddly shaped?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A narrow or irregular yard does not automatically rule out ClifRock, but the design must account for circulation, door swings, pool equipment, property boundaries, and safe appliance clearances. A linear island, compact L-shape, or reduced-depth counter may work better than a large U-shaped layout.\n\nLuxury Outdoor Kitchen and Living states that each project is designed around the homeowner’s yard and lifestyle. The available footprint should be measured rather than estimated from photographs alone.\n\nKey factors:\n- Walking paths and access doors\n- Pool, screen enclosure, and equipment locations\n- Counter depth and seating clearance\n- Appliance ventilation and service access\n\nMark fixed objects on a scaled sketch and photograph the entire route from the street to the patio. Ask for a layout showing clearances, openings, and access to shutoffs and serviceable equipment.\n\nCareful space planning can make a compact kitchen functional without crowding the patio.",
+        "@type": "Answer",
+        "description": "Often, yes, if the layout preserves circulation, appliance clearances, utility access, and service space. A linear or compact L-shaped design may fit better than a large island; provide accurate measurements and mark pools, enclosures, doors, equipment, and property boundaries."
+      }
+    }
+  ],
+  "description": "Often, yes, if the layout preserves circulation, appliance clearances, utility access, and service space. A linear or compact L-shaped design may fit better tha"
+}

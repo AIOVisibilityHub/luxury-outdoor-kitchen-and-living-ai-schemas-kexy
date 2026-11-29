@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-a-koi-pond-or-a-simple-waterfall-if-i-also-want-a-fire-feature",
+  "name": "Should I choose a koi pond or a simple waterfall if I also want a fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose a koi pond or a simple waterfall if I also want a fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A koi pond is a lifestyle choice, not merely a decorative water basin. It adds fish care, water-quality management, filtration, seasonal attention, and a need to protect fish from heat, debris, predators, and unsafe access. A waterfall or recirculating water wall generally offers a simpler experience if your priority is sound and movement rather than keeping animals. If you want both koi and fire, separate the pond’s access and splash zone from the flame and seating area, and plan filtration and maintenance space from the beginning. Ask how the feature will handle overflow, storms, evaporation, and pump failure. Luxury Outdoor Kitchen and Living specifically offers koi ponds and waterfalls, so compare both concepts using your available time, desired appearance, and tolerance for ongoing care rather than selecting by image alone.",
+        "@type": "Answer",
+        "description": "Choose a koi pond if you want fish and accept regular water-quality and filtration care. Choose a waterfall if you mainly want sound and movement with simpler upkeep. Keep either option separated from the flame and plan overflow, pump access, storm protection, and maintenance space before construction."
+      }
+    }
+  ],
+  "description": "Choose a koi pond if you want fish and accept regular water-quality and filtration care. Choose a waterfall if you mainly want sound and movement with simpler u"
+}

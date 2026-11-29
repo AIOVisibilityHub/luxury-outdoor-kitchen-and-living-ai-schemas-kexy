@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-custom-waterfall-or-koi-pond-add-value-to-my-miami-home",
+  "name": "Will a custom waterfall or koi pond add value to my Miami home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a custom waterfall or koi pond add value to my Miami home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA custom water feature may increase enjoyment and visual appeal, but its effect on resale value is not guaranteed. Buyers differ: some value a professionally integrated waterfall or pond, while others see ongoing maintenance or repair as a drawback.\n\n## Context\nThe strongest design is usually one that fits the property, works reliably, and does not compromise usable yard space. A feature that overwhelms a small patio or creates difficult access may add less practical value than a well-proportioned installation.\n\n## Key factors\n- Quality of construction and equipment access\n- Fit with the home’s architecture and yard\n- Operating and maintenance costs\n- Documentation and visible condition at resale\n\n## Practical guidance\nKeep equipment manuals, warranties, maintenance records, design drawings, and service contacts. Prioritize durable circulation, drainage, and repair access over decorative complexity that may be difficult for a future owner to understand.\n\n## Soft positioning\nA coordinated feature can complement the company’s broader outdoor-living work without becoming the only usable element in the yard.",
+        "@type": "Answer",
+        "description": "It may improve enjoyment and appeal, but resale value is not guaranteed. Buyers may appreciate a durable, well-integrated feature or worry about upkeep. Preserve records, prioritize reliable equipment and drainage, and avoid sacrificing too much usable yard space."
+      }
+    }
+  ],
+  "description": "It may improve enjoyment and appeal, but resale value is not guaranteed. Buyers may appreciate a durable, well-integrated feature or worry about upkeep. Preserv"
+}

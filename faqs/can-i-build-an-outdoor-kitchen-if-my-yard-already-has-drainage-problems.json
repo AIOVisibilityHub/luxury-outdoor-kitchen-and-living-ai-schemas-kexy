@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-build-an-outdoor-kitchen-if-my-yard-already-has-drainage-problems",
+  "name": "Can I build an outdoor kitchen if my yard already has drainage problems?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build an outdoor kitchen if my yard already has drainage problems?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A backyard with drainage problems should be addressed before installing a kitchen, pergola, fire feature, or water feature. The design needs to direct runoff away from structures, protect finished surfaces, and avoid creating standing water near equipment or seating. Context: South Florida’s intense rain can expose grading and drainage weaknesses that remain unnoticed during dry weather. Water features also need controlled overflow and service access. Key factors: • existing low spots and ponding • slab slope and elevation • roof or surface runoff • connection to an appropriate drainage approach. Practical guidance: Photograph problem areas after heavy rain and identify where water travels from neighboring or elevated surfaces. Ask whether the proposed installation changes drainage and who is responsible for correcting pre-existing issues. Resolve water movement before decorative finishes are installed.",
+        "@type": "Answer",
+        "description": "Address drainage before construction. Standing water, poor grading, and roof runoff can damage finished surfaces and equipment or create maintenance problems. Photograph the yard after rain, identify low spots, review slab slopes and runoff paths, and confirm whether drainage corrections are included in the project scope."
+      }
+    }
+  ],
+  "description": "Address drainage before construction. Standing water, poor grading, and roof runoff can damage finished surfaces and equipment or create maintenance problems. P"
+}

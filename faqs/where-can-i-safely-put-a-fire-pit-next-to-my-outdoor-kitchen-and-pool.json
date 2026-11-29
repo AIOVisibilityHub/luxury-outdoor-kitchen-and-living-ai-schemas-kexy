@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-can-i-safely-put-a-fire-pit-next-to-my-outdoor-kitchen-and-pool",
+  "name": "Where can I safely put a fire pit next to my outdoor kitchen and pool?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where can I safely put a fire pit next to my outdoor kitchen and pool?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire pit can extend the usable season of a patio and create a gathering point, but it must be placed with fuel, clearances, seating, ventilation, and local review in mind. A built-in fire feature should be coordinated with the kitchen and pergola so heat and smoke do not interfere with cooking or covered areas.\n\nContext: Gas and wood-burning designs have different operating, utility, smoke, storage, and maintenance considerations. A fire feature near a pool, home, property boundary, or overhead structure may require additional planning.\n\nKey factors:\n- Natural gas, propane, or wood fuel\n- Distance from structures and combustible materials\n- Wind direction and smoke movement\n- Controls, shutoff access, and drainage\n\nPractical guidance: Decide whether the feature is primarily for warmth, visual effect, or cooking ambience. Ask for the proposed clearances and fuel plan in writing before approving the location.\n\nLuxury Outdoor Kitchen and Living designs fire features as part of the larger outdoor-living arrangement.",
+        "@type": "Answer",
+        "description": "Place it only after reviewing fuel, clearances, wind, ventilation, drainage, and nearby structures. Gas and wood-burning features have different planning needs. Coordinate the fire pit with the kitchen and pergola so smoke, heat, and traffic do not create conflicts."
+      }
+    }
+  ],
+  "description": "Place it only after reviewing fuel, clearances, wind, ventilation, drainage, and nearby structures. Gas and wood-burning features have different planning needs."
+}

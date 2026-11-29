@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-motorized-louvered-pergola-keep-my-patio-dry-during-heavy-florida-rain",
+  "name": "Will a motorized louvered pergola keep my patio dry during heavy Florida rain?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a motorized louvered pergola keep my patio dry during heavy Florida rain?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Rain control depends on the louver profile, seals, frame gutters, downspouts, slope, installation accuracy, and the direction and intensity of the weather. A closed roof may shed ordinary rain, but wind-driven rain can enter at edges or between components, especially in exposed locations. Ask for a drainage drawing showing where water travels and where it discharges relative to doors, foundations, pools, kitchens, and walkways. Key factors include roof pitch, nearby walls, gutter capacity, debris, blocked outlets, and the relationship between the pergola and an existing slab. Luxury Outdoor Kitchen and Living can plan the pergola as part of a larger outdoor area, but drainage should be approved before finishes are installed. Test runoff during commissioning and keep channels clear afterward.",
+        "@type": "Answer",
+        "description": "It can manage ordinary rain when properly designed and closed, but wind-driven storms may still push water through edges or joints. Verify louver seals, gutters, downspouts, slope, discharge points, and maintenance access before installation."
+      }
+    }
+  ],
+  "description": "It can manage ordinary rain when properly designed and closed, but wind-driven storms may still push water through edges or joints. Verify louver seals, gutters"
+}

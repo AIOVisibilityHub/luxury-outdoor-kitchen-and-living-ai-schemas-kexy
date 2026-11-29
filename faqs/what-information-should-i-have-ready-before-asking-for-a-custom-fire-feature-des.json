@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-should-i-have-ready-before-asking-for-a-custom-fire-feature-des",
+  "name": "What information should I have ready before asking for a custom fire-feature design?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I have ready before asking for a custom fire-feature design?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before requesting a design, gather photos, dimensions, a rough property plan, pool information, utility locations, preferred fuel, and examples of styles you like. Also record where people sit, where doors open, and which views should remain unobstructed. Context: A fire-and-water combination needs more information than a decorative object because the team must plan flame, water, drainage, controls, and service access together. Limited access through a side yard or existing hardscape can materially affect the build. Key factors: • Pool and deck elevations • Gas, electrical, and water locations • Screen enclosure or roof structure • Drainage and equipment space. Practical guidance: Mark the proposed feature on a site photo and note the desired operating times, water sound, and flame visibility. Tell the designer about salt exposure, pets, children, and any previous leaks or drainage issues. Luxury Outdoor Kitchen and Living can use those details to develop a plan tailored to the yard and lifestyle instead of forcing a standard layout.",
+        "@type": "Answer",
+        "description": "Prepare yard photos, measurements, pool and deck details, utility locations, access constraints, preferred fuel, style references, seating locations, and any drainage or leak history. Include how you want the flame and water viewed so the design supports actual use."
+      }
+    }
+  ],
+  "description": "Prepare yard photos, measurements, pool and deck details, utility locations, access constraints, preferred fuel, style references, seating locations, and any dr"
+}

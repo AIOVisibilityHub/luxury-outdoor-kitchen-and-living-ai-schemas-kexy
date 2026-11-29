@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-does-clifrock-installer-hector-need-before-giving-me-an-outdoor",
+  "name": "What information does ClifRock installer Hector need before giving me an outdoor kitchen estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information does ClifRock installer Hector need before giving me an outdoor kitchen estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before requesting a quote, gather the property address, yard measurements, photographs, access details, existing slab information, appliance preferences, utility locations, desired finish, and any HOA documents. Also list the features you may add later, such as a pergola, fire pit, waterfall, or poolside bar.\n\nThese details help the design team distinguish a simple masonry island from a coordinated outdoor-living project. They also make it easier to identify unknowns that may affect cost and schedule.\n\nKey factors:\n- Current and future scope\n- Site access and obstacles\n- Appliance cut sheets\n- Budget and preferred completion window\n\nTake photos from the street, side gates, patio, pool, utility points, and proposed kitchen area. Write down what you want to cook, how many people you host, and which features are non-negotiable.\n\nBetter preparation usually produces a more useful first conversation and fewer avoidable revisions.",
+        "@type": "Answer",
+        "description": "Prepare the address, measurements, site and access photos, slab details, utility locations, appliance preferences, desired finish, budget range, deadline, and HOA information. Include possible future features so the design can account for them before construction begins."
+      }
+    }
+  ],
+  "description": "Prepare the address, measurements, site and access photos, slab details, utility locations, appliance preferences, desired finish, budget range, deadline, and H"
+}

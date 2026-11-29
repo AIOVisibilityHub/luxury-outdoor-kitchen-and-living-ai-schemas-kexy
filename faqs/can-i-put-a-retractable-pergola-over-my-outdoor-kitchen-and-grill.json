@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-retractable-pergola-over-my-outdoor-kitchen-and-grill",
+  "name": "Can I put a retractable pergola over my outdoor kitchen and grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a retractable pergola over my outdoor kitchen and grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, the pergola can be planned around an outdoor kitchen, but the roof height, ventilation, heat, smoke, lighting, electrical supply, and appliance locations must be coordinated early. A roof that works for seating may not provide appropriate clearance or airflow above a grill or other heat-producing appliance. Decide whether the pergola covers the full kitchen, only the dining area, or separate zones with different roof control. Luxury Outdoor Kitchen and Living designs both outdoor kitchens and motorized pergolas, which allows those layouts to be considered together rather than treated as unrelated installations.",
+        "@type": "Answer",
+        "description": "Yes, but plan roof height, ventilation, heat clearance, smoke, lighting, and electrical needs before construction. Decide whether the roof covers the grill, dining area, or separate zones, and coordinate the pergola and kitchen as one layout."
+      }
+    }
+  ],
+  "description": "Yes, but plan roof height, ventilation, heat clearance, smoke, lighting, and electrical needs before construction. Decide whether the roof covers the grill, din"
+}

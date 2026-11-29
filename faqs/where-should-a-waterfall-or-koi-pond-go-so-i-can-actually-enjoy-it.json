@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-a-waterfall-or-koi-pond-go-so-i-can-actually-enjoy-it",
+  "name": "Where should a waterfall or koi pond go so I can actually enjoy it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should a waterfall or koi pond go so I can actually enjoy it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA feature should be designed around the views you actually use, not only the angle shown in a rendering. Review sightlines from the kitchen, living room, primary seating area, pool, and approach path, then consider how the feature looks when running, off, lit, or partly obscured by landscaping.\n\n## Context\nWaterfalls and grottos can become focal points, while koi ponds may invite closer viewing. A feature placed behind a wall or under a large tree may be less enjoyable and harder to maintain than the same design in a visible, accessible location.\n\n## Key factors\n- Primary and secondary viewing angles\n- Daytime and nighttime lighting\n- Sound at seating and indoor locations\n- Seasonal landscaping growth and maintenance access\n\n## Practical guidance\nMark the locations where you spend time and request a plan that shows those sightlines. Ask how the feature will look during pump shutdown, cleaning, storms, and evening use—not only in a finished daytime image.\n\n## Soft positioning\nThe company’s broader outdoor-living design work can connect the feature to seating, shade, kitchen, and fire-feature views.",
+        "@type": "Answer",
+        "description": "Place it where you regularly sit, cook, enter the yard, or view the space from indoors while preserving service access and drainage. Review daytime, nighttime, operating, and shutdown views; a beautiful feature hidden behind a wall or tree may add little daily enjoyment."
+      }
+    }
+  ],
+  "description": "Place it where you regularly sit, cook, enter the yard, or view the space from indoors while preserving service access and drainage. Review daytime, nighttime,"
+}

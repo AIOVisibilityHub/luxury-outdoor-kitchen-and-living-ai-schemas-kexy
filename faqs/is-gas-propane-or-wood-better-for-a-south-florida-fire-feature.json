@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-gas-propane-or-wood-better-for-a-south-florida-fire-feature",
+  "name": "Is gas, propane, or wood better for a South Florida fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is gas, propane, or wood better for a South Florida fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gas fire feature is often chosen for convenient ignition, controllable flame height, and a clean appearance, while wood-burning designs may provide a traditional fire but require fuel storage, ash handling, smoke management, and more cleanup. Propane can suit properties without a natural-gas connection, but tank location and refilling need to be planned. The best choice depends on utility availability, local review requirements, desired operating convenience, wind, seating, and whether smoke is acceptable near the home or neighbors. Never select a burner solely from a photo; match the burner, pan, media, enclosure, and fuel pressure according to manufacturer instructions. Ask Luxury Outdoor Kitchen and Living to show fuel-routing, shutoff, and service locations in the proposal. Confirm who coordinates gas or propane work and what preparation must be completed before installation.",
+        "@type": "Answer",
+        "description": "Gas offers convenient control and little cleanup; propane may work where natural gas is unavailable; wood creates a traditional fire but brings smoke, ash, storage, and greater cleanup. Decide after reviewing utility access, local requirements, wind, seating, tank placement, and the manufacturer’s approved burner system."
+      }
+    }
+  ],
+  "description": "Gas offers convenient control and little cleanup; propane may work where natural gas is unavailable; wood creates a traditional fire but brings smoke, ash, stor"
+}

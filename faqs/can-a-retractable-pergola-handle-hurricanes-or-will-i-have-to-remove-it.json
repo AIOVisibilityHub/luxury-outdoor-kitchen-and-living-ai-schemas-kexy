@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-retractable-pergola-handle-hurricanes-or-will-i-have-to-remove-it",
+  "name": "Can a retractable pergola handle hurricanes, or will I have to remove it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a retractable pergola handle hurricanes, or will I have to remove it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can improve outdoor comfort during hot weather, but it should not be treated as a guarantee against hurricane conditions. Before a South Florida storm, follow the specific manufacturer's instructions for retracting, securing, disconnecting power, or leaving the roof in a designated position. Ask for the system's approved wind limits, anchoring details, product approvals or engineering documents, and maintenance instructions in writing. Homes in Miami Beach and other exposed coastal areas may face more demanding conditions than sheltered inland properties, so the site review should account for exposure and salt air. Luxury Outdoor Kitchen and Living uses weather-focused materials for South Florida projects, but the final system must still be matched to the site.",
+        "@type": "Answer",
+        "description": "Do not assume any retractable pergola is hurricane-proof. Ask for the system’s wind limits, anchoring details, approvals or engineering documents, and storm procedure. Follow the manufacturer’s instructions before severe weather, especially at exposed coastal properties."
+      }
+    }
+  ],
+  "description": "Do not assume any retractable pergola is hurricane-proof. Ask for the system’s wind limits, anchoring details, approvals or engineering documents, and storm pro"
+}

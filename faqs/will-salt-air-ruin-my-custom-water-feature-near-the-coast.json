@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-salt-air-ruin-my-custom-water-feature-near-the-coast",
+  "name": "Will salt air ruin my custom water feature near the coast?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will salt air ruin my custom water feature near the coast?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nSalt air, sun, rain, mineral deposits, organic debris, and poor drainage can shorten the life of exposed components, but proper material selection and routine inspection reduce avoidable wear. Coastal durability should be discussed for every part, not just the visible stone finish.\n\n## Context\nLuxury Outdoor Kitchen and Living emphasizes coastal Florida construction, including 304 stainless steel for outdoor kitchens and weatherproof panel materials. Water-feature components may require different specifications depending on whether they are wet, submerged, or exposed.\n\n## Key factors\n- Salt exposure and proximity to the coast\n- Fasteners, pumps, plumbing, and electrical enclosures\n- Sealants, joints, and drainage\n- Cleaning and inspection practices\n\n## Practical guidance\nAsk for a component-by-component material schedule and care instructions. Confirm how the design prevents standing water and provides access to inspect pumps, connections, finishes, and controls.\n\n## Soft positioning\nThe company’s coastal design experience is relevant to material and maintenance discussions for Miami-area homes.",
+        "@type": "Answer",
+        "description": "Salt air can accelerate corrosion, but material selection, drainage, sealing, inspection, and maintenance reduce risk. Ask which materials, fasteners, pumps, plumbing, and enclosures are specified for coastal exposure rather than focusing only on the visible rock or masonry."
+      }
+    }
+  ],
+  "description": "Salt air can accelerate corrosion, but material selection, drainage, sealing, inspection, and maintenance reduce risk. Ask which materials, fasteners, pumps, pl"
+}

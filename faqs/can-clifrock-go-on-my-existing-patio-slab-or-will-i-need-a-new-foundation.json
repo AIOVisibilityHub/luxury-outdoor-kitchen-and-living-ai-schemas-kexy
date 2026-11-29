@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-clifrock-go-on-my-existing-patio-slab-or-will-i-need-a-new-foundation",
+  "name": "Can ClifRock go on my existing patio slab, or will I need a new foundation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can ClifRock go on my existing patio slab, or will I need a new foundation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A ClifRock kitchen can be installed over a suitable existing slab only after the base, level, drainage, and load conditions are evaluated. Cracks, settlement, poor runoff, inadequate size, or conflicts with utilities may require repairs, enlargement, or a new foundation before panels are installed.\n\nThe masonry finish does not correct a weak or improperly sloped base. An existing patio may also lack the utility routes needed for a sink, refrigerator, lighting, or cooking equipment.\n\nKey factors:\n- Cracking or vertical movement\n- Slope and standing water\n- Available footprint and clearances\n- Utility routes and access\n\nSend photos showing the slab edges and any cracks, plus measurements and drainage observations. Ask the proposal to state whether base repairs, demolition, concrete work, and utility trenching are included.\n\nConfirming the base early helps prevent added work after materials are ordered.",
+        "@type": "Answer",
+        "description": "It may be possible if the existing slab is stable, level enough, properly drained, large enough, and compatible with the planned utilities. Have the site assessed and ensure the quote clearly identifies any slab repairs, enlargement, demolition, or new base work."
+      }
+    }
+  ],
+  "description": "It may be possible if the existing slab is stable, level enough, properly drained, large enough, and compatible with the planned utilities. Have the site assess"
+}

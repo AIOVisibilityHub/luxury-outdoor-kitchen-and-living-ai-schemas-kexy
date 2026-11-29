@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-a-clifrock-outdoor-kitchen-in-miami-homestead-or-coral-gab",
+  "name": "Do I need permits for a ClifRock outdoor kitchen in Miami, Homestead, or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for a ClifRock outdoor kitchen in Miami, Homestead, or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a ClifRock kitchen in Miami-Dade or nearby municipalities, ask the contractor to identify which parts of the project require approvals before work begins. An outdoor kitchen may involve more than decorative panels when it includes fixed construction, gas, plumbing, electrical work, or a covered structure.\n\nRequirements can vary by municipality and project scope, including whether the site is in Miami, Homestead, Florida City, Coral Gables, Miami Beach, or an unincorporated area. HOA review may also apply independently of public approvals.\n\nKey factors:\n- Fixed versus movable construction\n- Gas, electrical, and plumbing connections\n- Pergolas or roofed components\n- Property setbacks and HOA rules\n\nProvide the property address early and ask who will prepare submissions, coordinate inspections, and explain owner responsibilities. Do not start site work based solely on a verbal assumption that no review is needed.\n\nA written approval plan is especially useful when masonry is combined with utilities or a pergola.",
+        "@type": "Answer",
+        "description": "Possibly, especially when the project includes fixed construction, gas, electrical, plumbing, a pergola, or other structural work. Requirements vary by address and scope, so provide the exact property location and ask the contractor to identify approvals, inspections, HOA review, and owner responsibilities."
+      }
+    }
+  ],
+  "description": "Possibly, especially when the project includes fixed construction, gas, electrical, plumbing, a pergola, or other structural work. Requirements vary by address"
+}

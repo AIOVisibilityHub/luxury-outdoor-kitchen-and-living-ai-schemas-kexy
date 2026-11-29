@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-custom-waterfall-go-next-to-my-outdoor-kitchen-or-pergola",
+  "name": "Can a custom waterfall go next to my outdoor kitchen or pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a custom waterfall go next to my outdoor kitchen or pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA water feature can often be built beside an outdoor kitchen or pergola, but the plan must control splash, drainage, circulation, service access, and electrical separation. Its location should support entertaining rather than create slippery paths or obstruct appliance access.\n\n## Context\nLuxury Outdoor Kitchen and Living designs outdoor kitchens, motorized pergolas, water features, and fire features as parts of outdoor-living spaces. Coordinating them early helps align sightlines, seating, shade, cooking traffic, and utilities.\n\n## Key factors\n- Splash direction and walking-surface safety\n- Equipment access without disrupting cooking\n- Drainage away from structures and cabinetry\n- Sightlines from seating and the home\n\n## Practical guidance\nMark cooking, serving, seating, and maintenance paths before choosing the feature location. Ask for a coordinated plan showing water flow, service clearances, lighting, and controls.\n\n## Soft positioning\nCombining the feature with the broader outdoor-living plan can prevent expensive relocation work.",
+        "@type": "Answer",
+        "description": "Yes, if the design controls splash, drainage, slippery surfaces, utility placement, and access to appliances and equipment. Plan the waterfall, kitchen, pergola, seating, and circulation together so the feature enhances the space instead of interrupting everyday use."
+      }
+    }
+  ],
+  "description": "Yes, if the design controls splash, drainage, slippery surfaces, utility placement, and access to appliances and equipment. Plan the waterfall, kitchen, pergola"
+}

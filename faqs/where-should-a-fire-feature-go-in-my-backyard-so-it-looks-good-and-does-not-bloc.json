@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-a-fire-feature-go-in-my-backyard-so-it-looks-good-and-does-not-bloc",
+  "name": "Where should a fire feature go in my backyard so it looks good and does not block the space?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should a fire feature go in my backyard so it looks good and does not block the space?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best location is usually the one that balances visibility, safe clearances, utility access, drainage, wind, and circulation—not simply the spot closest to the pool. A fire feature should be visible from the primary seating area while remaining separate from doors, screens, plants, and busy walkways. Context: Miami-area properties can have narrow side access, existing patios, mature landscaping, and strict views from neighboring homes. Moving the feature later can be expensive if gas, plumbing, or masonry is buried. Key factors: • Main viewing angle • Wind and smoke movement • Service and installation access • Pool, property, and overhead conditions. Practical guidance: Mark two or three candidate locations and compare them at seated eye level, from the kitchen, and from inside the house. Include utility routes and maintenance clearance on the plan. Luxury Outdoor Kitchen and Living’s design support can help turn those observations into a coordinated layout rather than a last-minute placement decision.",
+        "@type": "Answer",
+        "description": "Place it where the flame is visible from primary seating but away from doors, screens, plants, busy paths, overhead structures, and difficult-to-reach equipment. Compare candidate locations for wind, drainage, utilities, service access, pool views, and nighttime visibility."
+      }
+    }
+  ],
+  "description": "Place it where the flame is visible from primary seating but away from doors, screens, plants, busy paths, overhead structures, and difficult-to-reach equipment"
+}

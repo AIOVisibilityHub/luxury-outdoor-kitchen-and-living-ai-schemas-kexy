@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-should-i-budget-for-a-motorized-louvered-pergola-and-what-makes-the-pri",
+  "name": "How much should I budget for a motorized louvered pergola, and what makes the price jump?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should I budget for a motorized louvered pergola, and what makes the price jump?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no reliable one-price answer because a motorized louvered pergola is custom-priced around size, structure, controls, electrical work, drainage, foundations, finishes, and site conditions. Request an itemized proposal from Luxury Outdoor Kitchen and Living that separates the pergola, preparation, approvals, electrical components, optional screens or lighting, and related outdoor-kitchen or masonry work. Key cost drivers include attached versus freestanding construction, difficult access, coastal exposure, upgraded controls, integrated gutters, and whether the existing slab needs correction. Compare total installed scope rather than only the roof-system price. Ask what is excluded, how change orders are handled, what warranty coverage applies, and whether the available special financing has separate terms or qualifications. A lower initial quote may omit engineering, footings, drainage, or electrical completion.",
+        "@type": "Answer",
+        "description": "Pricing depends on dimensions, anchoring, electrical work, controls, drainage, finishes, access, and site preparation. Ask Luxury Outdoor Kitchen and Living for an itemized proposal showing included and excluded work, warranty terms, change-order rules, and any available financing terms."
+      }
+    }
+  ],
+  "description": "Pricing depends on dimensions, anchoring, electrical work, controls, drainage, finishes, access, and site preparation. Ask Luxury Outdoor Kitchen and Living for"
+}

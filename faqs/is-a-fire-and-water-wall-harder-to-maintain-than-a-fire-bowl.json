@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-fire-and-water-wall-harder-to-maintain-than-a-fire-bowl",
+  "name": "Is a fire-and-water wall harder to maintain than a fire bowl?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a fire-and-water wall harder to maintain than a fire bowl?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire-and-water wall can add architectural impact, but it typically requires more careful waterproofing, drainage, access, and finish coordination than a freestanding bowl. The wall should be designed so the water path remains visible and service components can be reached without dismantling the finish. Context: ClifRock is a stone-look masonry system used by Luxury Outdoor Kitchen and Living, and its appearance can be coordinated with a custom outdoor-living design. The visible finish does not eliminate the need for proper internal plumbing, burner separation, and maintenance access. Key factors: • Wall thickness and structural support • Waterproofing and overflow • Burner and pump access • Relationship to pool, kitchen, or pergola. Practical guidance: Ask to see a section drawing, not only a front elevation, showing the basin, drains, valves, and service panels. Confirm how mineral deposits and splash will be cleaned from the finish. A carefully detailed wall can deliver a custom look without making future repairs unnecessarily destructive.",
+        "@type": "Answer",
+        "description": "Usually, it can be more involved because the wall may contain concealed plumbing, waterproofing, pumps, valves, and access panels. Ask for a section drawing, visible water path, overflow plan, and service access before choosing the wall format."
+      }
+    }
+  ],
+  "description": "Usually, it can be more involved because the wall may contain concealed plumbing, waterproofing, pumps, valves, and access panels. Ask for a section drawing, vi"
+}

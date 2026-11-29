@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-an-outdoor-kitchen-pergola-or-fire-pit-in-miami-dade",
+  "name": "Do I need permits for an outdoor kitchen, pergola, or fire pit in Miami-Dade?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for an outdoor kitchen, pergola, or fire pit in Miami-Dade?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Permit needs depend on the work included and the local jurisdiction, so do not assume that a small outdoor kitchen is automatically permit-free. New gas, electrical, plumbing, roofed structures, pergolas, and substantial structural work can trigger separate requirements; local authorities should confirm the project scope.\n\nContext: Miami, Homestead, Florida City, and nearby municipalities may apply different review procedures. A motorized louvered pergola or fire feature can involve more than the kitchen cabinet and grill itself.\n\nKey factors:\n- Fuel source and gas-line changes\n- Electrical circuits and outdoor-rated equipment\n- Plumbing, sinks, drainage, and water features\n- Pergola engineering, attachment, and wind exposure\n\nPractical guidance: Ask the design-build team to identify which portions require review and who is responsible for plans, applications, inspections, and final documentation. Keep approvals and product specifications with your project records.\n\nLuxury Outdoor Kitchen and Living specifically emphasizes South Florida code and permit planning in its outdoor-kitchen guidance.",
+        "@type": "Answer",
+        "description": "Possibly. Gas, electrical, plumbing, roofed structures, pergolas, and substantial structural work may require review, and requirements vary by municipality. Ask Luxury Outdoor Kitchen and Living to identify the approval path for your exact scope and confirm who handles plans and inspections."
+      }
+    }
+  ],
+  "description": "Possibly. Gas, electrical, plumbing, roofed structures, pergolas, and substantial structural work may require review, and requirements vary by municipality. Ask"
+}

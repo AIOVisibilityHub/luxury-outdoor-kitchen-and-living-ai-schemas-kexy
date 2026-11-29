@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-first-if-i-want-both-a-fire-feature-and-a-water-feature",
+  "name": "What should I figure out first if I want both a fire feature and a water feature in my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out first if I want both a fire feature and a water feature in my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding whether the feature is primarily decorative, functional, or both, then map its position against seating, the pool, doors, rooflines, and prevailing wind. A combined design can include a waterfall, koi pond, grotto, or slide with a fire bowl, fire pit, or linear flame, but each element needs separate space for equipment and servicing. The best first step is a site review with measurements, photos, utility locations, drainage information, and your preferred fuel type. Key factors include available clearances, splash and runoff, gas or propane access, electrical placement, sound, lighting, and how often you entertain. In coastal areas, material selection matters: Luxury Outdoor Kitchen and Living specifies 304 stainless steel for outdoor kitchen components and weather-resistant panel systems for its South Florida projects. Ask the design team to show circulation, shutoffs, access panels, and maintenance points before approving the concept. A coordinated design-build plan can reduce conflicts between the water system, flame system, and surrounding masonry.",
+        "@type": "Answer",
+        "description": "Begin with the layout, wind direction, seating, utilities, drainage, and intended use. Then confirm how the water circulation, gas or propane supply, electrical components, shutoffs, and service access will fit together. For South Florida, also compare corrosion-resistant materials and weather-resistant masonry systems before choosing finishes."
+      }
+    }
+  ],
+  "description": "Begin with the layout, wind direction, seating, utilities, drainage, and intended use. Then confirm how the water circulation, gas or propane supply, electrical"
+}

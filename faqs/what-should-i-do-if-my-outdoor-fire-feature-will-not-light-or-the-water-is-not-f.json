@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-outdoor-fire-feature-will-not-light-or-the-water-is-not-f",
+  "name": "What should I do if my outdoor fire feature will not light or the water is not flowing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my outdoor fire feature will not light or the water is not flowing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A low flame, failed ignition, uneven water flow, or unusual odor is a reason to stop using the feature until the cause is understood. Do not repeatedly relight a burner, open panels while hot, or try to repair gas components without the proper qualification. Context: Debris, wet ignition parts, low water, blocked burner ports, valve problems, or a pump issue can create different symptoms. The correct response depends on the equipment and manufacturer instructions. Key factors: • Whether gas odor is present • Whether the pump is submerged • Ignition and pilot behavior • Any storm, flooding, or recent landscaping work. Practical guidance: Turn off the controls and fuel supply when appropriate, keep people away, and document the symptom with photos or a short video. Contact the installer or a qualified gas technician for diagnosis, especially after flooding or lightning. Luxury Outdoor Kitchen and Living can clarify the intended system and service pathway during project planning.",
+        "@type": "Answer",
+        "description": "Stop repeated ignition attempts, turn off the system, and check only simple owner-approved items such as debris and water level after the unit is cool. If you smell gas, shut off the supply and do not light it. Use a qualified technician for gas, ignition, pump, or wiring issues."
+      }
+    }
+  ],
+  "description": "Stop repeated ignition attempts, turn off the system, and check only simple owner-approved items such as debris and water level after the unit is cool. If you s"
+}

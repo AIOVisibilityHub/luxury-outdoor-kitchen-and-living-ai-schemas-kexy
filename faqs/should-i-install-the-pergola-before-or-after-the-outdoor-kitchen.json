@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-install-the-pergola-before-or-after-the-outdoor-kitchen",
+  "name": "Should I install the pergola before or after the outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I install the pergola before or after the outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Designing a kitchen first and adding shade later can work, but it may force compromises in footing, drainage, appliance clearances, electrical routing, and roof placement. If a pergola is likely, reserve its structural and utility requirements during the initial plan. Context: Retrofitting a cover may involve opening finished surfaces or changing the kitchen’s location. An attached structure can also affect the home connection, setbacks, and review process. Key factors: • future column and footing locations • water runoff • lighting and power • ventilation and heat under the cover. Practical guidance: Tell the designer about future phases even if the current budget covers only the kitchen. Have the first layout preserve access for later construction and maintenance. A phased plan can reduce rework while keeping the initial project manageable.",
+        "@type": "Answer",
+        "description": "If a pergola is part of the long-term plan, account for its structure, drainage, power, lighting, and appliance clearances before building the kitchen. Adding shade later may require rework. A phased design can let you build in stages while preserving future access and placement."
+      }
+    }
+  ],
+  "description": "If a pergola is part of the long-term plan, account for its structure, drainage, power, lighting, and appliance clearances before building the kitchen. Adding s"
+}

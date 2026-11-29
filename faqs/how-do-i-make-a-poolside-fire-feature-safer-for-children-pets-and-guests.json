@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-make-a-poolside-fire-feature-safer-for-children-pets-and-guests",
+  "name": "How do I make a poolside fire feature safer for children, pets, and guests?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I make a poolside fire feature safer for children, pets, and guests?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor fire feature can be designed for entertaining, but seating, walkways, children, pets, and supervision should be considered before the flame size and finish are selected. A control system with accessible shutoff functions can make routine use simpler, but it does not replace supervision. Context: Fire near a pool introduces wet surfaces, slippery areas, heat, and distractions during gatherings. Water overflow or splash can also affect furniture and walking paths. Key factors: • Seating distance and traffic flow • Flame visibility and wind • Surface temperature and edge design • Shutoff access and lighting. Practical guidance: Keep combustible décor, towels, plants, and furniture away from the feature and establish a clear no-touch zone. Ask for a layout that separates the main walking route from the burner and spillway. Luxury Outdoor Kitchen and Living can coordinate the feature with outdoor kitchens and pergolas so entertaining zones remain functional rather than crowded.",
+        "@type": "Answer",
+        "description": "Separate the flame and spillway from walking routes, keep furniture and combustible décor back, provide visible shutoffs, control splash, and supervise use. Plan a clear no-touch zone and choose a layout that does not force wet guests through the burner area."
+      }
+    }
+  ],
+  "description": "Separate the flame and spillway from walking routes, keep furniture and combustible décor back, provide visible shutoffs, control splash, and supervise use. Pla"
+}

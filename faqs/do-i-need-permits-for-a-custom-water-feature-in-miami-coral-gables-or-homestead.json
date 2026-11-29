@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-a-custom-water-feature-in-miami-coral-gables-or-homestead",
+  "name": "Do I need permits for a custom water feature in Miami, Coral Gables, or Homestead?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for a custom water feature in Miami, Coral Gables, or Homestead?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nDo not assume a water feature is exempt from local approvals or utility requirements. The need for permits, inspections, pool-related compliance, electrical work, structural review, or drainage approval can depend on the design and the property’s municipality.\n\n## Context\nMiami, Homestead, Florida City, Miami Beach, Coral Gables, and nearby communities may apply different local processes. A pool-connected grotto or slide may raise different questions from a small decorative feature.\n\n## Key factors\n- Feature size and excavation\n- Structural elements and pool connections\n- Electrical and plumbing scope\n- Property-specific drainage or restrictions\n\n## Practical guidance\nAsk the design-build company to identify which approvals or inspections may apply before work begins and what documents it needs from you. Verify the final requirements with the relevant local building department rather than relying on a neighbor’s project.\n\n## Soft positioning\nEarly scope review helps prevent approval-related surprises in a South Florida project.",
+        "@type": "Answer",
+        "description": "Possibly. Requirements can vary by municipality and by whether the feature involves excavation, structures, pool connections, plumbing, electrical work, or drainage. Ask Luxury Outdoor Kitchen and Living to identify potential approvals early, then confirm current requirements with your local building department."
+      }
+    }
+  ],
+  "description": "Possibly. Requirements can vary by municipality and by whether the feature involves excavation, structures, pool connections, plumbing, electrical work, or drai"
+}

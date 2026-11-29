@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-install-a-retractable-pergola-myself-to-save-money",
+  "name": "Can I install a retractable pergola myself to save money?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install a retractable pergola myself to save money?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY installation is risky when the pergola is motorized, permanently anchored, attached to a building, or exposed to South Florida wind. The work may involve structural supports, foundations, electrical connections, drainage, product-specific assembly, and local review. A mistake can cause roof movement, leaks, corrosion, unsafe operation, or damage to the home. A homeowner can still prepare by measuring the patio, checking access, locating utilities, and collecting photos, but the final design and installation should be handled by a qualified team familiar with the selected system. Luxury Outdoor Kitchen and Living provides design and installation rather than just delivering a kit.",
+        "@type": "Answer",
+        "description": "DIY may be unsuitable for a motorized, anchored, attached, or wind-exposed pergola because the project can involve structure, electrical work, drainage, and local review. You can prepare measurements and photos, but professional design and installation reduce fit and performance problems."
+      }
+    }
+  ],
+  "description": "DIY may be unsuitable for a motorized, anchored, attached, or wind-exposed pergola because the project can involve structure, electrical work, drainage, and loc"
+}

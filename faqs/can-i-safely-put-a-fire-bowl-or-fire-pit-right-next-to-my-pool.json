@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-safely-put-a-fire-bowl-or-fire-pit-right-next-to-my-pool",
+  "name": "Can I safely put a fire bowl or fire pit right next to my pool?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I safely put a fire bowl or fire pit right next to my pool?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a fire-and-water feature can work beside a pool, but the layout must account for flame clearance, splash, wind, drainage, gas routing, and electrical protection. The safest starting point is a site review rather than choosing a bowl from a catalog. Context: In Miami, Miami Beach, Coral Gables, Homestead, and Florida City, salt air, rain, tight lots, and hurricane exposure can affect materials and placement. A poolside feature also has to coordinate with the deck, coping, equipment, and sightlines. Key factors: • Natural gas or propane availability • Distance from doors, overhangs, plants, and seating • Water circulation and pump access • Local review and manufacturer instructions. Practical guidance: Bring a survey or pool plan, photos of the yard, utility locations, and your preferred viewing angle to the design meeting. Luxury Outdoor Kitchen and Living can use its design-build process to coordinate the fire, water, and surrounding outdoor-living elements as one plan. A professional layout helps prevent costly relocation after construction.",
+        "@type": "Answer",
+        "description": "Yes, but placement must account for clearances, wind, splash, drainage, gas, electrical protection, and the pool deck. Have the site reviewed before selecting the feature, especially in compact Miami-area yards where doors, screens, overhangs, and property lines can limit options."
+      }
+    }
+  ],
+  "description": "Yes, but placement must account for clearances, wind, splash, drainage, gas, electrical protection, and the pool deck. Have the site reviewed before selecting t"
+}

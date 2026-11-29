@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-first-before-adding-an-outdoor-fire-feature",
+  "name": "What should I figure out first before adding an outdoor fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out first before adding an outdoor fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding whether you want a permanent built-in feature or a flexible freestanding unit, then identify the seating area, fuel source, and available clearances. Luxury Outdoor Kitchen and Living can help turn those choices into a fire-feature plan suited to your yard in Miami, Homestead, Florida City, Miami Beach, or Coral Gables.\n\nA built-in gas fire pit usually offers cleaner operation and a consistent flame, while wood-burning designs create smoke, ash, and a more traditional atmosphere. Coastal exposure, pool proximity, wind, overhead structures, and nearby landscaping can change the appropriate design.\n\nKey factors:\n- Natural gas, propane, or wood availability\n- Seating capacity and viewing angles\n- Noncombustible construction and drainage\n- Wind exposure and salt-air conditions\n\nBefore requesting a design, photograph the proposed area, note utility locations, measure the patio, and identify trees, roofs, screens, and fences nearby. The design team can then determine what needs further review before installation.\n\nA design-build consultation helps prevent a beautiful feature from becoming awkward, smoky, difficult to fuel, or poorly placed.",
+        "@type": "Answer",
+        "description": "Decide whether you want a permanent or portable feature, choose a fuel type, measure the proposed area, and check clearances from buildings, trees, roofs, screens, and seating. In South Florida, also consider salt air, strong breezes, drainage, and access to natural gas or propane before finalizing the design."
+      }
+    }
+  ],
+  "description": "Decide whether you want a permanent or portable feature, choose a fuel type, measure the proposed area, and check clearances from buildings, trees, roofs, scree"
+}

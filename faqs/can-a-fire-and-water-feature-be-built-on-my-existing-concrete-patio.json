@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-fire-and-water-feature-be-built-on-my-existing-concrete-patio",
+  "name": "Can a fire-and-water feature be built on my existing concrete patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a fire-and-water feature be built on my existing concrete patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature should not be installed over an existing patio simply because the surface appears level. The team should verify the slab, drainage, load, finish condition, utility routes, and any hidden damage before building on it. Context: A fire-and-water combination can add masonry, a basin, wet surfaces, and equipment that the original patio was not designed to support or drain. Existing cracks, settlement, or poor slope may become more noticeable after installation. Key factors: • Slab condition and elevation • Drainage away from the house • Access for gas, electrical, and plumbing • Existing waterproofing. Practical guidance: Disclose prior flooding, settlement, repairs, or leaks and provide any renovation records. Ask whether the proposed feature needs a new pad, surface preparation, or drainage changes. Luxury Outdoor Kitchen and Living’s design-build process allows the site conditions to be reviewed before the finish is selected, reducing the risk of covering a problem.",
+        "@type": "Answer",
+        "description": "Possibly, but the patio’s slab, drainage, elevation, waterproofing, utility routes, and condition must be checked first. Report cracks, settlement, flooding, or prior repairs, and ask whether a new pad or surface preparation is needed before masonry and equipment are installed."
+      }
+    }
+  ],
+  "description": "Possibly, but the patio’s slab, drainage, elevation, waterproofing, utility routes, and condition must be checked first. Report cracks, settlement, flooding, or"
+}

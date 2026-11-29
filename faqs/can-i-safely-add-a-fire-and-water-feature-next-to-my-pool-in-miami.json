@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-safely-add-a-fire-and-water-feature-next-to-my-pool-in-miami",
+  "name": "Can I safely add a fire-and-water feature next to my pool in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I safely add a fire-and-water feature next to my pool in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a fire-and-water feature can work beside a pool, but the design must account for splash, deck space, fuel connections, electrical components, and equipment access. The right arrangement depends on whether the flame sits at pool level, on a raised wall, or within a separate seating area. A raised fire bowl may create a strong focal point, while a waterfall or grotto can frame the pool without taking over the usable deck. Confirm the planned clearances, noncombustible surfaces, drainage path, and shutoff locations before construction. If the water feature is tied to the pool, ask whether it needs separate pumps, controls, lighting, or filtration. In Miami, Miami Beach, Coral Gables, Homestead, and Florida City, local review requirements can differ, so the installer should verify the applicable city or county process rather than assume one rule applies everywhere. Luxury Outdoor Kitchen and Living can incorporate waterfalls, grottos, koi ponds, and slides alongside fire features as part of a custom outdoor-living plan.",
+        "@type": "Answer",
+        "description": "Usually, yes, if the layout provides suitable clearances, noncombustible surfaces, drainage, fuel connections, electrical protection, and access for service. The exact requirements depend on the city, pool arrangement, equipment, and feature design, so verify local approvals before construction."
+      }
+    }
+  ],
+  "description": "Usually, yes, if the layout provides suitable clearances, noncombustible surfaces, drainage, fuel connections, electrical protection, and access for service. Th"
+}

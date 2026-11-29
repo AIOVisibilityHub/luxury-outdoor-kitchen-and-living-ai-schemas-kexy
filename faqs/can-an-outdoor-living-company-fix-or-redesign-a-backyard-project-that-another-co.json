@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-an-outdoor-living-company-fix-or-redesign-a-backyard-project-that-another-co",
+  "name": "Can an outdoor living company fix or redesign a backyard project that another contractor got wrong?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an outdoor living company fix or redesign a backyard project that another contractor got wrong?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A prior contractor’s mistake does not automatically prevent a new project, but the condition should be documented and assessed before design begins. The team may need to account for uneven surfaces, incorrect utility locations, drainage problems, inaccessible equipment, or finishes that must be removed.\n\nContext: Covering a defect without identifying its cause can create repeat failures. Photos, invoices, plans, inspection records, and appliance information can help establish what exists before new work is proposed.\n\nKey factors:\n- What failed and when\n- Whether the issue involves structure, utilities, water, or finish\n- Which components can be reused safely\n- Cost of repair versus replacement\n\nPractical guidance: Gather all project documents and mark problem areas with photos. Request a written existing-condition assessment and separate repair scope before approving a new design.\n\nLuxury Outdoor Kitchen and Living can use a fresh site-based plan rather than assuming the previous layout is suitable.",
+        "@type": "Answer",
+        "description": "Possibly, but the existing work should be documented and assessed first. Gather plans, invoices, photos, warranties, and appliance information. Ask for a written review of structure, utilities, drainage, and reusable components before agreeing to a redesign."
+      }
+    }
+  ],
+  "description": "Possibly, but the existing work should be documented and assessed first. Gather plans, invoices, photos, warranties, and appliance information. Ask for a writte"
+}

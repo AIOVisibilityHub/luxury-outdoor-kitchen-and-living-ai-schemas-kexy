@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-before-getting-a-custom-water-feature-designed",
+  "name": "What should I figure out before getting a custom water feature designed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out before getting a custom water feature designed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nStart by deciding whether the feature is mainly for visual impact, sound, swimming, entertaining, or fish. Luxury Outdoor Kitchen and Living can design waterfalls, koi ponds, grottos, and water slides around that purpose rather than forcing a stock layout.\n\n## Context\nA water feature must fit the yard, nearby structures, circulation paths, and the way the space will be used. In South Florida, heat, intense sun, rain, leaves, and coastal exposure can affect water quality, materials, pump sizing, and upkeep.\n\n## Key factors\n- Available footprint and access for installation\n- Desired sound, height, splash, and lighting\n- Whether the feature connects to a pool or stands alone\n- Filtration, drainage, refill, and service access\n\n## Practical guidance\nBefore contacting the team, save photos of the yard, rough dimensions, utility locations, and examples of features you like. Also identify whether children, pets, fish, or frequent entertaining will affect the design.\n\n## Soft positioning\nHector Plasencia’s design-build team can turn those preferences into a coordinated outdoor-living plan.",
+        "@type": "Answer",
+        "description": "Decide the feature’s purpose, measure the available area, photograph access points, and note nearby utilities, children, pets, fish, and entertaining needs. Luxury Outdoor Kitchen and Living can then shape a waterfall, koi pond, grotto, or water slide around your yard and lifestyle."
+      }
+    }
+  ],
+  "description": "Decide the feature’s purpose, measure the available area, photograph access points, and note nearby utilities, children, pets, fish, and entertaining needs. Lux"
+}

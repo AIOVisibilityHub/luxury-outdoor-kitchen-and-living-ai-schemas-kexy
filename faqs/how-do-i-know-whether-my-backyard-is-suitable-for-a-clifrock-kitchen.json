@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-know-whether-my-backyard-is-suitable-for-a-clifrock-kitchen",
+  "name": "How do I know whether my backyard is suitable for a ClifRock kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know whether my backyard is suitable for a ClifRock kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The right ClifRock design depends on the available footprint, cooking habits, entertaining needs, utilities, and surrounding architecture. A compact grill island may suit a smaller patio, while a larger layout can include prep space, refrigeration, storage, seating, and a bar.\n\nLuxury Outdoor Kitchen and Living designs each project around the homeowner’s yard and lifestyle rather than using one fixed layout. ClifRock can also coordinate visually with pergolas, fire features, waterfalls, and other outdoor elements.\n\nKey factors:\n- Number of regular users\n- Sun and wind exposure\n- Clearance around hot equipment\n- Seating and serving flow\n\nMark doors, windows, pool edges, property lines, and existing utility points on a sketch. Decide whether cooking, dining, entertaining, or visual impact is the top priority.\n\nThe design team can use that information to refine the island’s size, placement, and finish.",
+        "@type": "Answer",
+        "description": "Suitability depends on space, access, slab or base conditions, utilities, drainage, and safe clearances. Share measurements, photos, utility locations, and the intended appliance list so the design team can assess the site and recommend an appropriate layout."
+      }
+    }
+  ],
+  "description": "Suitability depends on space, access, slab or base conditions, utilities, drainage, and safe clearances. Share measurements, photos, utility locations, and the"
+}

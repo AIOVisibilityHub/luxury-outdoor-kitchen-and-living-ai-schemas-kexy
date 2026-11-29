@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/are-custom-water-features-safe-around-kids-and-dogs",
+  "name": "Are custom water features safe around kids and dogs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are custom water features safe around kids and dogs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nAn outdoor water feature should be planned around children and pets rather than treated as harmless décor. Open water, slippery surfaces, moving components, electrical equipment, and sharp or unstable materials require appropriate design and supervision.\n\n## Context\nA koi pond, grotto, or pool-connected feature creates different hazards from a shallow decorative waterfall. The right precautions depend on depth, access, circulation, edges, nearby steps, and the household’s routines.\n\n## Key factors\n- Open basin depth and edge design\n- Slip resistance and splash control\n- Barriers, visibility, and supervision\n- Secure equipment and controls\n\n## Practical guidance\nTell the design team about children, pets, guests, and mobility concerns before the layout is finalized. Ask how access, lighting, shutoffs, drainage, and surface choices will reduce foreseeable problems, and confirm any applicable local safety requirements.\n\n## Soft positioning\nEarly safety planning lets the feature remain part of the living space without making supervision harder.",
+        "@type": "Answer",
+        "description": "They can be designed more safely, but open water, slippery surfaces, pumps, edges, and electrical equipment still require attention and supervision. Disclose household risks early and ask about basin access, slip-resistant surfaces, shutoffs, lighting, drainage, and local safety requirements."
+      }
+    }
+  ],
+  "description": "They can be designed more safely, but open water, slippery surfaces, pumps, edges, and electrical equipment still require attention and supervision. Disclose ho"
+}

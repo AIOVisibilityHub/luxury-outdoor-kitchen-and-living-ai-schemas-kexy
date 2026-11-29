@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-does-a-contractor-need-before-planning-my-outdoor-kitchen",
+  "name": "What information does a contractor need before planning my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information does a contractor need before planning my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor kitchen may be more complex than it appears when it includes a gas grill, sink, refrigerator, lighting, outlets, or refrigeration equipment. Each added utility can change the layout, capacity, routing, inspection needs, and cost. Context: The choice between existing service connections and new infrastructure often matters more than the cabinet style. Key factors: • Gas type and available capacity • Electrical load and panel distance • Water supply and wastewater disposal • Appliance ventilation, weather exposure, and access Practical guidance: Make the complete appliance list before finalizing cabinet dimensions, and identify whether any service equipment must be upgraded or relocated. Luxury Outdoor Kitchen and Living uses 304 stainless-steel appliances designed for outdoor use and can plan cooking and prep functions around the property’s actual utility conditions.",
+        "@type": "Answer",
+        "description": "Provide the address, property photos, measurements, survey or site plan if available, utility locations, HOA documents, desired appliances, cooking habits, seating needs, budget range, and target date. Include lighting, sinks, refrigeration, gas, and electrical features early because they affect the footprint and coordination."
+      }
+    }
+  ],
+  "description": "Provide the address, property photos, measurements, survey or site plan if available, utility locations, HOA documents, desired appliances, cooking habits, seat"
+}

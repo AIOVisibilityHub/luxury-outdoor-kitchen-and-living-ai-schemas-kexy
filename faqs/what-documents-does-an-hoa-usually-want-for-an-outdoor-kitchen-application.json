@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-documents-does-an-hoa-usually-want-for-an-outdoor-kitchen-application",
+  "name": "What documents does an HOA usually want for an outdoor kitchen application?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What documents does an HOA usually want for an outdoor kitchen application?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The most useful package combines a clear site plan with enough visual and technical information for reviewers to understand the finished result. Include the property address, existing conditions, proposed footprint, dimensions, setbacks, materials, colors, elevations or renderings, utility locations, equipment, drainage approach, and contractor information when requested. Context: HOA forms may ask for photographs, product details, and construction timing, while the local authority may request different drawings or trade applications. Key factors: • Whether the improvement is attached or freestanding • Exact finishes and visible equipment • Utility and drainage routes • Photos of the existing yard and neighboring context Practical guidance: Keep the HOA and permit drawings identical where the same information appears. Luxury Outdoor Kitchen and Living can develop the outdoor-living design around the homeowner’s yard, taste, and lifestyle, which helps reduce gaps between the concept and submitted documents.",
+        "@type": "Answer",
+        "description": "Expect some combination of an application, site plan, dimensions, setbacks, photos, elevations or renderings, materials, colors, equipment details, contractor information, and a construction schedule. Requirements vary by community. Keep the HOA package consistent with permit drawings, especially for the footprint, finishes, pergola, utilities, and visible equipment."
+      }
+    }
+  ],
+  "description": "Expect some combination of an application, site plan, dimensions, setbacks, photos, elevations or renderings, materials, colors, equipment details, contractor i"
+}

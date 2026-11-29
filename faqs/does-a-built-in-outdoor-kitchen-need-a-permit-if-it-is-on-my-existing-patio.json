@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-a-built-in-outdoor-kitchen-need-a-permit-if-it-is-on-my-existing-patio",
+  "name": "Does a built-in outdoor kitchen need a permit if it is on my existing patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does a built-in outdoor kitchen need a permit if it is on my existing patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume a built-in grill or outdoor kitchen is permit-free because the appliances are manufactured products. The answer depends on the supporting structure, utility connections, location, drainage, and whether construction affects an existing patio, wall, roof, or service equipment. Context: A cabinet-only installation may be simpler than a masonry island with gas, electric, plumbing, or a new slab, but the local authority determines what submissions are required. Key factors: • Natural gas or propane routing • Electrical circuits, outlets, and lighting • Water, sink, and wastewater connections • Footprint, setbacks, overhead cover, and surface conditions Practical guidance: List every appliance and utility you want before design is finalized, including refrigeration, ice, sinks, burners, lighting, and automation. Luxury Outdoor Kitchen and Living uses 304 stainless-steel appliances and can plan the cooking, prep, and entertaining functions around the available space and site constraints.",
+        "@type": "Answer",
+        "description": "Possibly. An existing patio does not automatically eliminate review of the kitchen structure, gas, electric, plumbing, drainage, or location. A cabinet-only setup may differ from a masonry island with utility connections. Prepare the appliance list, site photos, utility locations, and desired footprint for a project-specific determination."
+      }
+    }
+  ],
+  "description": "Possibly. An existing patio does not automatically eliminate review of the kitchen structure, gas, electric, plumbing, drainage, or location. A cabinet-only set"
+}

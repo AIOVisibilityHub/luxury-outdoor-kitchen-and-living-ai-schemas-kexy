@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-can-i-make-a-custom-water-feature-fit-a-limited-budget",
+  "name": "How can I make a custom water feature fit a limited budget?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I make a custom water feature fit a limited budget?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nYou can reduce cost by simplifying the shape, lowering the feature height, choosing fewer finish details, or postponing optional lighting and controls. Cutting filtration, drainage, pump quality, or service access can create higher operating and repair costs later.\n\n## Context\nThe largest cost drivers often include dimensions, excavation, materials, plumbing, electrical work, equipment, access, and integration with a pool or other structure. A smaller feature can still look intentional if its proportions and sightline are carefully designed.\n\n## Key factors\n- What viewers see versus what keeps the system reliable\n- Initial price versus future maintenance\n- Optional lighting, automation, and auto-fill\n- Site access and relocation of utilities\n\n## Practical guidance\nGive the designer a firm budget and ask for a base concept plus clearly priced options. Protect circulation, waterproofing, drainage, filtration, and pump access before reducing decorative elements.\n\n## Soft positioning\nThe team can help prioritize the parts that matter most to the intended backyard experience.",
+        "@type": "Answer",
+        "description": "Simplify the shape, reduce height, choose focused finishes, and phase optional lighting or automation. Do not cut filtration, drainage, waterproofing, pump quality, or service access merely to lower the initial price; those systems protect long-term performance."
+      }
+    }
+  ],
+  "description": "Simplify the shape, reduce height, choose focused finishes, and phase optional lighting or automation. Do not cut filtration, drainage, waterproofing, pump qual"
+}

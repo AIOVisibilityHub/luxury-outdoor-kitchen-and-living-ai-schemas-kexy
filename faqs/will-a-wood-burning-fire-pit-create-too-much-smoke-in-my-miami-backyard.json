@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-wood-burning-fire-pit-create-too-much-smoke-in-my-miami-backyard",
+  "name": "Will a wood-burning fire pit create too much smoke in my Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a wood-burning fire pit create too much smoke in my Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Smoke from a wood fire can affect seating comfort, neighbors, screened areas, and nearby landscaping, so choose wood only when you can manage storage, ash, sparks, and changing wind direction. Gas generally avoids wood smoke and ash, but it still produces heat and requires safe fuel-system operation.\n\nIn a compact neighborhood such as Miami Beach or a closely spaced subdivision, smoke may be more disruptive than it would be on a larger Homestead property. A screen enclosure or covered patio can also trap smoke or redirect it toward the house.\n\nKey factors:\n- Property size and neighbor proximity\n- Wind direction and screen enclosures\n- Wood storage and ash disposal\n- Frequency of use and cleanup tolerance\n\nBefore choosing wood, discuss spark control, a safe extinguishing method, storage away from the structure, and the intended operating conditions. If convenience and low cleanup are priorities, compare a permanent gas design with a wood-burning alternative.\n\nThe most enjoyable fuel is the one whose byproducts fit the property and your habits.",
+        "@type": "Answer",
+        "description": "It might, especially in a compact yard, screened patio, or breezy area where smoke reaches the house or neighbors. Compare wood with gas based on smoke, ash, sparks, storage, cleanup, wind, and local restrictions before choosing the fuel."
+      }
+    }
+  ],
+  "description": "It might, especially in a compact yard, screened patio, or breezy area where smoke reaches the house or neighbors. Compare wood with gas based on smoke, ash, sp"
+}

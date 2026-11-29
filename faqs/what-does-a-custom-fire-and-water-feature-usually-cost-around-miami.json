@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-does-a-custom-fire-and-water-feature-usually-cost-around-miami",
+  "name": "What does a custom fire-and-water feature usually cost around Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does a custom fire-and-water feature usually cost around Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no reliable single price because the cost depends on the feature type, dimensions, masonry, fuel, plumbing, controls, lighting, excavation, drainage, and whether the work connects to an existing pool. A small fire bowl and recirculating water wall are materially different from a grotto, koi pond, or water slide with multiple pumps. Request a line-item proposal that separates structure, burner, fuel work, pumps, electrical, controls, finishes, site preparation, and optional lighting. Ask whether maintenance access, startup, commissioning, and cleanup are included. Financing is available through Luxury Outdoor Kitchen and Living, but terms and approval are project- and customer-specific, so ask for current details rather than assuming a payment amount. Comparing complete scopes is more useful than comparing headline prices because a lower quote may omit drainage, controls, access panels, or finish work.",
+        "@type": "Answer",
+        "description": "Pricing varies with size, fuel, masonry, pumps, lighting, excavation, pool connections, drainage, and controls. Get an itemized proposal and compare what each quote includes. Luxury Outdoor Kitchen and Living offers financing options, but current terms and approval requirements should be confirmed directly."
+      }
+    }
+  ],
+  "description": "Pricing varies with size, fuel, masonry, pumps, lighting, excavation, pool connections, drainage, and controls. Get an itemized proposal and compare what each q"
+}

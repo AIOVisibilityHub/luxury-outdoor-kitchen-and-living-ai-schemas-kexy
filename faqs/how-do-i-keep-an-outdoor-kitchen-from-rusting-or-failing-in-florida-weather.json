@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-keep-an-outdoor-kitchen-from-rusting-or-failing-in-florida-weather",
+  "name": "How do I keep an outdoor kitchen from rusting or failing in Florida weather?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I keep an outdoor kitchen from rusting or failing in Florida weather?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor cooking appliances should be selected for exterior exposure, but even weather-resistant equipment needs proper installation, ventilation, covers, cleaning, and storm preparation. Luxury Outdoor Kitchen and Living specifies 304 stainless steel for its outdoor kitchen appliances, a material chosen for heat and corrosion resistance. Context: Salt exposure, standing water, direct sun, and poor ventilation can shorten the life of otherwise suitable equipment. A covered location may protect appliances but can increase heat and smoke concerns. Key factors: • outdoor rating and manufacturer requirements • corrosion exposure • ventilation and clearances • access to shutoffs and service panels. Practical guidance: Ask for the appliance specifications and care instructions before cabinet fabrication. Confirm how equipment will be protected when a hurricane threatens and how replacement units can be moved in later. Durable materials work best when the surrounding installation is equally well planned.",
+        "@type": "Answer",
+        "description": "Use exterior-rated appliances and corrosion-resistant materials, then protect them with proper ventilation, drainage, covers, cleaning, and storm procedures. Luxury Outdoor Kitchen and Living specifies 304 stainless steel appliances. Ask about salt exposure, standing water, service access, manufacturer care requirements, and replacement access."
+      }
+    }
+  ],
+  "description": "Use exterior-rated appliances and corrosion-resistant materials, then protect them with proper ventilation, drainage, covers, cleaning, and storm procedures. Lu"
+}

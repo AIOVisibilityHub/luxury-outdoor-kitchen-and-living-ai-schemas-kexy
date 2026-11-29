@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-custom-water-feature-raise-my-electric-or-water-bill",
+  "name": "Will a custom water feature raise my electric or water bill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a custom water feature raise my electric or water bill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nUse the feature’s pump, filter, intake, and plumbing specifications to estimate operating needs rather than assuming every design uses the same amount of electricity or water. A smaller recirculating system may have different requirements from a pool-connected waterfall or slide.\n\n## Context\nWater loss can come from evaporation, splash, leaks, cleaning, or overflow during heavy rain. In South Florida, heat and sun may increase evaporation, while storms can introduce debris and excess water.\n\n## Key factors\n- Pump size and operating hours\n- Basin volume and circulation design\n- Auto-fill, overflow, and drainage\n- Splash distance and wind exposure\n\n## Practical guidance\nAsk for the pump’s electrical rating, recommended run schedule, expected refill method, and overflow plan. Confirm whether controls can adjust operating hours or sound levels when the yard is not being used.\n\n## Soft positioning\nThese details can be incorporated while Luxury Outdoor Kitchen and Living develops the overall concept.",
+        "@type": "Answer",
+        "description": "It may, depending on pump size, run time, water volume, evaporation, splash, leaks, and refill design. Ask for the pump rating, suggested operating schedule, expected water-loss management, auto-fill or overflow details, and controls before approving the feature."
+      }
+    }
+  ],
+  "description": "It may, depending on pump size, run time, water volume, evaporation, splash, leaks, and refill design. Ask for the pump rating, suggested operating schedule, ex"
+}

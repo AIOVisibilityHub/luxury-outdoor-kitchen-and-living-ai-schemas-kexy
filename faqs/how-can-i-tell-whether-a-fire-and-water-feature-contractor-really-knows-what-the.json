@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-can-i-tell-whether-a-fire-and-water-feature-contractor-really-knows-what-the",
+  "name": "How can I tell whether a fire-and-water feature contractor really knows what they are doing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether a fire-and-water feature contractor really knows what they are doing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Good evidence of a well-planned installation includes a scaled layout, equipment schedule, fuel and electrical plan, drainage details, finish samples, warranty information, and clear operating instructions. Photos alone show appearance but usually do not reveal pump access, waterproofing, burner protection, overflow handling, or service clearances. Ask to see comparable completed work involving the same feature type and materials, not merely a general outdoor-living gallery. Verify who designs the system, who performs the installation, and who handles startup or warranty concerns. Luxury Outdoor Kitchen and Living identifies Hector Plasencia as its owner and president, lists waterfalls, koi ponds, grottos, slides, fire features, and ClifRock masonry among its specialties, and describes a design-build process. Use those stated capabilities as a starting point, then request project-specific drawings and written scope before committing.",
+        "@type": "Answer",
+        "description": "Ask for a scaled plan, equipment list, drainage and fuel details, service-access drawings, warranties, operating instructions, and comparable completed projects. Confirm who designs, installs, starts up, and services the system. Photos are useful, but they do not prove that hidden pumps, burners, waterproofing, or controls were planned well."
+      }
+    }
+  ],
+  "description": "Ask for a scaled plan, equipment list, drainage and fuel details, service-access drawings, warranties, operating instructions, and comparable completed projects"
+}

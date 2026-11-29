@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-maintenance-does-an-outdoor-fire-feature-need-in-florida",
+  "name": "What maintenance does an outdoor fire feature need in Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What maintenance does an outdoor fire feature need in Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Routine care usually includes keeping the burner area clear, removing leaves and debris, checking visible components, cleaning compatible surfaces, and following the appliance maker’s instructions. Gas systems should be inspected if you smell gas, see damage, experience ignition problems, or notice unusual flame behavior.\n\nSouth Florida adds rain, humidity, pool chemicals, salt air, and storm debris to the maintenance picture. Wood-burning features also require ash removal, spark-screen care, and dry, protected wood storage.\n\nKey factors:\n- Fuel-specific cleaning and inspection\n- Drainage and standing-water prevention\n- Salt or chemical residue near the pool\n- Storm preparation and post-storm checks\n\nAsk for a written care schedule, recommended cleaners, replacement-part information, and instructions for covering or securing the feature during severe weather. Keep access panels clear and do not seal the unit in a way that blocks required ventilation.\n\nSimple recurring care can protect both appearance and dependable operation.",
+        "@type": "Answer",
+        "description": "Keep the burner area clear, clean approved surfaces, check drainage, remove storm debris, and follow the appliance instructions. Gas units need attention to ignition and flame behavior; wood units also require ash removal, spark-screen care, and dry wood storage."
+      }
+    }
+  ],
+  "description": "Keep the burner area clear, clean approved surfaces, check drainage, remove storm debris, and follow the appliance instructions. Gas units need attention to ign"
+}

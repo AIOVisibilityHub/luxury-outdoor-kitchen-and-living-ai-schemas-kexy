@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-permit-for-a-gas-fire-pit-or-fire-and-water-feature-in-miami-dade",
+  "name": "Do I need a permit for a gas fire pit or fire-and-water feature in Miami-Dade?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a gas fire pit or fire-and-water feature in Miami-Dade?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature that uses gas, electricity, plumbing, or permanent masonry may require local review, permits, inspections, or coordination with utility and property requirements; the exact process depends on the jurisdiction and project scope. Do not rely on a generic answer for Miami, Coral Gables, Miami Beach, Homestead, or Florida City. Context: A poolside installation may involve fuel gas, electrical protection near water, structural support, setbacks, and work inside an existing deck. Manufacturer instructions and applicable local requirements may impose additional conditions. Key factors: • Fuel type and connection • Fixed versus portable construction • Electrical and pump location • City, county, HOA, and property constraints. Practical guidance: Ask for a written responsibility list identifying who prepares drawings, submits applications, schedules inspections, and supplies final documentation. Confirm requirements before demolition or ordering custom materials. Luxury Outdoor Kitchen and Living can review the project scope during design, but customers should verify jurisdiction-specific approvals rather than assuming every feature is treated alike.",
+        "@type": "Answer",
+        "description": "Possibly. Permanent gas, electrical, plumbing, structural, or masonry work may trigger requirements that vary by city and project scope. Ask for a written approval plan covering fuel, wiring near water, structure, setbacks, inspections, and any community review before work begins."
+      }
+    }
+  ],
+  "description": "Possibly. Permanent gas, electrical, plumbing, structural, or masonry work may trigger requirements that vary by city and project scope. Ask for a written appro"
+}

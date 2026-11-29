@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-permit-for-a-motorized-pergola-in-south-florida",
+  "name": "Do I need a permit for a motorized pergola in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a motorized pergola in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An open-lattice pergola may require zoning approval even when a building permit is not required, while a solid, insulated, motorized, or wind-resistant roof can trigger broader structural review. Miami-Dade identifies certain non-roofed pergolas and trellises as potentially exempt from a building permit but still subject to zoning requirements. A pergola with a roof, substantial attachments, or utility components should not be assumed exempt. Key factors include roof type, louvers, anchoring, wind design, setbacks, lot coverage, drainage, and attachment to the house or screen enclosure. Prepare a site plan, dimensions, product information, and attachment details before applying. Luxury Outdoor Kitchen and Living installs motorized louvered and retractable pergolas, so the design review should address both the structure and any electrical controls.",
+        "@type": "Answer",
+        "description": "Often, some form of approval is required. An open lattice structure may need zoning approval, while a motorized, roofed, wind-resistant, or attached pergola can require structural and electrical review. Have the product specifications, anchoring method, setbacks, and site plan checked by the local authority."
+      }
+    }
+  ],
+  "description": "Often, some form of approval is required. An open lattice structure may need zoning approval, while a motorized, roofed, wind-resistant, or attached pergola can"
+}

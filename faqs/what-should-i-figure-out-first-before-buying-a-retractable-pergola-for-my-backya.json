@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-first-before-buying-a-retractable-pergola-for-my-backya",
+  "name": "What should I figure out first before buying a retractable pergola for my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out first before buying a retractable pergola for my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a retractable pergola can create useful shade and rain protection, but the right system depends on whether you want adjustable louvers, a retractable fabric roof, or both. For a South Florida project, begin with the patio dimensions, sun direction, drainage path, attachment points, and the amount of exposure to salt air and storm winds. A motorized louvered system may give better control over sunlight and ventilation, while fabric systems can provide a softer appearance and may require more weather-specific care. Ask Luxury Outdoor Kitchen and Living to review the space before choosing a model so the pergola works with any planned outdoor kitchen, fire feature, pool area, or water feature.",
+        "@type": "Answer",
+        "description": "Start with the patio size, sun direction, drainage, attachment points, and exposure to salt air and wind. Then decide whether you want motorized louvers, a retractable fabric roof, or both. Luxury Outdoor Kitchen and Living can plan the pergola around your outdoor kitchen, pool, fire feature, or water feature."
+      }
+    }
+  ],
+  "description": "Start with the patio size, sun direction, drainage, attachment points, and exposure to salt air and wind. Then decide whether you want motorized louvers, a retr"
+}

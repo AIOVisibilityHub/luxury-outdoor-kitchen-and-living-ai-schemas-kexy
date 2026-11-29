@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-an-outdoor-fire-pit-actually-keep-my-patio-warm-in-south-florida",
+  "name": "Will an outdoor fire pit actually keep my patio warm in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will an outdoor fire pit actually keep my patio warm in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature does not automatically provide enough warmth to heat an entire open patio. Its comfort depends on burner output, flame direction, wind, seating distance, enclosure, and whether the goal is radiant warmth or visual ambiance. Context: South Florida evenings are often mild, so many homeowners prioritize atmosphere and extended outdoor use rather than whole-space heating. Wind near the coast or an open yard can carry heat away and disturb the flame. Key factors: • Seating radius • Prevailing wind and screens • Burner type and output • Shade or enclosure design. Practical guidance: Tell the designer whether warmth, lighting, or appearance is the main objective. Request a plan showing seating and prevailing wind instead of placing the burner at the center by default. Luxury Outdoor Kitchen and Living can evaluate the fire feature with a motorized pergola or other shade structure, but the structure and burner must be selected as compatible components.",
+        "@type": "Answer",
+        "description": "It can provide localized radiant warmth, but it will not necessarily heat an entire open patio. Comfort depends on burner output, wind, seating distance, flame direction, and enclosure. Design for the people and seats you want to serve rather than the whole yard."
+      }
+    }
+  ],
+  "description": "It can provide localized radiant warmth, but it will not necessarily heat an entire open patio. Comfort depends on burner output, wind, seating distance, flame"
+}

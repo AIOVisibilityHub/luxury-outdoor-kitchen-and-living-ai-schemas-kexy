@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-motorized-louvered-pergola-over-or-beside-my-pool",
+  "name": "Can I put a motorized louvered pergola over or beside my pool?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a motorized louvered pergola over or beside my pool?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the pool area requires careful coordination of water, circulation, slip risk, electrical components, and equipment access. A pergola near a pool should keep posts and drainage from obstructing walkways, skimmers, gates, equipment panels, or rescue access. Ask for a plan showing the pool edge, deck joints, furniture, louvers, gutters, lights, fans, and any outdoor kitchen or fire feature. Key factors include reflected heat, splash, salt or chemical exposure, wind across open water, and safe placement of controls. Luxury Outdoor Kitchen and Living’s broader outdoor-living design approach can help coordinate multiple features before construction starts. Confirm how water will discharge so it does not flow toward the pool deck or house.",
+        "@type": "Answer",
+        "description": "Often, yes, but pool projects require careful planning for drainage, electrical protection, circulation, equipment access, splash, chemical exposure, and slip risks. Show the pool edge, deck, furniture, utilities, and water-discharge path on the design before work begins."
+      }
+    }
+  ],
+  "description": "Often, yes, but pool projects require careful planning for drainage, electrical protection, circulation, equipment access, splash, chemical exposure, and slip r"
+}

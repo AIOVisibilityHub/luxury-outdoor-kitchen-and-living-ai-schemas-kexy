@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-clifrock-a-good-choice-for-a-poolside-outdoor-kitchen-in-homestead-or-florida",
+  "name": "Is ClifRock a good choice for a poolside outdoor kitchen in Homestead or Florida City?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is ClifRock a good choice for a poolside outdoor kitchen in Homestead or Florida City?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "ClifRock can be suitable for poolside kitchens, but the layout must control water exposure, circulation, drainage, and access to equipment. The island should not obstruct pool traffic, safety paths, equipment servicing, or screen-enclosure access.\n\nLuxury Outdoor Kitchen and Living also builds water features and outdoor living spaces, so a poolside project may involve several systems that need coordinated placement. Pool chemicals and frequent splash can increase maintenance demands for exposed surfaces and metal components.\n\nKey factors:\n- Splash and runoff patterns\n- Pool equipment and service access\n- Slip-resistant circulation areas\n- Electrical and plumbing placement\n\nShow the team pool plans, equipment locations, enclosure limits, and drainage concerns. Ask how the design separates wet areas from cooking and electrical components and how access will be maintained.\n\nA poolside kitchen works best when circulation and service access are protected from the start.",
+        "@type": "Answer",
+        "description": "It can work well if the design manages splash, drainage, pool-equipment access, circulation, and utility placement. Provide pool and enclosure measurements, identify service areas, and ask how the plan will protect cooking, electrical, plumbing, and maintenance zones."
+      }
+    }
+  ],
+  "description": "It can work well if the design manages splash, drainage, pool-equipment access, circulation, and utility placement. Provide pool and enclosure measurements, ide"
+}

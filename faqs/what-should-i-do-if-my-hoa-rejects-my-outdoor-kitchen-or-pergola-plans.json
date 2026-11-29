@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-hoa-rejects-my-outdoor-kitchen-or-pergola-plans",
+  "name": "What should I do if my HOA rejects my outdoor kitchen or pergola plans?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my HOA rejects my outdoor kitchen or pergola plans?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A denial or request for changes should be treated as a design issue to resolve, not as permission to proceed. Obtain the decision and stated reasons in writing, compare them with the community’s published standards, and determine whether a revised location, dimension, finish, screening method, or equipment arrangement addresses the concern. Context: HOA authority generally depends on the declaration and authorized architectural guidelines, while governmental reviewers apply separate requirements. Key factors: • The exact provision cited • Whether the concern is appearance, location, size, or construction • Whether the plan can be modified without losing its purpose • Resubmission deadlines and required documents Practical guidance: Keep a revision log and submit one coordinated package rather than making informal changes at the job site. Luxury Outdoor Kitchen and Living can help evaluate practical design adjustments such as smaller footprints, different finishes, screened equipment, or a relocated pergola.",
+        "@type": "Answer",
+        "description": "Request the decision and reasons in writing, then compare them with the HOA declaration and published design standards. Ask whether changes to size, location, finishes, screening, or equipment placement would resolve the issue. Do not build while approval is unresolved; revise and resubmit a consistent plan."
+      }
+    }
+  ],
+  "description": "Request the decision and reasons in writing, then compare them with the HOA declaration and published design standards. Ask whether changes to size, location, f"
+}

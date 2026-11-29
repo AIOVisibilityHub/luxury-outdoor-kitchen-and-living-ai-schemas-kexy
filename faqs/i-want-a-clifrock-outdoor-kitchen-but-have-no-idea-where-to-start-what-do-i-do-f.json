@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/i-want-a-clifrock-outdoor-kitchen-but-have-no-idea-where-to-start-what-do-i-do-f",
+  "name": "I want a ClifRock outdoor kitchen but have no idea where to start—what do I do first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "I want a ClifRock outdoor kitchen but have no idea where to start—what do I do first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by photographing the yard, measuring the proposed area, and listing the appliances or features you want. Then contact Luxury Outdoor Kitchen and Living for a design discussion and site assessment.\n\nThe company’s process begins with planning the space around your yard, taste, and lifestyle before installation. Its ClifRock work may be part of a larger project involving an outdoor kitchen, pergola, water feature, or fire feature.\n\nKey factors:\n- Access for materials and workers\n- Utility locations\n- Drainage and slab condition\n- HOA or municipal review needs\n\nBring a rough budget, preferred style, inspiration photos, and a list of must-have appliances. Ask which items are included in the estimate and which require separate electrical, plumbing, gas, or site work.\n\nA clear wish list helps Hector Plasencia’s team develop a more useful first concept.",
+        "@type": "Answer",
+        "description": "Begin with yard photos, approximate measurements, appliance preferences, inspiration images, and a rough budget. Luxury Outdoor Kitchen and Living can then assess the space, discuss the design, and identify utility, access, HOA, or review issues before installation."
+      }
+    }
+  ],
+  "description": "Begin with yard photos, approximate measurements, appliance preferences, inspiration images, and a rough budget. Luxury Outdoor Kitchen and Living can then asse"
+}

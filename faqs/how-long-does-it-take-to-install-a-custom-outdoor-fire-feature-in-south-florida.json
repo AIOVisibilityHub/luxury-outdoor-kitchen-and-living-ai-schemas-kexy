@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-custom-outdoor-fire-feature-in-south-florida",
+  "name": "How long does it take to install a custom outdoor fire feature in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a custom outdoor fire feature in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Installation may take one to two days for a straightforward project, but the overall schedule can be longer when the site needs preparation, utility work, masonry, electrical service, or other outdoor-living elements. Luxury Outdoor Kitchen and Living says many projects are completed with little disruption because heavy equipment is not needed, and a finished backyard may be ready in less than a week.\n\nThose statements are project-dependent rather than a guarantee for every fire feature. A custom structure tied to an outdoor kitchen, pergola, pool deck, or water feature can require additional coordination.\n\nKey factors:\n- Built-in versus freestanding construction\n- Gas-line or electrical requirements\n- Patio demolition or reinforcement\n- Material availability and weather\n\nAsk for a written sequence showing design approval, preparation, installation, testing, and final walkthrough. If you have a party or seasonal deadline, disclose it before design decisions are finalized.\n\nEarly scope confirmation is the best way to judge whether the proposed timing fits your plans.",
+        "@type": "Answer",
+        "description": "A simple project may be installed in one to two days, but utility work, patio preparation, custom masonry, weather, and coordination with other features can extend the schedule. Ask for a project-specific timeline rather than relying on a general installation estimate."
+      }
+    }
+  ],
+  "description": "A simple project may be installed in one to two days, but utility work, patio preparation, custom masonry, weather, and coordination with other features can ext"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-fire-and-water-feature-under-a-motorized-pergola",
+  "name": "Can I put a fire-and-water feature under a motorized pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a fire-and-water feature under a motorized pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A feature can work beneath or near a motorized pergola, but the flame, heat, smoke, water spray, and moving louvers must be planned together. The designer should evaluate overhead clearances, ventilation, heat accumulation, drainage from the roof, splash, control placement, and what happens when the louvers close. A water wall may pair well with a shaded seating area, while a flame under a low or enclosed structure may create additional design constraints. Ask for operating scenarios: pergola open with flame on, pergola closed with flame off, rain event, and power outage. Luxury Outdoor Kitchen and Living offers motorized louvered and retractable pergolas as well as fire and water features, allowing the systems to be considered together during design. Do not assume that a pergola rated for shade is automatically appropriate above a fire feature.",
+        "@type": "Answer",
+        "description": "Possibly, but the flame, heat, smoke, water spray, roof drainage, ventilation, and louver movement must be evaluated together. Ask for operating scenarios and clearances with the pergola open and closed. A shade structure is not automatically suitable above a fire feature just because it is outdoor-rated."
+      }
+    }
+  ],
+  "description": "Possibly, but the flame, heat, smoke, water spray, roof drainage, ventilation, and louver movement must be evaluated together. Ask for operating scenarios and c"
+}

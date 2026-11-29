@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-clifrock-hold-up-in-miami-heat-hurricanes-rain-and-salty-coastal-air",
+  "name": "Will ClifRock hold up in Miami heat, hurricanes, rain, and salty coastal air?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will ClifRock hold up in Miami heat, hurricanes, rain, and salty coastal air?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, the company positions ClifRock as suitable for South Florida outdoor conditions, including heat, humidity, rain, and coastal exposure. Its broader system information describes the panels as engineered for outdoor use and resistant to weather, impact, abrasion, and temperature changes.\n\nActual longevity still depends on correct installation, drainage, substrate preparation, appliance integration, and routine care. Salt exposure, standing water, nearby irrigation, and neglected sealants or equipment can affect any outdoor installation.\n\nKey factors:\n- Distance from the coast or salt spray\n- Water runoff and drainage\n- Cleaning products and maintenance\n- Movement or settlement of the supporting base\n\nAsk how the selected finish should be cleaned and what conditions are excluded from coverage. Inspect joints, drainage paths, appliance seals, and plumbing connections periodically.\n\nClifRock’s weather-oriented design is relevant to Miami, Miami Beach, Homestead, and other humid coastal settings, but site conditions still matter.",
+        "@type": "Answer",
+        "description": "ClifRock is engineered for outdoor use and positioned for harsh weather, but performance also depends on drainage, installation, substrate stability, salt exposure, and maintenance. Ask about care instructions, finish coverage, and how the proposed site will handle water and coastal conditions."
+      }
+    }
+  ],
+  "description": "ClifRock is engineered for outdoor use and positioned for harsh weather, but performance also depends on drainage, installation, substrate stability, salt expos"
+}

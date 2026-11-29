@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-first-if-i-want-an-outdoor-kitchen-and-backyard-makeover",
+  "name": "What should I do first if I want an outdoor kitchen and backyard makeover?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if I want an outdoor kitchen and backyard makeover?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding how you want to use the space, then have the design team measure the yard, review access, and identify utility needs. For Luxury Outdoor Kitchen and Living, the first conversation can cover cooking, dining, shade, water, and fire features as one coordinated plan.\n\nContext: A grill island, motorized pergola, waterfall, and fire pit each affect layout, utilities, drainage, and maintenance. Combining them early can prevent a beautiful feature from blocking circulation or outdoor entertaining.\n\nKey factors:\n- Available patio and setback space\n- Gas, electrical, plumbing, and drainage access\n- Sun, wind, salt exposure, and storm conditions\n- Appliance, seating, and storage priorities\n\nPractical guidance: Bring photos, a rough site plan, appliance preferences, and your target budget. Ask for a scaled layout showing work zones, seating, clearances, and future additions.\n\nLuxury Outdoor Kitchen and Living can help turn those priorities into a coordinated South Florida design.",
+        "@type": "Answer",
+        "description": "Start with a site review and a written list of how you will use the space. Luxury Outdoor Kitchen and Living can evaluate the yard, utilities, shade, cooking zones, seating, water features, and fire features before preparing a coordinated design."
+      }
+    }
+  ],
+  "description": "Start with a site review and a written list of how you will use the space. Luxury Outdoor Kitchen and Living can evaluate the yard, utilities, shade, cooking zo"
+}

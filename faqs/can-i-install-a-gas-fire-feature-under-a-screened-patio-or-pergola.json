@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-install-a-gas-fire-feature-under-a-screened-patio-or-pergola",
+  "name": "Can I install a gas fire feature under a screened patio or pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install a gas fire feature under a screened patio or pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire-and-water feature can be compatible with a screened patio, but the flame, heat, smoke, airflow, and overhead clearance need careful review. A gas system may be more suitable than wood where smoke could collect, but the approved appliance and installation instructions still control the design. Context: Screen enclosures can trap heat or restrict ventilation, while roofs and fabric components may be vulnerable to radiant heat. Water splash can also wet screens, furniture, and nearby flooring. Key factors: • Enclosure height and material • Open-air ventilation • Burner output and flame direction • Distance from screens and roof members. Practical guidance: Show the complete enclosure and roof details before selecting a burner. Ask whether the proposed feature is approved for that setting and how the design will control splash and heat. Luxury Outdoor Kitchen and Living can consider the fire feature with a motorized pergola or other shade structure, rather than treating the enclosure as an afterthought.",
+        "@type": "Answer",
+        "description": "Possibly, but the enclosure, roof, ventilation, heat, flame direction, and appliance instructions must be reviewed first. Screened rooms and pergolas can collect heat or expose nearby materials to radiant heat, so the feature should be selected for the exact structure."
+      }
+    }
+  ],
+  "description": "Possibly, but the enclosure, roof, ventilation, heat, flame direction, and appliance instructions must be reviewed first. Screened rooms and pergolas can collec"
+}

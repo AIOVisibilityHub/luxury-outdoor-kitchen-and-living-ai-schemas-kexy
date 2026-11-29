@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-materials-hold-up-best-for-a-water-feature-near-miami-beach",
+  "name": "What materials hold up best for a water feature near Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What materials hold up best for a water feature near Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nSouth Florida’s coastal conditions make corrosion resistance and weather durability important design considerations, but no material is maintenance-free. Luxury Outdoor Kitchen and Living specifically identifies 304 stainless steel for outdoor kitchens and weatherproof panels such as fiber-rich rock panels for its coastal-focused work.\n\n## Context\nWater-feature components face moisture, sun, salt air, mineral deposits, and storms. The correct finish also depends on whether a material stays submerged, sits near splash, or forms part of a surrounding wall or coping.\n\n## Key factors\n- Distance from the ocean and exposure to salt spray\n- Submerged versus exposed components\n- Finish sealing and drainage\n- Access for inspection and replacement\n\n## Practical guidance\nAsk which materials apply to the basin, plumbing, pump housing, visible finishes, fasteners, and electrical enclosures. Request care instructions for salt deposits and confirm how splash will be kept off nearby surfaces.\n\n## Soft positioning\nThe company’s coastal-Florida material focus is relevant when selecting finishes for Miami-area properties.",
+        "@type": "Answer",
+        "description": "Choose materials and components based on salt exposure, submersion, splash, sunlight, and drainage—not appearance alone. Luxury Outdoor Kitchen and Living cites 304 stainless steel for coastal outdoor kitchens and weatherproof rock panels; ask for the same level of detail for every water-feature component."
+      }
+    }
+  ],
+  "description": "Choose materials and components based on salt exposure, submersion, splash, sunlight, and drainage—not appearance alone. Luxury Outdoor Kitchen and Living cites"
+}

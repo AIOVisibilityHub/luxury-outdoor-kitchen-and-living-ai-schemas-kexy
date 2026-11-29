@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-get-a-koi-pond-pondless-waterfall-grotto-or-water-slide",
+  "name": "Should I get a koi pond, pondless waterfall, grotto, or water slide?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I get a koi pond, pondless waterfall, grotto, or water slide?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nThe right feature depends on how much space, sound, maintenance, and interaction you want. A pondless waterfall generally suits homeowners seeking movement and sound without an open pond, while a koi pond requires more planning for fish, filtration, and water quality.\n\n## Context\nWaterfalls, koi ponds, grottos, and water slides serve different purposes. A grotto or slide may need a pool relationship and more structural coordination than a standalone decorative feature.\n\n## Key factors\n- Open water versus a concealed basin\n- Fish and plants versus simpler circulation\n- Splash control near patios and walls\n- Integration with a pool, kitchen, or pergola\n\n## Practical guidance\nRank your top two priorities—appearance, sound, swimming, fish, or low upkeep—before comparing concepts. Ask for the equipment location, cleaning access, and likely maintenance routine for each option.\n\n## Soft positioning\nLuxury Outdoor Kitchen and Living can compare feature types within one outdoor-living design.",
+        "@type": "Answer",
+        "description": "Choose a pondless waterfall for sound and movement with less open water, a koi pond for fish and aquatic landscaping, and a grotto or slide when pool recreation is central. The best choice depends on space, upkeep, splash, equipment access, and how the yard will be used."
+      }
+    }
+  ],
+  "description": "Choose a pondless waterfall for sound and movement with less open water, a koi pond for fish and aquatic landscaping, and a grotto or slide when pool recreation"
+}

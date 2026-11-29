@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-check-before-buying-a-home-with-an-existing-outdoor-kitchen-or-per",
+  "name": "What should I check before buying a home with an existing outdoor kitchen or pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I check before buying a home with an existing outdoor kitchen or pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If you are buying a home with an existing outdoor kitchen, pergola, pond, or fire feature, request records before assuming the installation is compliant. Ask for permits, final inspections, HOA approvals, plans, invoices, warranties, appliance information, and any notices or repair records. Context: An attractive finished yard can still contain unrecorded changes, hidden utility issues, drainage problems, or equipment that is difficult to service. Key factors: • Whether work was completed by the prior owner • Existing gas, electrical, and plumbing documentation • HOA transfer or alteration records • Condition, age, and availability of replacement parts Practical guidance: Photograph labels, control panels, connections, drainage paths, and structural attachments during inspection. If records are missing, treat the feature as an information gap and obtain appropriate local confirmation before expanding or remodeling it.",
+        "@type": "Answer",
+        "description": "Request permits, final inspections, HOA approvals, plans, warranties, invoices, appliance labels, utility records, and maintenance history. Inspect structural attachments, gas and electrical connections, drainage, motors, and hidden equipment. Missing records should be treated as a risk before you remodel, expand, or rely on the existing installation."
+      }
+    }
+  ],
+  "description": "Request permits, final inspections, HOA approvals, plans, warranties, invoices, appliance labels, utility records, and maintenance history. Inspect structural a"
+}

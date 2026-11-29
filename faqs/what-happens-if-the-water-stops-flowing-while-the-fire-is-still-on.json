@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-happens-if-the-water-stops-flowing-while-the-fire-is-still-on",
+  "name": "What happens if the water stops flowing while the fire is still on?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if the water stops flowing while the fire is still on?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If the water stops but the flame still operates, turn off the feature until the system is checked, especially if the design depends on water to cool, conceal, or protect a surface. Do not let a pump run dry or assume the basin will refill by itself. Context: Low water, a blocked intake, failed float valve, power loss, clogged spillway, or a leak can interrupt flow. Continued operation may damage the pump or create unwanted heat and splash conditions. Key factors: • Basin level and pump submersion • Intake and spillway debris • Auto-fill operation • Flame and surface temperature. Practical guidance: Shut down the burner and pump according to the equipment instructions, let the feature cool, and inspect only accessible debris or water level. Contact the installer or qualified service provider if the cause is not obvious. Ask Luxury Outdoor Kitchen and Living to explain the normal shutdown sequence and any interlock or sensor included in the design.",
+        "@type": "Answer",
+        "description": "Turn off the fire and water system according to the equipment instructions and let the unit cool. Check only owner-approved items such as water level and visible debris; do not run a pump dry or continue using the burner until the cause is resolved."
+      }
+    }
+  ],
+  "description": "Turn off the fire and water system according to the equipment instructions and let the unit cool. Check only owner-approved items such as water level and visibl"
+}

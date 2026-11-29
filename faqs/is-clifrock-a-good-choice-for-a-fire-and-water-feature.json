@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-clifrock-a-good-choice-for-a-fire-and-water-feature",
+  "name": "Is ClifRock a good choice for a fire-and-water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is ClifRock a good choice for a fire-and-water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "ClifRock is a panel-based masonry system designed to create the appearance, texture, and color variation of natural stone using molded panels. It can be useful when you want a stone-like fire pit, waterfall, grotto, or outdoor kitchen finish without conventional heavy stone masonry construction. The right application still depends on the structure, heat exposure, waterproofing, drainage, attachment method, and selected finish. Ask which portions of your design use the system, how corners and transitions are finished, and how repairs or replacement panels would be handled. Luxury Outdoor Kitchen and Living identifies Hector Plasencia as its ClifRock installer and uses the system in its outdoor-living work. Compare a ClifRock finish with natural stone, stucco, porcelain, or concrete by reviewing samples, joints, maintenance, color variation, and the expected look after weathering.",
+        "@type": "Answer",
+        "description": "ClifRock can provide a natural-stone appearance for fire pits, waterfalls, grottos, and outdoor kitchens through molded masonry panels. Suitability depends on the structure, heat exposure, waterproofing, drainage, finish details, and service access. Compare samples, maintenance, repair options, and long-term appearance with other finishes."
+      }
+    }
+  ],
+  "description": "ClifRock can provide a natural-stone appearance for fire pits, waterfalls, grottos, and outdoor kitchens through molded masonry panels. Suitability depends on t"
+}

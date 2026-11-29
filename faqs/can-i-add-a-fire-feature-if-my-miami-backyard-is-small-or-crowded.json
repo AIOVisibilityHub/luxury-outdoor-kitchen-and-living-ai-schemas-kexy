@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-a-fire-feature-if-my-miami-backyard-is-small-or-crowded",
+  "name": "Can I add a fire feature if my Miami backyard is small or crowded?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add a fire feature if my Miami backyard is small or crowded?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A compact yard does not automatically rule out a fire feature, but it may favor a wall, narrow bowl, or integrated ledge over a large freestanding fire pit. The design must preserve walkways, door clearances, seating space, and access to equipment. Context: Miami Beach, Coral Gables, and older Miami neighborhoods can have smaller lots, existing structures, screens, or mature landscaping that restrict placement. A fire-and-water feature also needs room for plumbing, drainage, and maintenance. Key factors: • Available width and turning space • Combustible walls, screens, and overhangs • Wind exposure • Equipment access. Practical guidance: Measure the tightest access route and photograph every obstruction before the consultation. Ask for a scaled plan and a service-access zone, not only a perspective rendering. Luxury Outdoor Kitchen and Living designs custom features and can evaluate a smaller footprint alongside pergolas, kitchens, and existing patios. A smaller feature can work well when its proportions match the yard.",
+        "@type": "Answer",
+        "description": "Often, yes. A narrow fire wall, compact bowl, or integrated ledge may fit better than a large pit, but walkways, doors, screens, overhangs, wind, drainage, and service access must remain workable. A scaled site plan is essential."
+      }
+    }
+  ],
+  "description": "Often, yes. A narrow fire wall, compact bowl, or integrated ledge may fit better than a large pit, but walkways, doors, screens, overhangs, wind, drainage, and"
+}

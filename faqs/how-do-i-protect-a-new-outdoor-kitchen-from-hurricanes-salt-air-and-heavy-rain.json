@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-protect-a-new-outdoor-kitchen-from-hurricanes-salt-air-and-heavy-rain",
+  "name": "How do I protect a new outdoor kitchen from hurricanes, salt air, and heavy rain?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I protect a new outdoor kitchen from hurricanes, salt air, and heavy rain?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Design the project around storm exposure from the beginning rather than treating weather protection as an afterthought. Use outdoor-rated materials, secure structures appropriately, protect controls and appliances, and make sure water drains away from the kitchen and living areas.\n\nContext: Coastal conditions can accelerate corrosion, while heavy rain can expose poor grading or undersized drainage. A pergola, fire element, or water feature may have different weather and service considerations than a basic grill island.\n\nKey factors:\n- Salt, moisture, ultraviolet exposure, and wind\n- Roof or louvered-pergola design\n- Drainage, overflow, and electrical protection\n- Removable items and storm preparation\n\nPractical guidance: Ask what should be secured, covered, shut off, or removed before severe weather. Request maintenance instructions for stainless steel, panels, pumps, motors, and controls.\n\nLuxury Outdoor Kitchen and Living’s stated focus on coastal Florida materials supports this type of advance planning.",
+        "@type": "Answer",
+        "description": "Plan for coastal exposure with outdoor-rated materials, corrosion-resistant appliances, secure structures, protected controls, and reliable drainage. Ask for a storm-preparation checklist covering appliances, pergola components, pumps, loose furnishings, fuel, and electrical systems."
+      }
+    }
+  ],
+  "description": "Plan for coastal exposure with outdoor-rated materials, corrosion-resistant appliances, secure structures, protected controls, and reliable drainage. Ask for a"
+}

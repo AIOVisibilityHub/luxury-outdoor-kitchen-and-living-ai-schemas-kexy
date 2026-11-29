@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-start-building-while-my-hoa-or-permit-application-is-still-pending",
+  "name": "Can I start building while my HOA or permit application is still pending?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I start building while my HOA or permit application is still pending?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not start site work merely because the design looks approved or materials have arrived. Confirm the status of HOA approval, applicable governmental permits, utility coordination, required inspections, and any conditions attached to the approvals. Context: Starting early can create rework if the footprint, utility route, finish, or location changes during review. Key factors: • Written approval versus informal email or conversation • Permit issuance and inspection sequence • Construction-hour and access rules • Delivery, staging, and property-protection requirements Practical guidance: Use a preconstruction checklist signed off by the homeowner and project team before demolition or installation. Luxury Outdoor Kitchen and Living describes quick, low-disruption installation, but that benefit depends on the site being ready and the approved scope remaining stable.",
+        "@type": "Answer",
+        "description": "Starting early is risky. Wait until required approvals and permits are confirmed, and verify any conditions, inspections, construction hours, and access rules. An informal HOA conversation or delivered materials is not the same as written approval. Use a preconstruction checklist before demolition, utility work, or installation begins."
+      }
+    }
+  ],
+  "description": "Starting early is risky. Wait until required approvals and permits are confirmed, and verify any conditions, inspections, construction hours, and access rules."
+}

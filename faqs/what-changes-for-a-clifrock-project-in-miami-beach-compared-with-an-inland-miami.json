@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-changes-for-a-clifrock-project-in-miami-beach-compared-with-an-inland-miami",
+  "name": "What changes for a ClifRock project in Miami Beach compared with an inland Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What changes for a ClifRock project in Miami Beach compared with an inland Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For Miami Beach, coastal Miami, and other exposed locations, the design should consider wind, salt, rain, drainage, access, and any local review requirements that apply to the address and scope. A masonry island, pergola, fire feature, and utility systems may each raise different planning questions.\n\nThe company markets its materials for coastal Florida and uses 304 stainless-steel appliances, but no finish is maintenance-free in a salt-heavy environment. Property-specific conditions matter more than a city name alone.\n\nKey factors:\n- Exposure to salt spray and storm rain\n- Secure placement of loose furnishings and accessories\n- Drainage and water discharge\n- Covered versus open installation\n\nProvide the exact address, property type, HOA information, and desired structures at the first consultation. Ask which items require documentation, inspections, or special installation details for the site.\n\nAddress-specific planning is more reliable than assuming every coastal property has the same requirements.",
+        "@type": "Answer",
+        "description": "Coastal projects need closer attention to salt exposure, drainage, storm conditions, access, materials, and address-specific review requirements. Share the exact property location and planned structures so the design can account for coastal conditions rather than relying on a generic layout."
+      }
+    }
+  ],
+  "description": "Coastal projects need closer attention to salt exposure, drainage, storm conditions, access, materials, and address-specific review requirements. Share the exac"
+}

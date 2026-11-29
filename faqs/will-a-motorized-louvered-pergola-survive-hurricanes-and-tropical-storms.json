@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-motorized-louvered-pergola-survive-hurricanes-and-tropical-storms",
+  "name": "Will a motorized louvered pergola survive hurricanes and tropical storms?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a motorized louvered pergola survive hurricanes and tropical storms?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized louvered pergola can improve shade and rain control, but it is not a promise that outdoor space will remain usable in every storm. Louvers, posts, motors, fasteners, gutters, and connections must be selected and installed for the property’s exposure and required design conditions. In South Florida, request a clear procedure for closing, opening, securing, and inspecting the system before severe weather. Key risks include wind uplift, corrosion from salt air, blocked drainage, power loss, water entering at edges, and damage from operating the louvers in unsafe conditions. Ask whether the system has a manual override and what maintenance is required after heavy rain or storms. Luxury Outdoor Kitchen and Living can incorporate the pergola into a broader coastal outdoor-living design, but weather precautions remain part of ownership.",
+        "@type": "Answer",
+        "description": "No pergola should be treated as storm-proof. Ask about engineered anchoring, wind documentation, corrosion resistance, drainage, safe louver positions, power-loss operation, and post-storm inspection. Follow the manufacturer’s storm procedure and do not operate louvers in unsafe conditions."
+      }
+    }
+  ],
+  "description": "No pergola should be treated as storm-proof. Ask about engineered anchoring, wind documentation, corrosion resistance, drainage, safe louver positions, power-lo"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-south-florida-rain-delays-my-clifrock-installation-before-a-big-event",
+  "name": "What if South Florida rain delays my ClifRock installation before a big event?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if South Florida rain delays my ClifRock installation before a big event?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If rain is delaying the project, ask which tasks can proceed safely and which depend on dry conditions, utility access, inspections, or material handling. A short delay may be preferable to installing panels, electrical components, countertops, or sealants on an unsuitable surface.\n\nSouth Florida weather can affect excavation, concrete, drainage, deliveries, and outdoor finishing work. The installation phase may be brief, but weather can still shift the overall sequence.\n\nKey factors:\n- Condition of the base and work area\n- Material storage and protection\n- Inspection or utility dependencies\n- Event date and acceptable alternatives\n\nTell the contractor about hard deadlines early and request a revised sequence with decision dates. Protect stored materials and do not authorize rushed work without understanding how it affects finish quality or warranty coverage.\n\nA realistic contingency is more useful than promising an exact completion date during unstable weather.",
+        "@type": "Answer",
+        "description": "Ask which tasks can safely continue and request a revised sequence with weather-dependent milestones. Do not rush base work, utilities, panels, countertops, or sealants on unsuitable surfaces; share the event date early so realistic alternatives can be considered."
+      }
+    }
+  ],
+  "description": "Ask which tasks can safely continue and request a revised sequence with weather-dependent milestones. Do not rush base work, utilities, panels, countertops, or"
+}

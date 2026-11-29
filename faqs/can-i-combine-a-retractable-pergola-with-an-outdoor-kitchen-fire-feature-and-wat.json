@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-combine-a-retractable-pergola-with-an-outdoor-kitchen-fire-feature-and-wat",
+  "name": "Can I combine a retractable pergola with an outdoor kitchen, fire feature, and water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I combine a retractable pergola with an outdoor kitchen, fire feature, and water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a retractable pergola can be designed as part of a broader backyard project, but the sequence matters. Foundations, electrical conduits, drainage, kitchen utilities, masonry panels, water features, and fire features should be coordinated before finished surfaces are installed. Otherwise, later work may require cutting new paving, relocating posts, or changing the roof coverage. Luxury Outdoor Kitchen and Living offers outdoor kitchens, pergolas, water features, fire features, and ClifRock masonry, so request one coordinated concept and a written construction sequence if several elements are planned.",
+        "@type": "Answer",
+        "description": "Yes, but coordinate foundations, electrical, drainage, utilities, roof posts, masonry, and feature locations before finishing the patio. A single design-build plan can reduce conflicts between the pergola, kitchen, fire feature, and water feature."
+      }
+    }
+  ],
+  "description": "Yes, but coordinate foundations, electrical, drainage, utilities, roof posts, masonry, and feature locations before finishing the patio. A single design-build p"
+}

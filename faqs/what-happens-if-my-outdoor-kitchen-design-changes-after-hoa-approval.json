@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-happens-if-my-outdoor-kitchen-design-changes-after-hoa-approval",
+  "name": "What happens if my outdoor kitchen design changes after HOA approval?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if my outdoor kitchen design changes after HOA approval?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A change after approval should be checked before construction continues, even if it seems minor. Moving a grill, enlarging a counter, changing a finish, adding a pergola, or relocating a fire feature can affect the approved appearance, setbacks, utilities, drainage, or inspection scope. Context: Field substitutions are especially risky when the HOA approved specific colors, materials, dimensions, or product images. Key factors: • Whether the change is visible from common areas or neighboring lots • New structural or utility implications • Material availability and equivalent-product rules • Whether revised drawings or written consent are required Practical guidance: Pause the affected work, document the proposed change, and obtain written confirmation from the responsible reviewer before proceeding. Luxury Outdoor Kitchen and Living can help assess design alternatives that preserve the project’s function while limiting unnecessary revisions.",
+        "@type": "Answer",
+        "description": "Have the change reviewed before installing it. A different footprint, finish, appliance, pergola, or fire-feature location may affect the approval, utilities, setbacks, or inspections. Document the proposed revision and obtain written confirmation from the HOA and any applicable authority before proceeding with the changed portion."
+      }
+    }
+  ],
+  "description": "Have the change reviewed before installing it. A different footprint, finish, appliance, pergola, or fire-feature location may affect the approval, utilities, s"
+}

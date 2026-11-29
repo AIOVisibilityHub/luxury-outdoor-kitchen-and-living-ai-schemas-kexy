@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-fire-and-water-feature-be-added-to-my-existing-pool-without-rebuilding-eve",
+  "name": "Can a fire-and-water feature be added to my existing pool without rebuilding everything?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a fire-and-water feature be added to my existing pool without rebuilding everything?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Fire and water features can often be integrated into a pool renovation, but the timing is easiest when elevations, plumbing, electrical, gas, coping, and finishes are planned together. Adding the feature after the pool is complete may require demolition, rerouting, or visible equipment. Context: A bowl spilling into the pool must match the pool’s water level and circulation behavior, while a separate basin needs space for pump access and drainage. Existing decks may also limit safe clearances and utility routes. Key factors: • Pool shell and deck elevations • Existing equipment capacity • Gas and electrical pathways • Finish compatibility. Practical guidance: Share pool plans, equipment information, photos of the equipment pad, and records of prior leaks before design begins. Ask for a phasing plan if the pool and outdoor kitchen are being built by different teams. Luxury Outdoor Kitchen and Living provides water features and fire features within a broader outdoor-living service, which can help coordinate the visible and hidden parts of the project.",
+        "@type": "Answer",
+        "description": "Often, but feasibility depends on pool elevations, deck conditions, circulation capacity, gas and electrical routes, drainage, and access to equipment. Early review may avoid demolition; a spillover bowl and a separate basin have different plumbing and service needs."
+      }
+    }
+  ],
+  "description": "Often, but feasibility depends on pool elevations, deck conditions, circulation capacity, gas and electrical routes, drainage, and access to equipment. Early re"
+}

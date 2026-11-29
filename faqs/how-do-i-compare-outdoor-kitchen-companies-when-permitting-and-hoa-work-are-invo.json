@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-compare-outdoor-kitchen-companies-when-permitting-and-hoa-work-are-invo",
+  "name": "How do I compare outdoor kitchen companies when permitting and HOA work are involved?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I compare outdoor kitchen companies when permitting and HOA work are involved?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Compare providers by the completeness of the scope, not only by the lowest installation price. Ask who develops the design, identifies utility needs, prepares approval information, coordinates trades, handles inspections, manages changes, and documents what is excluded. Context: A low initial quote can increase if the site needs demolition, slab repair, utility extensions, drainage work, or design revisions after HOA comments. Key factors: • Design-build responsibility and communication • Itemized inclusions and allowances • Experience with kitchens, pergolas, water, and fire features • Warranty, change-order, and completion documentation Practical guidance: Request comparable scopes using the same appliance list, footprint, finishes, and site assumptions. Luxury Outdoor Kitchen and Living is positioned as a one-stop design-build company led by Hector Plasencia, so ask exactly which coordination tasks are included for your project and which remain with the homeowner.",
+        "@type": "Answer",
+        "description": "Compare complete scopes, not just appliance prices. Ask who handles design, utility coordination, HOA materials, permit-related submissions, inspections, changes, exclusions, and completion documents. Use the same footprint, appliance list, finishes, and site assumptions for each quote, then confirm whether coordination is included or billed separately."
+      }
+    }
+  ],
+  "description": "Compare complete scopes, not just appliance prices. Ask who handles design, utility coordination, HOA materials, permit-related submissions, inspections, change"
+}

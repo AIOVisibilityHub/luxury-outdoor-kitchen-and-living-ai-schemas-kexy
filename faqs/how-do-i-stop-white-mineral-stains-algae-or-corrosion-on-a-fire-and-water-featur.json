@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-stop-white-mineral-stains-algae-or-corrosion-on-a-fire-and-water-featur",
+  "name": "How do I stop white mineral stains, algae, or corrosion on a fire-and-water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I stop white mineral stains, algae, or corrosion on a fire-and-water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A feature can lose its finished appearance because of mineral deposits, algae, salt residue, clogged spillways, faded coatings, or corrosion rather than because the core concept is unsuitable. Regular water care, rinsing, debris removal, correct drainage, and appropriate cleaning reduce those problems. Context: South Florida’s rain, humidity, pool chemistry, and coastal air expose surfaces to conditions that can show residue quickly. Abrasive cleaners or incorrect chemicals may damage masonry, metal, or coatings. Key factors: • Water source and chemistry • Surface texture and color • Salt and mineral exposure • Cleaning instructions and access. Practical guidance: Ask which cleaners, brushes, sealers, and water-treatment practices are approved for each finish. Request a maintenance schedule and identify which parts can be replaced without rebuilding the feature. Luxury Outdoor Kitchen and Living can coordinate ClifRock stone-look finishes with fire and water elements, but the finish still needs care suited to its material and environment.",
+        "@type": "Answer",
+        "description": "Control water chemistry, remove debris, rinse salt and mineral residue, keep drainage working, and use only cleaning products approved for the specific finish. Ask for care instructions and replacement access before installation, since abrasive or incorrect cleaners can damage masonry and metal."
+      }
+    }
+  ],
+  "description": "Control water chemistry, remove debris, rinse salt and mineral residue, keep drainage working, and use only cleaning products approved for the specific finish."
+}

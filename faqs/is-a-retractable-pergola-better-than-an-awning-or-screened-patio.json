@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-retractable-pergola-better-than-an-awning-or-screened-patio",
+  "name": "Is a retractable pergola better than an awning or screened patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a retractable pergola better than an awning or screened patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retractable pergola does not automatically replace an awning, screened enclosure, covered porch, or fixed roof. It is usually strongest when you want adjustable coverage and an open-air feel, while a fixed roof may provide more consistent rain protection and a screened enclosure may better address insects. Compare each option by storm procedure, airflow, visibility, maintenance, cost, and how it affects the home’s appearance. For an outdoor kitchen, also compare smoke movement, appliance clearances, lighting, and whether the cooking area should remain open even when the seating area is covered.",
+        "@type": "Answer",
+        "description": "A retractable pergola offers adjustable coverage and an open-air feel; a fixed roof may give steadier rain protection, while screening helps with insects. Compare airflow, storm procedures, maintenance, cost, and outdoor-kitchen requirements."
+      }
+    }
+  ],
+  "description": "A retractable pergola offers adjustable coverage and an open-air feel; a fixed roof may give steadier rain protection, while screening helps with insects. Compa"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-i-do-not-have-my-survey-old-permits-or-hoa-documents",
+  "name": "What if I do not have my survey, old permits, or HOA documents?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if I do not have my survey, old permits, or HOA documents?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "No documentation does not necessarily end the project, but it makes the first site review more important. Begin with current property photos, approximate measurements, the address, utility information, and any records available from the city, county, prior owner, HOA, or property manager. Context: Missing surveys, prior permits, easement information, or HOA guidelines can create uncertainty about setbacks, existing improvements, drainage, and architectural restrictions. Key factors: • Whether existing work was permitted • Property-line and easement information • HOA application requirements • Condition and capacity of existing utilities Practical guidance: Do not rely on assumptions about an old patio, enclosure, gas line, or electrical circuit. Ask the project team to identify unknowns and separate confirmed facts from items requiring municipal or community verification. Luxury Outdoor Kitchen and Living can use the initial design discussion to organize what is known before the plan is developed further.",
+        "@type": "Answer",
+        "description": "Start with what you do have: the property address, photos, measurements, utility information, and any documents from the seller or property manager. Missing records can affect setbacks, easements, drainage, and existing work. Identify unknowns before final design, and obtain current HOA guidelines and municipal information rather than guessing."
+      }
+    }
+  ],
+  "description": "Start with what you do have: the property address, photos, measurements, utility information, and any documents from the seller or property manager. Missing rec"
+}

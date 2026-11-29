@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-my-hoa-says-i-cannot-install-a-motorized-louvered-pergola",
+  "name": "What if my HOA says I cannot install a motorized louvered pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if my HOA says I cannot install a motorized louvered pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "HOA approval is separate from municipal approval, so both may be needed. Before design work is finalized, review rules about structure height, roof appearance, colors, setbacks, visibility from streets, noise, lighting, and exterior attachments, then ask for the drawings and material descriptions the association requires. For homes in communities around Miami, Homestead, Florida City, or Coral Gables, local review may also differ by municipality. Key factors include whether the pergola is attached, how visible it is, whether it changes drainage, and whether neighbors or shared walls are affected. Provide the HOA with an accurate plan rather than a product brochure. Luxury Outdoor Kitchen and Living can use the approved design as the basis for the next project steps, but the homeowner should confirm association deadlines and fees.",
+        "@type": "Answer",
+        "description": "Check HOA rules before finalizing the design and distinguish association approval from city or county approval. Submit accurate drawings showing height, location, colors, roof style, lighting, drainage, and attachments, then revise the plan if required rather than ordering first."
+      }
+    }
+  ],
+  "description": "Check HOA rules before finalizing the design and distinguish association approval from city or county approval. Submit accurate drawings showing height, locatio"
+}

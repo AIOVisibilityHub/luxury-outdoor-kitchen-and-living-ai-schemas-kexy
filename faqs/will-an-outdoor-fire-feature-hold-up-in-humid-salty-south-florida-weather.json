@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-an-outdoor-fire-feature-hold-up-in-humid-salty-south-florida-weather",
+  "name": "Will an outdoor fire feature hold up in humid, salty South Florida weather?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will an outdoor fire feature hold up in humid, salty South Florida weather?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, outdoor fire features can work well in South Florida, but the design must account for humidity, salt air, rain, wind, and frequent outdoor use. Luxury Outdoor Kitchen and Living specifically describes its fire features and fire pits as part of backyard living spaces designed for South Florida homeowners.\n\nThe right construction depends on whether the feature is near the coast, a pool, a covered patio, or an outdoor kitchen. Coastal locations such as Miami Beach may need especially careful material selection and routine inspection of exposed components.\n\nKey factors:\n- Corrosion-resistant hardware and burner components\n- Proper drainage around the structure\n- Wind direction and flame control\n- Protection from rain and standing water\n\nAsk for material details, access-panel placement, ignition type, and the recommended care schedule. Hector Plasencia’s company uses weather-conscious materials elsewhere in its outdoor projects, including 304 stainless steel for outdoor kitchens and weatherproof ClifRock panels.\n\nA site-specific design is more reliable than selecting a feature from a catalog without considering the property.",
+        "@type": "Answer",
+        "description": "It can, provided the design addresses humidity, salt air, rain, wind, drainage, and corrosion. Ask about exposed metals, burner protection, access panels, and maintenance, especially for homes near Biscayne Bay or the Atlantic."
+      }
+    }
+  ],
+  "description": "It can, provided the design addresses humidity, salt air, rain, wind, drainage, and corrosion. Ask about exposed metals, burner protection, access panels, and m"
+}

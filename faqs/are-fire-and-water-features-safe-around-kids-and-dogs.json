@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/are-fire-and-water-features-safe-around-kids-and-dogs",
+  "name": "Are fire-and-water features safe around kids and dogs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are fire-and-water features safe around kids and dogs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A feature can be designed around pets and children, but the risk assessment must happen before the layout is approved. Consider flame height, hot surfaces, sharp edges, water depth, slippery areas, accessible controls, pond access, seating distance, and whether a child or pet could reach pumps, burners, or electrical equipment. A raised water feature may reduce access, while a flush basin can create a trip or fall concern. Ask for lockable controls, protected equipment, non-slip walking surfaces, and a clear shutdown method. Never treat decorative fire media or a shallow basin as automatically harmless. Tell the design team about children, pets, mobility needs, and normal supervision patterns so the layout addresses real use. A professionally planned feature can reduce foreseeable exposure, but active supervision and manufacturer operating instructions remain necessary.",
+        "@type": "Answer",
+        "description": "They can be planned with children and pets in mind, but risks remain. Review flame height, hot surfaces, water depth, slippery areas, edges, controls, pump access, and electrical equipment. Ask for protected components, lockable controls, non-slip surfaces, and a shutdown plan, then follow the equipment instructions and supervise use."
+      }
+    }
+  ],
+  "description": "They can be planned with children and pets in mind, but risks remain. Review flame height, hot surfaces, water depth, slippery areas, edges, controls, pump acce"
+}

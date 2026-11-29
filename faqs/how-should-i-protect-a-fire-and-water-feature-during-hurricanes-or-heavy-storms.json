@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-should-i-protect-a-fire-and-water-feature-during-hurricanes-or-heavy-storms",
+  "name": "How should I protect a fire-and-water feature during hurricanes or heavy storms in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I protect a fire-and-water feature during hurricanes or heavy storms in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In a storm-prone area, the feature should be designed with secure covers, protected controls, reliable drainage, corrosion-resistant materials, and a clear shutdown plan. Do not assume a decorative cover alone protects gas, electrical, pump, and ignition components from wind-driven rain. Context: Miami, Homestead, Florida City, and nearby coastal communities face intense rain, salt exposure, and tropical-weather risks. Standing water and debris can affect pumps, burners, valves, and finishes after a storm. Key factors: • Cover fit and anchoring • Drainage and overflow capacity • Gas shutoff and electrical disconnects • Equipment elevation and access. Practical guidance: Ask the installer what must be turned off, drained, covered, or secured before severe weather and what should be inspected afterward. Keep branches, furniture, and loose décor away from the flame area. Luxury Outdoor Kitchen and Living emphasizes weather-conscious materials, including 304 stainless steel and weatherproof panels, but each feature still needs a project-specific storm plan.",
+        "@type": "Answer",
+        "description": "Plan for secure covers, drainage, protected controls, corrosion-resistant materials, and clear gas and electrical shutdown steps. Before severe weather, remove loose debris and follow the equipment instructions; after the storm, inspect for flooding, damage, blocked burners, and pump problems before use."
+      }
+    }
+  ],
+  "description": "Plan for secure covers, drainage, protected controls, corrosion-resistant materials, and clear gas and electrical shutdown steps. Before severe weather, remove"
+}

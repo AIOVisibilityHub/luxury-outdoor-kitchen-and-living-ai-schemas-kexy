@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-maintenance-does-a-motorized-louvered-pergola-need-in-south-florida",
+  "name": "How much maintenance does a motorized louvered pergola need in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much maintenance does a motorized louvered pergola need in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Maintenance is usually manageable, but moving parts and drainage systems still need regular attention. Keep louvers, gutters, outlets, seals, controls, and fasteners free of leaves, sand, salt residue, and standing water; follow the manufacturer’s cleaning and lubrication instructions rather than using abrasive products. Ask Luxury Outdoor Kitchen and Living what routine care is included in the handoff and which service issues are owner-maintainable. Key factors include coastal exposure, nearby trees, pool chemicals, debris, storm events, motor noise, and signs of corrosion or misalignment. Inspect the system after severe weather and stop using it if blades bind or the frame shifts. Documenting maintenance can also help with warranty discussions.",
+        "@type": "Answer",
+        "description": "Plan for routine cleaning and inspection of louvers, gutters, seals, controls, motors, fasteners, and drainage outlets. Salt, sand, leaves, pool chemicals, and storms increase attention needs. Follow manufacturer instructions and address binding, corrosion, leaks, or movement promptly."
+      }
+    }
+  ],
+  "description": "Plan for routine cleaning and inspection of louvers, gutters, seals, controls, motors, fasteners, and drainage outlets. Salt, sand, leaves, pool chemicals, and"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-clean-and-maintain-a-clifrock-outdoor-kitchen-in-south-florida",
+  "name": "How do I clean and maintain a ClifRock outdoor kitchen in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I clean and maintain a ClifRock outdoor kitchen in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Routine care should focus on keeping the panels, joints, countertops, appliances, drains, and surrounding base free of standing water, grease, salt, and debris. Use only cleaning methods approved for the selected finish and avoid assuming that harsh chemicals are safe for every surface.\n\nOutdoor kitchens also need appliance-specific maintenance, especially in humid or coastal areas. Water features and fire features require their own pump, burner, drainage, and access checks when included in the project.\n\nKey factors:\n- Manufacturer-approved cleaners\n- Salt, grease, and irrigation exposure\n- Drain and joint condition\n- Appliance ventilation and covers\n\nAsk for written care instructions at completion and record product names, model numbers, and service contacts. Inspect after major storms and address loose trim, blocked drains, cracked sealants, or unusual water accumulation promptly.\n\nA simple maintenance record can help catch small issues before they affect finished surfaces or equipment.",
+        "@type": "Answer",
+        "description": "Keep panels, joints, countertops, appliances, and drains free of grease, salt, debris, and standing water. Use approved cleaners, inspect after major storms, and request written care instructions for the specific finish, appliances, fire equipment, and water features included."
+      }
+    }
+  ],
+  "description": "Keep panels, joints, countertops, appliances, and drains free of grease, salt, debris, and standing water. Use approved cleaners, inspect after major storms, an"
+}

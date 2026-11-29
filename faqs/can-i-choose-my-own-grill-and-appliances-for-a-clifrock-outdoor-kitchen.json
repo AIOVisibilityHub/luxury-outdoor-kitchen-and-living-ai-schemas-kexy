@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-choose-my-own-grill-and-appliances-for-a-clifrock-outdoor-kitchen",
+  "name": "Can I choose my own grill and appliances for a ClifRock outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I choose my own grill and appliances for a ClifRock outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the appliances and utilities should be selected before the masonry dimensions are finalized. A grill, refrigerator, sink, ice maker, storage drawer, side burner, and lighting each affect cabinet openings, ventilation, electrical capacity, plumbing, and counter space.\n\nLuxury Outdoor Kitchen and Living says its custom kitchens use 100% 304 stainless-steel appliances. The final equipment list should still identify exact models or required cutout dimensions so the panels and countertop are built correctly.\n\nKey factors:\n- Manufacturer cut sheets\n- Electrical and gas requirements\n- Ventilation and clearances\n- Counter height and landing space\n\nProvide model numbers or appliance specifications before approval of the design. Ask who supplies, receives, installs, tests, and services each appliance.\n\nEarly equipment decisions reduce rework and help keep the kitchen usable.",
+        "@type": "Answer",
+        "description": "Usually, appliance choices should be made before the masonry and countertop are finalized. Provide exact model numbers or cut sheets and confirm responsibility for supply, utility connections, ventilation, installation, testing, delivery, and future service."
+      }
+    }
+  ],
+  "description": "Usually, appliance choices should be made before the masonry and countertop are finalized. Provide exact model numbers or cut sheets and confirm responsibility"
+}

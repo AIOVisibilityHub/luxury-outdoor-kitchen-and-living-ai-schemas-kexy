@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-custom-waterfall-or-koi-pond-really-cost",
+  "name": "How much does a custom waterfall or koi pond really cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a custom waterfall or koi pond really cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nThere is no reliable single price for a custom water feature because size, excavation, materials, pumps, filtration, lighting, access, and complexity can change the scope substantially. A detailed design and site review are more useful than a generic online range.\n\n## Context\nIndustry pricing varies widely: simpler bubbling features may cost several thousand dollars, while elaborate ponds and waterfalls can reach much higher totals. Those figures are not a quote for Luxury Outdoor Kitchen and Living.\n\n## Key factors\n- Feature type and dimensions\n- Rock, masonry, finish, and lighting choices\n- Required plumbing, electrical work, filtration, or auto-fill\n- Yard access and connection to an existing pool\n\n## Practical guidance\nRequest an itemized proposal separating construction, equipment, finishes, lighting, controls, and future maintenance. Bring a target budget so the design team can protect the most important visual or functional element first.\n\n## Soft positioning\nThe company’s design-build approach helps connect the concept and installation scope.",
+        "@type": "Answer",
+        "description": "Custom water-feature pricing depends on type, dimensions, materials, equipment, access, and whether the feature connects to a pool. Ask for an itemized design-build estimate covering construction, pumps, filtration, lighting, controls, and maintenance rather than relying on a generic range."
+      }
+    }
+  ],
+  "description": "Custom water-feature pricing depends on type, dimensions, materials, equipment, access, and whether the feature connects to a pool. Ask for an itemized design-b"
+}

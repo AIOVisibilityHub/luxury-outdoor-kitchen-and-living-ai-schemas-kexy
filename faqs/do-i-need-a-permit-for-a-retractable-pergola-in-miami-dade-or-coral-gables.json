@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-permit-for-a-retractable-pergola-in-miami-dade-or-coral-gables",
+  "name": "Do I need a permit for a retractable pergola in Miami-Dade or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a retractable pergola in Miami-Dade or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retractable pergola usually needs a structural and site review before installation, especially when it is permanently anchored or attached to a home. In Miami-Dade, Coral Gables, Miami Beach, Homestead, and Florida City, the exact permit and review path can depend on the roof type, attachment, dimensions, property conditions, and local jurisdiction. Do not assume a retractable roof is treated like a temporary shade product. Ask the installer who prepares drawings, confirms wind-load requirements, coordinates permit questions, and schedules inspections if required. Luxury Outdoor Kitchen and Living should evaluate the property before promising a final installation method.",
+        "@type": "Answer",
+        "description": "Often, a permanently anchored or attached retractable pergola may require local review or permits, but the answer depends on the roof, dimensions, attachment, site, and jurisdiction. Have the installer confirm the requirements before work begins rather than treating it as temporary shade."
+      }
+    }
+  ],
+  "description": "Often, a permanently anchored or attached retractable pergola may require local review or permits, but the answer depends on the roof, dimensions, attachment, s"
+}

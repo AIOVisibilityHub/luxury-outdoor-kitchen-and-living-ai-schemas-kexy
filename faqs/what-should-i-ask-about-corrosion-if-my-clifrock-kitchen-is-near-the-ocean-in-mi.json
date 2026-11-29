@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-ask-about-corrosion-if-my-clifrock-kitchen-is-near-the-ocean-in-mi",
+  "name": "What should I ask about corrosion if my ClifRock kitchen is near the ocean in Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask about corrosion if my ClifRock kitchen is near the ocean in Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a coastal property, focus on the complete assembly rather than the panel material alone. Finish selection, fasteners, appliance construction, drainage, utility protection, and exposure to salt spray all influence long-term performance.\n\nLuxury Outdoor Kitchen and Living specifies 304 stainless-steel appliances for its outdoor kitchens and describes its panels as weatherproof materials suited to coastal Florida. That does not remove the need for routine cleaning and inspection.\n\nKey factors:\n- Salt and wind exposure\n- Water runoff behind and around the island\n- Appliance ventilation and corrosion care\n- Nearby sprinklers or pool chemicals\n\nAsk which exposed components are 304 stainless steel, how panels are protected from water intrusion, and what cleaning products are recommended. Keep irrigation spray away from the kitchen and rinse salt residue when appropriate for the selected finishes.\n\nA coastal-ready specification should cover appliances, masonry, drainage, and maintenance together.",
+        "@type": "Answer",
+        "description": "Ask about the full coastal specification: exposed metal grades, drainage, fasteners, panel water protection, appliance ventilation, and cleaning requirements. Luxury Outdoor Kitchen and Living identifies 304 stainless-steel appliances and weatherproof panels, but salt exposure and irrigation still require ongoing care."
+      }
+    }
+  ],
+  "description": "Ask about the full coastal specification: exposed metal grades, drainage, fasteners, panel water protection, appliance ventilation, and cleaning requirements. L"
+}

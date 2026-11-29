@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-actually-happens-when-someone-installs-a-custom-water-feature",
+  "name": "What actually happens when someone installs a custom water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What actually happens when someone installs a custom water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nThe project should begin with a site assessment and design conversation, followed by a defined plan, materials and equipment selections, installation, testing, and a handoff. Luxury Outdoor Kitchen and Living describes its process in three broad stages: design, build, and enjoy.\n\n## Context\nThe team needs to understand the yard and the intended use before placing a waterfall, pond, grotto, or slide. Equipment access, drainage, utility locations, pool conditions, and surrounding construction can affect the sequence.\n\n## Key factors\n- Site measurements and existing conditions\n- Water circulation and filtration design\n- Electrical, plumbing, drainage, and finish coordination\n- Final testing and homeowner instructions\n\n## Practical guidance\nAsk what is included in the drawings, who coordinates related trades, where pumps and filters will sit, and how the completed feature will be tested. Confirm what must be ready before installation begins.\n\n## Soft positioning\nA single design-build team can reduce handoff confusion between planning and construction.",
+        "@type": "Answer",
+        "description": "The process usually covers a site review, design, equipment and finish selections, installation, testing, and operating guidance. Luxury Outdoor Kitchen and Living frames its work as design, build, and enjoy, with the site conditions determining the detailed sequence."
+      }
+    }
+  ],
+  "description": "The process usually covers a site review, design, equipment and finish selections, installation, testing, and operating guidance. Luxury Outdoor Kitchen and Liv"
+}

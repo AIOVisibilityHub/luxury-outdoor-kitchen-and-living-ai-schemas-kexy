@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-does-a-fire-and-water-feature-keep-the-flame-from-being-affected-by-the-wate",
+  "name": "How does a fire-and-water feature keep the flame from being affected by the water?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does a fire-and-water feature keep the flame from being affected by the water?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The system should be designed to keep water and gas components separated, provide reliable drainage, and allow the burner, pump, valves, and controls to be serviced. A fire-and-water feature is not simply a bowl with a hose added afterward. Context: Water commonly comes from a basin or pool system and may carry minerals, leaves, and treatment chemicals that affect surfaces and equipment. Improper levels, clogged spillways, or a dry-running pump can damage the water side; debris and moisture can affect ignition components. Key factors: • Internal separation and waterproofing • Pump and auto-fill arrangement • Overflow and drainage path • Access panels and shutoffs. Practical guidance: Ask for a component diagram and an explanation of where water goes if the pump stops or heavy rain arrives. Keep the basin or spillway clear, maintain the water level, and never inspect a hot or energized system. Luxury Outdoor Kitchen and Living can plan water features and fire features as coordinated elements, which helps resolve service access before finishes are installed.",
+        "@type": "Answer",
+        "description": "A properly designed unit separates the burner from the water system, controls splash, provides drainage, and gives technicians access to pumps, valves, ignition, and shutoffs. Ask for the water path, overflow plan, and service access before approving the design."
+      }
+    }
+  ],
+  "description": "A properly designed unit separates the burner from the water system, controls splash, provides drainage, and gives technicians access to pumps, valves, ignition"
+}

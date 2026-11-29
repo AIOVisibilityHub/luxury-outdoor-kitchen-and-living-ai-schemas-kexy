@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-should-i-have-ready-before-asking-for-a-fire-and-water-feature",
+  "name": "What information should I have ready before asking for a fire-and-water feature quote?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I have ready before asking for a fire-and-water feature quote?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before requesting a proposal, gather property photos, a rough site plan, pool and equipment information, utility locations, HOA or community rules if applicable, drainage concerns, and examples of styles you like. Decide how you expect to use the space: quiet evenings, large gatherings, poolside entertaining, cooking, children’s activities, or visual impact from inside the home. List preferred fuel, desired water element, finish, lighting, automation, budget range, and target season, while noting which items are optional. Tell the designer about salt exposure, flood-prone areas, pets, children, access restrictions, and previous contractor problems. Luxury Outdoor Kitchen and Living provides design support and builds custom kitchens, pergolas, fire features, and water features, so a complete brief helps the team create a coherent plan rather than price isolated objects. Ask for alternatives if the first concept exceeds the available budget.",
+        "@type": "Answer",
+        "description": "Prepare site photos, measurements, pool and equipment details, utility locations, drainage concerns, access limits, preferred fuel, desired water element, finish ideas, budget range, and intended use. Also disclose pets, children, salt exposure, storm concerns, and prior site problems so the proposal addresses real conditions."
+      }
+    }
+  ],
+  "description": "Prepare site photos, measurements, pool and equipment details, utility locations, drainage concerns, access limits, preferred fuel, desired water element, finis"
+}

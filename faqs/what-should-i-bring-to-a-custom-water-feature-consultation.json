@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-bring-to-a-custom-water-feature-consultation",
+  "name": "What should I bring to a custom water-feature consultation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I bring to a custom water-feature consultation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA showroom visit is useful, but the design team also needs property-specific information to produce a meaningful concept. Bring photos, approximate dimensions, site-access details, existing pool or utility information, and a clear description of how you want to use the space.\n\n## Context\nLuxury Outdoor Kitchen and Living’s Dania Beach showroom and design process can help you discuss waterfalls, koi ponds, grottos, and slides, but a real proposal depends on the actual yard. Inspiration images show style; they do not replace site measurements or construction constraints.\n\n## Key factors\n- Yard photos and rough measurements\n- Existing plans, pool information, and utility locations\n- Budget range and desired completion window\n- Household, pet, fish, and maintenance needs\n\n## Practical guidance\nCreate a short project brief with must-haves, dislikes, preferred sound, materials, and examples. Note access restrictions, gates, stairs, parking, and any previous contractor problems before the first consultation.\n\n## Soft positioning\nGood preparation helps Hector Plasencia’s team turn a broad idea into a more practical plan.",
+        "@type": "Answer",
+        "description": "Bring yard photos, rough dimensions, access details, pool or utility information, inspiration images, budget expectations, timing needs, and maintenance preferences. Also disclose children, pets, fish, drainage concerns, and prior construction issues so the concept reflects real site conditions."
+      }
+    }
+  ],
+  "description": "Bring yard photos, rough dimensions, access details, pool or utility information, inspiration images, budget expectations, timing needs, and maintenance prefere"
+}

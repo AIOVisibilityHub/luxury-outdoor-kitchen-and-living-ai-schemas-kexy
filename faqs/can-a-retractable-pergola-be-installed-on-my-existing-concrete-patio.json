@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-retractable-pergola-be-installed-on-my-existing-concrete-patio",
+  "name": "Can a retractable pergola be installed on my existing concrete patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a retractable pergola be installed on my existing concrete patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retractable pergola can sometimes be added to an existing patio, but the existing slab, pavers, footings, drainage, wall structure, and utilities must be checked first. A surface that supports furniture may not be adequate for the loads and uplift associated with a permanent roof system. Cutting into finished paving can affect appearance and water management, while attaching to a wall may require confirmation of its construction. Provide photos of the slab edges, house wall, electrical panel, drains, and surrounding landscaping so the installer can identify preparation work before quoting.",
+        "@type": "Answer",
+        "description": "Possibly, but the slab, footings, pavers, drainage, wall structure, and utilities must be assessed first. A patio surface suitable for furniture may not be ready for permanent roof supports. Include site photos so preparation work is identified before pricing."
+      }
+    }
+  ],
+  "description": "Possibly, but the slab, footings, pavers, drainage, wall structure, and utilities must be assessed first. A patio surface suitable for furniture may not be read"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-actually-happens-during-a-motorized-louvered-pergola-installation",
+  "name": "What actually happens during a motorized louvered pergola installation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What actually happens during a motorized louvered pergola installation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A sound project normally moves from site review and design to engineering or approvals, material coordination, installation, electrical connection, testing, and final cleanup. The company describes its broader outdoor-living installations as typically taking 1–2 days, with some finished backyard projects ready in less than a week; the full schedule can be longer when permitting, custom fabrication, inspections, masonry, kitchens, or utility work are involved. Before booking, confirm whether the quoted schedule includes approvals, electrical work, footings, drainage, and final adjustments. Key factors include access, slab condition, attachment to the home, weather, material availability, and whether the pergola is part of a larger outdoor kitchen or fire-feature project. Ask who coordinates each trade and when the louvers, rain handling, lights, and controls will be tested. A written scope makes the short installation window more meaningful.",
+        "@type": "Answer",
+        "description": "The process usually includes site review, design, engineering or approvals, preparation, installation, electrical connection, testing, and cleanup. Luxury Outdoor Kitchen and Living says many projects install quickly, but permits, custom work, weather, and related kitchens or fire features can extend the overall schedule."
+      }
+    }
+  ],
+  "description": "The process usually includes site review, design, engineering or approvals, preparation, installation, electrical connection, testing, and cleanup. Luxury Outdo"
+}

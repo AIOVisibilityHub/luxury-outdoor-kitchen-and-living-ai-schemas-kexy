@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-maintenance-does-a-fire-and-water-feature-need-in-humid-south-florida",
+  "name": "What maintenance does a fire-and-water feature need in humid South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What maintenance does a fire-and-water feature need in humid South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Routine care usually includes clearing debris, checking water level, wiping mineral residue, watching the spillway, and keeping the burner area clean. Covers may help protect the feature from rain, leaves, and coastal debris, but they should be used only as directed for that product. Context: South Florida’s humidity, storms, salt air, and heavy rainfall can increase debris and mineral buildup. A water feature may also suffer if the pump runs dry, while gas fittings and ignition parts need periodic professional attention. Key factors: • Pool or basin chemistry • Pump submersion and flow • Burner and pilot condition • Cover, drainage, and corrosion exposure. Practical guidance: Before each use, remove leaves and confirm the water path is clear; after shutdown, let the system cool before covering or cleaning it. If you smell gas, shut off the supply and avoid lighting the feature. Ask Luxury Outdoor Kitchen and Living what routine tasks belong to the homeowner and which require a qualified technician.",
+        "@type": "Answer",
+        "description": "Clear debris, maintain the water level and chemistry, inspect flow, wipe mineral residue, protect the unit when appropriate, and arrange periodic gas-system service. Never clean a hot feature or test a gas leak with a flame; shut off the supply if you smell gas."
+      }
+    }
+  ],
+  "description": "Clear debris, maintain the water level and chemistry, inspect flow, wipe mineral residue, protect the unit when appropriate, and arrange periodic gas-system ser"
+}

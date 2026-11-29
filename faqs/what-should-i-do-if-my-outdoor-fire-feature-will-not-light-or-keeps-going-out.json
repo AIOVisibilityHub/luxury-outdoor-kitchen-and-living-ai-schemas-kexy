@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-outdoor-fire-feature-will-not-light-or-keeps-going-out",
+  "name": "What should I do if my outdoor fire feature will not light or keeps going out?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my outdoor fire feature will not light or keeps going out?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If the flame will not ignite, smells unusual, behaves erratically, or shuts off repeatedly, stop trying to relight it and follow the manufacturer’s shutdown instructions. Keep people away from the feature, close the user-accessible shutoff if the instructions direct you to do so, and contact a qualified professional for fuel, ignition, or burner concerns. Do not bypass safety controls, substitute parts, or test for leaks with an open flame. Weather, moisture, clogged burner ports, ignition components, fuel supply, and control faults can produce similar symptoms, so guessing can worsen the problem. At installation, ask for the exact emergency shutoff location, normal ignition sequence, and conditions that require service. Keep those instructions near the controls and make sure everyone who operates the feature understands them.",
+        "@type": "Answer",
+        "description": "Stop repeated ignition attempts, follow the manufacturer’s shutdown instructions, keep people away, and use the designated shutoff if directed. Never bypass safety controls or test leaks with a flame. Moisture, burner blockage, ignition faults, fuel supply, and controls can all be involved, so use qualified service for diagnosis."
+      }
+    }
+  ],
+  "description": "Stop repeated ignition attempts, follow the manufacturer’s shutdown instructions, keep people away, and use the designated shutoff if directed. Never bypass saf"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-make-sure-my-fire-and-water-feature-can-be-repaired-later",
+  "name": "How do I make sure my fire-and-water feature can be repaired later?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I make sure my fire-and-water feature can be repaired later?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A feature should be designed with service access from the beginning because pumps, valves, filters, ignition parts, and electrical components eventually need inspection or replacement. Avoid burying equipment behind permanent masonry or placing access panels where furniture, pool equipment, or landscaping blocks them. Ask for the equipment location, panel dimensions, removal path, and maintenance clearance on the drawings. Confirm who supplies replacement parts and whether the installer provides troubleshooting or only the original installation. Luxury Outdoor Kitchen and Living describes a design-build process, so ask how design decisions, installation, startup, and post-installation questions are handled for your project. Photograph hidden components and keep manuals, model numbers, shutoff locations, and warranty documents in one place after completion.",
+        "@type": "Answer",
+        "description": "Require accessible pumps, valves, filters, ignition parts, controls, and electrical components rather than sealing them behind masonry. Put access-panel locations and removal paths on the drawings, then keep manuals, model numbers, shutoffs, warranties, and service contacts after installation. A beautiful feature is less useful if routine repairs require demolition."
+      }
+    }
+  ],
+  "description": "Require accessible pumps, valves, filters, ignition parts, controls, and electrical components rather than sealing them behind masonry. Put access-panel locatio"
+}

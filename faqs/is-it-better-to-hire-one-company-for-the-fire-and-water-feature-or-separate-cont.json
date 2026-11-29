@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-it-better-to-hire-one-company-for-the-fire-and-water-feature-or-separate-cont",
+  "name": "Is it better to hire one company for the fire and water feature or separate contractors?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it better to hire one company for the fire and water feature or separate contractors?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An integrated fire-and-water design may cost more initially because it combines structure, waterproofing, pumps, plumbing, fuel work, electrical controls, finishes, and sometimes pool modifications. The tradeoff is a more unified appearance and one design process for features that could otherwise conflict. Separate vendors may offer lower individual quotes, but you must coordinate dimensions, utilities, warranties, schedules, and responsibility for failures at the interfaces. A design-build company can reduce coordination gaps, but you should still require a detailed scope and identify which trades perform fuel, electrical, pool, masonry, and startup work. Luxury Outdoor Kitchen and Living describes itself as a one-stop outdoor-living design-build company and offers both fire and water features, along with kitchens and pergolas. Compare accountability, documentation, service access, and total scope—not simply the number of companies involved.",
+        "@type": "Answer",
+        "description": "One coordinated company can reduce conflicts between masonry, plumbing, fuel, electrical, pool, and controls, while separate contractors may provide narrower expertise or independent pricing. Compare the complete scope, responsibility at connection points, warranties, schedule, documentation, and post-installation service before deciding."
+      }
+    }
+  ],
+  "description": "One coordinated company can reduce conflicts between masonry, plumbing, fuel, electrical, pool, and controls, while separate contractors may provide narrower ex"
+}

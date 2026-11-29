@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-living-near-the-coast-or-on-a-corner-lot-change-outdoor-kitchen-approvals",
+  "name": "Does living near the coast or on a corner lot change outdoor kitchen approvals?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does living near the coast or on a corner lot change outdoor kitchen approvals?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A corner lot, waterfront property, coastal exposure, or flood-prone site can change the design and review questions. Visibility from streets or neighboring properties, drainage, equipment protection, access, setbacks, and wind or weather exposure may matter more than on an interior lot. Context: Miami Beach, Coral Gables, Miami, Homestead, and Florida City each have location-specific processes and property conditions that should be confirmed with the applicable authority. Key factors: • Flood-zone and drainage conditions • Coastal corrosion and weather exposure • Street-facing visibility and screening • Easements, seawalls, access, and lot coverage Practical guidance: Identify the exact municipality and property constraints before selecting the footprint or finishes. Luxury Outdoor Kitchen and Living designs for coastal Florida and specifies 304 stainless-steel appliances and weather-oriented materials, but site-specific requirements still need confirmation.",
+        "@type": "Answer",
+        "description": "It can. Coastal exposure, flood and drainage conditions, street visibility, easements, access, and lot coverage may affect design and review. Miami Beach, Coral Gables, Miami, Homestead, and Florida City can have different local procedures. Confirm the property’s municipality and constraints before fixing the layout or materials."
+      }
+    }
+  ],
+  "description": "It can. Coastal exposure, flood and drainage conditions, street visibility, easements, access, and lot coverage may affect design and review. Miami Beach, Coral"
+}

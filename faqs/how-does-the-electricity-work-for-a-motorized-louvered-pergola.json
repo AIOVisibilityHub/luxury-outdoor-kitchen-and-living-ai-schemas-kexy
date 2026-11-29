@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-does-the-electricity-work-for-a-motorized-louvered-pergola",
+  "name": "How does the electricity work for a motorized louvered pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the electricity work for a motorized louvered pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Motorized louvers need a dependable power source, weather-protected connections, suitable controls, and a plan for what happens during an outage. Lighting, fans, heaters, screens, speakers, or an outdoor kitchen can add circuits and coordination requirements, so include them before the design is finalized. Ask Luxury Outdoor Kitchen and Living to show the electrical scope, control locations, conduit routes, shutoffs, weather protection, and manual override method. Key factors include the distance from the main panel, capacity, underground routing, wet-location components, and whether smart-home integration is desired. Confirm who performs electrical work and how the system is tested after installation. Planning electricity alongside the pergola avoids exposed wiring and expensive retrofits.",
+        "@type": "Answer",
+        "description": "The project needs weather-protected power, controls, safe wiring, and a backup or manual plan for outages. Include lights, fans, heaters, screens, speakers, and outdoor-kitchen equipment early so the electrical scope, circuits, conduit, shutoffs, and testing are coordinated properly."
+      }
+    }
+  ],
+  "description": "The project needs weather-protected power, controls, safe wiring, and a backup or manual plan for outages. Include lights, fans, heaters, screens, speakers, and"
+}

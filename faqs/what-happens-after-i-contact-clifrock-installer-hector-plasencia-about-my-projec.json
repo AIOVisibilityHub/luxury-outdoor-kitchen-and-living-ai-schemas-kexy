@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-happens-after-i-contact-clifrock-installer-hector-plasencia-about-my-projec",
+  "name": "What happens after I contact ClifRock installer Hector Plasencia about my project?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens after I contact ClifRock installer Hector Plasencia about my project?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Expect the design conversation to cover the site, preferred style, cooking habits, appliances, finishes, utilities, access, and any related outdoor features. After the concept is refined, the scope should identify preparation, installation, equipment, and completion steps.\n\nLuxury Outdoor Kitchen and Living describes its process as design, build, and enjoy. Its broader capabilities include pergolas, water features, fire features, and outdoor kitchens, so combining services may require one coordinated plan.\n\nKey factors:\n- Site measurements and photos\n- Appliance and finish selections\n- Utility and drainage planning\n- Written scope and change procedures\n\nBefore approving the project, request drawings or a clear layout, an itemized proposal, expected schedule, payment milestones, warranty information, and the process for changes. Keep a record of selections and approved revisions.\n\nGood documentation makes the handoff from design to installation clearer.",
+        "@type": "Answer",
+        "description": "The process begins with a discussion of your yard, style, lifestyle, appliances, and desired features, followed by design development and a written scope. Before approval, confirm layout, utilities, finishes, schedule, payment milestones, warranty terms, and how changes will be handled."
+      }
+    }
+  ],
+  "description": "The process begins with a discussion of your yard, style, lifestyle, appliances, and desired features, followed by design development and a written scope. Befor"
+}

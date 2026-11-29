@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-old-approvals-for-my-pool-or-patio-cover-a-new-outdoor-kitchen",
+  "name": "Do old approvals for my pool or patio cover a new outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do old approvals for my pool or patio cover a new outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Prior approval for a patio, pool, or screen enclosure does not automatically cover a new outdoor kitchen, pergola, fire feature, or water feature. Each improvement can introduce different structural, utility, drainage, appearance, and safety questions. Context: Existing approvals may still provide useful drawings or site information, but the new scope should be checked independently. Key factors: • Whether the new work touches or loads an existing structure • New gas, electrical, water, or drainage connections • Changed impervious area or surface elevations • HOA rules for cumulative exterior improvements Practical guidance: Assemble prior plans, approvals, inspection records, and photographs, then show the proposed addition on a current site plan. Luxury Outdoor Kitchen and Living can coordinate the new outdoor-living concept with existing conditions instead of designing it as an isolated feature.",
+        "@type": "Answer",
+        "description": "Usually, do not assume they do. Prior approvals can help document existing conditions, but a new kitchen, pergola, fire feature, or water feature may create separate structural, utility, drainage, and appearance issues. Provide old plans and inspection records so the new scope can be reviewed accurately."
+      }
+    }
+  ],
+  "description": "Usually, do not assume they do. Prior approvals can help document existing conditions, but a new kitchen, pergola, fire feature, or water feature may create sep"
+}

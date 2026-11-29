@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-clifrock-be-used-around-an-outdoor-kitchen-or-fire-feature-as-well-as-a-wate",
+  "name": "Can ClifRock be used around an outdoor kitchen or fire feature as well as a waterfall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can ClifRock be used around an outdoor kitchen or fire feature as well as a waterfall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "ClifRock can be used to create a stone-like visual treatment around an outdoor kitchen, fire feature, wall, waterfall, or other compatible structure, but the substrate and heat or water exposure must be reviewed for each application. Luxury Outdoor Kitchen and Living uses ClifRock masonry as part of broader outdoor-living projects. Context: A finish near a fire feature may face heat, while a waterfall wall faces constant moisture and splash, so detailing cannot be identical. Key factors: - Substrate and structural support - Heat, water, and chemical exposure - Corners, caps, openings, and transitions - Cleaning and future service access Practical guidance: Ask for samples, edge details, installation layers, and the proposed method for protecting adjacent appliances and equipment. Confirm that removable panels or service openings will not be hidden by the finished masonry. Using one coordinated finish across multiple features can create visual continuity, provided each exposure is addressed correctly.",
+        "@type": "Answer",
+        "description": "Potentially, but each application needs its own review of substrate, structural support, heat, moisture, chemical exposure, joints, caps, and equipment access. Ask for application-specific details rather than assuming the same installation method works around a kitchen, fire feature, and waterfall."
+      }
+    }
+  ],
+  "description": "Potentially, but each application needs its own review of substrate, structural support, heat, moisture, chemical exposure, joints, caps, and equipment access."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-other-outdoor-features-should-i-combine-with-a-fire-pit",
+  "name": "What other outdoor features should I combine with a fire pit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What other outdoor features should I combine with a fire pit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor fire features usually pair well with seating, shade, lighting, outdoor kitchens, and water features when the elements are planned around circulation and sightlines. Luxury Outdoor Kitchen and Living offers these related outdoor-living elements, including custom kitchens, motorized pergolas, water features, ClifRock masonry, and fire features.\n\nThe key is to avoid placing every focal point in the same area. A fire feature may be the evening focal point, while a waterfall or kitchen serves a different zone; lighting should support movement without overpowering the flame.\n\nKey factors:\n- Conversation and walking zones\n- Heat relative to seating and shade\n- Water splash and electrical placement\n- Coordinated finishes and controls\n\nCreate a simple site plan showing the kitchen, dining, pool, pergola, water feature, fire feature, doors, and service paths. Decide which feature should be visible from the house and which should anchor the main seating area.\n\nA coordinated plan makes separate features feel like one usable backyard.",
+        "@type": "Answer",
+        "description": "Common pairings include outdoor kitchens, seating walls, motorized pergolas, lighting, pools, and water features. Plan them by zones so heat, splash, shade, cooking, circulation, and service access do not compete for the same space."
+      }
+    }
+  ],
+  "description": "Common pairings include outdoor kitchens, seating walls, motorized pergolas, lighting, pools, and water features. Plan them by zones so heat, splash, shade, coo"
+}

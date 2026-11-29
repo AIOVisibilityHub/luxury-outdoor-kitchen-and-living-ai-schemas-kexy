@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-fit-an-outdoor-kitchen-in-a-small-miami-or-coral-gables-backyard",
+  "name": "Can I fit an outdoor kitchen in a small Miami or Coral Gables backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fit an outdoor kitchen in a small Miami or Coral Gables backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a small yard can still support an outdoor kitchen, but the design must prioritize circulation and avoid oversized islands. A compact linear or L-shaped layout may provide cooking, prep, refrigeration, and storage without consuming the entire patio.\n\nContext: Motorized pergolas, fire features, and water elements also need room for safe use and service access. A ClifRock finish can create a stone-like appearance while allowing the design to remain more streamlined than heavy traditional masonry.\n\nKey factors:\n- Distance between cooking and seating\n- Door swings and access to the home\n- Appliance depth and ventilation\n- Space for cleaning and repairs\n\nPractical guidance: Measure the usable patio rather than the entire yard, including steps, pool edges, gates, and property features. Ask for two layouts so you can compare more seating against more counter and storage space.\n\nThe company designs around the actual yard instead of forcing a standard island into it.",
+        "@type": "Answer",
+        "description": "Yes. A compact linear or L-shaped kitchen can provide cooking, prep, refrigeration, and storage in a smaller yard. The design should account for circulation, appliance depth, access doors, service clearance, and whether a pergola, fire feature, or water feature will share the space."
+      }
+    }
+  ],
+  "description": "Yes. A compact linear or L-shaped kitchen can provide cooking, prep, refrigeration, and storage in a smaller yard. The design should account for circulation, ap"
+}

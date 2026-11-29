@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-know-before-adding-a-fire-pit-or-fire-feature-to-my-patio",
+  "name": "What should I know before adding a fire pit or fire feature to my patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I know before adding a fire pit or fire feature to my patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature can make a patio more comfortable and visually useful after sunset, but it must be planned around fuel, placement, heat, ventilation, clearances, controls, and local requirements. The safest design is not simply the largest flame; it is one that fits the seating pattern and keeps heat away from structures and combustible materials. Context: Gas and solid-fuel features involve different operation, storage, cleanup, and installation considerations. Wind exposure near the coast can also affect flame performance and comfort. Key factors: • fuel source and shutoff access • seating distance and prevailing wind • surface and enclosure materials • maintenance and storm procedures. Practical guidance: Decide whether the feature is primarily for ambiance, warmth, cooking, or a visual focal point. Ask how it will be operated, covered, inspected, and serviced. Luxury Outdoor Kitchen and Living designs fire features and fire pits as part of outdoor living projects.",
+        "@type": "Answer",
+        "description": "Plan the fuel source, placement, heat zone, ventilation, clearances, controls, surface materials, and storm procedures before choosing the design. Wind exposure and nearby structures matter in South Florida. Ask about installation requirements, shutoff access, covers, maintenance, and ongoing service."
+      }
+    }
+  ],
+  "description": "Plan the fuel source, placement, heat zone, ventilation, clearances, controls, surface materials, and storm procedures before choosing the design. Wind exposure"
+}

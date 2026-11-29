@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-should-i-prepare-an-outdoor-kitchen-and-pergola-for-a-hurricane",
+  "name": "How should I prepare an outdoor kitchen and pergola for a hurricane?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare an outdoor kitchen and pergola for a hurricane?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hurricane preparation should be part of the design, not an afterthought. Permanent islands and heavy components should be securely supported, while removable or adjustable items—such as furniture, loose accessories, and some pergola elements—need a clear storage or securing plan. Context: Miami-Dade and Broward properties may face demanding wind conditions, and covered structures require site-specific structural review. Appliances, gas connections, electrical equipment, and water features each need their own storm procedure. Key factors: • anchoring and structural attachment • louver or retractable-cover position • gas shutoff and power isolation • storage for loose items. Practical guidance: Request written storm-preparation instructions and keep access to shutoffs unobstructed. Do not rely on a cover or enclosure to make loose objects storm-safe. Review the completed installation before hurricane season each year.",
+        "@type": "Answer",
+        "description": "Plan anchoring, structural attachment, storm positions for louvers or retractable covers, gas and power shutoffs, and storage for loose items. Ask for written preparation instructions and keep shutoffs accessible. Permanent components and removable accessories require different storm procedures."
+      }
+    }
+  ],
+  "description": "Plan anchoring, structural attachment, storm positions for louvers or retractable covers, gas and power shutoffs, and storage for loose items. Ask for written p"
+}

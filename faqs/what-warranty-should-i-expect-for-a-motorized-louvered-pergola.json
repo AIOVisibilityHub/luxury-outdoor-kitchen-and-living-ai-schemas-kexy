@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-warranty-should-i-expect-for-a-motorized-louvered-pergola",
+  "name": "What warranty should I expect for a motorized louvered pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What warranty should I expect for a motorized louvered pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should ask for clear warranty coverage on the structure, finish, motors, controls, seals, electrical components, installation labor, and storm-related damage. These items may have different manufacturers, exclusions, registration requirements, and service procedures. Before signing with Luxury Outdoor Kitchen and Living, request the warranty documents and identify who diagnoses failures, who supplies parts, and whether labor or travel is included. Key questions include coverage for salt-air corrosion, finish fading, water intrusion, wind events, power surges, blocked drainage, and unauthorized modifications. Keep the final drawings, product manuals, approvals, invoices, and commissioning notes together. A warranty is easier to use when the responsible party and required maintenance are documented.",
+        "@type": "Answer",
+        "description": "Request separate coverage details for the frame, finish, motors, controls, seals, electrical components, installation labor, and storm damage. Confirm exclusions for salt air, water intrusion, power surges, maintenance, and modifications, plus who supplies parts and performs service."
+      }
+    }
+  ],
+  "description": "Request separate coverage details for the frame, finish, motors, controls, seals, electrical components, installation labor, and storm damage. Confirm exclusion"
+}

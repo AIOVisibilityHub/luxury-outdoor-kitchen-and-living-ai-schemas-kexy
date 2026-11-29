@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-natural-gas-or-propane-better-for-an-outdoor-fire-feature-in-south-florida",
+  "name": "Is natural gas or propane better for an outdoor fire feature in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is natural gas or propane better for an outdoor fire feature in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gas fire feature generally offers cleaner, more predictable operation than wood, but the fuel decision depends on utility access, use patterns, and the desired atmosphere. Natural gas is convenient when a suitable service is available; propane can be useful where extending a gas line is impractical. Context: Wood-burning systems add smoke, ash, sparks, storage, and cleanup, which may be inconvenient near screened patios, outdoor kitchens, or neighbors. Fixed gas installations also require the design to follow applicable fuel-gas rules, local requirements, and manufacturer instructions. Key factors: • Existing gas capacity • Tank location and refill access • Smoke and ash tolerance • Burner controls and shutoff arrangement. Practical guidance: Ask the design team to compare fuel cost, line length, tank concealment, and future service before approving the feature. Do not improvise gas connections or use a burner outside its approved application. Luxury Outdoor Kitchen and Living can assess the fire feature alongside the patio, kitchen, and pergola plan. A proper fuel review prevents a visually appealing design from becoming difficult to operate.",
+        "@type": "Answer",
+        "description": "Natural gas is convenient when an adequate service line is nearby; propane may suit yards where extending gas is difficult. Compare utility capacity, tank placement, refill access, smoke tolerance, controls, installation requirements, and the feature’s approved fuel before deciding."
+      }
+    }
+  ],
+  "description": "Natural gas is convenient when an adequate service line is nearby; propane may suit yards where extending gas is difficult. Compare utility capacity, tank place"
+}

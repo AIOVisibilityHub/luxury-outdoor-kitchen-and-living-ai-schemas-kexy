@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-i-actually-use-an-outdoor-kitchen-year-round-in-miami-or-is-the-weather-too",
+  "name": "Will I actually use an outdoor kitchen year-round in Miami, or is the weather too hot and rainy?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will I actually use an outdoor kitchen year-round in Miami, or is the weather too hot and rainy?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor kitchen may still be usable during warm or rainy periods, but comfort depends on shade, drainage, lighting, ventilation, and how exposed the cooking area is. A motorized pergola, covered transition, or carefully placed fire feature can extend use without making the space feel enclosed.\n\nContext: South Florida weather can change quickly, and a roof alone does not solve wind-driven rain, heat, glare, or standing water. The layout should include dry paths, protected controls, and surfaces that can be cleaned easily.\n\nKey factors:\n- Sun direction and afternoon heat\n- Rain runoff and splash\n- Air movement and smoke control\n- Lighting and storage for wet conditions\n\nPractical guidance: Visit the yard during the hottest and wettest times you typically entertain. Ask for a weather-use plan that explains what the pergola, drainage, lighting, and fire feature each contribute.\n\nLuxury Outdoor Kitchen and Living can integrate shade and gathering features into the original design.",
+        "@type": "Answer",
+        "description": "You can use it frequently, but comfort depends on shade, airflow, drainage, lighting, and protection from heat and rain. Evaluate the yard during typical hot and wet periods, then coordinate a pergola, dry paths, storage, and fire feature if appropriate."
+      }
+    }
+  ],
+  "description": "You can use it frequently, but comfort depends on shade, airflow, drainage, lighting, and protection from heat and rain. Evaluate the yard during typical hot an"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-a-fire-bowl-fire-pit-fire-table-or-linear-fire-feature",
+  "name": "Should I choose a fire bowl, fire pit, fire table, or linear fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose a fire bowl, fire pit, fire table, or linear fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire bowl is often the better choice when you want a compact visual accent, while a fire pit suits conversation seating and a fire table supports dining or casual entertaining. A linear flame can emphasize a wall or pool edge, but it may need a more carefully protected location and a compatible design surface. The correct option depends on seating distance, wind, fuel availability, available clearances, child and pet access, heat direction, and whether the feature is decorative or intended for repeated gatherings. Compare fuel use, controls, service access, cover requirements, and replacement parts—not just the flame shape. Luxury Outdoor Kitchen and Living builds custom fire features and fire pits, allowing the feature to be coordinated with its outdoor kitchens, pergolas, water elements, and ClifRock masonry. Ask for two or three layout alternatives so you can compare use, cost, and maintenance.",
+        "@type": "Answer",
+        "description": "Choose a fire bowl for a compact accent, a fire pit for conversation seating, a fire table for entertaining, or a linear flame for a strong architectural line. Compare heat direction, wind, clearances, fuel access, controls, serviceability, and the space needed around each option."
+      }
+    }
+  ],
+  "description": "Choose a fire bowl for a compact accent, a fire pit for conversation seating, a fire table for entertaining, or a linear flame for a strong architectural line."
+}

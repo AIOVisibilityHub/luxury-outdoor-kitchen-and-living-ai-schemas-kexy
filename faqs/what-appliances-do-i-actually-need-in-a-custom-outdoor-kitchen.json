@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-appliances-do-i-actually-need-in-a-custom-outdoor-kitchen",
+  "name": "What appliances do I actually need in a custom outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What appliances do I actually need in a custom outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The right appliance package depends on how often you cook outdoors and whether the space is for quick meals or frequent entertaining. Start with the core function—grilling, prep, refrigeration, storage, or serving—then add appliances that genuinely support it. Context: More appliances increase electrical or gas demand, counter requirements, cleaning, and replacement cost. A compact kitchen may benefit more from a quality grill, prep surface, and storage than from every available appliance. Key factors: • cooking style and guest count • fuel source and utility capacity • weather exposure and ventilation • access for repairs and replacement. Practical guidance: Write down what you cook during a typical week and what you serve at gatherings. Confirm appliance dimensions, door swings, heat clearances, and manufacturer outdoor ratings before cabinets are finalized. Luxury Outdoor Kitchen and Living builds custom cooking and prep areas with 304 stainless steel outdoor appliances.",
+        "@type": "Answer",
+        "description": "Begin with your real cooking habits: grill, prep space, refrigeration, storage, and serving may be enough for many households. Add burners, sinks, ice makers, smokers, or other appliances only when they support frequent use. Confirm outdoor ratings, utility capacity, clearances, dimensions, and service access."
+      }
+    }
+  ],
+  "description": "Begin with your real cooking habits: grill, prep space, refrigeration, storage, and serving may be enough for many households. Add burners, sinks, ice makers, s"
+}

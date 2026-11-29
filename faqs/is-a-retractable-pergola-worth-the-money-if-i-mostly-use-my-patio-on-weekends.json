@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-retractable-pergola-worth-the-money-if-i-mostly-use-my-patio-on-weekends",
+  "name": "Is a retractable pergola worth the money if I mostly use my patio on weekends?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a retractable pergola worth the money if I mostly use my patio on weekends?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retractable pergola is usually a better fit when you want adjustable shade, airflow, and weather flexibility rather than a permanently dark patio. It can be worthwhile for homeowners who regularly dine outdoors, entertain, use an outdoor kitchen, or want to extend patio use through hot and rainy periods. The value depends on how often the space is used and how well the system fits the home, drainage, furniture, and surrounding features. Before deciding, compare the installed cost with a fixed roof, awning, umbrella, or screened enclosure and identify which comfort problem each option solves.",
+        "@type": "Answer",
+        "description": "It can be worthwhile if adjustable shade and rain control make you use the patio more often. Compare the installed cost, maintenance, storm procedure, and comfort benefits with a fixed roof, awning, umbrella, or enclosure before deciding."
+      }
+    }
+  ],
+  "description": "It can be worthwhile if adjustable shade and rain control make you use the patio more often. Compare the installed cost, maintenance, storm procedure, and comfo"
+}

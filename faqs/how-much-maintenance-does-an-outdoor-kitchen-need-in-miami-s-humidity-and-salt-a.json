@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-maintenance-does-an-outdoor-kitchen-need-in-miami-s-humidity-and-salt-a",
+  "name": "How much maintenance does an outdoor kitchen need in Miami’s humidity and salt air?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much maintenance does an outdoor kitchen need in Miami’s humidity and salt air?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor kitchens generally need routine cleaning, stainless-steel protection, surface care, appliance checks, and inspection of drains and utility components. The exact schedule depends on exposure, use, finish, proximity to salt water, and whether the project includes a pond, waterfall, or pergola.\n\nContext: South Florida humidity, rain, grease, and salt can make neglected surfaces deteriorate faster. Natural-stone-style finishes, grout or joints, pumps, filters, and motorized parts each have different care needs.\n\nKey factors:\n- Frequency of cooking and entertaining\n- Coastal versus inland exposure\n- Stainless-steel cleaning products\n- Water-feature filtration and pump maintenance\n\nPractical guidance: Request a written seasonal checklist and ask which tasks homeowners can do safely. Schedule professional service for items that require specialized inspection or adjustment.\n\nThe company’s coastal-material approach makes maintenance instructions especially important for Miami-area properties.",
+        "@type": "Answer",
+        "description": "Expect routine cleaning, stainless-steel care, surface inspection, drain checks, and appliance maintenance. Salt exposure, heavy use, water features, and motorized pergolas add care requirements. Ask for a seasonal checklist and clear instructions for homeowner versus professional tasks."
+      }
+    }
+  ],
+  "description": "Expect routine cleaning, stainless-steel care, surface inspection, drain checks, and appliance maintenance. Salt exposure, heavy use, water features, and motori"
+}

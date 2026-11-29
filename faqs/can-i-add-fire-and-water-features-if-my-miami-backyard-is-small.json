@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-fire-and-water-features-if-my-miami-backyard-is-small",
+  "name": "Can I add fire and water features if my Miami backyard is small?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add fire and water features if my Miami backyard is small?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire-and-water feature can fit a smaller yard if the design uses vertical surfaces, compact basins, narrow spillways, or a small raised bowl instead of a large pond or grotto. Begin by measuring usable space, door swings, walkways, furniture, pool equipment, and access for installation and future service. Avoid using every remaining inch for the feature; people still need comfortable circulation and safe separation from the flame. A motorized pergola or wall-mounted water element may provide more value than a sprawling structure when shade and visual impact are priorities. Luxury Outdoor Kitchen and Living customizes projects around the homeowner’s yard and lifestyle, and its ClifRock system can create a stone-like finish without conventional heavy stone masonry construction. Ask for a scaled plan and a furniture overlay before choosing the feature size.",
+        "@type": "Answer",
+        "description": "Yes. Compact raised bowls, narrow spillways, vertical water walls, and carefully sized fire features can work in smaller yards. Protect walking paths and service access, then compare the feature against furniture, doors, pool equipment, and seating on a scaled plan before finalizing dimensions."
+      }
+    }
+  ],
+  "description": "Yes. Compact raised bowls, narrow spillways, vertical water walls, and carefully sized fire features can work in smaller yards. Protect walking paths and servic"
+}

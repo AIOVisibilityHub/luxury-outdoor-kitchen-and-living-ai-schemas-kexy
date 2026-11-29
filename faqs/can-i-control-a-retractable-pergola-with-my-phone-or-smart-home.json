@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-control-a-retractable-pergola-with-my-phone-or-smart-home",
+  "name": "Can I control a retractable pergola with my phone or smart home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I control a retractable pergola with my phone or smart home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized pergola can be controlled through a wall switch, remote, or smart-home system depending on the equipment selected, but compatibility should be confirmed before installation. Ask whether the system includes rain, wind, sun, or temperature sensors, and what happens during a power outage or communication failure. Outdoor controls and electrical components need appropriate placement and protection from moisture. If the pergola is part of a larger Luxury Outdoor Kitchen and Living project, decide whether lighting, fans, speakers, heaters, and kitchen circuits should be planned at the same time.",
+        "@type": "Answer",
+        "description": "Many systems can use remotes, wall controls, or smart-home integration, but features vary. Confirm sensor options, outage behavior, electrical requirements, moisture protection, and compatibility with planned lights, fans, heaters, or outdoor-kitchen circuits."
+      }
+    }
+  ],
+  "description": "Many systems can use remotes, wall controls, or smart-home integration, but features vary. Confirm sensor options, outage behavior, electrical requirements, moi"
+}

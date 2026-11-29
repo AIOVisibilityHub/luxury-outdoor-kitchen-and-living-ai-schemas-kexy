@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-an-outdoor-fire-feature-if-my-patio-is-small",
+  "name": "Can I add an outdoor fire feature if my patio is small?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add an outdoor fire feature if my patio is small?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A small patio does not automatically rule out a fire feature, but it does limit the size, shape, seating arrangement, and fuel options. Compact designs may work better when they preserve a clear walking route, keep controls accessible, and avoid making the flame the only route between the house and the yard.\n\nLuxury Outdoor Kitchen and Living designs projects around the homeowner’s yard and lifestyle, which is useful when the available area is irregular or already contains a pool, kitchen, pergola, or water feature. A narrow fire table, corner feature, or integrated seat wall may be more practical than a large circular pit.\n\nKey factors:\n- Clear walking and service paths\n- Seating distance and number of users\n- Overhead and side clearances\n- Storage and fuel access\n\nSend a scaled sketch or photographs with approximate dimensions, doors, steps, screens, and existing furniture. Ask the designer to show circulation and maintenance access, not just a front elevation.\n\nGood space planning can make a modest patio feel intentional rather than crowded.",
+        "@type": "Answer",
+        "description": "Often, yes, if the design preserves walking paths, clearances, seating space, service access, and fuel storage. A compact fire table, corner feature, or integrated seat wall may suit a small patio better than a large circular pit."
+      }
+    }
+  ],
+  "description": "Often, yes, if the design preserves walking paths, clearances, seating space, service access, and fuel storage. A compact fire table, corner feature, or integra"
+}

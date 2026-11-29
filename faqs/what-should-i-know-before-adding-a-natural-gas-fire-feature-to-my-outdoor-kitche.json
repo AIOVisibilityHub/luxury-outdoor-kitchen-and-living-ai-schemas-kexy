@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-know-before-adding-a-natural-gas-fire-feature-to-my-outdoor-kitche",
+  "name": "What should I know before adding a natural-gas fire feature to my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I know before adding a natural-gas fire feature to my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Treat a natural-gas fire feature as a coordinated installation involving the appliance, gas supply, controls, ventilation, clearances, and testing. Never assume an existing grill line has enough capacity or that a new connection can be added without professional evaluation.\n\nA custom fire feature may need a different supply route, shutoff location, regulator, or access panel than an outdoor kitchen. Luxury Outdoor Kitchen and Living designs outdoor kitchens and fire features as part of broader outdoor-living projects, so the relationship between cooking appliances, seating, and the flame should be reviewed together.\n\nKey factors:\n- Available gas capacity and line routing\n- Shutoff and control accessibility\n- Corrosion exposure near the coast\n- Appliance listing and installation instructions\n\nGather utility information, photographs of existing equipment, and any previous project documents. Ask who performs the fuel connection, testing, and final handoff, and what signs require immediate service.\n\nProfessional coordination is preferable to modifying fuel lines after the masonry is finished.",
+        "@type": "Answer",
+        "description": "Confirm gas capacity, line routing, shutoff access, appliance requirements, corrosion exposure, and testing responsibilities before construction. An existing grill connection may not be adequate, so have the fire feature and outdoor kitchen planned as one coordinated system."
+      }
+    }
+  ],
+  "description": "Confirm gas capacity, line routing, shutoff access, appliance requirements, corrosion exposure, and testing responsibilities before construction. An existing gr"
+}

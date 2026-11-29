@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-retractable-pergola-keep-my-patio-dry-during-heavy-miami-rain",
+  "name": "Will a retractable pergola keep my patio dry during heavy Miami rain?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a retractable pergola keep my patio dry during heavy Miami rain?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retractable pergola can help manage light rain when its roof, pitch, drainage, and controls are designed for that use, but it may not replace a fully enclosed roof during a heavy storm. Water can collect if the roof is not pitched or maintained correctly, and wind-driven rain may enter from the sides. Ask where water will discharge, whether gutters or downspouts are included, and what the controls do during rain. If the pergola covers an outdoor kitchen, coordinate drainage so water does not flow toward appliances, cabinets, electrical components, or seating.",
+        "@type": "Answer",
+        "description": "It may manage light rain when properly pitched and drained, but wind-driven rain and heavy storms can still enter. Confirm the drainage path, gutter details, roof limits, and protection for nearby outdoor-kitchen appliances before installation."
+      }
+    }
+  ],
+  "description": "It may manage light rain when properly pitched and drained, but wind-driven rain and heavy storms can still enter. Confirm the drainage path, gutter details, ro"
+}

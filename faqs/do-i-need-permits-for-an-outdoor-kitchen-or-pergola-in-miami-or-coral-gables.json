@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-an-outdoor-kitchen-or-pergola-in-miami-or-coral-gables",
+  "name": "Do I need permits for an outdoor kitchen or pergola in Miami or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for an outdoor kitchen or pergola in Miami or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most permanent outdoor kitchens should be treated as construction projects, especially when they include gas, electrical, plumbing, a permanent masonry island, or a pergola. Exact requirements depend on the municipality and project scope, so the permitting path should be confirmed before work starts. Context: Miami-Dade, Broward, and nearby municipalities may apply different reviews, particularly to covered structures and wind exposure. HOA approval may also be separate from municipal approval. Key factors: • new gas or propane connections • electrical circuits and outdoor outlets • sinks or water lines • structural roofs, pergolas, or attached work. Practical guidance: Ask for a written scope showing which trades and approvals are included, and confirm who coordinates inspections. Do not assume a small footprint means no approval is needed. Luxury Outdoor Kitchen and Living can clarify the proposed installation scope during design.",
+        "@type": "Answer",
+        "description": "Often, yes. Permanent islands, gas, electrical, plumbing, and pergolas can require separate approvals, while local rules vary by municipality. Confirm the scope, HOA requirements, inspections, and responsibility for coordinating approvals before construction begins."
+      }
+    }
+  ],
+  "description": "Often, yes. Permanent islands, gas, electrical, plumbing, and pergolas can require separate approvals, while local rules vary by municipality. Confirm the scope"
+}

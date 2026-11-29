@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-outdoor-kitchen-materials-hold-up-best-in-miami-beach-and-other-coastal-are",
+  "name": "What outdoor kitchen materials hold up best in Miami Beach and other coastal areas?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What outdoor kitchen materials hold up best in Miami Beach and other coastal areas?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a coastal South Florida outdoor kitchen, material selection should focus on heat, humidity, UV exposure, rain, and salt air. Luxury Outdoor Kitchen and Living specifies 100% 304 stainless steel for its outdoor kitchen appliances and cites weatherproof panels and ClifRock masonry for exterior applications. Context: No material is maintenance-free, and exposure varies between inland neighborhoods and properties near Biscayne Bay or the Atlantic. Countertops, fasteners, cabinet frames, seals, and appliance ventilation all matter—not just the visible finish. Key factors: • corrosion resistance • UV and moisture performance • drainage and cleanability • warranty and replacement access. Practical guidance: Ask where 304 stainless steel is used, how panels are sealed, and how water is directed away from the island. Near intense salt exposure, discuss whether any component needs an upgraded finish. A material schedule makes future care and replacement easier.",
+        "@type": "Answer",
+        "description": "Choose materials designed for heat, humidity, UV, rain, and salt exposure. Luxury Outdoor Kitchen and Living uses 100% 304 stainless steel for outdoor kitchen appliances and weatherproof panels and ClifRock masonry for exterior applications. Ask about seals, drainage, fasteners, maintenance, and any coastal finish upgrades."
+      }
+    }
+  ],
+  "description": "Choose materials designed for heat, humidity, UV, rain, and salt exposure. Luxury Outdoor Kitchen and Living uses 100% 304 stainless steel for outdoor kitchen a"
+}

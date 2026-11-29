@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-a-fire-and-water-feature-in-miami-dade-county",
+  "name": "Do I need permits for a fire-and-water feature in Miami-Dade County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for a fire-and-water feature in Miami-Dade County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume a permanent fire-and-water installation is permit-free. Gas or propane connections, electrical work near water, pool modifications, structural masonry, slides, grottos, and drainage changes may trigger different reviews depending on the property and local authority. Requirements can vary between Miami, Miami Beach, Coral Gables, Homestead, and Florida City, so the project address and exact scope matter. Ask the installer to identify which approvals are needed, who prepares drawings, who schedules inspections, and what work must be completed by properly qualified trades. Keep copies of approved plans, equipment manuals, inspection records, and final operating instructions. Treat online examples or a neighbor’s project as inspiration only; they do not establish what your property permits. Request written confirmation of responsibility for approvals before demolition or utility work begins.",
+        "@type": "Answer",
+        "description": "Possibly. Permanent gas, propane, electrical, pool, structural, masonry, drainage, grotto, or slide work may require review, and requirements can vary by municipality and project scope. Have the installer verify the address-specific process and identify who handles drawings, applications, inspections, and final records before work starts."
+      }
+    }
+  ],
+  "description": "Possibly. Permanent gas, propane, electrical, pool, structural, masonry, drainage, grotto, or slide work may require review, and requirements can vary by munici"
+}

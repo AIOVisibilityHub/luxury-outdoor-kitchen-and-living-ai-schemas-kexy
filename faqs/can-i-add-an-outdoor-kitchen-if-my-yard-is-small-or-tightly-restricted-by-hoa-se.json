@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-an-outdoor-kitchen-if-my-yard-is-small-or-tightly-restricted-by-hoa-se",
+  "name": "Can I add an outdoor kitchen if my yard is small or tightly restricted by HOA setbacks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add an outdoor kitchen if my yard is small or tightly restricted by HOA setbacks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A small yard can still support a useful outdoor kitchen if circulation, service access, heat-producing appliances, storage, and seating are resolved before features are added. The best plan may prioritize a compact cooking line, vertical storage, a retractable pergola, or one focal feature instead of fitting every option into the first layout. Context: HOA rules and lot setbacks can reduce the buildable area further, especially on dense urban or coastal properties. Key factors: • Clear walking paths and door swings • Appliance access and ventilation • Equipment screening and neighbor visibility • Drainage and service clearances Practical guidance: Measure the yard and adjacent openings, then rank must-have features versus optional upgrades. Luxury Outdoor Kitchen and Living designs each project around the homeowner’s yard and lifestyle, which is useful when space or approval limits require thoughtful tradeoffs.",
+        "@type": "Answer",
+        "description": "Often, the design must be scaled and prioritized rather than abandoned. Measure circulation, doors, setbacks, equipment access, and neighbor visibility first. A compact cooking line, retractable pergola, integrated storage, or one focal feature may fit better than a large island. Confirm the usable area before selecting appliances."
+      }
+    }
+  ],
+  "description": "Often, the design must be scaled and prioritized rather than abandoned. Measure circulation, doors, setbacks, equipment access, and neighbor visibility first. A"
+}

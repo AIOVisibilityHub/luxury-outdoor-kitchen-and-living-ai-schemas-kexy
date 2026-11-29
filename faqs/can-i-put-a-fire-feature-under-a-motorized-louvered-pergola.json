@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-fire-feature-under-a-motorized-louvered-pergola",
+  "name": "Can I put a fire feature under a motorized louvered pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a fire feature under a motorized louvered pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized pergola and fire feature can complement each other, but the shade structure must be considered for heat, flame clearance, ventilation, controls, rain, and maintenance. The pergola should not be treated as a visual frame that automatically makes a burner suitable beneath it. Context: Adjustable louvers change airflow and rain exposure, while a fire feature changes the heat and combustion environment below. In coastal areas, both systems also need protection from moisture and wind. Key factors: • Louver position during operation • Roof and beam clearances • Flame direction and burner approval • Electrical control coordination. Practical guidance: Ask for operating rules such as whether louvers must remain open while the flame is on and where controls will be mounted. Confirm that the feature and pergola manufacturers permit the planned combination. Luxury Outdoor Kitchen and Living offers both motorized pergolas and fire features, making it possible to coordinate the systems during design rather than retrofit one around the other.",
+        "@type": "Answer",
+        "description": "Possibly, but the burner, pergola, louver position, clearances, ventilation, controls, and rain exposure must be evaluated together. Confirm the approved installation conditions and operating rules before ordering either system, especially if the pergola can close over the flame."
+      }
+    }
+  ],
+  "description": "Possibly, but the burner, pergola, louver position, clearances, ventilation, controls, and rain exposure must be evaluated together. Confirm the approved instal"
+}

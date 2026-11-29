@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-protect-my-outdoor-fire-feature-during-a-florida-hurricane",
+  "name": "How do I protect my outdoor fire feature during a Florida hurricane?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I protect my outdoor fire feature during a Florida hurricane?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan storm protection around the feature’s fuel type, construction, controls, drainage, and exposure. Before severe weather, remove loose décor and furniture, secure or store portable propane equipment as instructed, protect compatible components without blocking ventilation, and follow the manufacturer’s shutdown guidance.\n\nA built-in masonry structure may remain in place, but loose media, covers, glass, burners, control panels, and electrical components can still be affected by wind-driven rain or debris. Coastal properties may need a more frequent post-storm inspection.\n\nKey factors:\n- Loose fire glass, lava rock, or decorations\n- Water entry and drainage\n- Propane-cylinder storage instructions\n- Electrical and ignition components\n\nAsk what can be covered, what must remain open, and what should be removed before a hurricane or tropical storm. After the storm, do not operate the feature until visible damage, water intrusion, and fuel connections have been checked.\n\nA written storm checklist is more useful than improvising when weather is approaching.",
+        "@type": "Answer",
+        "description": "Follow the appliance instructions, remove loose media and décor, secure or store portable equipment as directed, protect components without blocking ventilation, and check for water or storm damage before relighting. Ask for a feature-specific hurricane checklist during installation."
+      }
+    }
+  ],
+  "description": "Follow the appliance instructions, remove loose media and décor, secure or store portable equipment as directed, protect components without blocking ventilation"
+}

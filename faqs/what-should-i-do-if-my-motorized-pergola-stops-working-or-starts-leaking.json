@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-motorized-pergola-stops-working-or-starts-leaking",
+  "name": "What should I do if my motorized pergola stops working or starts leaking?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my motorized pergola stops working or starts leaking?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If a motor stops, the louvers bind, or water appears where it should not, stop forcing the system and document the problem with photos or a short video. Check only simple owner-accessible items identified in the operating instructions, such as power status or visible debris; do not remove covers or alter wiring unless authorized. Contact Luxury Outdoor Kitchen and Living or the system’s designated service channel with the installation date, symptoms, control response, weather conditions, and any error message. Key factors include whether the issue is electrical, mechanical, drainage-related, storm-related, or caused by an obstruction. Ask at handoff who handles warranty coordination, replacement parts, emergency weather concerns, and routine service. Prompt reporting can limit secondary damage.",
+        "@type": "Answer",
+        "description": "Stop forcing the louvers, record the symptoms, check only basic items allowed by the instructions, and report the issue with photos or video. Ask who handles warranty service, replacement parts, drainage problems, storm damage, and electrical troubleshooting before the project is complete."
+      }
+    }
+  ],
+  "description": "Stop forcing the louvers, record the symptoms, check only basic items allowed by the instructions, and report the issue with photos or video. Ask who handles wa"
+}

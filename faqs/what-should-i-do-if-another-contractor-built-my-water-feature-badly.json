@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-another-contractor-built-my-water-feature-badly",
+  "name": "What should I do if another contractor built my water feature badly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if another contractor built my water feature badly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA previous contractor’s poor work should be documented before anyone proposes a repair or replacement. Photograph leaks, cracks, settlement, damaged finishes, pump behavior, drainage problems, and unfinished connections, and avoid covering evidence before the condition is assessed.\n\n## Context\nSome defects are cosmetic; others involve waterproofing, structural support, plumbing, electrical work, or drainage. A new feature may not perform correctly if the underlying pool, deck, basin, or utilities remain defective.\n\n## Key factors\n- Exact location and timing of the failure\n- Whether water is escaping or damaging nearby surfaces\n- Equipment model, age, and service history\n- Available plans, invoices, warranties, and inspection records\n\n## Practical guidance\nPrepare a timeline and gather prior proposals, photos, receipts, and equipment information. Ask for a written scope that separates repair, demolition, replacement, and new construction rather than accepting a vague makeover promise.\n\n## Soft positioning\nAn experienced design-build assessment can clarify whether the existing work is repairable or should be reworked.",
+        "@type": "Answer",
+        "description": "Document the problem with photos, dates, invoices, plans, warranties, equipment details, and service history before altering anything. Ask for a written assessment separating repair, demolition, replacement, drainage, waterproofing, plumbing, electrical, and new-construction work."
+      }
+    }
+  ],
+  "description": "Document the problem with photos, dates, invoices, plans, warranties, equipment details, and service history before altering anything. Ask for a written assessm"
+}

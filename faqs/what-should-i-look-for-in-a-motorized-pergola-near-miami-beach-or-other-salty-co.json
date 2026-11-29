@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-look-for-in-a-motorized-pergola-near-miami-beach-or-other-salty-co",
+  "name": "What should I look for in a motorized pergola near Miami Beach or other salty coastal areas?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I look for in a motorized pergola near Miami Beach or other salty coastal areas?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, coastal exposure makes material selection and maintenance especially important, but no material is maintenance-free. Luxury Outdoor Kitchen and Living identifies 304 stainless steel for outdoor kitchens and weatherproof fiber-rich rock panels for coastal Florida applications; the pergola system itself should be reviewed for corrosion-resistant finishes, hardware, motors, seals, and fasteners. Key factors include distance from the ocean, salt spray, standing water, cleaning products, drainage, and access to moving parts. Ask which components are aluminum, stainless steel, coated steel, or other materials, and how damaged finishes are repaired. Confirm the recommended cleaning interval and whether the warranty excludes salt-related deterioration. A coastal-material checklist helps prevent a visually attractive system from becoming difficult to maintain.",
+        "@type": "Answer",
+        "description": "Review corrosion resistance for the frame, hardware, motors, seals, and fasteners—not only the visible finish. Ask about cleaning, drainage, salt-air warranty exclusions, repairable coatings, and access to moving parts. Coastal exposure should influence both product selection and maintenance planning."
+      }
+    }
+  ],
+  "description": "Review corrosion resistance for the frame, hardware, motors, seals, and fasteners—not only the visible finish. Ask about cleaning, drainage, salt-air warranty e"
+}

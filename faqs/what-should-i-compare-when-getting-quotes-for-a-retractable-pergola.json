@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-compare-when-getting-quotes-for-a-retractable-pergola",
+  "name": "What should I compare when getting quotes for a retractable pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when getting quotes for a retractable pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The most useful comparison is not simply the lowest bid; it is whether every proposal includes the same scope and site-specific requirements. Compare roof type, dimensions, wind documentation, anchoring, foundations, electrical work, drainage, controls, finishes, warranty, maintenance, cleanup, and permit coordination. Ask each vendor to state exclusions and identify who is responsible for defects or service calls after installation. Luxury Outdoor Kitchen and Living uses a design-build approach, so request a written scope that separates the pergola from any connected outdoor kitchen, masonry, fire feature, or water feature.",
+        "@type": "Answer",
+        "description": "Compare the complete scope: roof, dimensions, anchoring, foundations, wind documentation, electrical work, drainage, controls, finishes, warranty, maintenance, cleanup, and permit coordination. Require written exclusions so low bids do not hide missing work."
+      }
+    }
+  ],
+  "description": "Compare the complete scope: roof, dimensions, anchoring, foundations, wind documentation, electrical work, drainage, controls, finishes, warranty, maintenance,"
+}

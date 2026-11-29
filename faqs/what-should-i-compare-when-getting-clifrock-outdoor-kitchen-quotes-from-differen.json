@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-compare-when-getting-clifrock-outdoor-kitchen-quotes-from-differen",
+  "name": "What should I compare when getting ClifRock outdoor kitchen quotes from different contractors?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when getting ClifRock outdoor kitchen quotes from different contractors?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A quote should identify the exact masonry system, kitchen dimensions, finish, countertop, appliances, base work, utilities, delivery, installation, cleanup, review coordination, warranty, and exclusions. Comparing only the total price can hide major differences in what each contractor has allowed.\n\nFor ClifRock, confirm whether the proposal includes panel preparation and installation or only the visible finish. Also check whether appliances are supplied by the contractor or purchased separately.\n\nKey factors:\n- Itemized materials and labor\n- Utility and foundation allowances\n- Appliance models and cutouts\n- Change-order and warranty terms\n\nGive each bidder the same appliance list, dimensions, photographs, and requested features. Ask for written answers about site protection, access, cleanup, schedule assumptions, and responsibility for defects or incomplete work.\n\nA scope-matched comparison is more useful than collecting several unrelated estimates.",
+        "@type": "Answer",
+        "description": "Compare identical scopes: dimensions, ClifRock finish, countertop, appliances, foundation, utilities, delivery, cleanup, review coordination, warranty, and exclusions. Provide every contractor the same plans and appliance list, then ask each to itemize allowances and change-order terms."
+      }
+    }
+  ],
+  "description": "Compare identical scopes: dimensions, ClifRock finish, countertop, appliances, foundation, utilities, delivery, cleanup, review coordination, warranty, and excl"
+}

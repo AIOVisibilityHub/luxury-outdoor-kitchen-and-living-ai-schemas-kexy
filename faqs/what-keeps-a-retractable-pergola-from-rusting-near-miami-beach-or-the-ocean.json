@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-keeps-a-retractable-pergola-from-rusting-near-miami-beach-or-the-ocean",
+  "name": "What keeps a retractable pergola from rusting near Miami Beach or the ocean?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What keeps a retractable pergola from rusting near Miami Beach or the ocean?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Salt air can accelerate corrosion, but the risk depends on the metal, coatings, fasteners, drainage, cleaning routine, and distance from the coast. For South Florida, ask whether the proposed components are suitable for coastal exposure and which parts are most vulnerable, including screws, brackets, motors, tracks, and electrical enclosures. Luxury Outdoor Kitchen and Living specifies weatherproof materials and uses 304 stainless steel for outdoor-kitchen applications; that detail should not automatically be assumed for every pergola component. Request the exact material and finish schedule for the pergola itself.",
+        "@type": "Answer",
+        "description": "Corrosion resistance depends on the frame, coatings, fasteners, motors, tracks, drainage, and upkeep—not just the word “aluminum.” Ask for the exact material and finish schedule, coastal suitability, cleaning instructions, and warranty coverage for exposed components."
+      }
+    }
+  ],
+  "description": "Corrosion resistance depends on the frame, coatings, fasteners, motors, tracks, drainage, and upkeep—not just the word “aluminum.” Ask for the exact material an"
+}

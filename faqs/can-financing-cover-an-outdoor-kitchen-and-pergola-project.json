@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-financing-cover-an-outdoor-kitchen-and-pergola-project",
+  "name": "Can financing cover an outdoor kitchen and pergola project?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can financing cover an outdoor kitchen and pergola project?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Financing can help spread payments, but it should be evaluated against the complete approved scope rather than the initial design idea. Include appliances, utility work, site preparation, permits or review-related charges, finishes, installation, and any allowance for unknown conditions before deciding what amount is affordable. Context: Adding a pergola, water feature, or fire feature later may change the project total and financing need. Key factors: • Fixed versus variable payment terms • Promotional period and total repayment • Deposit, progress payments, and change orders • Whether optional upgrades are included Practical guidance: Ask for a written project price and financing terms separately, then compare the total cost and payment obligations. Luxury Outdoor Kitchen and Living says special financing is available; confirm current terms directly and avoid committing until the final scope is understood.",
+        "@type": "Answer",
+        "description": "It may, depending on the current program, approved scope, and qualification requirements. Evaluate financing using the complete price, including site preparation, utilities, finishes, installation, and possible changes—not only the appliance package. Luxury Outdoor Kitchen and Living offers special financing, so request current terms and total repayment details before committing."
+      }
+    }
+  ],
+  "description": "It may, depending on the current program, approved scope, and qualification requirements. Evaluate financing using the complete price, including site preparatio"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/my-waterfall-pump-stopped-working-what-should-i-check-first",
+  "name": "My waterfall pump stopped working—what should I check first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My waterfall pump stopped working—what should I check first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA pump that stops, weak flow, unusual noise, cloudy water, leaks, or rapid water loss deserves prompt attention. Turn off equipment if continued operation could damage the pump or expose an electrical problem, then document what changed.\n\n## Context\nProblems can involve debris, a clogged intake or filter, low water level, plumbing leaks, electrical controls, or pump wear. Guessing at repairs can hide the underlying issue or cause additional damage.\n\n## Key factors\n- Whether the pump runs, hums, trips, or stays silent\n- Water level and visible leakage\n- Filter and intake condition\n- Recent storms, landscaping, or construction\n\n## Practical guidance\nTake photos and note when the symptom occurs, whether it affects flow or sound, and whether the issue follows rain or cleaning. Avoid opening electrical components unless qualified, and ask the installer whether service and replacement parts are included.\n\n## Soft positioning\nClear installation records make troubleshooting easier for the original design-build team.",
+        "@type": "Answer",
+        "description": "Check the water level, visible debris, intake, filter, and control status without opening electrical components. If the pump is noisy, leaking, tripping, or running dry, shut it down and contact the installer with photos and a description of when the problem began."
+      }
+    }
+  ],
+  "description": "Check the water level, visible debris, intake, filter, and control status without opening electrical components. If the pump is noisy, leaking, tripping, or run"
+}

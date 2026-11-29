@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-fire-and-water-feature-in-a-miami-backyard",
+  "name": "How long does it take to install a fire-and-water feature in a Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a fire-and-water feature in a Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature can often be installed quickly once the design, materials, utilities, and approvals are ready, but the total calendar time depends on more than the physical installation. Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days and that a finished backyard may be ready in less than a week, subject to project conditions. Context: Custom fire-and-water work may require coordination with a pool, electrical service, gas provider, masonry, or other trades. Weather, material availability, inspections, and site access can extend the schedule. Key factors: • Whether utilities are already nearby • Custom versus ready-made components • Required approvals or inspections • Existing deck and pool conditions. Practical guidance: Ask for milestones covering design approval, ordering, utility preparation, installation, testing, and final cleanup. Confirm whether the stated installation period applies to the feature alone or the entire outdoor-living project. The company’s design-build approach can reduce handoff delays when several elements are being installed together.",
+        "@type": "Answer",
+        "description": "The physical installation may be brief, but design approval, materials, gas or electrical preparation, plumbing, inspections, weather, and site access control the overall schedule. Luxury Outdoor Kitchen and Living reports typical installations of one to two days, with complete backyards sometimes ready in less than a week."
+      }
+    }
+  ],
+  "description": "The physical installation may be brief, but design approval, materials, gas or electrical preparation, plumbing, inspections, weather, and site access control t"
+}

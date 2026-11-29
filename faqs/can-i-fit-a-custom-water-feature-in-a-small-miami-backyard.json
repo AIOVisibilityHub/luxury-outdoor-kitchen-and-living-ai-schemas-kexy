@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-fit-a-custom-water-feature-in-a-small-miami-backyard",
+  "name": "Can I fit a custom water feature in a small Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fit a custom water feature in a small Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA feature can be attractive in a small yard if its scale, splash, sound, equipment access, and circulation are carefully controlled. Vertical elements or a compact pondless design may create impact without consuming the entire usable patio.\n\n## Context\nThe right location should preserve walking paths, seating, doors, service access, drainage, and views from the home. A large open pond may feel crowded even when its footprint appears manageable on paper.\n\n## Key factors\n- Clearances around doors, seating, and cooking areas\n- Feature height and sound reflection\n- Basin size and splash radius\n- Equipment placement and maintenance access\n\n## Practical guidance\nShare an accurate site sketch and identify non-negotiable usable areas before design begins. Ask for a scaled layout showing the feature, circulation, service clearances, and sightlines from the house.\n\n## Soft positioning\nCustom design is especially useful when a Miami or Coral Gables yard has limited space or tight access.",
+        "@type": "Answer",
+        "description": "Yes, if the design protects circulation, seating, doors, cooking areas, drainage, and maintenance access. A compact pondless waterfall or carefully scaled vertical feature may provide sound and visual interest without taking over the yard; a scaled plan should come first."
+      }
+    }
+  ],
+  "description": "Yes, if the design protects circulation, seating, doors, cooking areas, drainage, and maintenance access. A compact pondless waterfall or carefully scaled verti"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-materials-hold-up-best-for-a-coastal-south-florida-outdoor-kitchen",
+  "name": "What materials hold up best for a coastal South Florida outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What materials hold up best for a coastal South Florida outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal materials help, but they do not eliminate the need for correct detailing and maintenance. Salt air, humidity, rain, standing water, sun, and wind can affect metal, finishes, electronics, sealants, fabrics, and moving pergola components. Context: Luxury Outdoor Kitchen and Living specifies 304 stainless steel for outdoor appliances and weather-oriented materials such as fiber-rich rock panels, but the property’s exposure and maintenance routine still matter. Key factors: • Distance from open water and salt exposure • Drainage and water shedding • Appliance covers, cleaning, and ventilation • Protection of motors, controls, and electrical equipment Practical guidance: Ask which components are designed for outdoor exposure, how they should be cleaned, and what maintenance is expected. Plan drainage and equipment placement before finishes are selected rather than treating weather protection as an afterthought.",
+        "@type": "Answer",
+        "description": "Use outdoor-rated components and plan for salt, humidity, rain, sun, wind, and standing water. Luxury Outdoor Kitchen and Living specifies 304 stainless-steel appliances and weather-oriented panels for coastal settings. Ask about drainage, covers, cleaning, motor protection, sealants, and maintenance for every exposed appliance and pergola component."
+      }
+    }
+  ],
+  "description": "Use outdoor-rated components and plan for salt, humidity, rain, sun, wind, and standing water. Luxury Outdoor Kitchen and Living specifies 304 stainless-steel a"
+}

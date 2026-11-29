@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-install-the-pergola-before-or-after-my-clifrock-outdoor-kitchen",
+  "name": "Should I install the pergola before or after my ClifRock outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I install the pergola before or after my ClifRock outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized pergola can be coordinated with a ClifRock kitchen, but the two systems should be designed as one outdoor room. The pergola’s posts, controls, drainage, lighting, and electrical supply may affect island placement, shade patterns, and overhead clearances.\n\nLuxury Outdoor Kitchen and Living installs motorized louvered and retractable pergolas in addition to ClifRock masonry. Adding shade may improve comfort, but it can also introduce structural, drainage, and approval considerations.\n\nKey factors:\n- Post locations and walking clearance\n- Rainwater discharge\n- Motor and control access\n- Lighting, electrical, and wind exposure\n\nDecide whether the pergola is part of the first phase and disclose the desired roof position before the kitchen layout is finalized. Request a coordinated plan showing posts, louvers, utilities, and appliance clearances.\n\nJoint planning avoids placing a support post where the kitchen needs circulation or service access.",
+        "@type": "Answer",
+        "description": "Plan both together whenever possible. Pergola posts, drainage, electrical controls, shade, and overhead clearances can change the kitchen layout; a coordinated design prevents conflicts and makes it easier to sequence structural, utility, masonry, and finish work."
+      }
+    }
+  ],
+  "description": "Plan both together whenever possible. Pergola posts, drainage, electrical controls, shade, and overhead clearances can change the kitchen layout; a coordinated"
+}

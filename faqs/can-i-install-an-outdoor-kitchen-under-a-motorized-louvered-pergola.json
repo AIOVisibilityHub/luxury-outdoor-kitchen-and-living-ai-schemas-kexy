@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-install-an-outdoor-kitchen-under-a-motorized-louvered-pergola",
+  "name": "Can I install an outdoor kitchen under a motorized louvered pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install an outdoor kitchen under a motorized louvered pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized louvered pergola can be part of an outdoor kitchen, but the roof, cooking equipment, ventilation, utilities, lighting, and seating should be designed together. Appliance heat, smoke, grease, rain, and service access can affect where the kitchen sits beneath or beside the louvers. Luxury Outdoor Kitchen and Living specifies 100% 304 stainless-steel appliances for its custom outdoor kitchens, which is relevant to a coastal-material discussion but does not replace proper ventilation or equipment instructions. Key factors include grill placement, ceiling height, hood requirements, gas or electrical service, drainage, food-prep lighting, and fire-feature separation. Ask for one coordinated plan rather than adding the kitchen after the pergola is complete. This reduces conflicts between posts, counters, utilities, and water runoff.",
+        "@type": "Answer",
+        "description": "Yes, but the pergola and kitchen should be planned together around heat, smoke, ventilation, utilities, lighting, drainage, service access, and clearances. Coordinate appliance locations and roof posts before construction so the kitchen does not require costly changes later."
+      }
+    }
+  ],
+  "description": "Yes, but the pergola and kitchen should be planned together around heat, smoke, ventilation, utilities, lighting, drainage, service access, and clearances. Coor"
+}

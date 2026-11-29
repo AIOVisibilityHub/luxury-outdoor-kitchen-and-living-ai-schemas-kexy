@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-build-my-outdoor-kitchen-in-phases-if-i-cannot-afford-the-whole-backyard-p",
+  "name": "Can I build my outdoor kitchen in phases if I cannot afford the whole backyard project now?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build my outdoor kitchen in phases if I cannot afford the whole backyard project now?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You can phase the project by building the core kitchen and roughing in future utilities or structural provisions where practical. The key is to decide the long-term concept before installing the first island, because later additions may require demolition if conduit, drainage, gas, or support points were not planned.\n\nContext: A fire feature, water element, or pergola may need dedicated space and service access that a completed kitchen can accidentally occupy. Phasing can protect cash flow but may increase total cost if future work requires reopening finished surfaces.\n\nKey factors:\n- Essential cooking functions today\n- Future pergola, water, or fire locations\n- Utility capacity and stub-out locations\n- Matching finishes and appliance availability\n\nPractical guidance: Ask for a two-stage plan with today’s scope, future provisions, and the conditions that must be completed now. Keep finish samples and product information for later matching.\n\nLuxury Outdoor Kitchen and Living can help prioritize a broader backyard concept while starting with the most important feature.",
+        "@type": "Answer",
+        "description": "Yes, but plan the complete concept first. Build essential cooking functions now and consider future utility routes, drainage, pergola supports, and feature locations before finishes are installed. A phased plan can protect cash flow but may cost more if later work requires demolition."
+      }
+    }
+  ],
+  "description": "Yes, but plan the complete concept first. Build essential cooking functions now and consider future utility routes, drainage, pergola supports, and feature loca"
+}

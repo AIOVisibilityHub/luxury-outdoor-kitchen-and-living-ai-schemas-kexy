@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-does-a-combined-fire-and-water-feature-actually-work",
+  "name": "How does a combined fire and water feature actually work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does a combined fire and water feature actually work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire-and-water feature usually combines a water basin or pool, circulation pump, plumbing, control system, and flame assembly within one coordinated structure. Water may spill over a wall or rock form while a burner operates in a separate bowl, channel, or edge designed for the selected fuel. The flame and water should not share components unless the equipment is specifically designed for that purpose. Planning must cover gas or propane routing, electrical service, drainage, waterproofing, overflow, controls, and maintenance access. Ask for a drawing showing where pumps, valves, burners, shutoffs, and access panels will be located. Luxury Outdoor Kitchen and Living uses water-feature concepts including waterfalls, koi ponds, grottos, and slides, along with fire pits and fire features, so the design can be tailored to the yard rather than forced into a standard kit. Request a clear sequence for startup, shutdown, cleaning, and service.",
+        "@type": "Answer",
+        "description": "The water side uses a basin, pump, plumbing, overflow, and controls; the fire side uses a properly planned burner, fuel supply, ignition, and shutoff. They can share one visual structure, but the systems need appropriate separation, service access, waterproofing, and coordinated electrical and fuel planning."
+      }
+    }
+  ],
+  "description": "The water side uses a basin, pump, plumbing, overflow, and controls; the fire side uses a properly planned burner, fuel supply, ignition, and shutoff. They can"
+}

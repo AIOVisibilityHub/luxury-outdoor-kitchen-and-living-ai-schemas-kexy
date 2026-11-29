@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-figure-out-the-right-size-for-a-motorized-louvered-pergola",
+  "name": "How do I figure out the right size for a motorized louvered pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I figure out the right size for a motorized louvered pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The correct pergola size depends on how the space will function, not simply how much patio is available. Start by placing the intended dining table, lounge furniture, grill, counters, walkways, doors, and service zones on a measured plan. Luxury Outdoor Kitchen and Living can design the pergola around a broader outdoor retreat, so identify whether the roof should cover cooking, dining, lounging, or only a portion of the yard. Key factors include post locations, door swings, pool circulation, sun angles, drainage, clearance from walls, and future additions. Leave access around appliances and allow the roof to operate without colliding with lights, fans, screens, or decorations. A slightly smaller, well-planned structure may work better than maximizing coverage.",
+        "@type": "Answer",
+        "description": "Size it around furniture, cooking, circulation, doors, utilities, sun, drainage, and post locations—not just the open patio. Map dining, lounging, appliances, fans, lights, screens, and future features first, then confirm the louvers can operate without interference."
+      }
+    }
+  ],
+  "description": "Size it around furniture, cooking, circulation, doors, utilities, sun, drainage, and post locations—not just the open patio. Map dining, lounging, appliances, f"
+}

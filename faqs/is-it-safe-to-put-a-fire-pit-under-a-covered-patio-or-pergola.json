@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-it-safe-to-put-a-fire-pit-under-a-covered-patio-or-pergola",
+  "name": "Is it safe to put a fire pit under a covered patio or pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it safe to put a fire pit under a covered patio or pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A covered patio can accommodate a fire feature only when the structure, ventilation, clearances, and appliance instructions support that placement. A combustible roof, low ceiling, screen enclosure, fan, beam, or nearby decoration can create a serious design constraint.\n\nDo not assume that a roof makes a fire feature safer or that a flame is automatically suitable beneath a pergola. Motorized louvered pergolas may provide adjustable shade, but the fire feature and pergola must be planned together so louvers, controls, and heat do not conflict.\n\nKey factors:\n- Roof and beam materials\n- Overhead height and ventilation\n- Manufacturer clearance requirements\n- Wind, smoke, and heat movement\n\nProvide roof dimensions, photographs, pergola specifications, and the proposed burner information before finalizing placement. Ask the installer to document the required clearances and explain how the feature should be operated under the structure.\n\nIntegrated planning is safer than adding the flame after the covered area is complete.",
+        "@type": "Answer",
+        "description": "Only if the structure, ventilation, clearances, and appliance instructions permit it. Roof materials, beams, louvers, fans, screen enclosures, and wind can change the answer, so plan the pergola and fire feature together instead of adding one after the other."
+      }
+    }
+  ],
+  "description": "Only if the structure, ventilation, clearances, and appliance instructions permit it. Roof materials, beams, louvers, fans, screen enclosures, and wind can chan"
+}

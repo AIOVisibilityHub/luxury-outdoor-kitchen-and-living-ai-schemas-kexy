@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-maintenance-does-a-fire-and-water-feature-need-in-florida",
+  "name": "How much maintenance does a fire-and-water feature need in Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much maintenance does a fire-and-water feature need in Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Maintenance is usually manageable, but it is not zero-maintenance. Water features need debris removal, pump and filter checks, water-level monitoring, and attention to algae, mineral buildup, leaks, and clogged outlets. Fire features need periodic inspection of burners, ignition, fuel connections, protective media, and surrounding surfaces; gas components should be handled by qualified personnel. In humid, storm-prone South Florida, keep drainage clear and inspect the feature after major weather. Koi ponds add fish-care and water-quality responsibilities that a recirculating waterfall may avoid. Ask Luxury Outdoor Kitchen and Living which tasks are homeowner-friendly, which require service, and where each component can be reached. A written maintenance checklist should identify normal sounds, water levels, cleaning products, shutdown conditions, and replacement intervals.",
+        "@type": "Answer",
+        "description": "Expect routine water-level checks, debris removal, pump and filter care, and periodic inspection of outlets and surfaces. Fire components need burner, ignition, fuel-connection, and media checks. Koi ponds require extra water-quality and fish care. Keep drainage clear and ask for a written maintenance schedule and service boundaries."
+      }
+    }
+  ],
+  "description": "Expect routine water-level checks, debris removal, pump and filter care, and periodic inspection of outlets and surfaces. Fire components need burner, ignition,"
+}

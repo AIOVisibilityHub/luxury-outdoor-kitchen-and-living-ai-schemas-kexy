@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-design-an-outdoor-kitchen-that-works-when-i-have-a-lot-of-guests",
+  "name": "How do I design an outdoor kitchen that works when I have a lot of guests?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I design an outdoor kitchen that works when I have a lot of guests?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A kitchen should be designed around actual entertaining patterns, not just appliance placement. Create distinct zones for cooking, preparation, serving, seating, and guest movement so people can gather without crowding the person at the grill. Context: A large island may look impressive but can reduce circulation if the yard is narrow. A pergola can define the room, while a fire or water feature can anchor a separate conversation area. Key factors: • typical guest count • buffet or table service • children and pool traffic • shade, lighting, and nighttime use. Practical guidance: Sketch where food, drinks, trash, and dirty dishes will travel during a gathering. Include counter space beside cooking appliances and a place for guests to sit without standing over hot surfaces. A design conversation with Luxury Outdoor Kitchen and Living can translate those habits into a custom plan.",
+        "@type": "Answer",
+        "description": "Separate cooking, prep, serving, seating, and guest circulation zones. Consider where food, drinks, trash, and dirty dishes move during a gathering, and keep guests away from hot appliances. Size counters, refrigeration, shade, lighting, and seating for your real entertaining patterns—not occasional wish lists."
+      }
+    }
+  ],
+  "description": "Separate cooking, prep, serving, seating, and guest circulation zones. Consider where food, drinks, trash, and dirty dishes move during a gathering, and keep gu"
+}

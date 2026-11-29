@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-clifrock-be-used-around-a-fire-pit-fireplace-waterfall-or-pool-area",
+  "name": "Can ClifRock be used around a fire pit, fireplace, waterfall, or pool area?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can ClifRock be used around a fire pit, fireplace, waterfall, or pool area?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "ClifRock panels can be used around outdoor kitchens and may be incorporated with fire or water features, but every feature needs a coordinated design. Heat sources, plumbing, electrical systems, waterproofing, drainage, and access for servicing must be planned before panels are installed.\n\nLuxury Outdoor Kitchen and Living builds fire features, fire pits, waterfalls, koi ponds, grottos, and water slides in addition to outdoor kitchens. Combining features can create a unified space, but it also increases coordination and potential service requirements.\n\nKey factors:\n- Heat exposure near finishes\n- Waterproofing and drainage details\n- Pump, gas, and electrical access\n- Separation between cooking and water zones\n\nTell the designer about every planned feature before finalizing the masonry layout. Request drawings or a written description showing equipment access, shutoffs, drains, and service panels.\n\nEarly coordination reduces the chance that a later feature requires cutting or rebuilding finished panels.",
+        "@type": "Answer",
+        "description": "ClifRock can be incorporated into outdoor kitchens and may work with fire and water features, but heat, waterproofing, drainage, utilities, and service access must be designed together. Tell the design team about every planned feature before the masonry layout is finalized."
+      }
+    }
+  ],
+  "description": "ClifRock can be incorporated into outdoor kitchens and may work with fire and water features, but heat, waterproofing, drainage, utilities, and service access m"
+}

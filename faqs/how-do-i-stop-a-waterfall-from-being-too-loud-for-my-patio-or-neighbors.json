@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-stop-a-waterfall-from-being-too-loud-for-my-patio-or-neighbors",
+  "name": "How do I stop a waterfall from being too loud for my patio or neighbors?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I stop a waterfall from being too loud for my patio or neighbors?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nYou can request a quieter feature by controlling pump selection, water-drop height, flow rate, splash, basin geometry, and its distance from bedrooms or neighbors. A dramatic waterfall may produce more sound than a low-flow cascade or bubbler.\n\n## Context\nSound is shaped as much by how water lands as by pump volume. Hard surfaces, walls, and enclosed grottos can reflect or amplify sound, while landscaping and distance may soften it.\n\n## Key factors\n- Desired sound level at seating and indoors\n- Drop height and flow rate\n- Pump vibration and equipment location\n- Nearby walls, windows, and property lines\n\n## Practical guidance\nDescribe the sound you want using examples such as gentle trickle, conversation-friendly flow, or strong masking noise. Ask to review the equipment location and include adjustable controls if the feature will operate at different times.\n\n## Soft positioning\nDesign support can help balance visual drama with a comfortable acoustic experience.",
+        "@type": "Answer",
+        "description": "Specify the desired sound before design. Pump selection, flow rate, drop height, landing surface, equipment vibration, walls, and distance from bedrooms or property lines all matter. Adjustable controls can let you reduce flow when quiet conversation or nighttime use is preferred."
+      }
+    }
+  ],
+  "description": "Specify the desired sound before design. Pump selection, flow rate, drop height, landing surface, equipment vibration, walls, and distance from bedrooms or prop"
+}

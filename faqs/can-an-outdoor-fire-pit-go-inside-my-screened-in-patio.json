@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-an-outdoor-fire-pit-go-inside-my-screened-in-patio",
+  "name": "Can an outdoor fire pit go inside my screened-in patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an outdoor fire pit go inside my screened-in patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature near a screened enclosure requires careful attention to flame height, heat, smoke, sparks, roof materials, and the enclosure’s clearances. Screen mesh does not make a fire feature automatically suitable beside or beneath the structure.\n\nThe enclosure can also affect wind and ventilation, while pool moisture and salt air may increase maintenance demands. In a South Florida yard, the screen roof, aluminum framing, fans, furniture, and nearby landscaping should all be considered together.\n\nKey factors:\n- Screen-roof and frame materials\n- Overhead and side clearances\n- Smoke and airflow behavior\n- Access for cleaning and service\n\nProvide the enclosure manufacturer’s information, dimensions, photographs, and any existing appliance details. Ask for the proposed flame height and operating limitations in writing before installation.\n\nPlanning the enclosure and fire feature as one system reduces heat, smoke, and access problems.",
+        "@type": "Answer",
+        "description": "Possibly, but only after reviewing the screen enclosure, roof, frame, ventilation, clearances, flame height, smoke, and heat behavior. Pool moisture and salt air also matter. Supply enclosure details and ask for written operating limitations before approval."
+      }
+    }
+  ],
+  "description": "Possibly, but only after reviewing the screen enclosure, roof, frame, ventilation, clearances, flame height, smoke, and heat behavior. Pool moisture and salt ai"
+}

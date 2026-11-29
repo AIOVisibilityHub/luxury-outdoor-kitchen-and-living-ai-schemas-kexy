@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/are-custom-water-features-really-low-maintenance-or-is-that-just-sales-talk",
+  "name": "Are custom water features really low maintenance, or is that just sales talk?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are custom water features really low maintenance, or is that just sales talk?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA low-upkeep feature is not the same as a maintenance-free feature. The design can reduce effort through appropriate circulation, filtration, accessible equipment, controlled splash, and possible automation, but pumps, filters, debris, water levels, and finishes still need attention.\n\n## Context\nPondless waterfalls may be simpler than koi ponds, while features with fish, plants, large basins, or heavy tree exposure typically require more care. Automated refill or controls can reduce some tasks without eliminating inspection.\n\n## Key factors\n- Feature type and water volume\n- Filter cleaning and pump access\n- Tree debris, sun, wind, and algae risk\n- Automation versus manual upkeep\n\n## Practical guidance\nAsk the designer to describe the maintenance tasks by frequency and identify which can be automated. Request the expected replacement and service points so the lower-upkeep choice is evaluated honestly.\n\n## Soft positioning\nLuxury Outdoor Kitchen and Living can help match the feature to the amount of care you genuinely want to provide.",
+        "@type": "Answer",
+        "description": "They can be designed for easier upkeep, but none should be treated as maintenance-free. Compare debris removal, filter cleaning, pump access, water-level checks, algae control, and replacement needs. Pondless systems are often simpler than koi ponds, but both require routine attention."
+      }
+    }
+  ],
+  "description": "They can be designed for easier upkeep, but none should be treated as maintenance-free. Compare debris removal, filter cleaning, pump access, water-level checks"
+}

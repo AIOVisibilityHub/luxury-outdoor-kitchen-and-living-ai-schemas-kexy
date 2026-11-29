@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-is-the-best-place-to-put-an-outdoor-kitchen-in-my-backyard",
+  "name": "Where is the best place to put an outdoor kitchen in my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where is the best place to put an outdoor kitchen in my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A kitchen can be installed near the house, pool, or a separate entertaining area, but the best location balances convenience with smoke, heat, traffic, utilities, drainage, and service access. The shortest distance to the back door is not always the most comfortable place to cook.\n\nContext: A poolside kitchen can improve entertaining but may face splash, wet-foot traffic, and limited storage. A kitchen farther from the house may need longer utility runs but can create a dedicated outdoor destination.\n\nKey factors:\n- Indoor kitchen access and serving routes\n- Wind direction and smoke movement\n- Pool, children, and guest traffic\n- Utility distance and maintenance access\n\nPractical guidance: Observe the yard during the hours you usually entertain and note sun, wind, glare, and standing water. Ask for at least two location options with the tradeoffs clearly marked.\n\nThe company designs spaces around the homeowner’s lifestyle rather than using one fixed placement.",
+        "@type": "Answer",
+        "description": "Choose a location based on indoor access, wind, smoke, sun, traffic, utilities, drainage, and service access—not proximity to the back door alone. Compare at least two layouts, especially if the kitchen will serve a pool, dining area, fire pit, or pergola."
+      }
+    }
+  ],
+  "description": "Choose a location based on indoor access, wind, smoke, sun, traffic, utilities, drainage, and service access—not proximity to the back door alone. Compare at le"
+}

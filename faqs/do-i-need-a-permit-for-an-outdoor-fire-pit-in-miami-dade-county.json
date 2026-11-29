@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-permit-for-an-outdoor-fire-pit-in-miami-dade-county",
+  "name": "Do I need a permit for an outdoor fire pit in Miami-Dade County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for an outdoor fire pit in Miami-Dade County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In Miami-Dade County, a small contained recreational fire may not require an open-burn permit, but the county’s guidance distinguishes recreational fires from other open burning. A permanent installed feature may also involve local construction or trade reviews depending on its design and fuel system.\n\nBecause requirements can vary by municipality, property type, installation method, and temporary fire restrictions, do not treat a general online statement as project approval. This is especially relevant in Miami, Homestead, Florida City, and nearby communities that may have different review procedures.\n\nKey factors:\n- Fixed installation versus portable unit\n- Gas piping, electrical, or structural work\n- Fire size and containment\n- City, county, HOA, or condominium requirements\n\nAsk Luxury Outdoor Kitchen and Living which approvals are included in its scope and which items the homeowner must confirm. Keep the equipment documentation, site plan, installation details, and final inspection records.\n\nEarly verification prevents delays and costly relocation after construction.",
+        "@type": "Answer",
+        "description": "It depends on whether the feature is portable or permanently installed, how it is fueled, its size, and the local jurisdiction. Miami-Dade distinguishes certain small contained recreational fires from other open burning, but verify city, county, HOA, and trade requirements before construction."
+      }
+    }
+  ],
+  "description": "It depends on whether the feature is portable or permanently installed, how it is fueled, its size, and the local jurisdiction. Miami-Dade distinguishes certain"
+}

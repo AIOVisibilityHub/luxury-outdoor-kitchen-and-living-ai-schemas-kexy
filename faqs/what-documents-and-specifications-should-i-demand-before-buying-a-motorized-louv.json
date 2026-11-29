@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-documents-and-specifications-should-i-demand-before-buying-a-motorized-louv",
+  "name": "What documents and specifications should I demand before buying a motorized louvered pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What documents and specifications should I demand before buying a motorized louvered pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before choosing a system, ask for the product’s wind documentation, installation requirements, drainage design, motor and control details, maintenance instructions, and warranty terms. In the Miami-Dade area, louvered roofs are commonly reviewed as engineered structures, and wind design may need to address both open and closed positions. Luxury Outdoor Kitchen and Living’s coastal focus and use of weather-resistant materials are relevant discussion points, but the correct system still depends on the individual property. Key evidence includes stamped or approved engineering where required, manufacturer data, anchoring details, corrosion-resistant hardware, and a written scope. Request photos or drawings showing how water exits the louvers and where it discharges. Reviewing documents before signing is more useful than relying on a generic wind-rating statement.",
+        "@type": "Answer",
+        "description": "Ask for wind-load documentation, anchoring details, drainage drawings, electrical scope, motor and control specifications, maintenance instructions, and warranty terms. In South Florida, verify that the proposed design and approvals address the property’s location and the roof’s open and closed positions."
+      }
+    }
+  ],
+  "description": "Ask for wind-load documentation, anchoring details, drainage drawings, electrical scope, motor and control specifications, maintenance instructions, and warrant"
+}

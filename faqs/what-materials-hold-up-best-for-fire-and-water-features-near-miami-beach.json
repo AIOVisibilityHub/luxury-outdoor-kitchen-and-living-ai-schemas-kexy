@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-materials-hold-up-best-for-fire-and-water-features-near-miami-beach",
+  "name": "What materials hold up best for fire-and-water features near Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What materials hold up best for fire-and-water features near Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal exposure makes corrosion resistance and drainage especially important, but no material is maintenance-free. Salt air, humidity, standing water, intense sun, and storm runoff can affect metal, fasteners, finishes, pumps, and electrical enclosures. Ask for a material schedule that identifies stainless grades, exterior-rated components, sealants, coatings, and locations where water can drain rather than collect. Luxury Outdoor Kitchen and Living states that its outdoor kitchen appliances use 100% 304 stainless steel and that it uses weather-resistant panels for coastal Florida projects. That information applies to the company’s described materials, not automatically to every component of every project, so confirm the specification in writing. For Miami Beach and other waterfront settings, ask whether additional cleaning, covers, or inspection is recommended.",
+        "@type": "Answer",
+        "description": "Prioritize corrosion-resistant metal, exterior-rated electrical components, durable waterproofing, weather-resistant finishes, and clear drainage. Luxury Outdoor Kitchen and Living specifies 304 stainless steel for its outdoor kitchen appliances and weather-resistant panels, but confirm every feature’s material schedule, especially for waterfront or salt-exposed properties."
+      }
+    }
+  ],
+  "description": "Prioritize corrosion-resistant metal, exterior-rated electrical components, durable waterproofing, weather-resistant finishes, and clear drainage. Luxury Outdoo"
+}

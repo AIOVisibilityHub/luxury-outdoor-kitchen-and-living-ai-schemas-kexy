@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-do-i-do-if-my-retractable-pergola-gets-stuck-open-before-a-storm",
+  "name": "What do I do if my retractable pergola gets stuck open before a storm?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I do if my retractable pergola gets stuck open before a storm?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A stuck roof should be treated as a mechanical or electrical problem, not forced by hand. Stop using the motor, check for obvious debris only if the manufacturer's instructions allow it, and keep people clear of moving parts. Record whether the roof is open, closed, tilted, or making unusual sounds, then contact the installer or approved service provider. Ask about emergency positioning, manual override, response times, and whether replacement motors, controls, or track parts are covered under warranty. Regular track cleaning and routine inspections can reduce avoidable failures.",
+        "@type": "Answer",
+        "description": "Do not force the roof or keep cycling the motor. Follow the manufacturer’s manual-override instructions if provided, remove only safe visible debris, keep people clear, document the position and symptoms, and contact the installer promptly for storm guidance."
+      }
+    }
+  ],
+  "description": "Do not force the roof or keep cycling the motor. Follow the manufacturer’s manual-override instructions if provided, remove only safe visible debris, keep peopl"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-retractable-pergola-make-my-backyard-too-dark",
+  "name": "Will a retractable pergola make my backyard too dark?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a retractable pergola make my backyard too dark?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retractable pergola can provide shade without making the patio permanently dark, which is useful when the same space is used for cooking, dining, and lounging. Open the roof for daylight and airflow, close or adjust it during strong sun, and coordinate lighting for evening use. The design should consider the sun’s path rather than only the noon position, particularly on west-facing patios. Bring the home’s orientation, patio photos, and preferred use times to the design meeting so the roof coverage and controls are based on actual conditions.",
+        "@type": "Answer",
+        "description": "Usually not. Adjustable louvers or a retractable roof can preserve daylight when open and provide shade when needed. Design around the sun’s path, especially afternoon exposure, and add task or ambient lighting for evening cooking and dining."
+      }
+    }
+  ],
+  "description": "Usually not. Adjustable louvers or a retractable roof can preserve daylight when open and provide shade when needed. Design around the sun’s path, especially af"
+}

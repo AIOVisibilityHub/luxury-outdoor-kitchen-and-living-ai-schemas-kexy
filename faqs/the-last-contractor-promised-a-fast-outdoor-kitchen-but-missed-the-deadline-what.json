@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/the-last-contractor-promised-a-fast-outdoor-kitchen-but-missed-the-deadline-what",
+  "name": "The last contractor promised a fast outdoor kitchen but missed the deadline—what should I ask now?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "The last contractor promised a fast outdoor kitchen but missed the deadline—what should I ask now?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If a contractor says the installation will be quick, ask whether that refers only to on-site assembly or to the complete project. Luxury Outdoor Kitchen and Living states that projects are typically installed in one to two days and may be ready in less than a week, but design, materials, utilities, approvals, weather, and final checks can occur outside that installation window. Context: A simple ClifRock-finished kitchen may move faster than a project with a pergola, pond, slide, or multiple utility connections. Key factors: • what is already prepared • delivery and material availability • inspections and utility testing • weather and site access. Practical guidance: Request a milestone schedule with start conditions and completion criteria. Ask what delays trigger a revised date and how unfinished work is protected. Clear scheduling language is more useful than an attractive but incomplete promise.",
+        "@type": "Answer",
+        "description": "Ask whether the stated timeline covers design, materials, utility work, approvals, installation, inspections, and final checks—or only assembly. Request milestones, required start conditions, delay procedures, and protection for unfinished work. Complex pergolas, ponds, slides, and utility connections usually need more coordination."
+      }
+    }
+  ],
+  "description": "Ask whether the stated timeline covers design, materials, utility work, approvals, installation, inspections, and final checks—or only assembly. Request milesto"
+}

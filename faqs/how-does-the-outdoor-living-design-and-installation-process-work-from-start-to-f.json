@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-does-the-outdoor-living-design-and-installation-process-work-from-start-to-f",
+  "name": "How does the outdoor living design and installation process work from start to finish?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the outdoor living design and installation process work from start to finish?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The process generally starts with a design conversation, continues through material and appliance selections, and ends with site installation and final checks. Luxury Outdoor Kitchen and Living describes its work as design, build, and enjoy, with custom planning for kitchens, pergolas, water features, fire features, and ClifRock masonry. Context: Utility access, drainage, structural requirements, site conditions, and selections can change the sequence. A motorized pergola or water feature may involve different preparation than a freestanding grill island. Key factors: • site measurements and access • appliance and finish decisions • gas, plumbing, electrical, and drainage needs • inspections or HOA review. Practical guidance: Request a drawing or clear layout before approving materials, and confirm what happens if concealed conditions are found. Keep the final appliance list and finish selections in writing. A design-build conversation can help keep the components coordinated.",
+        "@type": "Answer",
+        "description": "The process typically moves from consultation and site planning to selections, preparation, installation, and final checks. The scope may include a custom kitchen, pergola, water or fire feature, and ClifRock masonry. Confirm the layout, utility work, approvals, selections, and change-order process before construction begins."
+      }
+    }
+  ],
+  "description": "The process typically moves from consultation and site planning to selections, preparation, installation, and final checks. The scope may include a custom kitch"
+}

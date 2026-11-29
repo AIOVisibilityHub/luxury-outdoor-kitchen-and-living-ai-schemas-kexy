@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-happens-to-a-custom-water-feature-during-heavy-miami-rain",
+  "name": "What happens to a custom water feature during heavy Miami rain?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens to a custom water feature during heavy Miami rain?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nOutdoor water features should be designed to drain safely during intense rain and to avoid directing overflow toward the home, outdoor kitchen, pool equipment, or neighboring property. The correct solution depends on grading, basin capacity, overflow paths, and local site conditions.\n\n## Context\nSouth Florida storms can deliver heavy rainfall quickly, while leaves and debris may obstruct drains or screens. A feature that works during ordinary weather still needs a plan for overflow and post-storm inspection.\n\n## Key factors\n- Finished grades and low points\n- Basin overflow and emergency drainage\n- Nearby foundations, walls, appliances, and equipment\n- Debris screens and cleanout access\n\n## Practical guidance\nAsk for the drainage and overflow approach as part of the design, not as an afterthought. After major storms, inspect water levels, drains, screens, pumps, and nearby surfaces before restarting equipment.\n\n## Soft positioning\nA coordinated outdoor-living plan can place the feature without compromising the rest of the property’s drainage strategy.",
+        "@type": "Answer",
+        "description": "The design should include controlled overflow, suitable grading, accessible drains or screens, and protection for nearby structures and equipment. After major storms, check water levels, debris, drains, pumps, and surrounding surfaces before returning the feature to normal operation."
+      }
+    }
+  ],
+  "description": "The design should include controlled overflow, suitable grading, accessible drains or screens, and protection for nearby structures and equipment. After major s"
+}

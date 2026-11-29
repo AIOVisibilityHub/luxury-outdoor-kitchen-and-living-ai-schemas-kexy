@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-do-i-need-to-know-before-putting-koi-in-a-custom-pond",
+  "name": "What do I need to know before putting koi in a custom pond?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to know before putting koi in a custom pond?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nA fish pond needs more than a decorative basin: it requires suitable circulation, filtration, water-quality planning, fish capacity, shade considerations, and an accessible maintenance routine. The design should also account for predators, debris, evaporation, and the household’s ability to care for fish.\n\n## Context\nKoi ponds generally demand more ongoing attention than simple circulating waterfalls because fish health depends on stable water conditions. Heat and sunlight in South Florida can affect water temperature, algae, and evaporation.\n\n## Key factors\n- Pond volume and fish population\n- Biological and mechanical filtration\n- Shade, aeration, and water movement\n- Cleaning access and backup plans during travel\n\n## Practical guidance\nDecide whether the pond is intended for a few fish or a more substantial collection, and disclose nearby trees and full-sun exposure. Ask for the filtration routine, feeding expectations, water-testing plan, and what happens during power interruptions.\n\n## Soft positioning\nThe company can include a koi pond within a broader backyard plan rather than treating it as an isolated ornament.",
+        "@type": "Answer",
+        "description": "Plan for adequate pond volume, circulation, filtration, shade, aeration, water testing, debris control, and a realistic fish-care routine. Tell the designer about full sun, trees, travel, pets, and the fish quantity you expect so the pond is sized around actual use."
+      }
+    }
+  ],
+  "description": "Plan for adequate pond volume, circulation, filtration, shade, aeration, water testing, debris control, and a realistic fish-care routine. Tell the designer abo"
+}

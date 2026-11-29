@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-custom-fire-and-water-feature-cost-in-miami-and-what-makes-the-p",
+  "name": "How much does a custom fire-and-water feature cost in Miami, and what makes the price go up?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a custom fire-and-water feature cost in Miami, and what makes the price go up?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A realistic budget cannot be set from a product photo alone because the project may include masonry, gas work, plumbing, electrical, drainage, controls, demolition, and finish materials. Request a written scope that separates the feature itself from site preparation and utility work. Context: A simple standalone burner can be far less complex than a custom fire-and-water wall integrated with a pool, ClifRock structure, or outdoor kitchen. Coastal materials, limited access, and concealed equipment can also change the scope. Key factors: • Feature size and finish • Gas or propane infrastructure • Pump, basin, and waterproofing needs • Access, demolition, and controls. Practical guidance: Provide the property address, photos, measurements, utility information, and a target budget during the design conversation. Ask what is included in installation, testing, cleanup, controls, covers, and future service. Luxury Outdoor Kitchen and Living offers custom design-build work and special financing, so the conversation can address the full project rather than a burner-only price. Compare complete scopes, not just the lowest initial number.",
+        "@type": "Answer",
+        "description": "Price depends on the burner, size, masonry, gas work, plumbing, pump, waterproofing, controls, demolition, and access. Get a written scope that identifies included site work, utility connections, finishes, testing, cleanup, and covers before comparing proposals."
+      }
+    }
+  ],
+  "description": "Price depends on the burner, size, masonry, gas work, plumbing, pump, waterproofing, controls, demolition, and access. Get a written scope that identifies inclu"
+}

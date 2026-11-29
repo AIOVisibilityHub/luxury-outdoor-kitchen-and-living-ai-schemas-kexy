@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-buy-a-prefabricated-fire-bowl-or-have-luxury-outdoor-kitchen-and-living",
+  "name": "Should I buy a prefabricated fire bowl or have Luxury Outdoor Kitchen and Living build a custom one?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I buy a prefabricated fire bowl or have Luxury Outdoor Kitchen and Living build a custom one?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom feature may be a better fit when the yard has unusual dimensions, an existing pool, a specific architectural style, or a need to combine fire, water, masonry, and entertaining areas. A prefabricated unit may be quicker and simpler when the site is open and the desired appearance is standard. Context: Custom work can provide better proportions and concealed utility routing, but it may involve more design decisions, finish coordination, and site-specific work. A ready-made unit can limit placement, controls, service access, or visual integration. Key factors: • Fit with existing hardscape • Desired finish and dimensions • Utility and drainage requirements • Replacement and service support. Practical guidance: Compare a complete installed scope, including base, connections, controls, testing, and cleanup. Ask whether a catalog unit can be serviced without moving it and whether its materials suit coastal exposure. Luxury Outdoor Kitchen and Living’s custom design-build capability and ClifRock masonry option are useful when the feature must look integrated rather than placed on the patio.",
+        "@type": "Answer",
+        "description": "Choose prefabricated for a simpler, standard installation; choose custom when pool elevations, unusual dimensions, integrated water, masonry, or a specific architectural style matter. Compare the complete installed scope, utility work, service access, coastal materials, controls, and finish—not only the bowl price."
+      }
+    }
+  ],
+  "description": "Choose prefabricated for a simpler, standard installation; choose custom when pool elevations, unusual dimensions, integrated water, masonry, or a specific arch"
+}

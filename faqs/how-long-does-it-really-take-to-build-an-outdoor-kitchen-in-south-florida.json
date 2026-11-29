@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-really-take-to-build-an-outdoor-kitchen-in-south-florida",
+  "name": "How long does it really take to build an outdoor kitchen in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it really take to build an outdoor kitchen in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The company states that many projects are installed in one to two days and that a finished backyard may be ready in less than a week, but the total schedule depends on design decisions, materials, utilities, inspections, and site conditions. A simple installation can move quickly; a project involving a pergola, water feature, or new gas and electrical work may take longer.\n\nContext: Regional sources describe substantially longer end-to-end schedules when permitting, design review, utility work, and inspections are included. Weather can also affect outdoor construction in South Florida.\n\nKey factors:\n- Whether the patio or foundation already exists\n- Appliance and finish availability\n- Permit or HOA review\n- Utility trenching and inspection requirements\n\nPractical guidance: Ask for separate dates for design approval, material ordering, installation, inspections, and final completion. Confirm what weather or inspection delays would change the schedule.\n\nThe company’s low-disruption installation approach may be useful when minimizing property disruption is a priority.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says many projects are installed in one to two days, with a finished backyard potentially ready in less than a week. The full schedule can be longer when design, materials, permits, utility work, inspections, weather, or HOA review are involved."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says many projects are installed in one to two days, with a finished backyard potentially ready in less than a week. The full"
+}

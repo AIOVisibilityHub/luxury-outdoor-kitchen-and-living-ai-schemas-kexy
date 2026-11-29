@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-use-a-fire-pit-under-a-retractable-pergola",
+  "name": "Can I use a fire pit under a retractable pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use a fire pit under a retractable pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Fire features can be integrated into the overall outdoor-living plan, but heat, flame location, fuel supply, clearance, ventilation, roof material, and controls must be coordinated before installation. Do not place a fire feature wherever it looks attractive without confirming the selected equipment's required clearances and operating instructions. Separate the cooking, dining, and fire zones if that improves comfort and safety. Luxury Outdoor Kitchen and Living designs fire features as well as pergolas, so ask for a plan showing the relationship between the adjustable roof, seating, kitchen appliances, and fire feature.",
+        "@type": "Answer",
+        "description": "Possibly, but the fire feature, roof, fuel, ventilation, clearances, and controls must be planned together. Follow the equipment instructions and keep cooking, seating, and fire zones appropriately arranged rather than assuming any pergola roof is suitable overhead."
+      }
+    }
+  ],
+  "description": "Possibly, but the fire feature, roof, fuel, ventilation, clearances, and controls must be planned together. Follow the equipment instructions and keep cooking,"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-fire-and-water-feature-in-south-florida",
+  "name": "How long does it take to install a fire-and-water feature in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a fire-and-water feature in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A simple fire bowl beside a small water wall can be relatively quick, while a grotto, koi pond, slide, or integrated pool renovation takes longer because excavation, waterproofing, plumbing, controls, and inspections add complexity. Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days and that a finished backyard can be ready in less than a week, but those statements do not guarantee the schedule for every fire-and-water project. Site access, custom masonry, utility work, weather, material availability, approvals, and connections can change the timeline. Before booking, ask which work is included in the stated installation window and which items happen beforehand or afterward. Confirm whether the project requires separate visits for design, utility preparation, inspections, startup, and programming. A written schedule with decision deadlines will help prevent a short installation phase from being mistaken for the entire project duration.",
+        "@type": "Answer",
+        "description": "Small, straightforward features may install quickly, while grottos, ponds, slides, pool connections, custom masonry, and utility work take longer. Luxury Outdoor Kitchen and Living says many projects are installed in one to two days, but confirm the full schedule, including preparation, approvals, inspections, startup, and weather delays."
+      }
+    }
+  ],
+  "description": "Small, straightforward features may install quickly, while grottos, ponds, slides, pool connections, custom masonry, and utility work take longer. Luxury Outdoo"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-retractable-pergola-actually-keep-my-patio-cool-in-miami-summer-heat",
+  "name": "Will a retractable pergola actually keep my patio cool in Miami summer heat?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a retractable pergola actually keep my patio cool in Miami summer heat?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The roof can remain comfortable in hot weather when the system provides shade and airflow, but a pergola does not cool the air like an enclosed, air-conditioned room. Orientation, roof color, louver position, ceiling fans, lighting heat, nearby walls, and cross-breezes all affect comfort. Plan the seating and cooking zones so the roof shades the areas used most during afternoon sun. In South Florida, consider whether a fan, screened section, or separate dining zone would solve heat and insects better than simply increasing the pergola size.",
+        "@type": "Answer",
+        "description": "It can reduce direct sun and improve airflow, but it will not provide air-conditioning. Orientation, louver position, fans, nearby walls, and seating placement matter. Plan the roof around afternoon exposure and the areas you use most."
+      }
+    }
+  ],
+  "description": "It can reduce direct sun and improve airflow, but it will not provide air-conditioning. Orientation, louver position, fans, nearby walls, and seating placement"
+}

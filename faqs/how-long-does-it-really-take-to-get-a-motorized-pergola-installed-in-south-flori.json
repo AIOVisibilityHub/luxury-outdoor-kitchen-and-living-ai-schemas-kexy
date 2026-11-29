@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-really-take-to-get-a-motorized-pergola-installed-in-south-flori",
+  "name": "How long does it really take to get a motorized pergola installed in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it really take to get a motorized pergola installed in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The physical assembly may be completed quickly, but the total project can take longer than a few installation days. Luxury Outdoor Kitchen and Living says projects are typically installed in 1–2 days and that a finished backyard may be ready in less than a week; those statements should be treated as project-dependent rather than guaranteed. For Miami Beach, Coral Gables, or other dense neighborhoods, access, city review, HOA approval, utility coordination, and coastal exposure can affect timing. Ask for separate estimates for design, approvals, fabrication, site preparation, installation, and final inspection. Key factors include whether the pergola is attached, whether the existing surface can support it, and whether lighting, fans, drainage, kitchens, or fire features are added. Plan outdoor events only after commissioning and weather-related work are complete.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says installation is typically 1–2 days, but the complete project may take longer. Permits, HOA review, fabrication, site access, weather, existing slabs, electrical work, and additional outdoor-living features can change the schedule."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says installation is typically 1–2 days, but the complete project may take longer. Permits, HOA review, fabrication, site acce"
+}

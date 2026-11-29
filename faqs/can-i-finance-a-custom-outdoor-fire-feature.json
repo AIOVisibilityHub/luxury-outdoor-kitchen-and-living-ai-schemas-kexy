@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-finance-a-custom-outdoor-fire-feature",
+  "name": "Can I finance a custom outdoor fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I finance a custom outdoor fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Finance the project only after you understand the complete scope, total repayment, term, fees, and what happens if the project changes. Luxury Outdoor Kitchen and Living states that special financing is available, but the specific terms should be confirmed directly for your project.\n\nA fire feature may be part of a larger outdoor-living package that includes a kitchen, pergola, water feature, masonry, lighting, or seating. Comparing a monthly payment without comparing the full scope can hide differences between proposals.\n\nKey factors:\n- Cash price versus financed total\n- Interest, fees, term, and payment schedule\n- Optional features included in the scope\n- Change orders and deposit requirements\n\nRequest a written proposal and financing disclosure, then compare the total obligation with your intended budget. Ask whether fuel work, controls, testing, cleanup, and service access are included or separate.\n\nA financing decision should be based on the complete project cost, not only the advertised payment.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says special financing is available, but terms vary by project and approval. Before agreeing, compare the cash price, financed total, interest, fees, term, payment, included features, and treatment of changes or additional work."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says special financing is available, but terms vary by project and approval. Before agreeing, compare the cash price, financed"
+}

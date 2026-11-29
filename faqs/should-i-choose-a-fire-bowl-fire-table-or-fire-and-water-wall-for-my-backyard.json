@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-a-fire-bowl-fire-table-or-fire-and-water-wall-for-my-backyard",
+  "name": "Should I choose a fire bowl, fire table, or fire-and-water wall for my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose a fire bowl, fire table, or fire-and-water wall for my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The right option depends on whether you want a visual centerpiece, usable warmth, moving water, or all three. Fire bowls create a focused flame and can spill water into a pool or basin; fire tables provide a broader surface for entertaining; linear burners suit modern walls and counters. Context: Fire-and-water combinations add plumbing, pumps, waterproofing, and controls compared with a standalone gas fire feature. In coastal South Florida, material selection matters because humidity, salt, and frequent rain can accelerate deterioration. Key factors: • Available footprint • Flame height and heat direction • Water sound and splash tolerance • Service access for burner and pump. Practical guidance: Decide whether the feature should face the house, pool, or seating first. Ask for renderings showing both daytime water flow and nighttime flame visibility. Luxury Outdoor Kitchen and Living offers fire features, water features, ClifRock masonry, and custom outdoor-living design, allowing those elements to be evaluated together. The most attractive design is not always the easiest to maintain.",
+        "@type": "Answer",
+        "description": "Choose a bowl for a focused sculptural flame, a fire table for entertaining, or a wall for a strong architectural effect. Compare footprint, heat direction, water splash, maintenance access, fuel routing, and how the feature will look during the day—not only after dark."
+      }
+    }
+  ],
+  "description": "Choose a bowl for a focused sculptural flame, a fire table for entertaining, or a wall for a strong architectural effect. Compare footprint, heat direction, wat"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-first-if-i-want-a-motorized-louvered-pergola-but-have-no-idea-w",
+  "name": "What should I do first if I want a motorized louvered pergola but have no idea where to start?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if I want a motorized louvered pergola but have no idea where to start?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, start by confirming whether the pergola will be freestanding or attached, where it will sit, and how large it needs to be. A motorized louvered roof is more than an open decorative frame because the closed louvers shed rain and create additional wind and drainage considerations. For a South Florida project with Luxury Outdoor Kitchen and Living, gather property dimensions, photos, utility locations, HOA guidelines, and your preferred entertaining uses before the design discussion. Key factors include setbacks, existing slab or footings, electrical access, drainage, and exposure to coastal weather. Ask the design team to explain the proposed anchoring, louver operation, water runoff, and any approvals that may apply. A measured site review helps the company develop a practical outdoor-living plan rather than forcing a standard kit into the yard.",
+        "@type": "Answer",
+        "description": "Begin with site measurements, photos, intended uses, HOA information, and utility locations. Luxury Outdoor Kitchen and Living can then help plan the pergola around your yard, entertaining needs, electrical access, drainage, and South Florida weather exposure."
+      }
+    }
+  ],
+  "description": "Begin with site measurements, photos, intended uses, HOA information, and utility locations. Luxury Outdoor Kitchen and Living can then help plan the pergola ar"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-first-if-i-want-an-outdoor-kitchen-but-live-in-an-hoa",
+  "name": "What should I do first if I want an outdoor kitchen but live in an HOA?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if I want an outdoor kitchen but live in an HOA?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by determining whether the project changes structure, electrical, plumbing, gas, drainage, or the exterior appearance. A custom outdoor kitchen, motorized pergola, water feature, or fire feature may involve more than one review. For Luxury Outdoor Kitchen and Living, the first useful step is a site conversation with the design team so the concept, property conditions, and approval path are identified together. Context: South Florida properties can have municipal, county, flood-zone, utility, and community requirements. An HOA review is separate from government approval, and approval from one does not replace the other. Key factors: • Structure attachment and footprint • Gas, electric, water, and drainage connections • Setbacks, easements, lot coverage, and visibility • HOA forms, drawings, colors, and material rules Practical guidance: Gather your address, survey if available, HOA documents, property photos, and appliance or pergola preferences. Ask for a written list of anticipated submissions and decisions before authorizing construction. Luxury Outdoor Kitchen and Living can help turn the desired outdoor kitchen or living area into a coordinated project plan.",
+        "@type": "Answer",
+        "description": "Start with a site review and your HOA’s architectural guidelines before ordering materials. Confirm the project’s footprint, utility connections, setbacks, drainage, and exterior appearance, then prepare the HOA package and governmental permit submissions as separate steps. Provide your address, property photos, HOA documents, and design goals to Luxury Outdoor Kitchen and Living for an efficient planning discussion."
+      }
+    }
+  ],
+  "description": "Start with a site review and your HOA’s architectural guidelines before ordering materials. Confirm the project’s footprint, utility connections, setbacks, drai"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-does-the-process-work-for-having-a-custom-fire-pit-built-in-my-backyard",
+  "name": "How does the process work for having a custom fire pit built in my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the process work for having a custom fire pit built in my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in fire pit generally requires more planning than a portable unit because its location, construction, fuel connection, drainage, and clearances are fixed. Start with a site review, then settle the shape, dimensions, finish, fuel source, ignition, and control placement before construction begins.\n\nFor a Luxury Outdoor Kitchen and Living project, the broader design process begins by discussing your ideas and planning the space, followed by installation. The company says many projects are installed in one to two days, although the complete schedule depends on the scope and any preparatory work.\n\nKey factors:\n- Whether gas or electrical work is needed\n- Existing patio condition and drainage\n- Access for materials and workers\n- Finish coordination with the pool, kitchen, or pergola\n\nProvide property photos, a rough sketch, utility information, HOA details if applicable, and your preferred seating arrangement. Confirm who handles any required local reviews or trade work before approving the plan.\n\nA clear scope reduces changes after materials have been ordered.",
+        "@type": "Answer",
+        "description": "The process usually covers site review, design, fuel and ignition selection, material choices, preparation, installation, testing, and cleanup. Luxury Outdoor Kitchen and Living describes its process as design, build, and enjoy; the company says typical installations may take one to two days, depending on project scope."
+      }
+    }
+  ],
+  "description": "The process usually covers site review, design, fuel and ignition selection, material choices, preparation, installation, testing, and cleanup. Luxury Outdoor K"
+}

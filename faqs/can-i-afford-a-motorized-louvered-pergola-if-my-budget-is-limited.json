@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-afford-a-motorized-louvered-pergola-if-my-budget-is-limited",
+  "name": "Can I afford a motorized louvered pergola if my budget is limited?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I afford a motorized louvered pergola if my budget is limited?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A tight budget does not necessarily rule out a pergola, but it requires prioritizing the roof, structure, controls, and site preparation before decorative extras. Ask Luxury Outdoor Kitchen and Living for a base design plus clearly priced options such as lighting, fans, screens, upgraded controls, masonry, water features, or an outdoor kitchen. Key tradeoffs include smaller coverage versus fewer features, simpler controls versus automation, and completing the structure now versus preparing utilities for a later phase. Confirm that the base proposal still includes required anchoring, drainage, electrical safety, approvals, and weather-appropriate materials. Available special financing may help with cash flow, but review the terms and total repayment before deciding. A phased plan should not compromise structural work that is difficult to add later.",
+        "@type": "Answer",
+        "description": "Possibly, by prioritizing the structure, louvers, anchoring, drainage, and essential controls before optional lighting, screens, masonry, kitchens, or water features. Ask for a base scope and phased options, and review any financing terms carefully before committing."
+      }
+    }
+  ],
+  "description": "Possibly, by prioritizing the structure, louvers, anchoring, drainage, and essential controls before optional lighting, screens, masonry, kitchens, or water fea"
+}

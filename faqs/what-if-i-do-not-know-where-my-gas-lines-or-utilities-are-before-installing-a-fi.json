@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-i-do-not-know-where-my-gas-lines-or-utilities-are-before-installing-a-fi",
+  "name": "What if I do not know where my gas lines or utilities are before installing a fire pit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if I do not know where my gas lines or utilities are before installing a fire pit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A property without clear gas documentation can still be evaluated, but do not guess where lines run or assume an existing supply is adequate. Start with utility information, visible meter and regulator locations, photographs, prior installation records, and a site review before selecting the fuel system.\n\nOlder additions and remodeled South Florida homes may have undocumented outdoor work, buried lines, or limited capacity. A professional can identify what needs verification before the fire feature is designed, but concealed conditions may still affect the final scope.\n\nKey factors:\n- Existing gas meter and service capacity\n- Known underground utilities\n- Previous outdoor-kitchen or pool work\n- Access for safe inspection and testing\n\nTell the design team what is known and unknown rather than signing off on assumptions. Ask whether utility locating, trade coordination, testing, and restoration are included in the proposal.\n\nHonest documentation at the beginning helps avoid surprises behind finished masonry.",
+        "@type": "Answer",
+        "description": "Do not guess. Gather meter information, prior plans, photographs, and records for outdoor kitchens, pools, or additions, then have the proposed route and capacity evaluated. Unknown utilities may affect the feature’s fuel choice, placement, cost, and schedule."
+      }
+    }
+  ],
+  "description": "Do not guess. Gather meter information, prior plans, photographs, and records for outdoor kitchens, pools, or additions, then have the proposed route and capaci"
+}

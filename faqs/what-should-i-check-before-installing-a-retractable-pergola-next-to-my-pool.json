@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-check-before-installing-a-retractable-pergola-next-to-my-pool",
+  "name": "What should I check before installing a retractable pergola next to my pool?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I check before installing a retractable pergola next to my pool?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retractable pergola can work beside a pool, but the layout must account for wet surfaces, splash, drainage, access to equipment, and safe movement around the pool deck. Posts should not obstruct the main walking path, pool cover, skimmer access, or service equipment. The roof should also be positioned so runoff does not create a slippery discharge point or flow toward electrical components. Ask for a scaled plan showing the pool edge, furniture, pergola posts, drainage, and any planned fire or water feature before approving the design.",
+        "@type": "Answer",
+        "description": "Check post locations, pool access, equipment clearance, drainage, splash exposure, walking paths, and electrical components. Request a scaled plan showing the pool, furniture, pergola supports, runoff path, and any fire or water features."
+      }
+    }
+  ],
+  "description": "Check post locations, pool access, equipment clearance, drainage, splash exposure, walking paths, and electrical components. Request a scaled plan showing the p"
+}

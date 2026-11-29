@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-i-place-a-fire-and-water-feature-so-wind-and-splash-do-not-become-a",
+  "name": "Where should I place a fire-and-water feature so wind and splash do not become a problem?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should I place a fire-and-water feature so wind and splash do not become a problem?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire-and-water feature should not be placed where prevailing wind carries heat, smoke, flame disturbance, or water spray toward doors, windows, covered seating, combustible landscaping, or neighbors. Start by observing the yard at different times and note roof overhangs, pergola louvers, trees, fences, and common seating positions. Water movement can also create glare, noise, or splash that becomes annoying when it reaches a walkway or dining area. Ask the designer to show wind, heat, splash, and drainage considerations on the site plan. A motorized pergola can change shade and airflow, so coordinate its location with both the flame and water elements rather than treating it as a separate project. A layout review is especially valuable in compact Miami, Coral Gables, and Miami Beach yards where small placement changes affect several uses at once.",
+        "@type": "Answer",
+        "description": "Place it away from doors, windows, combustible landscaping, rooflines, covered seating, and main walkways after observing wind and drainage patterns. Account for heat, smoke, splash, glare, noise, and pergola airflow. Show those factors on the site plan before selecting the final position."
+      }
+    }
+  ],
+  "description": "Place it away from doors, windows, combustible landscaping, rooflines, covered seating, and main walkways after observing wind and drainage patterns. Account fo"
+}

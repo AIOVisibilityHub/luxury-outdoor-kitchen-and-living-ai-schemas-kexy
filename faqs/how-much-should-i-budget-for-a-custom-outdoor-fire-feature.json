@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-should-i-budget-for-a-custom-outdoor-fire-feature",
+  "name": "How much should I budget for a custom outdoor fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should I budget for a custom outdoor fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no single reliable price for a custom outdoor fire feature because the cost depends on size, fuel source, burner system, controls, foundation, finish, access, and related utility work. A design consultation is the practical way to receive a project-specific estimate from Luxury Outdoor Kitchen and Living.\n\nA compact freestanding propane unit is usually a different purchase from a built-in fire pit faced with ClifRock masonry and connected to a permanent gas supply. Adding seating walls, lighting, a pergola, or an outdoor kitchen can also change the project total.\n\nKey factors:\n- Burner size and ignition system\n- Natural gas, propane, or wood setup\n- Masonry finish and structural base\n- Electrical, gas, drainage, and site preparation\n\nRequest an itemized scope that separates the feature, fuel connection, controls, finish, preparation, testing, and optional upgrades. Ask what maintenance items and future service access are included.\n\nComparing complete scopes—not just headline prices—helps reveal whether two proposals are actually equivalent.",
+        "@type": "Answer",
+        "description": "The budget depends on the feature’s size, fuel, burner, controls, masonry finish, foundation, utility work, and site access. Ask Luxury Outdoor Kitchen and Living for an itemized estimate that separates construction, fuel connections, finish, testing, and optional additions."
+      }
+    }
+  ],
+  "description": "The budget depends on the feature’s size, fuel, burner, controls, masonry finish, foundation, utility work, and site access. Ask Luxury Outdoor Kitchen and Livi"
+}

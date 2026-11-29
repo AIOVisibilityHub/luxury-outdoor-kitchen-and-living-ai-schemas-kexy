@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-if-my-backyard-is-too-windy-for-an-outdoor-fire-feature",
+  "name": "What if my backyard is too windy for an outdoor fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if my backyard is too windy for an outdoor fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Wind is a major design factor because it can disturb the flame, carry heat toward seating or structures, spread embers from wood fires, and make ignition unreliable. The solution is not simply to surround the burner with a solid barrier; airflow, ventilation, clearances, and service access must remain appropriate.\n\nSouth Florida properties can have very different exposure depending on seawalls, homes, screens, palms, pool decks, and nearby buildings. A site in Miami Beach or on an open waterfront may need a different approach from a protected Coral Gables courtyard.\n\nKey factors:\n- Typical wind direction and gust exposure\n- Feature orientation and seating position\n- Wind guards or partial screening\n- Flame type and fuel source\n\nObserve the proposed area at different times of day and note when smoke, leaves, or pool spray move across it. Share those observations and photographs with the designer before the burner size and location are selected.\n\nDesigning around actual wind patterns reduces nuisance and improves usability.",
+        "@type": "Answer",
+        "description": "A windy yard may still support a fire feature, but the design must account for gusts, flame stability, heat direction, ventilation, and seating. Observe wind patterns, disclose waterfront or open-lot exposure, and ask about orientation and suitable wind protection before selecting the burner."
+      }
+    }
+  ],
+  "description": "A windy yard may still support a fire feature, but the design must account for gusts, flame stability, heat direction, ventilation, and seating. Observe wind pa"
+}

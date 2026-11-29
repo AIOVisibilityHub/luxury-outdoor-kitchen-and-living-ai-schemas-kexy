@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-should-i-budget-for-a-motorized-retractable-pergola-in-miami",
+  "name": "How much should I budget for a motorized retractable pergola in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should I budget for a motorized retractable pergola in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no reliable single price for a retractable pergola because size, roof system, structure, controls, engineering, foundations, electrical work, drainage, finishes, and site access all affect the proposal. A pergola integrated with an outdoor kitchen, fire feature, or water feature will usually involve more design coordination than a stand-alone shade structure. Request an itemized scope showing the roof, posts, anchoring, controls, electrical connection, drainage, permit-related work, finishes, and warranty. Luxury Outdoor Kitchen and Living offers design-build planning and special financing, so ask which portions are included and which are optional.",
+        "@type": "Answer",
+        "description": "Pricing depends on dimensions, roof type, anchoring, engineering, electrical work, drainage, finishes, and site access. Request an itemized proposal and separate optional upgrades, especially if the pergola will be integrated with an outdoor kitchen, fire feature, or water feature."
+      }
+    }
+  ],
+  "description": "Pricing depends on dimensions, roof type, anchoring, engineering, electrical work, drainage, finishes, and site access. Request an itemized proposal and separat"
+}

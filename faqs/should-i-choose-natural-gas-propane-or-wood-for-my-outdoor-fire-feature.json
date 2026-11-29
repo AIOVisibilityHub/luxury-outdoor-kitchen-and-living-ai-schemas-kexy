@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-natural-gas-propane-or-wood-for-my-outdoor-fire-feature",
+  "name": "Should I choose natural gas, propane, or wood for my outdoor fire feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose natural gas, propane, or wood for my outdoor fire feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best fuel depends on how you use the feature, not simply on the lowest installation price. Natural gas is convenient for a permanent location, propane can offer flexibility where a gas line is unavailable, and wood provides a traditional fire but requires storage, ash removal, and smoke management.\n\nFor a South Florida patio, gas is often considered when homeowners want quick startup and less cleanup, while the surrounding design still needs to address wind and rain. A built-in choice is harder to change later, so confirm fuel availability before approving the structure.\n\nKey factors:\n- Existing natural-gas access\n- Propane-tank storage and refilling\n- Smoke and ash tolerance\n- Frequency of use and desired flame control\n\nAsk how the selected fuel affects placement, controls, maintenance, and future service. If the property is in a coastal or tightly developed neighborhood, discuss wind, neighbors, screens, and nearby combustible materials.\n\nA fuel comparison based on your actual habits is more useful than choosing by appearance alone.",
+        "@type": "Answer",
+        "description": "Choose natural gas for convenient permanent use when a suitable supply is available, propane for flexibility, or wood for a traditional smoky fire. Compare installation needs, fuel storage, cleanup, wind exposure, and how often you expect to use the feature before deciding."
+      }
+    }
+  ],
+  "description": "Choose natural gas for convenient permanent use when a suitable supply is available, propane for flexibility, or wood for a traditional smoky fire. Compare inst"
+}

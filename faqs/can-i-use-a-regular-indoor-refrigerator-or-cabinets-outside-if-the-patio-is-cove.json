@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-use-a-regular-indoor-refrigerator-or-cabinets-outside-if-the-patio-is-cove",
+  "name": "Can I use a regular indoor refrigerator or cabinets outside if the patio is covered?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use a regular indoor refrigerator or cabinets outside if the patio is covered?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor kitchen should not be treated as a collection of indoor appliances placed outside. Use products rated for outdoor conditions, protect electrical connections, plan drainage, and select cabinetry and finishes for heat, humidity, rain, and salt exposure. Luxury Outdoor Kitchen and Living specifies 304 stainless steel for its outdoor-kitchen appliances and describes weatherproof materials for South Florida settings. Ask for the rating and care requirements of every appliance, including refrigerators, ice makers, lighting, outlets, and controls, rather than assuming a covered location makes indoor equipment suitable.",
+        "@type": "Answer",
+        "description": "Usually, outdoor equipment is the safer choice because a covered patio can still experience humidity, heat, wind-driven rain, and salt exposure. Confirm outdoor ratings, ventilation, drainage, electrical requirements, and maintenance instructions for every appliance and cabinet component."
+      }
+    }
+  ],
+  "description": "Usually, outdoor equipment is the safer choice because a covered patio can still experience humidity, heat, wind-driven rain, and salt exposure. Confirm outdoor"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-natural-gas-or-propane-for-a-built-in-grill-in-florida",
+  "name": "Should I choose natural gas or propane for a built-in grill in Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose natural gas or propane for a built-in grill in Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A propane grill can be appropriate when natural gas is unavailable, but fuel storage, tank access, refill routines, and appliance conversion requirements must be addressed. Natural gas can be convenient where a suitable line exists, but extending or sizing that line may add utility work. Context: Luxury Outdoor Kitchen and Living can plan the cooking area around the available fuel system rather than forcing one option into every yard. Key factors: - Existing natural-gas capacity - Propane tank location and access - Appliance certification and conversion rules - Total demand from other gas features Practical guidance: Decide fuel before finalizing the island and provide the appliance model for verification. Do not assume a natural-gas grill can be converted to propane, or vice versa, without an approved kit and qualified installation. Include fuel delivery, shutoff access, and storm-related access in the layout.",
+        "@type": "Answer",
+        "description": "Choose based on existing utility capacity, tank access, total appliance demand, refill convenience, and the grill's approved fuel configuration. Decide before finalizing the island, and never assume a grill can be converted between fuels without manufacturer-approved parts and qualified installation."
+      }
+    }
+  ],
+  "description": "Choose based on existing utility capacity, tank access, total appliance demand, refill convenience, and the grill's approved fuel configuration. Decide before f"
+}

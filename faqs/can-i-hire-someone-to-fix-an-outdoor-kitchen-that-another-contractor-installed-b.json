@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-hire-someone-to-fix-an-outdoor-kitchen-that-another-contractor-installed-b",
+  "name": "Can I hire someone to fix an outdoor kitchen that another contractor installed badly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I hire someone to fix an outdoor kitchen that another contractor installed badly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A prior contractor's poor result does not automatically prevent a new project, but the underlying problem must be identified before new work begins. Document cracks, corrosion, drainage issues, uneven surfaces, failed appliances, incomplete utility work, and warranty information. Context: Covering an unresolved defect can transfer the problem into the new kitchen and make responsibility harder to determine. Luxury Outdoor Kitchen and Living's design phase is an opportunity to define what remains, what is removed, and what must be corrected. Key factors: - Structural or surface damage - Unfinished gas, plumbing, or electrical work - Water movement and settlement - Existing warranties and usable components Practical guidance: Gather invoices, plans, photographs, inspection records, and appliance manuals. Ask for a written condition assessment and a clear division between correction work and new construction. If a gas or electrical defect is suspected, stop using the affected equipment until it is checked by a qualified professional.",
+        "@type": "Answer",
+        "description": "Possibly, but the existing problems should be documented and assessed before new finishes cover them. Gather photos, plans, invoices, warranties, and appliance manuals. Ask for a written scope separating demolition, corrections, utility repairs, and new construction, especially if gas or electrical work is involved."
+      }
+    }
+  ],
+  "description": "Possibly, but the existing problems should be documented and assessed before new finishes cover them. Gather photos, plans, invoices, warranties, and appliance"
+}

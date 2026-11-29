@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-use-my-own-grill-or-appliances-with-custom-outdoor-cabinets-and-countertop",
+  "name": "Can I use my own grill or appliances with custom outdoor cabinets and countertops?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use my own grill or appliances with custom outdoor cabinets and countertops?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the appliance, cabinet, and countertop layout should be planned together. A grill, sink, refrigerator, side burner, or ice maker needs the correct opening, clearances, ventilation, utility connection, and access for future service.\n\nContext: Replacing an appliance later may be difficult if the opening, electrical supply, gas connection, or countertop cutout was built around a different model. Coastal exposure also makes outdoor-rated construction important.\n\nKey factors:\n- Exact model dimensions and manufacturer clearances\n- Gas, electrical, water, drainage, and ventilation needs\n- Door swings and service access\n- Countertop cutouts and removable panels\n\nPractical guidance: Provide appliance model numbers before fabrication, not just brand names. Keep manuals, warranties, and shut-off locations in a project file after installation.\n\nLuxury Outdoor Kitchen and Living describes custom built-in cooking and prep areas using 304 stainless steel appliances, subject to the specific products selected.",
+        "@type": "Answer",
+        "description": "Often, yes, if the appliances fit the planned openings and meet outdoor-use requirements. Provide exact model numbers before fabrication so the design team can confirm clearances, ventilation, utility connections, service access, and countertop cutouts. Brand names alone are not enough for accurate sizing."
+      }
+    }
+  ],
+  "description": "Often, yes, if the appliances fit the planned openings and meet outdoor-use requirements. Provide exact model numbers before fabrication so the design team can"
+}

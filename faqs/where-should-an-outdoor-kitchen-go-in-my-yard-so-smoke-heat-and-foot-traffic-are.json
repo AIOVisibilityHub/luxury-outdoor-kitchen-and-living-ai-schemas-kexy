@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-an-outdoor-kitchen-go-in-my-yard-so-smoke-heat-and-foot-traffic-are",
+  "name": "Where should an outdoor kitchen go in my yard so smoke, heat, and foot traffic are not a problem?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should an outdoor kitchen go in my yard so smoke, heat, and foot traffic are not a problem?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The kitchen should be positioned where cooking, serving, seating, shade, and indoor access work together without blocking doors or creating a traffic bottleneck. Consider prevailing breezes, smoke direction, afternoon heat, stormwater, views, privacy, utility routes, and the distance to the indoor kitchen. In Coral Gables, Miami, or other dense neighborhoods, property constraints and nearby structures may make exact measurements especially important. Mark doors, windows, trees, fences, equipment, and utility points on a simple site sketch before the design meeting.",
+        "@type": "Answer",
+        "description": "Place it near practical indoor access while protecting doors, windows, seating, and circulation from smoke and heat. Review wind direction, sun, drainage, views, privacy, utilities, trees, fences, and property constraints before selecting the final location."
+      }
+    }
+  ],
+  "description": "Place it near practical indoor access while protecting doors, windows, seating, and circulation from smoke and heat. Review wind direction, sun, drainage, views"
+}

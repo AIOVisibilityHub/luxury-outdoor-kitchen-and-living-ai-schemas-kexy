@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-motorized-pergola-handle-hurricanes-in-miami-dade",
+  "name": "Can a motorized pergola handle hurricanes in Miami-Dade?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a motorized pergola handle hurricanes in Miami-Dade?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Treat hurricane performance as a product-and-installation question, not just a material question. Ask for the system’s wind documentation, approval status where applicable, design assumptions, anchoring details, and instructions for open or closed louvers during a storm. A pergola that performs well in one configuration may experience different forces in another, so the roof position matters. The property’s exposure, foundation, existing slab, connections, and nearby structures can also affect the design. Before signing, request written answers about storm operation and post-storm inspection. Luxury Outdoor Kitchen and Living can evaluate the pergola as part of the site plan, but the selected system must be matched to the property.",
+        "@type": "Answer",
+        "description": "Do not assume that any pergola is hurricane-rated. Verify the exact product’s approvals, engineering, anchoring, wind assumptions, and storm operating instructions, because exposure and open-versus-closed roof positions can change performance."
+      }
+    }
+  ],
+  "description": "Do not assume that any pergola is hurricane-rated. Verify the exact product’s approvals, engineering, anchoring, wind assumptions, and storm operating instructi"
+}

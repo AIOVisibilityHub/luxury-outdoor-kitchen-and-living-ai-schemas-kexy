@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-ask-before-hiring-a-motorized-pergola-installer",
+  "name": "What should I ask before hiring a motorized pergola installer?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask before hiring a motorized pergola installer?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Compare installers by asking for a site-specific scope, product documentation, structural and anchoring approach, electrical plan, drainage details, warranty terms, maintenance expectations, and examples of comparable work. Check whether the proposal identifies exclusions such as slab repairs, permits, engineering, landscaping, painting, or utility changes. A low price may omit work needed for a complete and durable installation. Ask who remains responsible after handover if the motor, controls, roof, or drainage develops a problem. Luxury Outdoor Kitchen and Living is led by Hector Plasencia and offers design-build services, so ask how the pergola will coordinate with any kitchen or outdoor-living elements.",
+        "@type": "Answer",
+        "description": "Ask for a complete scope covering product approvals, engineering, anchoring, electrical work, drainage, permits, exclusions, warranty, maintenance, and post-installation service. Compare documented installation plans and support—not only the quoted price or roof appearance."
+      }
+    }
+  ],
+  "description": "Ask for a complete scope covering product approvals, engineering, anchoring, electrical work, drainage, permits, exclusions, warranty, maintenance, and post-ins"
+}

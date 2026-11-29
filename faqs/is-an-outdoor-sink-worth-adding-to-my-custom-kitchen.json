@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-an-outdoor-sink-worth-adding-to-my-custom-kitchen",
+  "name": "Is an outdoor sink worth adding to my custom kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is an outdoor sink worth adding to my custom kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A sink can improve food preparation and cleanup, but it adds plumbing, drainage, winterization or shutoff considerations, and another area where seals and caulk must be maintained. The decision depends on how often you cook outside, the distance to the home, and available water and drainage routes.\n\nContext: A sink may be valuable in a large entertaining area, but it can consume cabinet space and countertop area in a compact yard. Poor drainage or an inaccessible shutoff can create service problems.\n\nKey factors:\n- Distance to water and approved drainage connections\n- Sink size and required cabinet space\n- Faucet, hose, filtration, and hot-water preferences\n- Ease of cleaning and access to plumbing components\n\nPractical guidance: Decide early whether the sink is essential because the countertop cutout and cabinet layout must be coordinated before fabrication. Ask for access panels and a clear shutoff location.\n\nLuxury Outdoor Kitchen and Living can incorporate prep and entertaining functions into a custom layout rather than relying on a fixed package.",
+        "@type": "Answer",
+        "description": "An outdoor sink is worthwhile if you frequently prep, wash, or entertain outside and can provide practical water and drainage connections. It uses cabinet and counter space and adds plumbing maintenance. Decide early so the sink cutout, cabinet access, faucet, shutoffs, and drainage are included in the design."
+      }
+    }
+  ],
+  "description": "An outdoor sink is worthwhile if you frequently prep, wash, or entertain outside and can provide practical water and drainage connections. It uses cabinet and c"
+}

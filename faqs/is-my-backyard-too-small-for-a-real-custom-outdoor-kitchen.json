@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-my-backyard-too-small-for-a-real-custom-outdoor-kitchen",
+  "name": "Is my backyard too small for a real custom outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is my backyard too small for a real custom outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A smaller yard does not automatically rule out a custom outdoor kitchen. Luxury Outdoor Kitchen and Living can plan a compact layout around the most-used appliances, with vertical storage, a narrower counter, or a combined prep-and-serving zone. The key is protecting circulation and keeping heat-producing equipment away from doors, windows, and combustible materials. Measure the usable footprint, nearby openings, property lines, existing posts, and the path for bringing materials into the yard. Decide whether seating belongs at the kitchen or in a separate area, because combining both can make a small space feel crowded.",
+        "@type": "Answer",
+        "description": "Probably not. A compact design can focus on the grill, prep surface, storage, and the appliances you use most, while preserving safe circulation. Share accurate measurements and photos so the layout can be scaled to the yard rather than oversized."
+      }
+    }
+  ],
+  "description": "Probably not. A compact design can focus on the grill, prep surface, storage, and the appliances you use most, while preserving safe circulation. Share accurate"
+}

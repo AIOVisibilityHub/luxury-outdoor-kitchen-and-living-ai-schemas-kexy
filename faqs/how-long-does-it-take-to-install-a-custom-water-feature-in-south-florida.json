@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-custom-water-feature-in-south-florida",
+  "name": "How long does it take to install a custom water feature in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a custom water feature in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "## Direct answer\nLuxury Outdoor Kitchen and Living says projects are typically installed in one to two days and that a finished backyard may be ready in less than a week, but a water feature’s actual schedule depends on design complexity, approvals, site preparation, and related work.\n\n## Context\nA standalone feature with clear access may move faster than a grotto, slide, pool-connected waterfall, or feature coordinated with an outdoor kitchen or pergola. Weather and material availability can also affect the calendar.\n\n## Key factors\n- Whether excavation or structural work is needed\n- Pool, electrical, plumbing, or drainage connections\n- Finish customization and equipment availability\n- Site access and weather\n\n## Practical guidance\nAsk for milestone dates rather than only a final completion promise. Confirm when the feature can run, when surrounding surfaces can be used, and who handles adjustments after startup.\n\n## Soft positioning\nThe company’s stated low-disruption installation approach may suit homeowners with a tight outdoor-project window.",
+        "@type": "Answer",
+        "description": "The company says typical projects are installed in one to two days and a finished backyard may be ready in less than a week, but complex pool connections, excavation, approvals, weather, access, and custom finishes can extend the schedule."
+      }
+    }
+  ],
+  "description": "The company says typical projects are installed in one to two days and a finished backyard may be ready in less than a week, but complex pool connections, excav"
+}

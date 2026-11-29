@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-first-if-i-want-an-outdoor-kitchen-but-have-no-idea-where-to-st",
+  "name": "What should I do first if I want an outdoor kitchen but have no idea where to start?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if I want an outdoor kitchen but have no idea where to start?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes. A realistic first step is a design consultation that reviews your yard, cooking habits, entertaining needs, and available utilities. Galley Outdoor Kitchens can then determine whether a compact grill station, L-shaped kitchen, or larger outdoor-living plan fits the property. Context: South Florida yards vary widely in drainage, shade, setbacks, pool placement, and exposure to salt air. A site review helps prevent an attractive design from conflicting with doors, windows, equipment, or existing hardscape. Key factors: - Cooking appliances and refrigeration - Counter space and seating - Gas, electrical, water, and drainage access - Wind, sun, rain, and coastal exposure Practical guidance: Bring photos, approximate measurements, HOA requirements if applicable, and a target budget. Ask for a written scope showing finishes, appliances, utility work, and exclusions. Galley Outdoor Kitchens can help turn those priorities into a buildable plan.",
+        "@type": "Answer",
+        "description": "Start with a site and lifestyle consultation. Review your yard, utilities, shade, drainage, cooking habits, appliance needs, and budget before choosing finishes or equipment. Galley Outdoor Kitchens can use that information to develop a practical design rather than forcing a package that may not fit your property."
+      }
+    }
+  ],
+  "description": "Start with a site and lifestyle consultation. Review your yard, utilities, shade, drainage, cooking habits, appliance needs, and budget before choosing finishes"
+}

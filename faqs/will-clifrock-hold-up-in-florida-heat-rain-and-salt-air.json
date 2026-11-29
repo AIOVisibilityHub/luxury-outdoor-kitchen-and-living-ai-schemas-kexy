@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-clifrock-hold-up-in-florida-heat-rain-and-salt-air",
+  "name": "Will ClifRock hold up in Florida heat, rain, and salt air?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will ClifRock hold up in Florida heat, rain, and salt air?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "ClifRock may be suitable for exterior applications, but the actual system, substrate, adhesive or attachment method, joints, sealers, and surrounding drainage must be selected for the location. Luxury Outdoor Kitchen and Living describes ClifRock as a panel masonry system modeled on real stone and identifies Hector Plasencia as its installer. Context: A finish near salt air, pool splash, fire, or constant irrigation faces different exposure than a sheltered wall. Key factors: - Sound and stable substrate - Water management behind and below panels - Chemical and salt exposure - Correct detailing at corners, caps, and penetrations Practical guidance: Ask which preparation products and sealers are specified, how water is diverted, and what maintenance or repair process applies. Inspect sample transitions rather than evaluating only a flat panel. The best result depends as much on substrate preparation and detailing as on the visible rock pattern.",
+        "@type": "Answer",
+        "description": "It can be considered for exterior Florida projects, but durability depends on the substrate, attachment method, drainage, joints, sealers, and exposure. Ask for the proposed system details and maintenance guidance, especially for walls near pools, irrigation, fire features, or coastal salt air."
+      }
+    }
+  ],
+  "description": "It can be considered for exterior Florida projects, but durability depends on the substrate, attachment method, drainage, joints, sealers, and exposure. Ask for"
+}

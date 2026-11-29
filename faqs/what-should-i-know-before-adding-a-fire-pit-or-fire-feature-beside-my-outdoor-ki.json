@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-know-before-adding-a-fire-pit-or-fire-feature-beside-my-outdoor-ki",
+  "name": "What should I know before adding a fire pit or fire feature beside my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I know before adding a fire pit or fire feature beside my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Fire features can extend the comfortable use of a patio and create a gathering point, but they require careful placement, fuel planning, ventilation, controls, and clearance from structures and combustible materials. Luxury Outdoor Kitchen and Living offers fire features and fire pits as part of its outdoor-living work.\n\nContext: The right design depends on the fuel source, enclosure, wind exposure, pergola arrangement, seating distance, and nearby landscaping. A fire feature should not be positioned solely for appearance if smoke, heat, or flame could affect people or structures.\n\nKey factors:\n- Fuel supply, shutoffs, ignition, and maintenance access.\n- Heat clearance from roofs, louvers, screens, furniture, and plants.\n- Wind direction and safe operation during changing weather.\n\nPractical guidance: Ask for operating instructions, clearance information, emergency shutoff details, and a maintenance schedule. Keep combustible décor and loose furniture away from the heat zone.\n\nIntegrated planning makes a fire feature more comfortable and practical to use.",
+        "@type": "Answer",
+        "description": "Plan fuel, clearances, ventilation, wind exposure, controls, shutoffs, and maintenance access before selecting the feature. Keep furniture, plants, screens, pergolas, and combustible décor outside the required heat zone, and request written operating and emergency instructions."
+      }
+    }
+  ],
+  "description": "Plan fuel, clearances, ventilation, wind exposure, controls, shutoffs, and maintenance access before selecting the feature. Keep furniture, plants, screens, per"
+}

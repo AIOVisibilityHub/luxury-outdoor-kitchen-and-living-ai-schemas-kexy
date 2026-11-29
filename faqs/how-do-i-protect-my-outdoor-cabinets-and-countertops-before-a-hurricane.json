@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-protect-my-outdoor-cabinets-and-countertops-before-a-hurricane",
+  "name": "How do I protect my outdoor cabinets and countertops before a hurricane?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I protect my outdoor cabinets and countertops before a hurricane?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before a hurricane or severe storm, remove loose furniture, cushions, décor, portable equipment, and accessories from the counters and open storage. Close and latch cabinet doors, secure covers, and follow the appliance and fuel manufacturer's shutdown instructions.\n\nContext: Permanent cabinetry may remain in place, but loose objects can become hazards, and debris or wind-driven rain can damage appliances and surfaces. After the storm, do not restart gas equipment until connections and the surrounding area have been checked.\n\nKey factors:\n- Whether appliances use gas, propane, or electricity\n- Cabinet latches and removable components\n- Exposed countertop edges and decorative items\n- Drainage, standing water, and debris accumulation\n\nPractical guidance: Create a storm checklist before hurricane season and identify shut-off locations. Afterward, rinse salt and debris with fresh water, inspect for movement or cracking, and arrange qualified service for damaged utility connections.\n\nThe project design should account for South Florida weather, but storm preparation remains part of ownership.",
+        "@type": "Answer",
+        "description": "Remove loose items, close and latch cabinets, secure covers, and follow manufacturer instructions for gas, propane, and electrical equipment. After the storm, clear debris, rinse salt residue, inspect for movement or cracks, and have damaged utility connections checked before restarting equipment."
+      }
+    }
+  ],
+  "description": "Remove loose items, close and latch cabinets, secure covers, and follow manufacturer instructions for gas, propane, and electrical equipment. After the storm, c"
+}

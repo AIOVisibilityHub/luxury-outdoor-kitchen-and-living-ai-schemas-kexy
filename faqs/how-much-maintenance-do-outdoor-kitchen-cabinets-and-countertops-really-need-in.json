@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-maintenance-do-outdoor-kitchen-cabinets-and-countertops-really-need-in",
+  "name": "How much maintenance do outdoor kitchen cabinets and countertops really need in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much maintenance do outdoor kitchen cabinets and countertops really need in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A covered outdoor kitchen usually needs less frequent cleaning than one exposed to direct rain and salt spray, but it still needs regular care. Rinse cabinet fronts and stainless surfaces with fresh water, use a mild cleaner, dry metal surfaces, and remove food residue promptly.\n\nContext: South Florida humidity and coastal air can leave deposits on appliances, hinges, and drawer slides even beneath a roof. Natural stone may also need periodic resealing according to the product manufacturer's instructions.\n\nKey factors:\n- Whether the property is near the ocean or bay\n- How much direct sun and rain reach the kitchen\n- The cabinet, hardware, appliance, and countertop materials\n- Whether the counter has natural stone that requires sealing\n\nPractical guidance: Establish a recurring cleaning and inspection schedule, especially before storm season. Check caulk joints, standing water, drawer operation, surface discoloration, and blocked vents.\n\nThe design team can help match materials to the maintenance level you are willing to handle.",
+        "@type": "Answer",
+        "description": "Plan on regular rinsing, mild cleaning, drying stainless surfaces, checking hardware, clearing drainage, and promptly removing food or salt residue. Covered kitchens need less exposure but are not maintenance-free. Natural stone may require periodic resealing based on the manufacturer's instructions."
+      }
+    }
+  ],
+  "description": "Plan on regular rinsing, mild cleaning, drying stainless surfaces, checking hardware, clearing drainage, and promptly removing food or salt residue. Covered kit"
+}

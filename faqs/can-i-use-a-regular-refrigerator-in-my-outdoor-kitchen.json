@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-use-a-regular-refrigerator-in-my-outdoor-kitchen",
+  "name": "Can I use a regular refrigerator in my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use a regular refrigerator in my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor refrigerator usually needs a protected electrical supply, proper ventilation, drainage considerations, and enough clearance for doors and service. It also needs to be rated for outdoor use; an indoor refrigerator is not an equivalent substitute. Context: In South Florida, heat, humidity, storms, and salt exposure can affect placement and maintenance. Luxury Outdoor Kitchen and Living can coordinate refrigeration with the counter layout, but the appliance specifications should control the opening and ventilation details. Key factors: - Outdoor rating and weather exposure - Circuit and outlet location - Door swing and landing space - Service access and storm protection Practical guidance: Select the refrigerator model before framing the cabinet. Keep the outlet and service access reachable without dismantling the island, and avoid placing the door where it blocks the main cooking path. Ask how the appliance should be protected during severe weather and when not in use.",
+        "@type": "Answer",
+        "description": "Use an appliance specifically rated for outdoor installation, not a standard indoor refrigerator. Confirm electrical requirements, ventilation, door swing, service access, weather exposure, and storm protection before framing the cabinet around the selected model."
+      }
+    }
+  ],
+  "description": "Use an appliance specifically rated for outdoor installation, not a standard indoor refrigerator. Confirm electrical requirements, ventilation, door swing, serv"
+}

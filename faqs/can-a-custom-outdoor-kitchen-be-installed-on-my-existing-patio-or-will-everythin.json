@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-custom-outdoor-kitchen-be-installed-on-my-existing-patio-or-will-everythin",
+  "name": "Can a custom outdoor kitchen be installed on my existing patio, or will everything have to be torn out?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a custom outdoor kitchen be installed on my existing patio, or will everything have to be torn out?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom kitchen can work on an existing concrete patio if the slab, drainage, elevations, access, and utility locations are suitable. The team should inspect whether the surface is level, structurally sound, large enough, and able to support the planned island and finishes. Cracks, poor drainage, settlement, or difficult access may require preparation before installation. Have the patio measured and identify nearby electrical panels, gas connections, water lines, doors, and property boundaries. Luxury Outdoor Kitchen and Living’s stated installation approach is typically low-disruption and does not require heavy equipment, but site conditions still affect the work plan.",
+        "@type": "Answer",
+        "description": "Often, yes. The existing patio must be checked for condition, level, drainage, space, utilities, and access. If the slab is suitable, the kitchen may be built around it; cracks, settlement, or poor drainage may require preparation first."
+      }
+    }
+  ],
+  "description": "Often, yes. The existing patio must be checked for condition, level, drainage, space, utilities, and access. If the slab is suitable, the kitchen may be built a"
+}

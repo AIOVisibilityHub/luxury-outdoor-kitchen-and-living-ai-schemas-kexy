@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-motorized-pergola-worth-adding-over-my-outdoor-kitchen-in-south-florida",
+  "name": "Is a motorized pergola worth adding over my outdoor kitchen in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a motorized pergola worth adding over my outdoor kitchen in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can make the kitchen more usable by managing sun and light rain, but it should be planned with the cooking area, wind exposure, drainage, and utility layout in mind. Luxury Outdoor Kitchen and Living offers motorized louvered and retractable pergolas, allowing the opening to be adjusted as conditions change. The design still needs to account for smoke, heat, storm preparation, lighting, and access to controls. Decide whether the pergola covers only the kitchen or also the seating area, because that choice affects dimensions and the overall circulation plan.",
+        "@type": "Answer",
+        "description": "It can make the space more comfortable by adjusting sun and light-rain coverage, especially when cooking and dining areas share one zone. Plan smoke movement, wind exposure, drainage, lighting, controls, and storm preparation before selecting its size and position."
+      }
+    }
+  ],
+  "description": "It can make the space more comfortable by adjusting sun and light-rain coverage, especially when cooking and dining areas share one zone. Plan smoke movement, w"
+}

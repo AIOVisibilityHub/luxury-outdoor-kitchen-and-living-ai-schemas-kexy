@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-changes-when-designing-a-built-in-grill-for-a-miami-beach-home",
+  "name": "What changes when designing a built-in grill for a Miami Beach home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What changes when designing a built-in grill for a Miami Beach home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A Miami Beach or other coastal property may require more attention to salt exposure, corrosion-resistant hardware, drainage, wind, and site access than an inland yard. Luxury Outdoor Kitchen and Living identifies 304 stainless steel and weather-conscious materials for coastal Florida projects. Context: Exact conditions vary by distance from the water, pool chemicals, prevailing wind, covering, and maintenance routine. A coastal material is not a promise that corrosion will never occur. Key factors: - Salt-air exposure and wind-driven rain - Stainless grade and hardware quality - Drainage and water retention - Access for cleaning and service Practical guidance: Tell the designer how close the home is to the water and whether the kitchen will sit beside a pool or open bay. Request finish samples and a maintenance plan suited to the exposure. For Miami Beach projects, verify local site and approval requirements before construction begins.",
+        "@type": "Answer",
+        "description": "Expect closer attention to salt air, wind-driven rain, pool exposure, drainage, corrosion-resistant hardware, maintenance access, and local project requirements. Tell the designer how close the property is to the water and whether the kitchen will be covered, beside a pool, or fully exposed."
+      }
+    }
+  ],
+  "description": "Expect closer attention to salt air, wind-driven rain, pool exposure, drainage, corrosion-resistant hardware, maintenance access, and local project requirements"
+}

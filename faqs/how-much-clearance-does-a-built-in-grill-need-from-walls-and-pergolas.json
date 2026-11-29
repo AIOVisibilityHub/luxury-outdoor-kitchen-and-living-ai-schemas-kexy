@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-clearance-does-a-built-in-grill-need-from-walls-and-pergolas",
+  "name": "How much clearance does a built-in grill need from walls and pergolas?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much clearance does a built-in grill need from walls and pergolas?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A grill island should provide safe separation from combustible materials, proper ventilation, stable support, and access to gas, electrical, and service components. Exact clearances come from the grill manufacturer and the construction design; never rely on a generic dimension from another appliance. Context: Built-in grills generate significant heat, and adding a roof, pergola, refrigerator, side burner, or fire feature changes the layout. Research results indicate that outdoor gas work and combustible-clearance requirements should be verified rather than guessed. Key factors: - Appliance-specific clearance instructions - Counter and island construction - Location of walls, fencing, roofs, and landscaping - Accessible shutoffs and inspection points Practical guidance: Give the installer the exact grill model before framing the opening. Ask for the planned clearance and ventilation approach in writing. Keep combustible items, curtains, and decorations away from the cooking zone and follow the appliance manual every time you operate it.",
+        "@type": "Answer",
+        "description": "The required clearance depends on the exact grill, surrounding materials, and overhead structure. Use the manufacturer's installation instructions rather than a generic rule, and review ventilation, heat, combustible surfaces, shutoffs, and service access before the island or pergola is built."
+      }
+    }
+  ],
+  "description": "The required clearance depends on the exact grill, surrounding materials, and overhead structure. Use the manufacturer's installation instructions rather than a"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-motorized-pergola-stops-opening-or-closing",
+  "name": "What should I do if my motorized pergola stops opening or closing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my motorized pergola stops opening or closing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The motor should not be expected to compensate for poor drainage, debris buildup, misalignment, or storm damage. If the roof sticks, moves unevenly, makes unusual sounds, leaks at a connection, or stops responding, stop repeated operation and check the manufacturer’s basic troubleshooting steps. Keep people clear of moving parts and do not bypass safety controls. Record the symptom, roof position, weather conditions, error message, and photos before requesting service. Ask in advance who handles warranty repairs and whether replacement motors or controls are readily available.",
+        "@type": "Answer",
+        "description": "Stop forcing the roof and check for debris, power loss, obstruction, or a manufacturer error message. Document the roof position and symptoms, keep people away from moving parts, and contact the installer or manufacturer rather than bypassing safety controls."
+      }
+    }
+  ],
+  "description": "Stop forcing the roof and check for debris, power loss, obstruction, or a manufacturer error message. Document the roof position and symptoms, keep people away"
+}

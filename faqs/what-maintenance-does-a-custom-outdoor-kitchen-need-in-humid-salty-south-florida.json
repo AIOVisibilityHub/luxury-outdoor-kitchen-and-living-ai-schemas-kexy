@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-maintenance-does-a-custom-outdoor-kitchen-need-in-humid-salty-south-florida",
+  "name": "What maintenance does a custom outdoor kitchen need in humid, salty South Florida weather?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What maintenance does a custom outdoor kitchen need in humid, salty South Florida weather?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor kitchens need maintenance even when they use weather-resistant materials. Clean stainless surfaces regularly with fresh water and a suitable stainless cleaner, remove food residue, keep grease systems clean, and inspect seals, hinges, burners, electrical components, and drainage. Coastal homes may need more frequent rinsing because salt deposits can remain on surfaces that rain does not reach. Ask for care instructions for each appliance and finish, and plan seasonal checks before periods of heavy storms or extended vacancy. Good maintenance protects appearance and helps reveal small issues before they become expensive repairs.",
+        "@type": "Answer",
+        "description": "Rinse salt and debris regularly, clean stainless surfaces appropriately, maintain grease systems, and inspect seals, burners, hinges, drainage, and electrical components. Coastal exposure may require more frequent care, especially on sheltered surfaces that rain does not wash clean."
+      }
+    }
+  ],
+  "description": "Rinse salt and debris regularly, clean stainless surfaces appropriately, maintain grease systems, and inspect seals, burners, hinges, drainage, and electrical c"
+}

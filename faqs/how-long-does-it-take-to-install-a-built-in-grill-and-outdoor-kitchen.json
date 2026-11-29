@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-built-in-grill-and-outdoor-kitchen",
+  "name": "How long does it take to install a built-in grill and outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a built-in grill and outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan for the project to be more involved than simply setting a grill on a patio. Luxury Outdoor Kitchen and Living says its projects are typically installed in one to two days and that a finished backyard may be ready in less than a week, but the overall schedule depends on design approval, appliance availability, utilities, site conditions, and inspections. Context: Custom work may require coordination before the installation crew arrives. Delays can occur when a chosen appliance is backordered, a gas or electrical route changes, weather interrupts work, or the existing patio needs preparation. Key factors: - Design and material selections - Appliance delivery dates - Utility and inspection requirements - Weather and site access Practical guidance: Ask for milestones rather than only a single completion date. Confirm what must be completed before installation and who coordinates utility connections and inspections. The company's design-build process is intended to keep planning and construction connected.",
+        "@type": "Answer",
+        "description": "The company says installation is typically one to two days and a finished backyard may be ready in less than a week, but design approval, appliance delivery, utilities, inspections, weather, and site conditions can extend the schedule. Ask for milestones and dependencies before work begins."
+      }
+    }
+  ],
+  "description": "The company says installation is typically one to two days and a finished backyard may be ready in less than a week, but design approval, appliance delivery, ut"
+}

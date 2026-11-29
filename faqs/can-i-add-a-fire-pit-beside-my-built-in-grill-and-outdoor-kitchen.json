@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-a-fire-pit-beside-my-built-in-grill-and-outdoor-kitchen",
+  "name": "Can I add a fire pit beside my built-in grill and outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add a fire pit beside my built-in grill and outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature can complement an outdoor kitchen, but it should be planned as a separate heat and fuel zone rather than placed wherever there is leftover space. Luxury Outdoor Kitchen and Living builds fire features and fire pits as part of broader outdoor-living designs. Context: The relationship between cooking, seating, pergolas, landscaping, and fire affects circulation, smoke, heat, fuel routing, and access. Adding several gas appliances may also change utility demand. Key factors: - Separation from combustible materials - Fuel capacity and shutoff access - Smoke and wind patterns - Seating and pedestrian circulation Practical guidance: Decide whether the fire feature is a focal point, cooking accessory, or occasional gathering area. Ask for a combined fuel and layout review before selecting appliance sizes. Keep controls and service points accessible, and follow the specific manufacturer's operating and clearance instructions.",
+        "@type": "Answer",
+        "description": "Yes, but the fire feature should be planned as a separate heat and fuel zone with appropriate clearances, shutoffs, circulation, smoke control, and service access. Review the combined gas demand and layout before selecting the grill, fire pit, pergola, or seating arrangement."
+      }
+    }
+  ],
+  "description": "Yes, but the fire feature should be planned as a separate heat and fuel zone with appropriate clearances, shutoffs, circulation, smoke control, and service acce"
+}

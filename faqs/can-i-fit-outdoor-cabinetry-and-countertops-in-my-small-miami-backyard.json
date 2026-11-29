@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-fit-outdoor-cabinetry-and-countertops-in-my-small-miami-backyard",
+  "name": "Can I fit outdoor cabinetry and countertops in my small Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fit outdoor cabinetry and countertops in my small Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, an outdoor kitchen can work in a small Miami or Coral Gables yard, but the layout must prioritize circulation and the appliances you will actually use. A compact straight run, corner arrangement, or peninsula may provide better function than trying to fit every possible feature.\n\nContext: Cabinet depth, door swing, countertop overhang, grill clearance, seating, and access to the home all affect usable space. Adding a motorized pergola or fire feature may require careful placement so the area does not feel crowded.\n\nKey factors:\n- The minimum clear walkway around the cooking area\n- Whether a refrigerator, sink, or side burner is essential\n- Door and drawer openings in the proposed footprint\n- Drainage and access for maintenance\n\nPractical guidance: Measure the patio and mark appliance locations with tape or cardboard before finalizing the design. Ask Luxury Outdoor Kitchen and Living to show a scaled plan with both open and closed cabinet positions.\n\nA design consultation can help match the layout to the yard rather than forcing a standard outdoor-kitchen shape.",
+        "@type": "Answer",
+        "description": "Usually, yes, if the design focuses on your highest-priority appliances and preserves comfortable walkways. A straight run, corner layout, or peninsula may work better than a large island. Measure the patio, doors, utilities, and access points before choosing cabinet sizes or countertop overhangs."
+      }
+    }
+  ],
+  "description": "Usually, yes, if the design focuses on your highest-priority appliances and preserves comfortable walkways. A straight run, corner layout, or peninsula may work"
+}

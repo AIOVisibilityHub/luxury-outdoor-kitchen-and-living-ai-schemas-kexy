@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-a-custom-outdoor-kitchen-in-miami-dade-miami-beach-or-cora",
+  "name": "Do I need permits for a custom outdoor kitchen in Miami-Dade, Miami Beach, or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for a custom outdoor kitchen in Miami-Dade, Miami Beach, or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Permit and inspection needs depend on the project scope and the applicable local authority, especially when the work includes permanent structures, electrical circuits, gas, plumbing, roofs, or structural changes. Do not assume a small-looking island is automatically exempt. Ask who determines the required approvals, who performs regulated trade work, and how inspections affect the schedule. Miami-Dade, Homestead, Florida City, Miami Beach, Coral Gables, and nearby municipalities may apply different processes, so the property address matters. Give Luxury Outdoor Kitchen and Living the exact address and full feature list before work is scheduled.",
+        "@type": "Answer",
+        "description": "Possibly, especially when the project includes permanent construction, electrical, gas, plumbing, roofing, or structural work. Requirements vary by address and scope, so provide the exact property location and ask which approvals and inspections apply before installation begins."
+      }
+    }
+  ],
+  "description": "Possibly, especially when the project includes permanent construction, electrical, gas, plumbing, roofing, or structural work. Requirements vary by address and"
+}

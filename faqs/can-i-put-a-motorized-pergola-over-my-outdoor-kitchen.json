@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-motorized-pergola-over-my-outdoor-kitchen",
+  "name": "Can I put a motorized pergola over my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a motorized pergola over my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the structure should be designed around the kitchen rather than placed over equipment as an afterthought. Plan clearances for grills, ventilation, refrigerator doors, prep space, seating, smoke movement, lighting, and rain drainage. Louvers or fabric should not interfere with appliance operation or create an unsuitable heat and exhaust condition. Tell the designer which appliances you want, where people will stand, and whether the roof should shade the cook, diners, or both. Luxury Outdoor Kitchen and Living builds custom kitchens with 304 stainless-steel appliances and can coordinate the pergola with the cooking and entertaining layout.",
+        "@type": "Answer",
+        "description": "Often, yes, but the design must account for grill clearances, heat, exhaust, appliance doors, lighting, seating, drainage, and roof movement. Plan the kitchen and pergola together so shade improves comfort without obstructing safe use or service access."
+      }
+    }
+  ],
+  "description": "Often, yes, but the design must account for grill clearances, heat, exhaust, appliance doors, lighting, seating, drainage, and roof movement. Plan the kitchen a"
+}

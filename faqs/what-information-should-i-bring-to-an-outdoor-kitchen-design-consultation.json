@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-should-i-bring-to-an-outdoor-kitchen-design-consultation",
+  "name": "What information should I bring to an outdoor-kitchen design consultation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I bring to an outdoor-kitchen design consultation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You do not need finalized product names before the first consultation, but the project moves more smoothly when you know your cooking habits, guest count, preferred fuel, appliance priorities, style, budget range, and target date. Bring property photos, rough measurements, utility information, HOA or community guidelines if applicable, and examples of finishes you like. Mention salt exposure, flood-prone areas, drainage concerns, existing slabs, and difficult access. This preparation helps Luxury Outdoor Kitchen and Living distinguish essential requirements from attractive but lower-priority additions.",
+        "@type": "Answer",
+        "description": "Bring yard photos, rough dimensions, utility locations, cooking habits, guest count, preferred fuel, must-have appliances, style references, budget range, timing goals, and any community guidelines. Also disclose drainage, salt exposure, access, and existing patio concerns."
+      }
+    }
+  ],
+  "description": "Bring yard photos, rough dimensions, utility locations, cooking habits, guest count, preferred fuel, must-have appliances, style references, budget range, timin"
+}

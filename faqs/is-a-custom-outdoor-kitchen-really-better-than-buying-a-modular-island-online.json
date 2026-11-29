@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-custom-outdoor-kitchen-really-better-than-buying-a-modular-island-online",
+  "name": "Is a custom outdoor kitchen really better than buying a modular island online?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a custom outdoor kitchen really better than buying a modular island online?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom design is usually preferable when the yard has unusual dimensions, existing structures, specific appliance needs, or a strong architectural style. A modular kitchen may be faster to price and easier to replace, but it can leave unused gaps, limit appliance choices, and fit poorly around columns or doors. Luxury Outdoor Kitchen and Living designs around the homeowner’s yard, taste, and lifestyle rather than relying on one fixed configuration. Measure the space and list non-negotiable features before comparing custom and modular proposals.",
+        "@type": "Answer",
+        "description": "Custom construction is often the better fit for unusual yards, specific appliances, existing patios, or integrated pergolas and water features. Modular products may simplify pricing, but compare fit, utility work, storage, finish quality, replacement options, and future expansion."
+      }
+    }
+  ],
+  "description": "Custom construction is often the better fit for unusual yards, specific appliances, existing patios, or integrated pergolas and water features. Modular products"
+}

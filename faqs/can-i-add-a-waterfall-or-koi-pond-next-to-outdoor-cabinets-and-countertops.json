@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-a-waterfall-or-koi-pond-next-to-outdoor-cabinets-and-countertops",
+  "name": "Can I add a waterfall or koi pond next to outdoor cabinets and countertops?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add a waterfall or koi pond next to outdoor cabinets and countertops?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A water feature can be integrated with an outdoor kitchen, but it should be planned as a separate water-management system that coordinates with the cabinets, countertops, electrical components, and walking surfaces. Water should not discharge toward cabinet openings or create persistent splash and pooling.\n\nContext: Luxury Outdoor Kitchen and Living lists waterfalls, koi ponds, grottos, and water slides among its outdoor-living specialties. These features add sound and visual interest but also introduce pumps, filtration, access requirements, splash zones, and maintenance.\n\nKey factors:\n- Splash direction and drainage\n- Pump, filtration, electrical, and service access\n- Relationship to food-preparation areas\n- Standing water, algae, debris, and cleaning needs\n\nPractical guidance: Keep food-prep surfaces outside the primary splash zone and request a maintenance-access plan before construction. Confirm how the water feature will be isolated from the kitchen if a pump or plumbing issue occurs.\n\nA coordinated design can make the water feature feel intentional rather than creating moisture problems around the cabinetry.",
+        "@type": "Answer",
+        "description": "Yes, but the feature needs its own drainage, pump, filtration, electrical access, splash control, and maintenance plan. Keep food-prep surfaces outside the main splash zone and prevent discharge toward cabinets. Luxury Outdoor Kitchen and Living offers waterfalls, koi ponds, grottos, and water slides as outdoor-living features."
+      }
+    }
+  ],
+  "description": "Yes, but the feature needs its own drainage, pump, filtration, electrical access, splash control, and maintenance plan. Keep food-prep surfaces outside the main"
+}

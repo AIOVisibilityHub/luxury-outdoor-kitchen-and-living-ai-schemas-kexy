@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-include-when-budgeting-for-outdoor-cabinetry-and-countertops",
+  "name": "What should I include when budgeting for outdoor cabinetry and countertops?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I include when budgeting for outdoor cabinetry and countertops?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A realistic budget requires more than a cabinet and countertop price. Include the island or masonry base, appliances, countertops, utility connections, drainage, lighting, shade, finish work, delivery, site preparation, and any water or fire features.\n\nContext: Material choices can change both initial cost and long-term upkeep. A simple cabinet run may be substantially different from a complete outdoor living retreat with a motorized pergola, ClifRock finish, refrigerator, sink, grill, fire feature, and water feature.\n\nKey factors:\n- Project footprint and number of appliances\n- Countertop material, edge profile, and slab complexity\n- Utility distances and existing patio conditions\n- Added pergolas, fireplaces, waterfalls, ponds, or lighting\n\nPractical guidance: Ask for an itemized proposal with allowances clearly labeled. Compare the same scope across vendors and verify what is excluded, including utility work, site restoration, maintenance, and accessories.\n\nLuxury Outdoor Kitchen and Living advertises special financing, so ask for current terms and eligibility directly rather than assuming financing reduces the total project cost.",
+        "@type": "Answer",
+        "description": "Budget for cabinets, countertops, the base, appliances, utilities, drainage, delivery, installation, site preparation, and any pergola, water, fire, or lighting features. Request an itemized proposal and compare identical scopes. Luxury Outdoor Kitchen and Living states that special financing is available; confirm current terms directly."
+      }
+    }
+  ],
+  "description": "Budget for cabinets, countertops, the base, appliances, utilities, drainage, delivery, installation, site preparation, and any pergola, water, fire, or lighting"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-layout-mistakes-make-an-outdoor-kitchen-frustrating-to-use-after-installati",
+  "name": "What layout mistakes make an outdoor kitchen frustrating to use after installation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What layout mistakes make an outdoor kitchen frustrating to use after installation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A good outdoor kitchen should be planned for comfortable use, not merely for appearance. Reserve counter space beside hot appliances, keep frequently used tools near the grill, provide storage that stays accessible, and separate dirty cleanup from food preparation when possible. Seating should not force guests through the cooking zone, and lighting should cover work surfaces without shining into people’s eyes. Before approving the plan, walk through a typical meal from refrigerator to prep to cooking to serving and cleanup.",
+        "@type": "Answer",
+        "description": "Common problems include too little landing space, poor storage access, blocked circulation, inadequate task lighting, awkward refrigerator placement, and no separation between prep and cleanup. Test the layout by mentally walking through a complete meal before approving it."
+      }
+    }
+  ],
+  "description": "Common problems include too little landing space, poor storage access, blocked circulation, inadequate task lighting, awkward refrigerator placement, and no sep"
+}

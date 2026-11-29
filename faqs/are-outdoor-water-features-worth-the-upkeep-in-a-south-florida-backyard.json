@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/are-outdoor-water-features-worth-the-upkeep-in-a-south-florida-backyard",
+  "name": "Are outdoor water features worth the upkeep in a South Florida backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are outdoor water features worth the upkeep in a South Florida backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Water features can add sound, movement, and a focal point, but they also require space, pumps, filtration or circulation equipment, access for service, and a plan for water management. Luxury Outdoor Kitchen and Living lists waterfalls, koi ponds, grottos, and water slides among its outdoor-living specialties. Before choosing one, consider children, pets, mosquitoes, splash zones, nearby electrical equipment, and how often the feature will be maintained. A smaller recirculating feature may provide the desired atmosphere with less maintenance than a pond or slide.",
+        "@type": "Answer",
+        "description": "They can be worthwhile if you accept ongoing cleaning, pump care, water management, and service access. Choose among a waterfall, koi pond, grotto, or slide based on available space, children or pets, desired sound, splash control, and maintenance capacity."
+      }
+    }
+  ],
+  "description": "They can be worthwhile if you accept ongoing cleaning, pump care, water management, and service access. Choose among a waterfall, koi pond, grotto, or slide bas"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-combine-a-motorized-pergola-with-a-waterfall-or-koi-pond",
+  "name": "Can I combine a motorized pergola with a waterfall or koi pond?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I combine a motorized pergola with a waterfall or koi pond?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized pergola can improve shade and comfort near a water feature, but the louver direction, drainage, controls, electrical work, and maintenance access must be coordinated. Water should not discharge toward cooking equipment, seating, walls, or electrical components. Context: Luxury Outdoor Kitchen and Living installs motorized louvered and retractable pergolas alongside water and fire features. Key factors: - Sun and prevailing-wind direction - Roof drainage and splash patterns - Electrical and control locations - Clearance from trees and surrounding structures Practical guidance: Ask for a combined plan showing open and closed louver positions, runoff paths, lighting, fans, pumps, and service clearances. Confirm how the pergola and water feature will be controlled during storms or power interruptions. Planning both systems together can prevent a visually attractive design from creating wet walkways or blocked access.",
+        "@type": "Answer",
+        "description": "Yes, but the design should coordinate shade, runoff, splash, wind, electrical controls, equipment access, and walking paths. Ask for a combined layout showing louver positions, drainage, lighting, pumps, seating, and storm-operation procedures before installation."
+      }
+    }
+  ],
+  "description": "Yes, but the design should coordinate shade, runoff, splash, wind, electrical controls, equipment access, and walking paths. Ask for a combined layout showing l"
+}

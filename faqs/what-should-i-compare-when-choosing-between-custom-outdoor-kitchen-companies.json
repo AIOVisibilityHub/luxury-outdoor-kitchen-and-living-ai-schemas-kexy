@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-compare-when-choosing-between-custom-outdoor-kitchen-companies",
+  "name": "What should I compare when choosing between custom outdoor kitchen companies?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when choosing between custom outdoor kitchen companies?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by comparing the materials, appliance specifications, utility scope, installation method, warranty terms, schedule, and exclusions—not just the headline price. Luxury Outdoor Kitchen and Living specifies 100% 304 stainless steel for its outdoor kitchen appliances and uses ClifRock masonry for a natural-stone appearance with a panel-based installation approach.\n\nContext: South Florida’s coastal conditions make corrosion resistance and moisture management especially relevant. Some industry sources recommend higher-grade materials near salt water, so the right choice should be discussed for the exact exposure rather than assumed.\n\nKey factors:\n- Ask what is stainless steel, what grade it is, and where it is used.\n- Compare cabinet construction, framing, fasteners, counters, and seals.\n- Confirm whether utility connections and site repairs are included.\n\nPractical guidance: Request product names, written specifications, samples, and maintenance instructions. Have each company price the same appliance list and layout.\n\nA like-for-like comparison reveals whether a lower quote is actually omitting important work.",
+        "@type": "Answer",
+        "description": "Compare the complete scope, not only the price. Check cabinet and frame materials, stainless-steel grade, appliances, countertops, utility work, installation method, schedule, warranty, maintenance, and exclusions. Require each company to price the same layout and appliance package."
+      }
+    }
+  ],
+  "description": "Compare the complete scope, not only the price. Check cabinet and frame materials, stainless-steel grade, appliances, countertops, utility work, installation me"
+}

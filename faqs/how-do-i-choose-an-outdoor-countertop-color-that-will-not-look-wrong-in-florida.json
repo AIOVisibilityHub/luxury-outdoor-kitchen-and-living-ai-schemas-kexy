@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-choose-an-outdoor-countertop-color-that-will-not-look-wrong-in-florida",
+  "name": "How do I choose an outdoor countertop color that will not look wrong in Florida sun?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose an outdoor countertop color that will not look wrong in Florida sun?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Countertop color and finish should be selected with direct sunlight, heat, stains, glare, and surrounding finishes in mind. Very dark surfaces may feel hotter in direct sun, while highly polished surfaces can show water spots or glare more readily.\n\nContext: A sample viewed indoors may not represent its appearance on a Miami patio. The counter also needs to coordinate with cabinet fronts, ClifRock panels, pavers, pergolas, appliances, and nearby pool or water features.\n\nKey factors:\n- Direct and reflected sunlight throughout the day\n- Heat from grills and side burners\n- Visibility of water spots, crumbs, and stains\n- Texture, edge profile, and cleaning requirements\n\nPractical guidance: View full-size samples outdoors at different times and place them beside the proposed cabinet and masonry finishes. Confirm that the selected surface is suitable for the intended exposure and appliance layout.\n\nDesign support from Luxury Outdoor Kitchen and Living can help coordinate the kitchen with the broader backyard retreat.",
+        "@type": "Answer",
+        "description": "View samples outdoors beside the proposed cabinets, masonry, pavers, and appliances. Consider direct sun, glare, heat, water spots, stains, and the visibility of crumbs. Full-size samples at different times of day are more reliable than showroom lighting or small indoor samples."
+      }
+    }
+  ],
+  "description": "View samples outdoors beside the proposed cabinets, masonry, pavers, and appliances. Consider direct sun, glare, heat, water spots, stains, and the visibility o"
+}

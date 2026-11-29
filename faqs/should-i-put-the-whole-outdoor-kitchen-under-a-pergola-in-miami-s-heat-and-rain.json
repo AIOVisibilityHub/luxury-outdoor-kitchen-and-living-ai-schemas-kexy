@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-put-the-whole-outdoor-kitchen-under-a-pergola-in-miami-s-heat-and-rain",
+  "name": "Should I put the whole outdoor kitchen under a pergola in Miami’s heat and rain?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I put the whole outdoor kitchen under a pergola in Miami’s heat and rain?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A covered or partially shaded kitchen can be more comfortable, but shade should not be planned without considering smoke, heat, rain, wind, lighting, and appliance ventilation. Luxury Outdoor Kitchen and Living offers motorized louvered and retractable pergolas that can adjust the amount of overhead coverage. The best solution may be a pergola over seating with the grill positioned to manage heat and smoke, rather than enclosing every appliance under one roof. Discuss the cooking zone, dining zone, controls, drainage, and storm procedure as one coordinated plan.",
+        "@type": "Answer",
+        "description": "Not always. A pergola can shade dining and prep areas, while grill placement must still account for smoke, heat, ventilation, rain, wind, lighting, drainage, and storm preparation. Motorized louvers can provide adjustable coverage when the design supports them."
+      }
+    }
+  ],
+  "description": "Not always. A pergola can shade dining and prep areas, while grill placement must still account for smoke, heat, ventilation, rain, wind, lighting, drainage, an"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-compare-when-getting-three-outdoor-kitchen-quotes",
+  "name": "What should I compare when getting three outdoor-kitchen quotes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when getting three outdoor-kitchen quotes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The right comparison is between complete scopes, materials, responsibilities, and after-installation support—not just the lowest price. Ask each provider to identify appliance brands and grades, cabinet construction, countertop material, utility work, masonry finish, site preparation, cleanup, warranty terms, exclusions, and payment milestones. Confirm who handles design changes, damaged deliveries, service access, and future repairs. For a fair comparison with Luxury Outdoor Kitchen and Living, give every bidder the same appliance list, measurements, photos, and requested features.",
+        "@type": "Answer",
+        "description": "Compare identical scopes: appliances, material grades, cabinets, countertops, utilities, site preparation, masonry, installation, cleanup, warranties, exclusions, and payment stages. Give every provider the same measurements, photos, appliance list, and feature requests."
+      }
+    }
+  ],
+  "description": "Compare identical scopes: appliances, material grades, cabinets, countertops, utilities, site preparation, masonry, installation, cleanup, warranties, exclusion"
+}

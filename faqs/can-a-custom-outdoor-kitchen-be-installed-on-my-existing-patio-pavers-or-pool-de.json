@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-custom-outdoor-kitchen-be-installed-on-my-existing-patio-pavers-or-pool-de",
+  "name": "Can a custom outdoor kitchen be installed on my existing patio, pavers, or pool deck?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a custom outdoor kitchen be installed on my existing patio, pavers, or pool deck?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Existing patios can often support a custom kitchen, but the slab, pavers, drainage, access, utility routes, and finished elevations must be checked first. A new island may require anchoring, surface adjustments, or repairs where utilities are installed.\n\nContext: Older patios may hide settlement, poor drainage, cracks, or undersized electrical service. In pool areas and narrow side yards, delivery and maintenance access can be as important as the visible footprint.\n\nKey factors:\n- Levelness, load support, cracks, settlement, and water movement.\n- Finished counter height relative to doors, windows, and pool decks.\n- Ability to reach the site without damaging landscaping or screening.\n\nPractical guidance: Provide photos of the patio, pool equipment, electrical panel, gas meter, water lines, and access route. Ask what preparation is included and who repairs disturbed paving or landscaping.\n\nEarly site verification reduces surprises after materials have been ordered.",
+        "@type": "Answer",
+        "description": "Often, but the existing surface must be checked for level, support, cracks, drainage, elevations, utilities, and access. Share site photos and utility locations early, and confirm whether anchoring, paver removal, surface repair, landscaping protection, and restoration are included."
+      }
+    }
+  ],
+  "description": "Often, but the existing surface must be checked for level, support, cracks, drainage, elevations, utilities, and access. Share site photos and utility locations"
+}

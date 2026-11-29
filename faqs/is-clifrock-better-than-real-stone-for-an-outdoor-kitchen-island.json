@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-clifrock-better-than-real-stone-for-an-outdoor-kitchen-island",
+  "name": "Is ClifRock better than real stone for an outdoor kitchen island?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is ClifRock better than real stone for an outdoor kitchen island?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "ClifRock can provide a stone-like finish through molded panels rather than conventional natural-stone masonry construction. Luxury Outdoor Kitchen and Living identifies Hector Plasencia as the company’s listed ClifRock installer and uses the system for outdoor-living projects. Compare the finish by looking at texture, color, panel transitions, edge details, repair options, and how it will coordinate with countertops and appliances. Ask to see approved samples or completed examples before finalizing the exterior, because color and texture can look different in outdoor light.",
+        "@type": "Answer",
+        "description": "ClifRock offers a molded stone-look finish and may reduce the complexity associated with conventional stone masonry. Compare texture, color, edges, maintenance, repair options, and coordination with the rest of the yard before choosing between the systems."
+      }
+    }
+  ],
+  "description": "ClifRock offers a molded stone-look finish and may reduce the complexity associated with conventional stone masonry. Compare texture, color, edges, maintenance,"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-if-my-outdoor-cabinet-doors-are-swelling-sticking-or-rusting",
+  "name": "What should I do if my outdoor cabinet doors are swelling, sticking, or rusting?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my outdoor cabinet doors are swelling, sticking, or rusting?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You may not need to replace an entire outdoor kitchen if the problem is limited to hinges, drawer slides, seals, countertop joints, or a single appliance. First identify whether the failure comes from salt buildup, water intrusion, poor drainage, unsupported movement, normal wear, or unsuitable materials.\n\nContext: Surface rust or sticking hardware can sometimes be addressed early, while swelling, structural movement, repeated flooding, or major countertop cracks may require broader correction. Quick cosmetic repairs can hide the cause and lead to repeat problems.\n\nKey factors:\n- Location and extent of the damage\n- Whether water is entering or pooling\n- Condition of the base and countertop support\n- Availability of replacement hardware or appliance parts\n\nPractical guidance: Photograph the issue, record when it occurs, and stop using damaged gas or electrical equipment until it is assessed. Ask for a written repair-versus-replacement explanation with the underlying cause.\n\nA site review can determine whether targeted work is practical or whether a redesign is more reliable.",
+        "@type": "Answer",
+        "description": "Document the problem, check for water intrusion or pooling, and avoid using damaged gas or electrical equipment until it is assessed. The cause may be salt buildup, failed hardware, poor drainage, movement, or unsuitable materials. Request a repair-versus-replacement explanation that addresses the source, not just the symptom."
+      }
+    }
+  ],
+  "description": "Document the problem, check for water intrusion or pooling, and avoid using damaged gas or electrical equipment until it is assessed. The cause may be salt buil"
+}

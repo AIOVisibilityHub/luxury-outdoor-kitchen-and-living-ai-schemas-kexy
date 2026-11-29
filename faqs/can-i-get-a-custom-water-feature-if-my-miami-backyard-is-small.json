@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-get-a-custom-water-feature-if-my-miami-backyard-is-small",
+  "name": "Can I get a custom water feature if my Miami backyard is small?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I get a custom water feature if my Miami backyard is small?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Limited space does not rule out a water feature, but it makes proportion, sound, access, and equipment placement more important. A compact waterfall, wall feature, or carefully sized pond may work better than a large open basin or slide. Context: Luxury Outdoor Kitchen and Living can design around an existing yard and also coordinate water features with pergolas, fire elements, and outdoor kitchens. Key factors: - Available footprint and property boundaries - Noise near bedrooms or neighbors - Equipment and service access - Drainage and overflow control Practical guidance: Ask for a scaled layout showing the feature, seating, walking paths, equipment, and maintenance clearances. Consider vertical design only after confirming structural support and water containment. A smaller, well-proportioned feature can deliver the desired atmosphere without consuming the space needed for cooking or entertaining.",
+        "@type": "Answer",
+        "description": "Yes, but the design must prioritize proportion, equipment access, sound, drainage, and clear walking paths. A compact waterfall or wall feature may fit better than a large pond or slide. Request a scaled layout showing the water feature alongside seating, cooking, and maintenance areas."
+      }
+    }
+  ],
+  "description": "Yes, but the design must prioritize proportion, equipment access, sound, drainage, and clear walking paths. A compact waterfall or wall feature may fit better t"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-utilities-do-i-need-for-a-built-in-outdoor-kitchen-with-a-grill-refrigerato",
+  "name": "What utilities do I need for a built-in outdoor kitchen with a grill, refrigerator, and sink?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What utilities do I need for a built-in outdoor kitchen with a grill, refrigerator, and sink?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A backyard kitchen usually needs suitable power, gas or another cooking source, water if a sink is included, drainage where applicable, and safe access to each service point. Whether new connections or approvals are needed depends on the equipment, existing infrastructure, location, and local requirements.\n\nContext: Plumbing distance, gas routing, electrical capacity, and surface conditions can materially affect price and timing. A design that looks simple may become more complex if utilities must cross a patio or travel a long distance from the home.\n\nKey factors:\n- Existing panel capacity and outdoor-rated electrical components.\n- Gas type, shutoff location, ventilation, and appliance requirements.\n- Sink drainage, water supply, and protection from freezing is less relevant than proper rainwater management in South Florida.\n\nPractical guidance: Provide utility locations and recent remodel information before design approval. Ask who coordinates utility work, inspections, and restoration of disturbed pavers, stucco, or landscaping.\n\nEarly utility planning prevents late layout changes.",
+        "@type": "Answer",
+        "description": "You may need power, gas or another cooking source, water, drainage, and service access. Existing panel capacity, gas routing, plumbing distance, and patio conditions affect the design. Confirm utility coordination, approvals, inspections, and surface restoration before work begins."
+      }
+    }
+  ],
+  "description": "You may need power, gas or another cooking source, water, drainage, and service access. Existing panel capacity, gas routing, plumbing distance, and patio condi"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-built-in-grill-be-installed-on-my-existing-patio-slab",
+  "name": "Can a built-in grill be installed on my existing patio slab?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a built-in grill be installed on my existing patio slab?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the old patio may need evaluation before the island is built. The team should check level, drainage, settlement, access, surface condition, and how the proposed structure will be supported. Context: A cracked or uneven slab can create problems for counters, masonry-look panels, doors, and appliance alignment. Water that collects beneath or beside the kitchen can also accelerate deterioration and make cleaning difficult. Key factors: - Slab condition and load support - Drainage and runoff paths - Finished floor height - Access for utilities and future repairs Practical guidance: Photograph cracks, low spots, drains, and utility penetrations before the consultation. Ask whether preparation, demolition, leveling, or drainage work is included in the scope. Do not conceal a known slab or drainage problem under a finished island.",
+        "@type": "Answer",
+        "description": "Often, but the slab must be checked for level, settlement, drainage, support, finished height, and utility access. Share photos of cracks, low spots, drains, and penetrations. Ask whether slab preparation, leveling, demolition, and drainage corrections are included before approving the design."
+      }
+    }
+  ],
+  "description": "Often, but the slab must be checked for level, settlement, drainage, support, finished height, and utility access. Share photos of cracks, low spots, drains, an"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-motorized-louvered-pergola-cost-in-south-florida-and-what-makes",
+  "name": "How much does a motorized louvered pergola cost in South Florida, and what makes it expensive?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a motorized louvered pergola cost in South Florida, and what makes it expensive?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Expect the price to depend heavily on size, roof type, materials, controls, foundation work, electrical service, drainage, lighting, screens, and site access. A simple freestanding shade structure can cost less than a large attached system integrated with an outdoor kitchen, but exact pricing requires measurements and a defined scope. Request a written proposal that separates the pergola, electrical work, concrete or footing changes, drainage, permits, accessories, and warranty coverage. Compare total installed cost rather than the roof price alone. Luxury Outdoor Kitchen and Living offers design-build planning and special financing, so ask which project elements are included and which are optional.",
+        "@type": "Answer",
+        "description": "Cost varies with dimensions, aluminum or other materials, controls, electrical work, anchoring, drainage, screens, lighting, and site conditions. Get an itemized proposal so you can compare the complete installed scope instead of comparing roof-system prices alone."
+      }
+    }
+  ],
+  "description": "Cost varies with dimensions, aluminum or other materials, controls, electrical work, anchoring, drainage, screens, lighting, and site conditions. Get an itemize"
+}

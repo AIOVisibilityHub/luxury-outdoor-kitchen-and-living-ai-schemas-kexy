@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-an-outdoor-kitchen-go-in-a-miami-backyard-with-a-pool-or-screened-p",
+  "name": "Where should an outdoor kitchen go in a Miami backyard with a pool or screened patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should an outdoor kitchen go in a Miami backyard with a pool or screened patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best layout keeps the grill close enough to the home for convenient food movement while placing smoke, heat, noise, and traffic away from doors, windows, seating, and pool paths. The correct position depends on wind, sun, utilities, property configuration, and how the patio is used.\n\nContext: Miami-area homes can have compact lots, screened patios, pools, seawalls, or strict neighborhood design expectations. A visually attractive location may still be inconvenient if it blocks circulation or exposes the kitchen to persistent salt spray.\n\nKey factors:\n- Wind direction and smoke movement.\n- Distance to the indoor kitchen, dining area, pool, and trash storage.\n- Access for delivery, installation, maintenance, and replacement appliances.\n\nPractical guidance: Mark daily routes and entertaining zones on a site sketch before selecting the island location. Ask for at least two layout concepts if the yard has competing constraints.\n\nGood placement improves everyday use more than extra decorative features do.",
+        "@type": "Answer",
+        "description": "Place it where food can move easily from the home while smoke, heat, and traffic stay away from doors, seating, and pool paths. Consider wind, sun, salt exposure, utilities, delivery access, maintenance access, and the patio’s drainage before finalizing the location."
+      }
+    }
+  ],
+  "description": "Place it where food can move easily from the home while smoke, heat, and traffic stay away from doors, seating, and pool paths. Consider wind, sun, salt exposur"
+}

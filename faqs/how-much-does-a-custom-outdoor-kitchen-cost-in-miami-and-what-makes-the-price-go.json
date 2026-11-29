@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-custom-outdoor-kitchen-cost-in-miami-and-what-makes-the-price-go",
+  "name": "How much does a custom outdoor kitchen cost in Miami, and what makes the price go up?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a custom outdoor kitchen cost in Miami, and what makes the price go up?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom outdoor kitchen usually costs more when it includes multiple appliances, new utilities, premium finishes, a pergola, or difficult site work. Rather than relying on a generic price, request a scope-based proposal that separates construction, appliances, finishes, utility work, and optional features.\n\nContext: South Florida project pricing varies substantially with size, materials, access, utility distances, permitting needs, and the condition of the existing patio. Published regional estimates span widely, so a precise figure requires site-specific planning.\n\nKey factors:\n- Kitchen shape and linear length\n- 304 stainless-steel appliances and refrigeration\n- Counters, ClifRock masonry, and cabinetry\n- Electrical, plumbing, gas, drainage, and shade structures\n\nPractical guidance: Set a maximum budget before selecting appliances and ask which elements can be added later without rebuilding the island. Compare proposals by included scope, not by the headline total.\n\nLuxury Outdoor Kitchen and Living offers special financing, which may be worth discussing alongside phased design options.",
+        "@type": "Answer",
+        "description": "The cost depends on size, appliances, finishes, utilities, access, and added features such as pergolas or fire elements. South Florida estimates vary widely, so ask for an itemized proposal. Luxury Outdoor Kitchen and Living can also discuss special financing and phased options."
+      }
+    }
+  ],
+  "description": "The cost depends on size, appliances, finishes, utilities, access, and added features such as pergolas or fire elements. South Florida estimates vary widely, so"
+}

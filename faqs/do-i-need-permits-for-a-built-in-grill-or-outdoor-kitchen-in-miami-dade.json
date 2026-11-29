@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-for-a-built-in-grill-or-outdoor-kitchen-in-miami-dade",
+  "name": "Do I need permits for a built-in grill or outdoor kitchen in Miami-Dade?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits for a built-in grill or outdoor kitchen in Miami-Dade?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Possibly, especially if the project adds permanent gas, electrical, plumbing, structural masonry, a roofed enclosure, or other fixed construction. Requirements vary by municipality and project scope, so the contractor should verify them before work begins. Context: Miami, Homestead, Florida City, Miami Beach, and Coral Gables may apply different review processes or site-specific conditions. A custom island, sink, pergola, fire feature, or new utility connection should not be treated as a simple appliance delivery. Key factors: - Permanent versus movable construction - New gas, water, drainage, or electrical work - Pergola, roof, or enclosure details - Property setbacks and site conditions Practical guidance: Ask for a written explanation of which approvals are needed, who obtains them, and what inspections are expected. Do not begin utility work based only on a verbal assumption that no permit applies. Luxury Outdoor Kitchen and Living can define the project scope, while required technical approvals should be confirmed with the appropriate local authority and qualified trades.",
+        "@type": "Answer",
+        "description": "You may need approvals when the project includes permanent gas, plumbing, electrical work, structural masonry, a pergola, roofed enclosure, or a fire feature. Requirements can differ by municipality and scope. Ask who verifies approvals and inspections before construction or utility work starts."
+      }
+    }
+  ],
+  "description": "You may need approvals when the project includes permanent gas, plumbing, electrical work, structural masonry, a pergola, roofed enclosure, or a fire feature. R"
+}

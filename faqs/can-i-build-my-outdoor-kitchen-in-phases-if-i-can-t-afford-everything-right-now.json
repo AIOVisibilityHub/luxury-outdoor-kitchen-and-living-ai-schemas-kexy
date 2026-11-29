@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-build-my-outdoor-kitchen-in-phases-if-i-can-t-afford-everything-right-now",
+  "name": "Can I build my outdoor kitchen in phases if I can't afford everything right now?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build my outdoor kitchen in phases if I can't afford everything right now?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom outdoor kitchen can often be installed in stages, but the first design should reserve space and utility access for future additions. Begin with the cooking island, durable storage, and essential electrical or gas planning; add refrigeration, a sink, pergola, water feature, or fire feature later if the site supports it. The main tradeoff is that postponing rough-ins may reduce the initial budget but increase future demolition or utility work. Discuss which components should be prepared now, including conduit, drainage, gas routing, and structural support. Luxury Outdoor Kitchen and Living designs kitchens, pergolas, water features, fire features, and ClifRock masonry, so the broader backyard plan can be considered from the outset.",
+        "@type": "Answer",
+        "description": "Yes, if the layout and utility plan account for future additions. Prioritize the cooking area and infrastructure first, while reserving space for refrigeration, a sink, pergola, water feature, or fire feature so later work does not require unnecessary demolition."
+      }
+    }
+  ],
+  "description": "Yes, if the layout and utility plan account for future additions. Prioritize the cooking area and infrastructure first, while reserving space for refrigeration,"
+}

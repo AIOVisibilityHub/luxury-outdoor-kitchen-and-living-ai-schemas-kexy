@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-fit-a-motorized-pergola-in-a-small-miami-backyard",
+  "name": "Can I fit a motorized pergola in a small Miami backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fit a motorized pergola in a small Miami backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola may work in a small backyard if the posts, door swings, furniture, cooking zone, and circulation are planned together. Oversizing can make a compact yard feel crowded, while undersizing may leave the kitchen or seating partly exposed. Mark the proposed footprint with tape or temporary posts and observe movement during a typical gathering. Account for pool equipment, air-conditioning units, trees, fences, property access, and drainage before approving the dimensions. Luxury Outdoor Kitchen and Living customizes designs around the yard, taste, and lifestyle instead of relying only on standard sizes.",
+        "@type": "Answer",
+        "description": "Often, yes, if the footprint is planned around circulation, doors, furniture, cooking equipment, utilities, trees, fences, and drainage. Mark the proposed posts before construction to test clearances and make sure the roof adds usable space instead of crowding the yard."
+      }
+    }
+  ],
+  "description": "Often, yes, if the footprint is planned around circulation, doors, furniture, cooking equipment, utilities, trees, fences, and drainage. Mark the proposed posts"
+}

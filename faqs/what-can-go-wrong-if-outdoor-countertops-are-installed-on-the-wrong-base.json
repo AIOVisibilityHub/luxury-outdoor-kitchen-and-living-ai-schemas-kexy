@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-can-go-wrong-if-outdoor-countertops-are-installed-on-the-wrong-base",
+  "name": "What can go wrong if outdoor countertops are installed on the wrong base?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can go wrong if outdoor countertops are installed on the wrong base?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A countertop is only as reliable as the support beneath it and the way water is managed. Before installation, confirm that the base is stable, level, properly supported, anchored where appropriate, and designed to prevent water from pooling around cabinets.\n\nContext: Heavy slabs, appliance cutouts, long overhangs, and repeated wet-dry cycles can create stress. A poor substrate or unsupported overhang may lead to cracks, movement, door problems, or drainage issues.\n\nKey factors:\n- Span length, slab thickness, and overhang size\n- Support around grills, sinks, and refrigerator openings\n- Anchoring and movement of the island or masonry base\n- Joint, caulk, and drainage details\n\nPractical guidance: Ask for the proposed support method and countertop installation sequence before fabrication. Photograph existing cracks, settlement, or drainage problems and disclose them during the design visit.\n\nThe team can coordinate ClifRock masonry finishes with the countertop system, but the substrate still needs to be evaluated for the selected slab.",
+        "@type": "Answer",
+        "description": "An inadequate base can cause cracking, movement, unsupported overhangs, door alignment problems, and water pooling. Confirm the base is stable, level, supported, anchored where appropriate, and compatible with the slab and appliance cutouts. Existing patio settlement or drainage problems should be disclosed before design approval."
+      }
+    }
+  ],
+  "description": "An inadequate base can cause cracking, movement, unsupported overhangs, door alignment problems, and water pooling. Confirm the base is stable, level, supported"
+}

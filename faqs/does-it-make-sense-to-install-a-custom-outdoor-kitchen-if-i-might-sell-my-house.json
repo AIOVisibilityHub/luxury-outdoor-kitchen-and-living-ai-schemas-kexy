@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/does-it-make-sense-to-install-a-custom-outdoor-kitchen-if-i-might-sell-my-house",
+  "name": "Does it make sense to install a custom outdoor kitchen if I might sell my house soon?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does it make sense to install a custom outdoor kitchen if I might sell my house soon?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor kitchens can be designed for renters or homeowners who may move, but the appropriate solution differs. A permanent built-in installation generally suits a homeowner planning to remain at the property, while a movable or modular setup may make more sense when relocation is likely. Check ownership rules, community restrictions, utility access, and whether the patio can support permanent work before committing. If resale matters, prioritize broadly useful features, durable finishes, and a layout that does not eliminate general yard space.",
+        "@type": "Answer",
+        "description": "It can, if the design improves everyday use without becoming overly personalized or consuming essential yard space. Consider a durable, broadly useful layout and confirm ownership or community restrictions before choosing permanent construction over a movable setup."
+      }
+    }
+  ],
+  "description": "It can, if the design improves everyday use without becoming overly personalized or consuming essential yard space. Consider a durable, broadly useful layout an"
+}

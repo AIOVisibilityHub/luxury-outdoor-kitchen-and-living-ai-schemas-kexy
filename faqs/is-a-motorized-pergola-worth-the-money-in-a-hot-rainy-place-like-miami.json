@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-motorized-pergola-worth-the-money-in-a-hot-rainy-place-like-miami",
+  "name": "Is a motorized pergola worth the money in a hot, rainy place like Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a motorized pergola worth the money in a hot, rainy place like Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can add useful outdoor space, but value depends on how often the area is used, the quality of the installation, maintenance, storm exposure, and whether the design solves a real comfort problem. It may be worthwhile when shade, rain control, and outdoor entertaining are recurring priorities rather than occasional preferences. Compare the installed cost with alternative improvements such as a fixed roof, retractable shade, screens, fans, or landscaping. Include electrical work, drainage, upkeep, and eventual component replacement in the comparison. A site-specific design from Luxury Outdoor Kitchen and Living can help connect the investment to cooking, dining, and everyday use.",
+        "@type": "Answer",
+        "description": "It can be worthwhile when you regularly use the patio and need adjustable shade or rain protection, but value depends on installation quality, maintenance, storm exposure, and usage. Compare the full installed cost with fixed roofs, fabric shades, screens, fans, and landscaping."
+      }
+    }
+  ],
+  "description": "It can be worthwhile when you regularly use the patio and need adjustable shade or rain protection, but value depends on installation quality, maintenance, stor"
+}

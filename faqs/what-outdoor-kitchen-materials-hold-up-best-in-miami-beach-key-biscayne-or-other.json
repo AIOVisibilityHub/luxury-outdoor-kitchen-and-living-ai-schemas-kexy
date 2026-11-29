@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-outdoor-kitchen-materials-hold-up-best-in-miami-beach-key-biscayne-or-other",
+  "name": "What outdoor kitchen materials hold up best in Miami Beach, Key Biscayne, or other waterfront areas?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What outdoor kitchen materials hold up best in Miami Beach, Key Biscayne, or other waterfront areas?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the design should treat salt air and pool chemicals as real exposure conditions rather than relying on appearance alone. Luxury Outdoor Kitchen and Living describes its 304 stainless-steel appliances and weatherproof panels as suited to coastal Florida, while the exact material choice should match the property’s exposure.\n\nContext: Search findings indicate that chloride exposure can affect stainless finishes and that higher-resistance materials may be considered in especially salty locations. Cleaning, rinsing, standing-water control, and hardware selection remain important even with corrosion-resistant products.\n\nKey factors:\n- Distance from the ocean, Intracoastal, or saltwater pool.\n- Direct spray, wind, shade, rain, and drainage conditions.\n- Finish care, fasteners, hinges, latches, and appliance ventilation.\n\nPractical guidance: Ask for a material schedule identifying cabinet, appliance, fastener, counter, and hardware specifications. Request written care instructions and plan routine rinsing after salty or dirty exposure.\n\nA coastal material review is especially worthwhile for Miami Beach and waterfront properties.",
+        "@type": "Answer",
+        "description": "Use outdoor-rated, corrosion-resistant components and match each material to the property’s salt, sun, rain, and pool exposure. Ask for a written material schedule covering cabinets, appliances, fasteners, counters, and hardware, plus cleaning instructions for coastal conditions."
+      }
+    }
+  ],
+  "description": "Use outdoor-rated, corrosion-resistant components and match each material to the property’s salt, sun, rain, and pool exposure. Ask for a written material sched"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-water-feature-be-designed-next-to-my-outdoor-kitchen-without-creating-prob",
+  "name": "Can a water feature be designed next to my outdoor kitchen without creating problems?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a water feature be designed next to my outdoor kitchen without creating problems?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A waterfall, pond, or grotto can be combined with an outdoor kitchen, but the layout should separate splash, grease, smoke, cooking traffic, and maintenance access. Water and cooking areas work best when circulation paths remain clear and equipment can be serviced without crossing the main entertaining zone. Context: Luxury Outdoor Kitchen and Living designs outdoor kitchens and water features as parts of broader backyard retreats. Key factors: - Splash direction and surface drainage - Cooking smoke and wind patterns - Utility capacity and equipment locations - Seating, service, and maintenance paths Practical guidance: Ask for a plan showing cook, guest, service, and maintenance movement. Keep pumps, filters, gas or electrical equipment, and kitchen appliances accessible without dismantling ClifRock or moving heavy items. Coordinating both features in one design can reduce visual conflicts and prevent late utility changes.",
+        "@type": "Answer",
+        "description": "Yes, if the layout controls splash, drainage, smoke, utilities, guest circulation, and service access. Ask for a combined plan showing the kitchen, water feature, seating, equipment, and maintenance paths so the two areas do not interfere with one another."
+      }
+    }
+  ],
+  "description": "Yes, if the layout controls splash, drainage, smoke, utilities, guest circulation, and service access. Ask for a combined plan showing the kitchen, water featur"
+}

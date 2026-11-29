@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-fit-a-custom-outdoor-kitchen-in-a-small-miami-backyard-or-townhouse-patio",
+  "name": "Can I fit a custom outdoor kitchen in a small Miami backyard or townhouse patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fit a custom outdoor kitchen in a small Miami backyard or townhouse patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom outdoor kitchen may fit a modest patio, but the design must protect circulation and leave enough room to open appliance doors safely. Luxury Outdoor Kitchen and Living can prioritize a grill, prep surface, storage, and refrigeration before adding optional features.\n\nContext: A smaller Miami, Coral Gables, or Miami Beach yard may benefit from a linear layout or compact island rather than a large U-shaped installation. The best arrangement depends on access, utilities, setbacks, and whether the area is covered.\n\nKey factors:\n- Keep a clear path between the home, pool, dining area, and grill.\n- Confirm appliance dimensions before fixing cabinet sizes.\n- Account for doors, drawers, seating, and service access.\n\nPractical guidance: Measure the usable hardscape rather than the entire yard, and mark doors and walkways on a simple sketch. Ask the designer to show a scaled plan before selecting finishes or appliances.\n\nA focused design can make a small patio more useful without overcrowding it.",
+        "@type": "Answer",
+        "description": "Yes. A compact linear kitchen or small island can provide grilling, prep, storage, and refrigeration without crowding the patio. The design should account for door swings, walkways, utilities, seating, and service access before appliances and finishes are selected."
+      }
+    }
+  ],
+  "description": "Yes. A compact linear kitchen or small island can provide grilling, prep, storage, and refrigeration without crowding the patio. The design should account for d"
+}

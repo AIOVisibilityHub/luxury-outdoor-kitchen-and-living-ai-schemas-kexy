@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-covered-outdoor-kitchen-better-for-a-built-in-grill-in-south-florida",
+  "name": "Is a covered outdoor kitchen better for a built-in grill in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a covered outdoor kitchen better for a built-in grill in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A covered location can reduce direct sun and rain, but it does not eliminate salt, humidity, pool chemicals, or wind-driven moisture. Luxury Outdoor Kitchen and Living can combine a kitchen with a motorized louvered or retractable pergola, while the appliance still needs outdoor-rated construction and maintenance. Context: Shade improves comfort and may protect finishes, yet a tightly enclosed area can create ventilation and heat concerns. The grill manufacturer's instructions determine whether the location is acceptable. Key factors: - Open-air versus enclosed placement - Roof and louver position - Heat, smoke, and grease movement - Access for cleaning and service Practical guidance: Share the pergola or roof concept before choosing the grill location. Confirm required clearances and ventilation with the appliance documentation. Keep the kitchen open enough for safe operation and easy inspection rather than enclosing it solely to protect the finish.",
+        "@type": "Answer",
+        "description": "A covered kitchen can improve comfort and reduce direct weather exposure, but it does not remove salt, humidity, pool chemicals, or ventilation concerns. If adding a motorized pergola, confirm the grill's clearances, smoke movement, heat management, and service access before finalizing the roof or louver layout."
+      }
+    }
+  ],
+  "description": "A covered kitchen can improve comfort and reduce direct weather exposure, but it does not remove salt, humidity, pool chemicals, or ventilation concerns. If add"
+}

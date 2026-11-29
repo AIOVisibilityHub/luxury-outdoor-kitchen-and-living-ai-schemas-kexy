@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-304-stainless-steel-outdoor-kitchen-hold-up-near-miami-beach-or-will-it-r",
+  "name": "Will a 304 stainless-steel outdoor kitchen hold up near Miami Beach, or will it rust?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a 304 stainless-steel outdoor kitchen hold up near Miami Beach, or will it rust?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A covered patio can improve comfort and help protect appliances, but it does not remove the need to select outdoor-rated products and plan for wind-driven rain, humidity, heat, and salt exposure. Luxury Outdoor Kitchen and Living specifies 100% 304 stainless steel for its outdoor-kitchen appliances and describes it as resistant to heat and corrosion. Homes near the beach may need a more detailed discussion about exposed hardware, cleaning, shielding, and material selection; current industry guidance commonly distinguishes more exposed surf locations from inland or protected settings. Ask which components are most exposed and how they should be maintained.",
+        "@type": "Answer",
+        "description": "304 stainless steel offers useful heat and corrosion resistance, but salt exposure, sheltered surfaces, and cleaning habits affect long-term appearance. Near open surf, discuss exposure-specific materials, hardware, protection, and maintenance rather than assuming every location has the same conditions."
+      }
+    }
+  ],
+  "description": "304 stainless steel offers useful heat and corrosion resistance, but salt exposure, sheltered surfaces, and cleaning habits affect long-term appearance. Near op"
+}

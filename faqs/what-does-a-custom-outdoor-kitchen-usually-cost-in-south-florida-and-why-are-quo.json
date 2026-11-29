@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-does-a-custom-outdoor-kitchen-usually-cost-in-south-florida-and-why-are-quo",
+  "name": "What does a custom outdoor kitchen usually cost in South Florida, and why are quotes so different?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does a custom outdoor kitchen usually cost in South Florida, and why are quotes so different?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no single price for a custom outdoor kitchen because the total depends on dimensions, cabinetry, countertops, appliances, utility work, masonry finish, site conditions, and added living features. A basic cooking island costs less than a complete entertaining area with refrigeration, sink, pergola, lighting, water, or fire elements. Compare quotes by checking what is included, not just the headline number. Ask whether design, installation, appliance delivery, utility connections, site preparation, and finish work are separate line items. Before requesting a proposal from Luxury Outdoor Kitchen and Living, list your preferred appliances and provide photos of the existing patio so the scope is easier to define.",
+        "@type": "Answer",
+        "description": "Cost varies with the kitchen’s size, appliances, finish, utilities, site preparation, and added features such as pergolas or fire elements. Compare complete scopes rather than totals alone, and ask whether design, delivery, installation, utility work, and masonry finishes are included."
+      }
+    }
+  ],
+  "description": "Cost varies with the kitchen’s size, appliances, finish, utilities, site preparation, and added features such as pergolas or fire elements. Compare complete sco"
+}

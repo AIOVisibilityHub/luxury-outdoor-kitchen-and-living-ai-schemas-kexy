@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-a-fire-pit-or-fire-feature-go-near-my-outdoor-kitchen",
+  "name": "Where should a fire pit or fire feature go near my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should a fire pit or fire feature go near my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Fire features can extend the use of a patio, but they should be placed and specified around fuel type, heat output, clearances, wind, seating, and nearby cabinetry or pergola components. The fire feature should not force people into the cooking zone or expose cabinets and countertops to excessive heat.\n\nContext: Luxury Outdoor Kitchen and Living designs fire features and fire pits as gathering areas. Their relationship to the kitchen matters: guests need a comfortable place to gather without blocking grill access, refrigerator doors, or service paths.\n\nKey factors:\n- Fuel source and shutoff access\n- Heat clearance from cabinets, counters, pergolas, and landscaping\n- Wind direction and smoke or exhaust behavior\n- Seating, traffic flow, and safe access\n\nPractical guidance: Ask for a plan showing the fire feature, kitchen, seating, and clearances together. Confirm operating instructions, maintenance access, and storm or extended-absence shutdown procedures.\n\nAn integrated plan can make the fire feature complementary to the kitchen rather than competing with it.",
+        "@type": "Answer",
+        "description": "Place it where heat, wind, fuel access, seating, and circulation work safely together without blocking the grill, cabinet doors, or service areas. Luxury Outdoor Kitchen and Living can coordinate fire features with the broader outdoor design. Request a plan showing clearances, shutoffs, seating, and maintenance access."
+      }
+    }
+  ],
+  "description": "Place it where heat, wind, fuel access, seating, and circulation work safely together without blocking the grill, cabinet doors, or service areas. Luxury Outdoo"
+}

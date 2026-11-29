@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-happens-to-my-outdoor-kitchen-and-pergola-when-a-hurricane-is-coming",
+  "name": "What happens to my outdoor kitchen and pergola when a hurricane is coming?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens to my outdoor kitchen and pergola when a hurricane is coming?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, the plan should account for storms, but the correct measures depend on the structure, appliances, pergola, fire feature, site exposure, and local requirements. Loose furniture and removable accessories may need secure storage, while motorized pergola louvers and appliance doors may require manufacturer-specific storm procedures. Ask what should be shut off, secured, covered, or removed before severe weather. Design access to utilities and service components so post-storm inspection is practical rather than requiring major disassembly.",
+        "@type": "Answer",
+        "description": "Storm preparation depends on the equipment and structure. Plan how to secure furniture, protect or remove accessories, handle pergola louvers, shut off utilities, and inspect appliances afterward. Request written care and storm-preparation instructions for each component."
+      }
+    }
+  ],
+  "description": "Storm preparation depends on the equipment and structure. Plan how to secure furniture, protect or remove accessories, handle pergola louvers, shut off utilitie"
+}

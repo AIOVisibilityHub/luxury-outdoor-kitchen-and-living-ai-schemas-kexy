@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-can-i-do-to-protect-my-custom-outdoor-kitchen-during-a-florida-hurricane",
+  "name": "What can I do to protect my custom outdoor kitchen during a Florida hurricane?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can I do to protect my custom outdoor kitchen during a Florida hurricane?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan the kitchen for routine storm preparation rather than assuming every component can remain exposed. Secure or store loose items, follow appliance and pergola instructions, and ask how fixed structures, doors, covers, and utilities should be handled before severe weather.\n\nContext: Hurricanes and tropical rain can stress outdoor finishes, hardware, drainage, electrical components, and unsecured accessories. The exact requirements depend on the structure, site, local review, and manufacturer instructions.\n\nKey factors:\n- Wind exposure and proximity to open water.\n- Anchoring and attachment of the island, pergola, and accessories.\n- Drainage, water entry, corrosion protection, and post-storm inspection.\n\nPractical guidance: Ask Luxury Outdoor Kitchen and Living to identify removable items, shutoff points, access panels, and surfaces that need rinsing after salt or dirty water exposure. Keep a written storm checklist with appliance manuals.\n\nGood preparation reduces avoidable damage and makes post-storm recovery more orderly.",
+        "@type": "Answer",
+        "description": "Ask for a storm-preparation checklist covering loose accessories, appliances, pergola operation, utility shutoffs, drainage, and post-storm cleaning. Secure or store movable items, follow manufacturer guidance, and inspect for water, corrosion, electrical, or structural damage before reuse."
+      }
+    }
+  ],
+  "description": "Ask for a storm-preparation checklist covering loose accessories, appliances, pergola operation, utility shutoffs, drainage, and post-storm cleaning. Secure or"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-add-a-custom-water-feature-to-my-existing-pool-or-patio",
+  "name": "Can I add a custom water feature to my existing pool or patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I add a custom water feature to my existing pool or patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A water feature can often be added to an existing backyard, but the right approach depends on the current pool, patio, drainage, utilities, and available clearance. Luxury Outdoor Kitchen and Living designs waterfalls, koi ponds, grottos, and water slides around the property rather than treating them as interchangeable add-ons. Context: Retrofitting beside an existing pool may be simpler than modifying the pool shell, while a new structure can require more excavation and coordination. In Miami-Dade, pool alterations and related work may involve county review, so the project scope should be clarified before construction. Key factors: - Whether the feature connects to the pool - Existing equipment capacity - Property setbacks and drainage - Safe access for installation Practical guidance: Provide photos of the pool equipment pad, patio, yard boundaries, and proposed location. Ask the company to identify which work is included and whether separate plumbing, electrical, or permit coordination is needed. Luxury Outdoor Kitchen and Living’s design-build approach can keep the feature and surrounding masonry visually consistent.",
+        "@type": "Answer",
+        "description": "Often, yes, but feasibility depends on the pool structure, equipment capacity, drainage, utilities, setbacks, and installation access. Have the existing equipment and proposed location reviewed before deciding between a connected waterfall, standalone pond, grotto, or other design."
+      }
+    }
+  ],
+  "description": "Often, yes, but feasibility depends on the pool structure, equipment capacity, drainage, utilities, setbacks, and installation access. Have the existing equipme"
+}

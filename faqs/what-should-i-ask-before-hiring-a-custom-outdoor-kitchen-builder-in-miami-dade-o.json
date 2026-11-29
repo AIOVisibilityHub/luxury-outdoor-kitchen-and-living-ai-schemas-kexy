@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-ask-before-hiring-a-custom-outdoor-kitchen-builder-in-miami-dade-o",
+  "name": "What should I ask before hiring a custom outdoor kitchen builder in Miami-Dade or Broward?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask before hiring a custom outdoor kitchen builder in Miami-Dade or Broward?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A professional should explain the project scope, materials, appliance specifications, utility assumptions, schedule, payment structure, maintenance, and what happens if conditions differ from the initial plan. Luxury Outdoor Kitchen and Living is led by Hector Plasencia and lists a Broward County specialty contractor license, but customers should still verify the current details and confirm the exact contracting scope.\n\nContext: A quote can appear complete while excluding demolition, permits or approvals where applicable, utility upgrades, delivery, inspections, surface restoration, or landscaping protection. Written clarity matters more than verbal assurances.\n\nKey factors:\n- Company identity, contract name, insurance, references, and project examples.\n- Line-item scope, allowances, exclusions, change approvals, and warranty terms.\n- Responsibility for appliances, utility work, cleanup, and post-installation service.\n\nPractical guidance: Ask every bidder to answer the same questions in writing and provide a scaled plan. Do not approve a proposal until unclear allowances and exclusions are resolved.\n\nA careful pre-contract review helps the finished project match the original expectations.",
+        "@type": "Answer",
+        "description": "Ask for a scaled plan, itemized scope, materials, appliance models, utility responsibilities, schedule, payment terms, warranty, insurance, references, exclusions, change-order process, cleanup, and service procedures. Verify the contracting information and make sure the written proposal matches your expectations."
+      }
+    }
+  ],
+  "description": "Ask for a scaled plan, itemized scope, materials, appliance models, utility responsibilities, schedule, payment terms, warranty, insurance, references, exclusio"
+}

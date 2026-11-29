@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-even-start-planning-a-custom-outdoor-kitchen-without-wasting-money",
+  "name": "How do I even start planning a custom outdoor kitchen without wasting money?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I even start planning a custom outdoor kitchen without wasting money?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes. Luxury Outdoor Kitchen and Living can plan a built-in cooking and entertaining area around your yard, cooking habits, and preferred style. Start by identifying the grill, refrigeration, sink, prep space, seating, and storage you actually expect to use. The layout should also account for sun, rain, traffic flow, existing patios, utilities, and how close the property is to salt air. Key factors include available measurements, appliance clearances, gas or electrical access, countertop workspace, and whether shade or fire features belong in the same plan. Before contacting the team, collect property photos, rough dimensions, inspiration images, and a list of must-have appliances. A design consultation can turn those details into a practical outdoor-living plan.",
+        "@type": "Answer",
+        "description": "Start with how you cook and entertain, then document the yard dimensions, utilities, sun exposure, and must-have appliances. Luxury Outdoor Kitchen and Living can use that information to shape a custom layout around your property instead of forcing a standard island into the space."
+      }
+    }
+  ],
+  "description": "Start with how you cook and entertain, then document the yard dimensions, utilities, sun exposure, and must-have appliances. Luxury Outdoor Kitchen and Living c"
+}

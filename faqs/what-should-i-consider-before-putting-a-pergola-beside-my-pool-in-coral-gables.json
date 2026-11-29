@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-consider-before-putting-a-pergola-beside-my-pool-in-coral-gables",
+  "name": "What should I consider before putting a pergola beside my pool in Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I consider before putting a pergola beside my pool in Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can be coordinated with a pool, but wet environments increase the importance of slip-resistant circulation, drainage, corrosion control, equipment access, and safe electrical planning. Keep posts and controls out of inconvenient deck routes, preserve access to pumps and filters, and direct roof runoff away from the pool or toward an approved drainage solution. Poolside wind exposure and reflected heat may also affect material and accessory choices. Explain how the space is used for swimming, lounging, dining, and entertaining before the design is drawn. Luxury Outdoor Kitchen and Living also builds water features, so the pergola can be considered alongside the broader backyard layout.",
+        "@type": "Answer",
+        "description": "Plan for drainage, slip-resistant circulation, pool-equipment access, corrosion, electrical protection, reflected heat, and wind exposure. Keep posts and controls out of walking paths, and decide where roof runoff will go before finalizing the poolside layout."
+      }
+    }
+  ],
+  "description": "Plan for drainage, slip-resistant circulation, pool-equipment access, corrosion, electrical protection, reflected heat, and wind exposure. Keep posts and contro"
+}

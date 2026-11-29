@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-should-i-place-my-outdoor-kitchen-so-smoke-and-heat-do-not-become-a-proble",
+  "name": "Where should I place my outdoor kitchen so smoke and heat do not become a problem?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should I place my outdoor kitchen so smoke and heat do not become a problem?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An outdoor kitchen should be designed around the direction of prevailing wind, smoke travel, nearby doors and windows, seating, and the location of combustible or heat-sensitive materials. The grill should not be placed where smoke regularly enters the house or gathers beneath an unsuitable covering.\n\nContext: A well-sized countertop does not compensate for poor placement. Fire features, pergolas, walls, pool enclosures, and neighboring properties can change airflow and comfort.\n\nKey factors:\n- Wind direction and cross-ventilation\n- Grill clearances and manufacturer requirements\n- Distance from doors, windows, and seating\n- Relationship to pergolas, fire features, and water features\n\nPractical guidance: Observe the yard at different times and note wind, sun, and rain patterns before the design meeting. Ask for appliance clearances and a layout that shows smoke, service, and circulation considerations.\n\nLuxury Outdoor Kitchen and Living can coordinate the cooking area with shade and fire features so the components work as one outdoor space.",
+        "@type": "Answer",
+        "description": "Place it with wind direction, smoke travel, doors, windows, seating, shade structures, and heat-sensitive materials in mind. Follow appliance clearances and avoid trapping smoke beneath an unsuitable cover. Observe the yard at different times before approving the final layout."
+      }
+    }
+  ],
+  "description": "Place it with wind direction, smoke travel, doors, windows, seating, shade structures, and heat-sensitive materials in mind. Follow appliance clearances and avo"
+}

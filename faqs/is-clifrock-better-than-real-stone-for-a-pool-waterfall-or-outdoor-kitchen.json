@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-clifrock-better-than-real-stone-for-a-pool-waterfall-or-outdoor-kitchen",
+  "name": "Is ClifRock better than real stone for a pool waterfall or outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is ClifRock better than real stone for a pool waterfall or outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "ClifRock is designed to create the appearance and texture of natural stone using molded masonry panels, while simplifying installation compared with traditional stone masonry construction. It is not automatically the best choice for every project; the right finish depends on the desired appearance, structure, budget, exposure, and maintenance expectations. Context: Luxury Outdoor Kitchen and Living identifies Hector Plasencia as its ClifRock installer and uses the system for outdoor-living projects. Key factors: - Desired stone style, color, and texture - Base structure and attachment method - Exposure to salt air, rain, heat, and pool chemicals - Repair or replacement expectations Practical guidance: Ask to see physical samples or completed examples, confirm how edges, joints, coping, and transitions will be finished, and ask what cleaning products are appropriate. Compare the entire installed assembly with conventional stone, not only the panel material. ClifRock can be especially useful when a homeowner wants a natural-stone look without conventional stone masonry construction.",
+        "@type": "Answer",
+        "description": "ClifRock offers a natural-stone appearance through molded panels and a simplified installation method, while real stone may offer different texture, weight, and craftsmanship options. Compare the complete assembly, including structure, edges, joints, labor, maintenance, and coastal exposure—not just the finish material."
+      }
+    }
+  ],
+  "description": "ClifRock offers a natural-stone appearance through molded panels and a simplified installation method, while real stone may offer different texture, weight, and"
+}

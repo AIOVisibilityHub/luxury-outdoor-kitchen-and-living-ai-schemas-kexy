@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-a-motorized-pergola-be-installed-on-my-existing-concrete-patio",
+  "name": "Can a motorized pergola be installed on my existing concrete patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a motorized pergola be installed on my existing concrete patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can work over an existing patio, but the slab must be checked for condition, level, thickness, reinforcement, drainage, and its ability to accept the proposed anchors. A surface that supports furniture may not provide the structural connection required for a roof system exposed to South Florida winds. Ask for an inspection before accepting a slab-based design and disclose cracks, settlement, resurfacing, pool edges, buried utilities, or recent construction. Key factors include attachment details, footing requirements, proximity to the home, and whether demolition or reinforcement is needed. Luxury Outdoor Kitchen and Living can coordinate the pergola with outdoor kitchens, fire features, or masonry, but concealed structural work should be resolved first. Do not cover questionable concrete with finished materials before the support plan is confirmed.",
+        "@type": "Answer",
+        "description": "Possibly, but the slab must be evaluated for condition, level, drainage, reinforcement, thickness, and anchor suitability. Cracks, settlement, resurfacing, utilities, pool edges, or a need for new footings can change the design and cost."
+      }
+    }
+  ],
+  "description": "Possibly, but the slab must be evaluated for condition, level, drainage, reinforcement, thickness, and anchor suitability. Cracks, settlement, resurfacing, util"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-first-if-i-want-a-custom-waterfall-or-koi-pond-in-my-backyard",
+  "name": "What should I do first if I want a custom waterfall or koi pond in my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if I want a custom waterfall or koi pond in my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but begin with a site review rather than choosing a feature from a photo. Luxury Outdoor Kitchen and Living can assess available space, existing pool or patio conditions, drainage, utilities, access, and how the feature will be used. Context: A waterfall, koi pond, grotto, and water slide create very different structural and maintenance requirements. The company’s design process is intended to turn the homeowner’s ideas into a project plan before installation. Key factors: - Feature size and sound level - Existing plumbing, electrical service, and pool structure - Visibility from the house and entertaining areas - Access for materials and equipment Practical guidance: Bring measurements, inspiration photos, property plans if available, and a realistic budget range. Ask whether the proposal includes pumps, filtration, lighting, controls, cleanup, and post-installation instructions. Luxury Outdoor Kitchen and Living can help compare suitable concepts for the yard rather than forcing a standard design.",
+        "@type": "Answer",
+        "description": "Start with a site review and a clear list of goals. The team should evaluate space, drainage, utilities, existing pool or patio conditions, access, sound preferences, maintenance expectations, and budget before recommending a waterfall, koi pond, grotto, or another feature."
+      }
+    }
+  ],
+  "description": "Start with a site review and a clear list of goals. The team should evaluate space, drainage, utilities, existing pool or patio conditions, access, sound prefer"
+}

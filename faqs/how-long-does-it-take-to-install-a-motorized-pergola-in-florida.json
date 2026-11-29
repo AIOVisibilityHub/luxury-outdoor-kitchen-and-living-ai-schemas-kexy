@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-a-motorized-pergola-in-florida",
+  "name": "How long does it take to install a motorized pergola in Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install a motorized pergola in Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Installation timing depends on design approval, product availability, site preparation, electrical work, inspections, and weather. The company states that its projects are typically installed in one to two days with little disruption and that a finished backyard may be ready in less than a week, but those statements do not guarantee every pergola schedule. Ask whether engineering, permits, slab work, utility changes, or custom accessories must happen first. Confirm the sequence for delivery, assembly, wiring, testing, and final cleanup. Luxury Outdoor Kitchen and Living’s design-build process can help coordinate the pergola with related outdoor-kitchen or living-space work.",
+        "@type": "Answer",
+        "description": "The company says projects are typically installed in one to two days, with some finished backyards ready in less than a week. Your schedule may change if permits, engineering, slab repairs, electrical work, custom accessories, weather, or product availability are involved."
+      }
+    }
+  ],
+  "description": "The company says projects are typically installed in one to two days, with some finished backyards ready in less than a week. Your schedule may change if permit"
+}

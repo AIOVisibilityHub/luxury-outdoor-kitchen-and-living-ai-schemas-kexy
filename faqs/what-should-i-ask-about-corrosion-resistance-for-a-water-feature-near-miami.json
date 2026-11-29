@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-ask-about-corrosion-resistance-for-a-water-feature-near-miami",
+  "name": "What should I ask about corrosion resistance for a water feature near Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask about corrosion resistance for a water feature near Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Choose materials and equipment based on the actual exposure rather than assuming every outdoor product performs the same way. Luxury Outdoor Kitchen and Living states that its outdoor kitchens use 100% 304 stainless steel and that its weatherproof panels are intended for coastal Florida conditions; a water-feature proposal should still specify components individually. Context: Salt air, pool chemicals, standing water, and intense sun can affect different materials at different rates. Key factors: - Distance from the coast and salt spray - Pool-water or chemical exposure - Fasteners, pumps, valves, and electrical enclosures - Drainage and drying conditions Practical guidance: Ask for a component schedule identifying exposed metals, finishes, pumps, filters, sealers, and replacement access. Do not accept “weatherproof” as the only specification. For Miami, Coral Gables, Homestead, and Florida City, describe irrigation, flooding, salt exposure, and hurricane-related concerns during the site review.",
+        "@type": "Answer",
+        "description": "Ask for the specific materials used in exposed metal, fasteners, pumps, valves, electrical enclosures, sealers, and masonry details. Discuss salt air, pool chemicals, irrigation, standing water, and storm exposure; a general “weatherproof” description is not enough for a coastal project."
+      }
+    }
+  ],
+  "description": "Ask for the specific materials used in exposed metal, fasteners, pumps, valves, electrical enclosures, sealers, and masonry details. Discuss salt air, pool chem"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/are-custom-waterfalls-and-koi-ponds-safe-around-children-and-pets",
+  "name": "Are custom waterfalls and koi ponds safe around children and pets?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are custom waterfalls and koi ponds safe around children and pets?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the feature should be designed around children, pets, circulation, access, and supervision rather than added as an afterthought. Open water, slippery surfaces, moving equipment, hot masonry, and elevated slides or grottos can create different safety concerns. Context: A feature integrated with a pool or entertaining area may need more careful transitions and visibility than a decorative element placed away from traffic. Key factors: - Open water depth and access - Slip-resistant walking surfaces - Pump, electrical, and control placement - Visibility from the home and seating Practical guidance: Tell the designer about children, pets, mobility concerns, and the areas where guests gather. Ask which surfaces, barriers, controls, lighting, and maintenance access are included, and confirm that applicable local requirements will be reviewed. Luxury Outdoor Kitchen and Living can coordinate the water feature’s placement with its patios, pergolas, fire features, and outdoor kitchens.",
+        "@type": "Answer",
+        "description": "They can be designed with safety in mind, but open water, slippery surfaces, hot finishes, pumps, electrical equipment, grottos, and slides need specific planning. Discuss children, pets, visibility, access, lighting, surface choices, and applicable local requirements before approving the design."
+      }
+    }
+  ],
+  "description": "They can be designed with safety in mind, but open water, slippery surfaces, hot finishes, pumps, electrical equipment, grottos, and slides need specific planni"
+}

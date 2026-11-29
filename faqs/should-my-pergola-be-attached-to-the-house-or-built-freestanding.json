@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-my-pergola-be-attached-to-the-house-or-built-freestanding",
+  "name": "Should my pergola be attached to the house or built freestanding?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should my pergola be attached to the house or built freestanding?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Attached and freestanding pergolas solve different layout and structural problems. An attached system may connect naturally to the home and provide convenient coverage near a kitchen or dining room, but it must account for the wall, roofline, drainage, and existing structure. A freestanding system offers more placement flexibility and may work better beside a pool or garden, but it needs its own posts, foundations, utilities, and circulation plan. Compare door access, shade patterns, service routes, water runoff, and future remodeling before deciding. Luxury Outdoor Kitchen and Living can design the structure around the yard rather than forcing a standard footprint.",
+        "@type": "Answer",
+        "description": "Attached systems can connect efficiently to indoor and outdoor living areas but require careful wall, roofline, drainage, and structural coordination. Freestanding systems offer placement flexibility but need independent posts, foundations, utilities, and circulation planning."
+      }
+    }
+  ],
+  "description": "Attached systems can connect efficiently to indoor and outdoor living areas but require careful wall, roofline, drainage, and structural coordination. Freestand"
+}

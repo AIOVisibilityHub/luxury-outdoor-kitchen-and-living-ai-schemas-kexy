@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-motorized-pergola-stop-mosquitoes-and-make-my-patio-comfortable-at-night",
+  "name": "Will a motorized pergola stop mosquitoes and make my patio comfortable at night?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a motorized pergola stop mosquitoes and make my patio comfortable at night?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola roof does not automatically solve mosquitoes, wind, heat, or privacy because the sides remain open. Screens, curtains, fans, lighting, planting, or other side treatments may improve comfort, but each adds cost, attachment points, maintenance, and possible wind considerations. Decide whether the main problem is insects at dusk, afternoon glare, rain splash, neighbor sightlines, or stagnant air. Then ask for options that address that specific issue without blocking airflow or interfering with the kitchen. Luxury Outdoor Kitchen and Living can incorporate the pergola into a broader backyard retreat that includes seating, water, fire, or cooking features.",
+        "@type": "Answer",
+        "description": "Not by itself. A roof helps with sun and some rain, but mosquitoes and nighttime comfort may require screens, fans, lighting, planting, or other side treatments. Choose additions based on the actual problem and check how they affect wind, access, and maintenance."
+      }
+    }
+  ],
+  "description": "Not by itself. A roof helps with sun and some rain, but mosquitoes and nighttime comfort may require screens, fans, lighting, planting, or other side treatments"
+}

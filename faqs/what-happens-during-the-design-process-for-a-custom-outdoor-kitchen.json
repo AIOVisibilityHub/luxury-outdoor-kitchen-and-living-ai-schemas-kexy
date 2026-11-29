@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-happens-during-the-design-process-for-a-custom-outdoor-kitchen",
+  "name": "What happens during the design process for a custom outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens during the design process for a custom outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The first step is usually a design discussion covering the yard, cooking habits, preferred style, appliances, utilities, and budget. Luxury Outdoor Kitchen and Living then develops a plan before the build and installation phase. Context: A good plan accounts for both cooking and daily movement: opening refrigerator doors, carrying food, seating guests, handling trash, and reaching service shutoffs. Its styles range from modern and classic to rustic and luxury, so appearance and function can be developed together. Key factors: - Yard measurements and existing structures - Sun, wind, rain, and pool location - Appliance and fuel choices - Counter, storage, shade, and seating needs Practical guidance: Prepare photos, rough measurements, property access details, and a wish list before the consultation. Identify must-have appliances separately from items that can wait. Reviewing the layout from the cook's and guest's viewpoints often reveals problems early.",
+        "@type": "Answer",
+        "description": "The process begins with your yard, cooking habits, style, appliance list, utilities, and budget. The team develops a plan before construction. Bring photos, measurements, access details, and a prioritized wish list so the design can address cooking flow, storage, shade, seating, service access, and coastal exposure."
+      }
+    }
+  ],
+  "description": "The process begins with your yard, cooking habits, style, appliance list, utilities, and budget. The team develops a plan before construction. Bring photos, mea"
+}

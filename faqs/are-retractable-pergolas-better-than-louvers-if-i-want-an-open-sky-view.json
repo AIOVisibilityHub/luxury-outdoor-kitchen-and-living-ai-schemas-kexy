@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/are-retractable-pergolas-better-than-louvers-if-i-want-an-open-sky-view",
+  "name": "Are retractable pergolas better than louvers if I want an open sky view?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are retractable pergolas better than louvers if I want an open sky view?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retractable roof can create a more open feeling when fully stored, while motorized louvers offer incremental control between open and closed. The better choice depends on whether you prioritize a clear sky view, fixed architectural lines, rain management, privacy options, or minimal visible hardware. Compare the stored position, roof movement, drainage, fabric or louver cleaning, and service access. Also consider how the roof will look next to the home, pool, outdoor kitchen, and landscaping. Luxury Outdoor Kitchen and Living designs spaces around the homeowner’s taste and lifestyle, so those visual and functional preferences should lead the selection.",
+        "@type": "Answer",
+        "description": "A retractable system may provide a more completely open view when stored, while louvers offer precise partial shade without removing the roof structure. Compare stored appearance, rain control, drainage, maintenance, motor access, and how each option fits the home and pool area."
+      }
+    }
+  ],
+  "description": "A retractable system may provide a more completely open view when stored, while louvers offer precise partial shade without removing the roof structure. Compare"
+}

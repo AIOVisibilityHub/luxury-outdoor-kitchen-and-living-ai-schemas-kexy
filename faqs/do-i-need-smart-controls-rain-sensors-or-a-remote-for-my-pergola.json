@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-smart-controls-rain-sensors-or-a-remote-for-my-pergola",
+  "name": "Do I need smart controls, rain sensors, or a remote for my pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need smart controls, rain sensors, or a remote for my pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best control setup depends on whether you value simplicity, automation, or integration with other outdoor equipment. A wall control or remote may be sufficient for basic opening and closing, while sensors can respond to rain or sun and smart controls may connect with a home system. More features add setup, compatibility, power, and service considerations. Ask whether the system continues to operate manually during internet or power interruptions and whether replacement remotes are available. Decide which functions you actually need before adding accessories, especially if the pergola also controls lights, fans, screens, or heaters.",
+        "@type": "Answer",
+        "description": "A remote or wall control handles basic operation; sensors and smart controls add convenience but also compatibility and service considerations. Ask about manual operation during outages, replacement remotes, sensor placement, and whether all accessories can work from one control system."
+      }
+    }
+  ],
+  "description": "A remote or wall control handles basic operation; sensors and smart controls add convenience but also compatibility and service considerations. Ask about manual"
+}

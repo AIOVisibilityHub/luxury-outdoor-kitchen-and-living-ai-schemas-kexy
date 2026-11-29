@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-should-i-have-ready-before-getting-a-pergola-quote",
+  "name": "What information should I have ready before getting a pergola quote?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I have ready before getting a pergola quote?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Measure the usable patio area, not only the space you hope to cover. Record the distance to the house, property lines, pool, trees, air-conditioning equipment, grills, doors, windows, and overhead utilities. Take photos from each side and note where water currently collects after storms. Also decide whether the pergola should cover dining, cooking, seating, or all three, because appliance heat and circulation affect placement. Share your preferred roof position, lighting, fans, screens, and controls before the design is finalized. Luxury Outdoor Kitchen and Living can use those lifestyle details to coordinate the pergola with an outdoor kitchen or other backyard features.",
+        "@type": "Answer",
+        "description": "Prepare patio measurements, property photos, drainage concerns, utility locations, preferred seating and cooking zones, and ideas for lights, fans, screens, and controls. A clear scope helps the designer identify site work and accessories that may affect the final proposal."
+      }
+    }
+  ],
+  "description": "Prepare patio measurements, property photos, drainage concerns, utility locations, preferred seating and cooking zones, and ideas for lights, fans, screens, and"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-maintenance-does-a-custom-outdoor-kitchen-need-in-humid-south-florida",
+  "name": "How much maintenance does a custom outdoor kitchen need in humid South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much maintenance does a custom outdoor kitchen need in humid South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A finished outdoor kitchen still needs regular cleaning, inspection, and protection from weather. Wipe stainless surfaces according to the manufacturer’s instructions, remove grease, clear drains and ventilation openings, check seals and hardware, and inspect water or fire features on their own maintenance schedules.\n\nContext: Humidity, salt, ultraviolet exposure, rain, leaves, insects, and pool chemicals can accelerate staining or wear. Covers may help but can trap moisture if used on wet equipment.\n\nKey factors:\n- Appliance-specific cleaning products and stainless-steel grain direction.\n- Standing water, blocked drains, clogged filters, and loose hardware.\n- Storm preparation and post-storm rinsing or inspection.\n\nPractical guidance: Request a written maintenance calendar at handover and record appliance model numbers. Schedule periodic checks of gas, electrical, plumbing, pergola motors, pumps, and fire-feature controls through qualified service providers when needed.\n\nConsistent light maintenance is easier and cheaper than waiting for visible failure.",
+        "@type": "Answer",
+        "description": "Plan routine cleaning, grease removal, drain and ventilation checks, hardware inspection, appliance care, and storm preparation. Salt, humidity, rain, sun, leaves, and pool chemicals can accelerate wear. Request a written maintenance schedule and keep all appliance manuals."
+      }
+    }
+  ],
+  "description": "Plan routine cleaning, grease removal, drain and ventilation checks, hardware inspection, appliance care, and storm preparation. Salt, humidity, rain, sun, leav"
+}

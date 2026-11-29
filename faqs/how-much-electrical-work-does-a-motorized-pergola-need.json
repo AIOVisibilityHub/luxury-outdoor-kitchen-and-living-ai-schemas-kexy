@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-electrical-work-does-a-motorized-pergola-need",
+  "name": "How much electrical work does a motorized pergola need?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much electrical work does a motorized pergola need?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized pergola usually needs a nearby electrical supply, weather-protected connections, controls, and a plan for routing wires without creating visible clutter. Fans, lights, heaters, screens, and outdoor-kitchen appliances can increase the electrical scope. Before installation, identify the electrical panel, available capacity, preferred control location, and whether you want wall switches, remotes, sensors, or smart-home integration. Ask who performs the electrical work and how access will be maintained for future repairs. Luxury Outdoor Kitchen and Living can coordinate the pergola with the surrounding outdoor-living design, but the final electrical plan should be defined before construction.",
+        "@type": "Answer",
+        "description": "At minimum, the system needs a suitable power source, protected wiring, controls, and weather-appropriate connections. Lights, fans, screens, heaters, and kitchen appliances may expand the scope, so identify the panel, control preferences, and service access before installation."
+      }
+    }
+  ],
+  "description": "At minimum, the system needs a suitable power source, protected wiring, controls, and weather-appropriate connections. Lights, fans, screens, heaters, and kitch"
+}

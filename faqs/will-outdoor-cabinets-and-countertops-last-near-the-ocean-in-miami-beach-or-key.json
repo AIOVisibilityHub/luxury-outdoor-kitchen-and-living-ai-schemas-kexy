@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-outdoor-cabinets-and-countertops-last-near-the-ocean-in-miami-beach-or-key",
+  "name": "Will outdoor cabinets and countertops last near the ocean in Miami Beach or Key Biscayne?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will outdoor cabinets and countertops last near the ocean in Miami Beach or Key Biscayne?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A coastal location does not automatically rule out an outdoor kitchen, but material selection and maintenance become more important. Properties in Miami Beach, Surfside, Key Biscayne, or near Biscayne Bay should receive particular attention to salt exposure, hardware, fasteners, drainage, and fresh-water rinsing.\n\nContext: Salt deposits can accelerate corrosion on metal surfaces, hinges, slides, and fasteners. The company's stated use of coastal-oriented materials and 304 stainless steel appliances addresses part of the environment, but no material eliminates routine care.\n\nKey factors:\n- Distance from salt water and wind-driven spray\n- Whether the kitchen is covered or fully exposed\n- Cabinet hardware and fastener specifications\n- Access to fresh water for periodic rinsing\n\nPractical guidance: Ask which components use 304 stainless steel and whether any other material is proposed for hinges, slides, screws, or trim. Include a maintenance plan in the handoff documents.\n\nThe final specification should reflect the property's actual exposure rather than relying only on a general “coastal” label.",
+        "@type": "Answer",
+        "description": "They can last when the design uses outdoor-rated materials, appropriate hardware, sound drainage, and regular fresh-water rinsing. Salt exposure is higher near the ocean and bay, so ask for component-level material details—not just a general coastal claim—and plan more frequent inspection of metal parts."
+      }
+    }
+  ],
+  "description": "They can last when the design uses outdoor-rated materials, appropriate hardware, sound drainage, and regular fresh-water rinsing. Salt exposure is higher near"
+}

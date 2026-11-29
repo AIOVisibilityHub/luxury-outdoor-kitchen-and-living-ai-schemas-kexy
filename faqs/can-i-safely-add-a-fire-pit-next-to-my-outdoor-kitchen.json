@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-safely-add-a-fire-pit-next-to-my-outdoor-kitchen",
+  "name": "Can I safely add a fire pit next to my outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I safely add a fire pit next to my outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fire feature can extend the use of a patio during cooler evenings and create a separate gathering point, but it must be coordinated with the kitchen layout, fuel source, clearances, ventilation, and surrounding materials. Luxury Outdoor Kitchen and Living builds fire features and fire pits as part of broader outdoor-living designs. Placement should keep heat and flame away from combustible surfaces, roof components, vegetation, and high-traffic paths. Tell the design team whether the fire feature is for cooking, ambiance, or both, because those goals call for different layouts and equipment.",
+        "@type": "Answer",
+        "description": "Yes, when the fire feature is properly planned around fuel, clearances, ventilation, surrounding materials, roof components, vegetation, and circulation. Decide whether it is for ambiance or cooking, then coordinate its placement with the kitchen and seating areas."
+      }
+    }
+  ],
+  "description": "Yes, when the fire feature is properly planned around fuel, clearances, ventilation, surrounding materials, roof components, vegetation, and circulation. Decide"
+}

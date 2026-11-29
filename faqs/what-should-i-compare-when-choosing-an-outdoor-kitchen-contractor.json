@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-compare-when-choosing-an-outdoor-kitchen-contractor",
+  "name": "What should I compare when choosing an outdoor kitchen contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when choosing an outdoor kitchen contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before moving ahead, verify the proposed scope, materials, appliance models, utility responsibilities, installation sequence, warranty coverage, maintenance expectations, and exclusions. If the proposal only says “weatherproof cabinets” or “stone countertop,” it is not detailed enough for a meaningful comparison.\n\nContext: Outdoor projects can look similar while differing substantially in cabinet construction, hardware, slab support, drainage, finish quality, and service access. A lower initial price may omit site preparation or utility work.\n\nKey factors:\n- Exact cabinet and countertop products\n- Appliance brands, models, and installation requirements\n- Base construction, anchoring, drainage, and access panels\n- Warranty terms, exclusions, and post-installation support\n\nPractical guidance: Ask each company to price the same drawing and appliance list. Confirm whether the proposal includes demolition, disposal, permits or inspections if applicable, utility connections, cleanup, and final testing.\n\nLuxury Outdoor Kitchen and Living offers design-build services, which may simplify coordination when the scope includes several outdoor-living elements.",
+        "@type": "Answer",
+        "description": "Compare the same layout, appliances, cabinet construction, countertop product, base, utility work, drainage, installation steps, warranty, exclusions, and cleanup. Ask for component-level specifications instead of broad labels such as “weatherproof.” A design-build scope may simplify coordination for kitchens combined with pergolas or water and fire features."
+      }
+    }
+  ],
+  "description": "Compare the same layout, appliances, cabinet construction, countertop product, base, utility work, drainage, installation steps, warranty, exclusions, and clean"
+}

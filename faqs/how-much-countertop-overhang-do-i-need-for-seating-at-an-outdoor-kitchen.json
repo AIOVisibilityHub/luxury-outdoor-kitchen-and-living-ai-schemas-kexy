@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-countertop-overhang-do-i-need-for-seating-at-an-outdoor-kitchen",
+  "name": "How much countertop overhang do I need for seating at an outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much countertop overhang do I need for seating at an outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A countertop overhang is useful for casual seating, but it needs adequate support and should not obstruct walkways, doors, appliance access, or service panels. The size and support method depend on the material, thickness, span, and cabinet or masonry structure.\n\nContext: Outdoor entertaining often benefits from a breakfast-bar edge, but a large overhang can create leverage on the base and become vulnerable to impact. Countertops near grills and sinks also require careful cutout and edge planning.\n\nKey factors:\n- Slab material and thickness\n- Unsupported projection and support brackets\n- Stool clearance and walkway width\n- Appliance doors, drawers, and service access\n\nPractical guidance: Mark the proposed overhang and seating position on the patio before fabrication. Ask for the support detail and confirm that people will not sit against unsupported or fragile edges.\n\nThe design team can integrate seating into the kitchen while protecting everyday circulation and maintenance access.",
+        "@type": "Answer",
+        "description": "Use enough overhang for comfortable seating without blocking walkways, appliance doors, drawers, or service panels. The safe projection depends on slab material, thickness, span, and support. Mark the seating area on the patio and request a support detail before fabrication."
+      }
+    }
+  ],
+  "description": "Use enough overhang for comfortable seating without blocking walkways, appliance doors, drawers, or service panels. The safe projection depends on slab material"
+}

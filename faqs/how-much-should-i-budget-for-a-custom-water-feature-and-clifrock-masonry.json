@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-should-i-budget-for-a-custom-water-feature-and-clifrock-masonry",
+  "name": "How much should I budget for a custom water feature and ClifRock masonry?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should I budget for a custom water feature and ClifRock masonry?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no reliable one-price answer because a small pondless-style waterfall, koi pond, grotto, and water slide involve different excavation, pumps, filtration, structure, finishes, and labor. A useful estimate should be based on the actual site and clearly separated components. Context: South Florida heat, evaporation, algae exposure, coastal conditions, and existing pool infrastructure can affect equipment and maintenance choices. ClifRock masonry may provide a stone appearance through molded panels rather than conventional stone masonry construction, but the final price still depends on scope. Key factors: - Feature dimensions and height - Pump, filtration, lighting, and controls - Excavation and structural preparation - ClifRock finish, coping, and surrounding work Practical guidance: Ask for allowances, exclusions, equipment brands or specifications, warranty terms, and possible change-order triggers. Compare complete installed scopes, not just the visible rockwork or initial construction price. Financing is available through the company, subject to its current terms and approval.",
+        "@type": "Answer",
+        "description": "Pricing depends on the feature’s size, structure, pumps, filtration, lighting, excavation, access, and finish. Request an itemized site-specific proposal that separates water equipment, ClifRock masonry, preparation, cleanup, warranties, exclusions, and possible change orders."
+      }
+    }
+  ],
+  "description": "Pricing depends on the feature’s size, structure, pumps, filtration, lighting, excavation, access, and finish. Request an itemized site-specific proposal that s"
+}

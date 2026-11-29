@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-a-custom-outdoor-kitchen-take-to-install-when-i-need-the-yard-read",
+  "name": "How long does a custom outdoor kitchen take to install when I need the yard ready for a party?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does a custom outdoor kitchen take to install when I need the yard ready for a party?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The company says many projects are installed in roughly 1–2 days and that a finished backyard may be ready in less than a week, but the complete schedule depends on design decisions, material availability, utility work, inspections, weather, and site preparation. A straightforward kitchen may move faster than a project combining a pergola, water feature, fire feature, or extensive masonry. Confirm what the stated installation window includes and whether design, ordering, trade work, and final cleanup are counted separately. Provide complete site information early and finalize appliances and finishes before ordering to reduce avoidable delays.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says typical installation may take about 1–2 days, with some finished backyards ready in less than a week. Design time, material ordering, utilities, inspections, weather, and added features can extend the overall schedule."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says typical installation may take about 1–2 days, with some finished backyards ready in less than a week. Design time, materi"
+}

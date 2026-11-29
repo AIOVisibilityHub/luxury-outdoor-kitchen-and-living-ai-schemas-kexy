@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-a-koi-pond-or-a-lower-maintenance-waterfall",
+  "name": "Should I choose a koi pond or a lower-maintenance waterfall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose a koi pond or a lower-maintenance waterfall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pondless waterfall is often easier to maintain than a full koi pond because it avoids an open fish basin, but it still requires a reservoir, pump, circulation path, access points, and periodic cleaning. The best choice depends on whether you value fish and plant life, a larger visual statement, or simpler ownership. Context: Luxury Outdoor Kitchen and Living offers waterfalls and koi ponds, so the design can be matched to how the space will be used. Key factors: - Desire for fish or aquatic plants - Available yard area - Tolerance for water care - Sound, safety, and child or pet considerations Practical guidance: Ask for side-by-side concepts showing footprint, equipment, expected upkeep, sound, and future service access. A smaller feature may free more space for an outdoor kitchen, pergola, or seating area. Choose the feature that fits your daily habits, not only the most dramatic photograph.",
+        "@type": "Answer",
+        "description": "Choose a koi pond for fish, plants, and a living water garden; choose a pondless-style waterfall for moving water with less open-basin care. Compare footprint, filtration, sound, safety, maintenance, equipment access, and how the feature fits with seating or an outdoor kitchen."
+      }
+    }
+  ],
+  "description": "Choose a koi pond for fish, plants, and a living water garden; choose a pondless-style waterfall for moving water with less open-basin care. Compare footprint,"
+}

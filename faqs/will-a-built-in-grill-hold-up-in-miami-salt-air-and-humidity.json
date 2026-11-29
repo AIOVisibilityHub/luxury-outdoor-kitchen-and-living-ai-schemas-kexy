@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-built-in-grill-hold-up-in-miami-salt-air-and-humidity",
+  "name": "Will a built-in grill hold up in Miami salt air and humidity?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a built-in grill hold up in Miami salt air and humidity?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Use materials and appliances intended for outdoor exposure, then maintain them routinely. Luxury Outdoor Kitchen and Living specifies 304 stainless-steel appliances and weather-conscious materials for coastal Florida projects, but no material is maintenance-free in Miami's humidity, rain, pool environment, and salt air. Context: 304 stainless steel resists corrosion better than many ordinary steels, yet salt deposits and chlorine-related residue can still stain or pit surfaces over time. Research guidance recommends fresh-water wiping or rinsing, drying, and stainless-safe cleaners while avoiding chloride-based cleaners. Key factors: - Distance from the ocean or pool - Covered versus fully exposed placement - Quality of hardware, fasteners, and hinges - Drainage and airflow Practical guidance: Wipe visible salt or residue, rinse with fresh water periodically, dry the surfaces, empty grease trays, and follow the appliance manual. Use fitted, breathable covers when appropriate and inspect burners, ports, hoses, and connections regularly. A coastal-focused design review should include maintenance access, not only appearance.",
+        "@type": "Answer",
+        "description": "It can, provided the appliance and surrounding construction are made for outdoor exposure and maintained regularly. Luxury Outdoor Kitchen and Living uses 304 stainless-steel appliances for coastal Florida projects, but you should still rinse away salt or pool residue, dry surfaces, use approved cleaners, and inspect components."
+      }
+    }
+  ],
+  "description": "It can, provided the appliance and surrounding construction are made for outdoor exposure and maintained regularly. Luxury Outdoor Kitchen and Living uses 304 s"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-documents-should-i-ask-for-before-buying-a-built-in-grill-package",
+  "name": "What documents should I ask for before buying a built-in grill package?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What documents should I ask for before buying a built-in grill package?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The most useful evidence is the appliance installation manual, exact cutout dimensions, fuel requirements, warranty terms, and service information. For the project itself, request a drawing or written scope showing appliance locations, materials, utility routes, access panels, and finish selections. Context: Product photos rarely show the clearances, ventilation, drainage, and repair access that determine whether a built-in installation will work well. A design-build plan should make those practical details visible before construction. Key factors: - Manufacturer specifications - Appliance warranties and service network - Material samples and finish details - Itemized scope and change-order process Practical guidance: Keep copies of manuals and approvals with the home records. Ask who supplies each appliance, who handles warranty coordination, and how a component can be removed if it fails. Reviewing these details early is especially useful for a permanent island in a coastal environment.",
+        "@type": "Answer",
+        "description": "Ask for appliance manuals, cutout dimensions, fuel requirements, warranty and service details, material samples, a layout, utility information, and an itemized scope. Also clarify who handles warranty coordination and how appliances can be removed for future repair."
+      }
+    }
+  ],
+  "description": "Ask for appliance manuals, cutout dimensions, fuel requirements, warranty and service details, material samples, a layout, utility information, and an itemized"
+}

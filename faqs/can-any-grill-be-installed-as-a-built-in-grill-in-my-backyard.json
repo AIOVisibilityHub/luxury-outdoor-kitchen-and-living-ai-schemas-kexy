@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-any-grill-be-installed-as-a-built-in-grill-in-my-backyard",
+  "name": "Can any grill be installed as a built-in grill in my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can any grill be installed as a built-in grill in my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a built-in grill can work well in a Miami-area backyard, but the island must be designed for the specific grill and fuel system. Luxury Outdoor Kitchen and Living builds custom cooking areas with 304 stainless-steel appliances selected for outdoor use and coastal conditions. Context: Built-in equipment is not interchangeable with a cart grill; the opening, ventilation, support structure, gas connection, and access panels must match the manufacturer's requirements. Improperly sized openings can create installation or service problems. Key factors: - Manufacturer cutout dimensions - Combustible and noncombustible construction - Fuel type and total appliance demand - Ventilation and access for repairs Practical guidance: Choose the appliance before finalizing the island opening, and keep the installation manual available. Have gas, electrical, and structural work reviewed by appropriately qualified professionals where required. The company's design process can coordinate the appliance layout with the surrounding counters and living space.",
+        "@type": "Answer",
+        "description": "No. A built-in grill requires the correct opening, support, ventilation, fuel connection, and service access. Select the grill before the island is finalized, keep its installation manual, and confirm that the planned structure matches the manufacturer's specifications."
+      }
+    }
+  ],
+  "description": "No. A built-in grill requires the correct opening, support, ventilation, fuel connection, and service access. Select the grill before the island is finalized, k"
+}

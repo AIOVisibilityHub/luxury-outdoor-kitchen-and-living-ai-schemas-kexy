@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/where-does-rainwater-go-when-motorized-pergola-louvers-are-closed",
+  "name": "Where does rainwater go when motorized pergola louvers are closed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where does rainwater go when motorized pergola louvers are closed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A closing roof can reduce direct rain, but runoff still needs a deliberate route through gutters, downspouts, posts, splash control, or another drainage method. Poorly planned discharge can stain walls, erode landscaping, flood a patio, or create slippery areas. Observe where water currently flows and identify drains, pool edges, doors, grills, and low points before choosing the roof orientation. Ask how the system is tested after installation and who maintains the channels. Luxury Outdoor Kitchen and Living can incorporate drainage into the outdoor-living layout, but the final solution must match the property’s grades and existing systems.",
+        "@type": "Answer",
+        "description": "It should be collected and directed through a planned drainage system rather than allowed to fall randomly around the posts. Review gutters, downspouts, discharge points, patio slope, pool edges, doors, and low spots before approving the roof orientation."
+      }
+    }
+  ],
+  "description": "It should be collected and directed through a planned drainage system rather than allowed to fall randomly around the posts. Review gutters, downspouts, dischar"
+}

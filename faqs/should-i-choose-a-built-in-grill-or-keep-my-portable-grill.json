@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-a-built-in-grill-or-keep-my-portable-grill",
+  "name": "Should I choose a built-in grill or keep my portable grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose a built-in grill or keep my portable grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill is generally preferable for a dedicated cooking station, while a portable grill may suit renters, occasional cooks, or homeowners who want flexibility. Built-in equipment requires precise cabinet openings, clearances, ventilation, utilities, and service access.\n\nContext: A portable grill can reduce initial construction complexity but may occupy floor or counter space and provide less integrated storage. A built-in grill creates a cleaner layout but is harder to replace if the opening is too tightly designed.\n\nKey factors:\n- Frequency and style of outdoor cooking\n- Available space and need for mobility\n- Fuel type and utility location\n- Manufacturer clearances and replacement access\n\nPractical guidance: Decide whether the grill must support large gatherings, rotisserie cooking, side burners, or simple weeknight meals. Keep the exact model documentation before the cabinetry and countertop are fabricated.\n\nThe custom approach offered by Luxury Outdoor Kitchen and Living allows the cooking station to be designed around the chosen appliance.",
+        "@type": "Answer",
+        "description": "Choose a built-in grill for an integrated cooking station with dedicated storage; keep a portable grill if flexibility, mobility, or a lower-complexity setup matters more. Built-ins require exact openings, clearances, ventilation, utilities, and service access, so select the model before fabrication."
+      }
+    }
+  ],
+  "description": "Choose a built-in grill for an integrated cooking station with dedicated storage; keep a portable grill if flexibility, mobility, or a lower-complexity setup ma"
+}

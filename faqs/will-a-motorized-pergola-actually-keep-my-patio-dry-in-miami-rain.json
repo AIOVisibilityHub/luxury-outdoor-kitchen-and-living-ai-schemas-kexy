@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/will-a-motorized-pergola-actually-keep-my-patio-dry-in-miami-rain",
+  "name": "Will a motorized pergola actually keep my patio dry in Miami rain?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a motorized pergola actually keep my patio dry in Miami rain?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A motorized pergola can make a patio more usable, but it does not make the area completely weatherproof. Closed louvers or a retractable cover may reduce sun and rain exposure, yet wind-driven rain, side openings, humidity, and storms still affect comfort. Before selecting a system, review the roof’s drainage path, post locations, lighting, fan placement, and whether screens or other side protection are needed. Confirm how the system should be left during severe weather and what maintenance the manufacturer requires. Luxury Outdoor Kitchen and Living designs pergolas around the yard and lifestyle, which helps coordinate shade with cooking, dining, and entertaining zones.",
+        "@type": "Answer",
+        "description": "It can reduce direct rain, but it will not make an open patio fully weatherproof. Roof design, drainage, wind-driven rain, side exposure, and optional screens all affect results, so review those details before choosing the system."
+      }
+    }
+  ],
+  "description": "It can reduce direct rain, but it will not make an open patio fully weatherproof. Roof design, drainage, wind-driven rain, side exposure, and optional screens a"
+}

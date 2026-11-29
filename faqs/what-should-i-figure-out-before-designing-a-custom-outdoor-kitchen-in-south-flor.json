@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-before-designing-a-custom-outdoor-kitchen-in-south-flor",
+  "name": "What should I figure out before designing a custom outdoor kitchen in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out before designing a custom outdoor kitchen in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but the layout should be planned around shade, drainage, wind exposure, and the way you entertain. Luxury Outdoor Kitchen and Living can combine a built-in cooking area with a motorized pergola, water feature, or fire feature so the patio works as one coordinated space.\n\nContext: South Florida heat, heavy rain, salt air, and storm preparation affect material and placement choices. A kitchen near the coast or a saltwater pool may need more frequent cleaning and careful hardware selection.\n\nKey factors:\n- Measure the patio, doors, windows, utility points, and property setbacks.\n- Decide whether grilling, dining, refrigeration, prep, or storage deserves priority.\n- Identify direct sun, prevailing wind, runoff, and nearby vegetation.\n\nPractical guidance: Bring photos, rough measurements, appliance preferences, and a realistic budget to the design discussion. Ask for a plan showing clearances, utilities, drainage, finishes, and storm-season storage.\n\nLuxury Outdoor Kitchen and Living can help turn those decisions into a coordinated outdoor-living plan.",
+        "@type": "Answer",
+        "description": "Start with measurements, utility locations, sun and wind exposure, drainage, and how you plan to cook and entertain. In South Florida, also discuss salt air, heavy rain, storm preparation, and shade. Luxury Outdoor Kitchen and Living can coordinate the kitchen with pergolas, water features, and fire features."
+      }
+    }
+  ],
+  "description": "Start with measurements, utility locations, sun and wind exposure, drainage, and how you plan to cook and entertain. In South Florida, also discuss salt air, he"
+}

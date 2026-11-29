@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-put-a-built-in-grill-under-a-motorized-pergola",
+  "name": "Can I put a built-in grill under a motorized pergola?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a built-in grill under a motorized pergola?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A roof or pergola can improve comfort, but it does not automatically make a grill safe underneath. The grill still needs the manufacturer’s clearances, adequate ventilation, suitable overhead construction, and protection from heat, grease, smoke, and rain.\n\nContext: Luxury Outdoor Kitchen and Living installs motorized louvered and retractable pergolas as part of outdoor-living designs. Whether a pergola belongs over a grill depends on its materials, louver position, exhaust behavior, spacing, and the selected appliance’s instructions.\n\nKey factors:\n- Combustible versus noncombustible overhead materials\n- Minimum overhead and side clearances\n- Smoke and grease exposure\n- Water runoff and control access\n\nPractical guidance: Select the grill and pergola together, then obtain written clearance requirements from both manufacturers. Ask where the louvers should be positioned during cooking and how the design handles rain, smoke, and maintenance.\n\nCoordinating the cooking area and shade structure early avoids conflicting installations.",
+        "@type": "Answer",
+        "description": "Possibly, but a pergola does not replace the grill’s required clearances and ventilation. Coordinate the appliance, overhead materials, louver operation, smoke path, grease exposure, and rain runoff before construction. Luxury Outdoor Kitchen and Living offers motorized pergolas, so the grill and shade structure can be evaluated as one design rather than installed independently."
+      }
+    }
+  ],
+  "description": "Possibly, but a pergola does not replace the grill’s required clearances and ventilation. Coordinate the appliance, overhead materials, louver operation, smoke"
+}

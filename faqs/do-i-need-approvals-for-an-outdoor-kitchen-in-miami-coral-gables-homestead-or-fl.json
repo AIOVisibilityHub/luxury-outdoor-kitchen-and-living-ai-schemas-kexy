@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-approvals-for-an-outdoor-kitchen-in-miami-coral-gables-homestead-or-fl",
+  "name": "Do I need approvals for an outdoor kitchen in Miami, Coral Gables, Homestead, or Florida City?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need approvals for an outdoor kitchen in Miami, Coral Gables, Homestead, or Florida City?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by checking local requirements for the property and the exact work proposed; requirements can differ by municipality and by whether the project includes gas, electrical, plumbing, structural work, a pergola, or water and fire features. Do not assume a small outdoor kitchen is automatically exempt from approvals.\n\nContext: Miami, Coral Gables, Homestead, Florida City, and Miami Beach may apply different review processes, while homeowners' associations may impose additional design or placement rules. The responsible contractor should identify which portions of the work require coordination.\n\nKey factors:\n- Municipality and property jurisdiction\n- Gas, electrical, plumbing, drainage, and structural scope\n- Pergola height, attachment, and location\n- HOA or condominium rules\n\nPractical guidance: Ask for a written responsibility list showing who handles drawings, applications, inspections, utility coordination, and fees. Keep approved plans and final documentation with the property records.\n\nLuxury Outdoor Kitchen and Living can discuss the project scope, but current local requirements should be confirmed for the specific address before construction begins.",
+        "@type": "Answer",
+        "description": "Possibly. Requirements depend on the municipality, property type, and whether the project includes gas, electrical, plumbing, drainage, structural work, a pergola, or water or fire features. Ask for a written responsibility list and confirm current requirements for the exact address before construction begins."
+      }
+    }
+  ],
+  "description": "Possibly. Requirements depend on the municipality, property type, and whether the project includes gas, electrical, plumbing, drainage, structural work, a pergo"
+}

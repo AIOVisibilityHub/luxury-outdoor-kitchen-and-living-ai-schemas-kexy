@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-maintain-a-built-in-grill-near-the-ocean-or-a-pool",
+  "name": "How do I maintain a built-in grill near the ocean or a pool?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I maintain a built-in grill near the ocean or a pool?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Plan for routine cleaning, fresh-water rinsing, drying, grease removal, burner inspection, and periodic checks of hoses, fasteners, igniters, doors, and drainage. Manufacturer instructions should control the exact products and intervals. Context: Coastal Florida exposure makes maintenance more than a cosmetic task; salt and pool residue can remain on surfaces even under partial cover. Research guidance commonly recommends rinsing stainless surfaces with fresh water, drying them, using stainless-safe cleaners, and avoiding chloride-based products. Key factors: - Ocean and pool exposure - Covered or open-air placement - Grill grease and food residue - Condition of burners and connections Practical guidance: Wipe the grill after cooking, empty the grease tray, and inspect ports and hardware regularly. Do not use abrasive or bleach-based cleaners unless the manufacturer specifically permits them. Ask for a maintenance checklist for every appliance installed in the kitchen.",
+        "@type": "Answer",
+        "description": "Clean food and grease after use, rinse salt or pool residue with fresh water, dry stainless surfaces, empty the grease tray, and inspect burners, ports, hardware, hoses, and connections. Use manufacturer-approved stainless cleaners and avoid chloride or bleach-based products unless specifically permitted."
+      }
+    }
+  ],
+  "description": "Clean food and grease after use, rinse salt or pool residue with fresh water, dry stainless surfaces, empty the grease tray, and inspect burners, ports, hardwar"
+}

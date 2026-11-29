@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-choose-gas-charcoal-or-another-grill-for-my-custom-outdoor-kitchen",
+  "name": "Should I choose gas, charcoal, or another grill for my custom outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose gas, charcoal, or another grill for my custom outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill should be chosen based on how often you cook, the number of people you serve, fuel availability, desired temperature control, and available prep space. Gas offers quick startup and predictable use; charcoal or specialty cooking can provide different flavor but usually requires more setup and cleanup. Include landing space beside the grill, safe clearances, storage for tools, and a location that does not send smoke toward doors or seating. Prepare a short list of typical meals and guest counts before selecting the appliance package with the design team.",
+        "@type": "Answer",
+        "description": "Choose based on cooking style, guest count, startup convenience, fuel access, cleanup tolerance, and available space. Whatever the fuel, reserve safe clearances and landing space, and place the grill so smoke does not blow toward doors or primary seating."
+      }
+    }
+  ],
+  "description": "Choose based on cooking style, guest count, startup convenience, fuel access, cleanup tolerance, and available space. Whatever the fuel, reserve safe clearances"
+}

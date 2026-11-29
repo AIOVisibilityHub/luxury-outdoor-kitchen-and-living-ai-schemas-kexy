@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-long-does-it-take-to-install-outdoor-cabinets-and-countertops-in-miami",
+  "name": "How long does it take to install outdoor cabinets and countertops in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install outdoor cabinets and countertops in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A project can be installed quickly once the design, materials, utility work, site access, and approvals are ready, but the total schedule depends on scope. Luxury Outdoor Kitchen and Living states that projects are typically installed in one to two days and that a finished backyard may be ready in less than a week.\n\nContext: Custom cabinetry and countertops are only part of the work. Pergolas, water features, fire features, masonry finishes, utility connections, weather, material availability, and site preparation can extend the schedule.\n\nKey factors:\n- Whether the base and patio are already prepared\n- Custom appliance and countertop availability\n- Plumbing, electrical, gas, drainage, or structural work\n- The number of integrated outdoor-living features\n\nPractical guidance: Request a written sequence showing design approval, fabrication, site preparation, installation, utility connections, testing, and cleanup. Ask which dates are firm and which depend on deliveries or inspections.\n\nThe company's stated quick-installation approach is most applicable when the site and materials are ready for the planned scope.",
+        "@type": "Answer",
+        "description": "Luxury Outdoor Kitchen and Living says installations are typically completed in one to two days, with a finished backyard potentially ready in less than a week. The full schedule can change with site preparation, custom materials, utilities, permits or inspections, weather, and added pergola, water, or fire features."
+      }
+    }
+  ],
+  "description": "Luxury Outdoor Kitchen and Living says installations are typically completed in one to two days, with a finished backyard potentially ready in less than a week."
+}

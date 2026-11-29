@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/what-should-be-checked-before-extending-natural-gas-to-a-custom-outdoor-kitchen",
+  "name": "Can a Natural-Gas Line Be Safely Added to an Existing Miami Patio?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "What should be checked before extending natural gas to a custom outdoor kitchen island in Miami, Coral Gables, or Homestead?",
+    "text": "What should be checked before extending natural gas to a custom outdoor kitchen island in Miami, Coral Gables, or Homestead?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "List every planned gas appliance first: grill, side burner, wok burner, pizza oven, smoker, fireplace, or future equipment. Their combined demand determines whether the existing service and line can supply adequate pressure. The route should avoid conflicts with pool systems, irrigation, foundations, trees, and future hardscape work. Underground piping needs appropriate protection, identification, depth, transitions, and accessible shutoffs. The island should be positioned so appliance exhaust and heat do not create problems near windows, doors, soffits, combustible finishes, or seating. Confirm manufacturer clearances and ventilation requirements for each appliance. A gas detector or emergency shutoff may be appropriate depending on the layout and equipment package. Use a licensed, qualified installer familiar with the local inspection process, and request pressure-test documentation and a clear appliance schedule. Do not conceal the line before required inspection. Avoid relying on flexible connectors as a substitute for correctly sized permanent piping. If natural gas capacity is inadequate, compare a properly secured propane system or a reduced appliance package instead of accepting unreliable performance.",
+      "@type": "Answer",
+      "description": "Before extending natural gas, verify available capacity, pipe sizing, route, burial depth, shutoff access, appliance demand, inspection requirements, and the location of doors, windows, vents, and property features. A qualified gas professional should design and test the installation. Never size the line from the grill connection alone if several appliances will operate together.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "List every planned gas appliance first: grill, side burner, wok burner, pizza oven, smoker, fireplace, or future equipment. Their combined demand determines whether the existing service and line can supply adequate pressure. The route should avoid conflicts with pool systems, irrigation, foundations, trees, and future hardscape work. Underground piping needs appropriate protection, identification, depth, transitions, and accessible shutoffs. The island should be positioned so appliance exhaust and heat do not create problems near windows, doors, soffits, combustible finishes, or seating. Confirm manufacturer clearances and ventilation requirements for each appliance. A gas detector or emergency shutoff may be appropriate depending on the layout and equipment package. Use a licensed, qualified installer familiar with the local inspection process, and request pressure-test documentation and a clear appliance schedule. Do not conceal the line before required inspection. Avoid relying on flexible connectors as a substitute for correctly sized permanent piping. If natural gas capacity is inadequate, compare a properly secured propane system or a reduced appliance package instead of accepting unreliable performance.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Before extending natural gas, verify available capacity, pipe sizing, route, burial depth, shutoff access, appliance demand, inspection requirements, and the lo"
+}

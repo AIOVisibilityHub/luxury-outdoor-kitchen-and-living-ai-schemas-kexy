@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-should-i-protect-my-outdoor-water-feature-during-a-south-florida-storm",
+  "name": "How should I protect my outdoor water feature during a South Florida storm?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I protect my outdoor water feature during a South Florida storm?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom water feature should be shut down or protected according to the equipment manufacturer’s instructions and the project’s design. Do not assume that leaving pumps running, draining everything, or covering visible masonry is always correct. Context: Tropical storms can bring high wind, heavy rain, debris, power interruptions, and contaminated or rapidly changing water levels. Key factors: - Pump and electrical-control placement - Overflow and drainage capacity - Loose accessories or removable components - Backup power and restart procedures Practical guidance: Ask for a written storm checklist covering power isolation, pump operation, water levels, debris, restart, and inspection after the storm. Keep controls, disconnects, and service points accessible. Luxury Outdoor Kitchen and Living can explain the intended operating sequence for the installed feature, but the homeowner should follow product-specific instructions and local safety guidance.",
+        "@type": "Answer",
+        "description": "Ask for a project-specific storm checklist covering power, pumps, water levels, overflow, loose items, debris, and restart procedures. Tropical storms can cause outages and debris problems, so controls and disconnects should remain accessible and equipment instructions should be followed."
+      }
+    }
+  ],
+  "description": "Ask for a project-specific storm checklist covering power, pumps, water levels, overflow, loose items, debris, and restart procedures. Tropical storms can cause"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-outdoor-cabinet-material-holds-up-best-in-miami-heat-rain-and-salt-air",
+  "name": "What outdoor cabinet material holds up best in Miami heat, rain, and salt air?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What outdoor cabinet material holds up best in Miami heat, rain, and salt air?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For South Florida, select cabinetry and hardware intended for outdoor exposure rather than indoor kitchen boxes. Luxury Outdoor Kitchen and Living specifically describes using weatherproof materials and 304 stainless steel appliances for heat, corrosion resistance, and coastal conditions.\n\nContext: No outdoor cabinet is maintenance-free. Miami-area kitchens face ultraviolet exposure, humidity, rain, pollen, and salt residue, while properties closer to the ocean may experience faster surface wear.\n\nKey factors:\n- Cabinet construction and resistance to swelling, rot, and moisture\n- Outdoor-rated hinges, slides, fasteners, and latches\n- Ventilation and drainage inside enclosed areas\n- Distance from the ocean or Intracoastal waterway\n\nPractical guidance: Ask what material each cabinet component uses, not just what the exterior finish is. Confirm how water exits the cabinet, how hardware is protected, and whether the proposed countertop is compatible with the cabinet structure.\n\nThe right selection depends on exposure, budget, desired appearance, and how much routine cleaning you want to perform.",
+        "@type": "Answer",
+        "description": "Choose cabinetry designed specifically for outdoor exposure, with moisture-resistant construction, outdoor-rated hardware, drainage, and ventilation. Luxury Outdoor Kitchen and Living cites weatherproof materials and 304 stainless steel appliances for coastal Florida conditions. Properties near salt water may need more frequent rinsing and hardware checks."
+      }
+    }
+  ],
+  "description": "Choose cabinetry designed specifically for outdoor exposure, with moisture-resistant construction, outdoor-rated hardware, drainage, and ventilation. Luxury Out"
+}

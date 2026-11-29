@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-choose-the-right-size-built-in-grill-for-my-family",
+  "name": "How do I choose the right size built-in grill for my family?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose the right size built-in grill for my family?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Choose the grill based on cooking volume, food type, available space, fuel, and the other appliances you will use at the same time. A larger grill is not automatically better if it reduces prep space, blocks circulation, or exceeds the available gas capacity. Context: Luxury Outdoor Kitchen and Living can integrate cooking, prep, storage, and entertaining areas rather than treating the grill as an isolated purchase. Key factors: - Number of regular diners and peak gatherings - Main grilling versus searing or smoking needs - Width of landing areas on both sides - Burner, griddle, rotisserie, or side-burner requirements Practical guidance: List the foods you actually cook and measure the available run of counter before selecting a grill width. Leave room for hot trays, utensils, and ingredients. Confirm cutout dimensions and access requirements before construction materials are ordered.",
+        "@type": "Answer",
+        "description": "Choose based on normal meal size, peak gatherings, cooking style, counter space, fuel capacity, and desired accessories. Measure landing areas before choosing a wider grill; preserving space for hot trays, prep, and serving is often more useful than adding extra cooking surface."
+      }
+    }
+  ],
+  "description": "Choose based on normal meal size, peak gatherings, cooking style, counter space, fuel capacity, and desired accessories. Measure landing areas before choosing a"
+}

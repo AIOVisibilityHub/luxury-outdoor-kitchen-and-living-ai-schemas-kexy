@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/should-i-get-a-motorized-louvered-pergola-or-a-retractable-one-for-my-backyard",
+  "name": "Should I get a motorized louvered pergola or a retractable one for my backyard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I get a motorized louvered pergola or a retractable one for my backyard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding whether you need adjustable sun control, rain protection, or both. A motorized louvered pergola can rotate its roof panels, while a retractable pergola typically uses a fabric or shade membrane that opens and closes along a track. For a South Florida backyard, the choice depends on exposure, drainage, desired enclosure, and how often you expect to use the space during rain. Key factors include the available footprint, attachment points, nearby trees, electrical access, and whether the structure must coordinate with an existing outdoor kitchen. Ask the design team to show open, partially closed, and fully closed positions before approving the layout. Luxury Outdoor Kitchen and Living can plan the pergola as part of a broader outdoor-living project rather than treating it as an isolated feature.",
+        "@type": "Answer",
+        "description": "Choose motorized louvers when adjustable shade and rain management are priorities; choose a retractable system when you want the roof fully open and a lighter visual profile. Compare drainage, wind documentation, fabric or aluminum upkeep, electrical needs, and how the structure will work with your planned kitchen or patio."
+      }
+    }
+  ],
+  "description": "Choose motorized louvers when adjustable shade and rain management are priorities; choose a retractable system when you want the roof fully open and a lighter v"
+}

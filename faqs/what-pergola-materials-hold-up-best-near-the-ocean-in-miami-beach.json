@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-pergola-materials-hold-up-best-near-the-ocean-in-miami-beach",
+  "name": "What pergola materials hold up best near the ocean in Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What pergola materials hold up best near the ocean in Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Coastal air makes material selection and routine cleaning especially important. The company specifies 304 stainless steel for its outdoor kitchens because it is intended to resist heat and corrosion in coastal environments, but that detail applies to the kitchen components rather than automatically proving that every pergola part has the same rating. Ask what alloy, coating, fasteners, wiring protection, and drainage components are used in the pergola. Rinse exposed surfaces as recommended and prevent leaves or salt residue from blocking drains. A design review should account for your distance from the ocean, prevailing exposure, pool chemicals, and nearby landscaping.",
+        "@type": "Answer",
+        "description": "Ask about corrosion-resistant structural materials, coatings, fasteners, wiring protection, and drainage—not just the roof color. Ocean air, pool chemicals, salt residue, and standing leaves can shorten component life, so the maintenance plan matters as much as the initial material choice."
+      }
+    }
+  ],
+  "description": "Ask about corrosion-resistant structural materials, coatings, fasteners, wiring protection, and drainage—not just the roof color. Ocean air, pool chemicals, sal"
+}

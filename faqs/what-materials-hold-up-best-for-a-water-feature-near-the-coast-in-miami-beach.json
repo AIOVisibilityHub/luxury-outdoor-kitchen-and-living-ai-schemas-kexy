@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-materials-hold-up-best-for-a-water-feature-near-the-coast-in-miami-beach",
+  "name": "What materials hold up best for a water feature near the coast in Miami Beach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What materials hold up best for a water feature near the coast in Miami Beach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A coastal Florida water feature needs materials and equipment selected for heat, humidity, rain, salt exposure, and evaporation. Luxury Outdoor Kitchen and Living says it uses weatherproof panels and 304 stainless steel for outdoor kitchens, but each water feature still needs a project-specific equipment and finish review. Context: Salt air can accelerate corrosion, while heat and evaporation can stress pumps and reduce water levels. A design that looks attractive but lacks accessible equipment may become difficult to maintain. Key factors: - Corrosion-resistant components - Pump and filtration access - Drainage and overflow planning - Finish compatibility with pool chemicals Practical guidance: Ask which parts are exposed, which components can be replaced without demolition, and how the system should be shut down during severe weather. For Miami, Miami Beach, and other coastal areas, disclose proximity to salt air and any flood-prone or drainage-sensitive conditions during the consultation. The company’s coastal-oriented material choices can be discussed as part of the design review.",
+        "@type": "Answer",
+        "description": "Use a design that accounts for salt air, heat, rain, evaporation, drainage, and pool-chemical exposure. Ask about corrosion-resistant equipment, weatherproof finishes, pump access, overflow handling, and replacement procedures; coastal conditions should be reviewed before materials are selected."
+      }
+    }
+  ],
+  "description": "Use a design that accounts for salt air, heat, rain, evaporation, drainage, and pool-chemical exposure. Ask about corrosion-resistant equipment, weatherproof fi"
+}

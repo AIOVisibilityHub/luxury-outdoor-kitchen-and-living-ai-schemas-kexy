@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-will-a-pergola-change-shade-sunlight-and-airflow-around-my-house",
+  "name": "How will a pergola change shade, sunlight, and airflow around my house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How will a pergola change shade, sunlight, and airflow around my house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A covered structure can require adjustments to lighting, fans, speakers, grills, plants, and furniture placement. It may also change how much sun reaches nearby rooms, pool water, landscaping, and existing solar or outdoor equipment. Before construction, map the sun at morning, midday, and late afternoon and identify any views you want to preserve. Decide whether the roof should shade the house, seating, cooking area, or pool during the hottest hours. Luxury Outdoor Kitchen and Living creates plans around the homeowner’s yard and lifestyle, so these daily-use details should shape the design.",
+        "@type": "Answer",
+        "description": "The pergola can change sunlight, reflected heat, airflow, views, and shade over the home, pool, plants, and kitchen. Review morning and afternoon sun patterns, preserve needed ventilation, and choose roof placement based on the areas you use most."
+      }
+    }
+  ],
+  "description": "The pergola can change sunlight, reflected heat, airflow, views, and shade over the home, pool, plants, and kitchen. Review morning and afternoon sun patterns,"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-one-to-two-day-installation-claim-realistic-for-a-custom-water-feature",
+  "name": "Is a one- to two-day installation claim realistic for a custom water feature?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a one- to two-day installation claim realistic for a custom water feature?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The company’s stated one-to-two-day installation window is more plausible for a prepared, defined scope than for every complete backyard transformation. Design decisions, site preparation, utility work, inspections, weather, and material availability occur before or around the installation and can change the total schedule. Context: Luxury Outdoor Kitchen and Living says finished backyards may be ready in less than a week and emphasizes limited disruption without heavy equipment. Key factors: - Whether the base or structure already exists - Feature complexity and size - Access to the yard - Required plumbing, electrical, or review work Practical guidance: Request separate dates for design approval, preparation, installation, testing, cleanup, and final handoff. Ask whether the schedule includes surrounding ClifRock masonry, outdoor kitchen work, pergola work, and commissioning of pumps or controls. A short installation period is valuable, but only when the scope and site are genuinely ready.",
+        "@type": "Answer",
+        "description": "It may apply to a prepared project with a defined scope, but the total schedule can be longer when design, excavation, utilities, structural work, inspections, weather, or surrounding masonry are involved. Ask for a phase-by-phase schedule rather than relying on one installation number."
+      }
+    }
+  ],
+  "description": "It may apply to a prepared project with a defined scope, but the total schedule can be longer when design, excavation, utilities, structural work, inspections,"
+}

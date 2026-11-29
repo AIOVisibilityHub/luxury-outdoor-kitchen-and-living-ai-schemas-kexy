@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-information-do-i-need-before-contacting-a-custom-water-feature-builder",
+  "name": "What information do I need before contacting a custom water-feature builder?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information do I need before contacting a custom water-feature builder?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before requesting a proposal, gather photos, approximate dimensions, property or pool plans, equipment information, inspiration images, access details, and a realistic budget range. Also decide whether the priority is sound, appearance, entertaining, fish, swimming, privacy, or minimal maintenance. Context: The company designs each project around the homeowner’s yard, taste, and lifestyle, so better information supports a more useful first concept. Key factors: - Existing pool, patio, or retaining structures - Utility locations and equipment-pad capacity - Sun, shade, drainage, and salt exposure - Preferred style and maintenance tolerance Practical guidance: Mark the proposed location in photographs and note where the feature is viewed from inside the home. Disclose prior leaks, drainage problems, failed pumps, structural repairs, or difficult access. The design team can then spend time resolving real constraints rather than revising an unrealistic concept.",
+        "@type": "Answer",
+        "description": "Prepare site photos, rough measurements, pool or property plans, equipment details, access information, inspiration images, budget range, and your priorities for sound, appearance, fish, entertaining, or maintenance. Mention prior leaks, drainage problems, structural work, and difficult access at the start."
+      }
+    }
+  ],
+  "description": "Prepare site photos, rough measurements, pool or property plans, equipment details, access information, inspiration images, budget range, and your priorities fo"
+}

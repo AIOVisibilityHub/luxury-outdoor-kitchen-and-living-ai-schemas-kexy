@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-gas-line-issues-should-i-check-before-installing-a-built-in-grill",
+  "name": "What gas-line issues should I check before installing a built-in grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What gas-line issues should I check before installing a built-in grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in grill should have a properly sized, accessible gas connection and must be installed according to the appliance instructions and applicable local requirements. Do not assume an existing indoor or patio gas line can support a new grill and additional burners. Context: The total demand rises when you add side burners, pizza ovens, fire features, or heaters. Research guidance indicates that permanent gas connections commonly require qualified gas work and inspection, but the exact requirements depend on the project and jurisdiction. Key factors: - Natural gas versus propane - Total appliance demand - Pipe sizing and shutoff location - Routing, ventilation, and inspection Practical guidance: Provide the installer with every appliance's input rating before the layout is finalized. Ask who handles utility coordination, required approvals, pressure testing, and final connections. Never modify a gas line or bypass a shutoff yourself; use qualified professionals for that work.",
+        "@type": "Answer",
+        "description": "Confirm the fuel type, total appliance demand, pipe sizing, accessible shutoffs, routing, ventilation, and any required inspections. Include every planned gas appliance—not just the grill—when sizing the system. Gas-line changes should be handled and tested by appropriately qualified professionals."
+      }
+    }
+  ],
+  "description": "Confirm the fuel type, total appliance demand, pipe sizing, accessible shutoffs, routing, ventilation, and any required inspections. Include every planned gas a"
+}

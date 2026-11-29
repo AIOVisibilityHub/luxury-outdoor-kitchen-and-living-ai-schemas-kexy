@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-a-permit-for-a-motorized-louvered-pergola-in-miami-or-coral-gables",
+  "name": "Do I need a permit for a motorized louvered pergola in Miami or Coral Gables?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a motorized louvered pergola in Miami or Coral Gables?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a permanent motorized pergola may require approval from the local building department, especially when it is attached to a home, has a closing roof, or creates a substantial covered structure. Requirements vary by municipality and project design, so do not rely on a general square-footage rule. In Miami-Dade and Broward, ask whether the selected product has applicable Florida approval or Miami-Dade documentation and whether site-specific engineering is needed. Give the installer the property address, proposed dimensions, attachment method, and product information early. Luxury Outdoor Kitchen and Living serves South Florida communities, but the exact review path should be confirmed for the property before work begins.",
+        "@type": "Answer",
+        "description": "Possibly—and permanent, attached, or roofed systems commonly require local review. Ask the installer to confirm the requirements for your exact address, dimensions, attachment method, and selected product, especially in Miami-Dade or Broward wind zones."
+      }
+    }
+  ],
+  "description": "Possibly—and permanent, attached, or roofed systems commonly require local review. Ask the installer to confirm the requirements for your exact address, dimensi"
+}

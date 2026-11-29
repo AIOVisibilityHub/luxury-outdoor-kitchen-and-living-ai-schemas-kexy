@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-do-with-my-motorized-pergola-before-a-hurricane",
+  "name": "What should I do with my motorized pergola before a hurricane?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do with my motorized pergola before a hurricane?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The system should be programmed and operated according to the manufacturer’s weather guidance, not left in a convenient position by habit. Wind sensors, rain sensors, manual overrides, and automatic closing can improve ease of use, but they do not replace storm preparation or inspection. Ask what happens during a power outage, how to release the roof manually, and whether the system should be opened, closed, or secured before severe weather. Keep the motor, controls, drainage channels, and roof surfaces free of debris. Request written operating instructions when the project is completed.",
+        "@type": "Answer",
+        "description": "Follow the manufacturer’s storm instructions and confirm the correct roof position before severe weather. Ask about sensors, manual operation during a power outage, motor protection, drainage cleaning, and post-storm inspection; do not assume an automatic system removes the need for preparation."
+      }
+    }
+  ],
+  "description": "Follow the manufacturer’s storm instructions and confirm the correct roof position before severe weather. Ask about sensors, manual operation during a power out"
+}

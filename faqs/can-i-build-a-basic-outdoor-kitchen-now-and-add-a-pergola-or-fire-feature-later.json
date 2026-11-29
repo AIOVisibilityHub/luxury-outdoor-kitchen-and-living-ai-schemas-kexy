@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/can-i-build-a-basic-outdoor-kitchen-now-and-add-a-pergola-or-fire-feature-later",
+  "name": "Can I build a basic outdoor kitchen now and add a pergola or fire feature later?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build a basic outdoor kitchen now and add a pergola or fire feature later?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a custom design can include only the features you will actually use, such as a grill, prep counter, storage, refrigerator, and seating ledge. Luxury Outdoor Kitchen and Living can also design around a phased plan so optional pergola, water, or fire elements are considered before the first build.\n\nContext: Adding conduits, drainage paths, structural support, or utility capacity during the initial work may be easier than retrofitting them later. However, unused rough-ins should be priced and protected so they do not create unnecessary cost.\n\nKey factors:\n- Which features require shared utilities or structural support.\n- Whether the final layout leaves room for future access.\n- How later work could affect finished counters, pavers, and landscaping.\n\nPractical guidance: Separate must-have items from future ideas and ask for a written phase plan. Have the designer identify any sleeves, blocking, drains, or electrical capacity worth including now.\n\nA phased plan can preserve flexibility without overbuilding the first installation.",
+        "@type": "Answer",
+        "description": "Often, yes, if the first design anticipates future utilities, drainage, structural support, and access. Separate essential features from future additions, and price any rough-ins or protective provisions clearly so later work does not require unnecessary demolition."
+      }
+    }
+  ],
+  "description": "Often, yes, if the first design anticipates future utilities, drainage, structural support, and access. Separate essential features from future additions, and p"
+}

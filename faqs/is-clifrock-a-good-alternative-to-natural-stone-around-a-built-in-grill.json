@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-clifrock-a-good-alternative-to-natural-stone-around-a-built-in-grill",
+  "name": "Is ClifRock a good alternative to natural stone around a built-in grill?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is ClifRock a good alternative to natural stone around a built-in grill?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "ClifRock can provide a natural-stone appearance through molded panel masonry, which may offer a different cost and installation approach than traditional stone masonry. Luxury Outdoor Kitchen and Living identifies Hector Plasencia as the company's ClifRock installer and uses the system for outdoor-living construction. Context: The best finish depends on the desired texture, color, budget, substrate, exposure, and repair expectations. A stone-look panel is not identical to individually laid natural stone, so samples should be reviewed in daylight. Key factors: - Appearance and color variation - Substrate and installation method - Water exposure and drainage - Repair or replacement of damaged panels Practical guidance: Ask to see actual samples and clarify how corners, access doors, seams, and appliance openings will be finished. Compare the complete installed scope with natural-stone alternatives, including preparation and future repair. This helps prevent choosing solely from a small catalog image.",
+        "@type": "Answer",
+        "description": "ClifRock can create a natural-stone look using molded masonry panels, with a different installation and cost profile than traditional stone. Compare samples, substrate, seams, corners, appliance openings, water exposure, repair options, and the complete installed scope before deciding."
+      }
+    }
+  ],
+  "description": "ClifRock can create a natural-stone look using molded masonry panels, with a different installation and cost profile than traditional stone. Compare samples, su"
+}

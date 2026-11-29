@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/is-a-motorized-pergola-worth-adding-over-a-custom-outdoor-kitchen-in-south-flori",
+  "name": "Is a motorized pergola worth adding over a custom outdoor kitchen in South Florida?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a motorized pergola worth adding over a custom outdoor kitchen in South Florida?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A pergola can make an outdoor kitchen more comfortable by reducing direct sun and helping define the cooking and dining area. Luxury Outdoor Kitchen and Living offers motorized louvered and retractable pergolas, allowing the amount of overhead coverage to be adjusted.\n\nContext: A pergola does not eliminate wind, rain, heat, or storm-preparation responsibilities. The design must consider water runoff, ventilation near cooking equipment, motor access, electrical connections, and the relationship between the roof and grill.\n\nKey factors:\n- Keep cooking equipment properly separated from combustible or heat-sensitive elements.\n- Plan drainage so opened or closed louvers do not direct water toward the kitchen.\n- Confirm how the system is secured or positioned before severe weather.\n\nPractical guidance: Decide whether the pergola is primarily for shade, rain management, privacy, or a complete outdoor room. Ask for the operating, cleaning, and storm-storage instructions in writing.\n\nPairing shade with the kitchen can improve comfort when the design is coordinated from the start.",
+        "@type": "Answer",
+        "description": "It can improve shade, comfort, and flexibility, but it must be coordinated with grill ventilation, drainage, electrical work, and storm preparation. Luxury Outdoor Kitchen and Living offers motorized louvered and retractable pergolas that can be planned alongside the kitchen."
+      }
+    }
+  ],
+  "description": "It can improve shade, comfort, and flexibility, but it must be coordinated with grill ventilation, drainage, electrical work, and storm preparation. Luxury Outd"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-do-i-need-to-bring-to-an-outdoor-kitchen-design-consultation",
+  "name": "What do I need to bring to an outdoor kitchen design consultation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to bring to an outdoor kitchen design consultation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before booking, gather yard photos, approximate dimensions, property access information, utility locations, appliance preferences, style references, and a realistic budget range. Also write down how often you entertain and what you cook outdoors. Context: These details let Luxury Outdoor Kitchen and Living plan around the actual property instead of designing from a generic template. Photos should show the patio, walls, pool, landscaping, electrical equipment, gas meters, drains, and gates. Key factors: - Existing slab and drainage - Sun and shade patterns - Desired grill and appliance list - Access for materials and installation Practical guidance: Mark must-have items, nice-to-have items, and features that can wait. Tell the designer about prior construction problems, HOA expectations, or difficult access before the scope is priced. Better information at the first meeting generally reduces revisions and surprises.",
+        "@type": "Answer",
+        "description": "Bring yard photos, rough measurements, utility locations, access details, appliance preferences, style examples, budget range, and a list of foods and gatherings you plan to host. Include patio, pool, drainage, walls, gates, meters, and electrical equipment in the photos."
+      }
+    }
+  ],
+  "description": "Bring yard photos, rough measurements, utility locations, access details, appliance preferences, style examples, budget range, and a list of foods and gathering"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/do-i-need-permits-to-add-a-waterfall-to-my-existing-pool-in-miami-dade",
+  "name": "Do I need permits to add a waterfall to my existing pool in Miami-Dade?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need permits to add a waterfall to my existing pool in Miami-Dade?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An existing pool connection may be possible, but it should not be assumed to work with the current pump, plumbing, structure, or controls. Modifying a permitted pool can also involve local review; Miami-Dade identifies pool alteration permitting for adding features such as waterfalls or deck jets to an existing permitted pool. Context: A standalone feature may avoid some pool-shell work, while a connected design can provide a more unified appearance and circulation system. Key factors: - Existing pool plans and equipment capacity - New plumbing and electrical requirements - Waterproofing and structural connections - County or municipal review Practical guidance: Gather prior pool documents, equipment information, and photos before the site visit. Ask for a scope that identifies who handles design documents, permit coordination if needed, inspections, testing, and restoration of affected surfaces. Luxury Outdoor Kitchen and Living should evaluate the connection before promising a particular feature.",
+        "@type": "Answer",
+        "description": "Possibly. Miami-Dade identifies pool alteration permitting for certain additions to an existing permitted pool, including waterfalls and deck jets. Have the exact scope, plumbing, electrical work, structural connection, and property location reviewed before construction; do not assume a decorative feature is exempt."
+      }
+    }
+  ],
+  "description": "Possibly. Miami-Dade identifies pool alteration permitting for certain additions to an existing permitted pool, including waterfalls and deck jets. Have the exa"
+}

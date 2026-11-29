@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/what-should-i-figure-out-before-planning-a-built-in-grill-and-outdoor-kitchen",
+  "name": "What should I figure out before planning a built-in grill and outdoor kitchen?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out before planning a built-in grill and outdoor kitchen?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding how you will cook, how many people you usually serve, and whether the island will use natural gas, propane, or electricity. Luxury Outdoor Kitchen and Living can help plan a built-in grill, prep area, storage, and entertaining layout around your yard and lifestyle. Context: A grill that looks impressive may still be inconvenient if there is no landing space, lighting, trash storage, or room for guests. South Florida sun, rain, humidity, pool chemicals, and salt air also affect material choices. Key factors: - Grill width and burner output - Fuel availability and line placement - Counter depth and safe clearances - Access to service panels and shutoffs Practical guidance: Bring approximate yard dimensions, photos, utility locations, and a list of appliances you want. Ask for the proposed appliance locations and maintenance access before approving the plan. A design-build consultation can reduce costly changes after construction begins.",
+        "@type": "Answer",
+        "description": "Decide how you cook, how many guests you serve, which fuel you have, and what appliances you need. Also plan counter landing space, storage, lighting, utility access, and service clearances. Sharing yard dimensions, photos, and utility locations helps Luxury Outdoor Kitchen and Living create a practical South Florida layout."
+      }
+    }
+  ],
+  "description": "Decide how you cook, how many guests you serve, which fuel you have, and what appliances you need. Also plan counter landing space, storage, lighting, utility a"
+}

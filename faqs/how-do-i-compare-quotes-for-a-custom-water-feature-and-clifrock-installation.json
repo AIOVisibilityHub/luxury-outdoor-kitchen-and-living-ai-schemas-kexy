@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-do-i-compare-quotes-for-a-custom-water-feature-and-clifrock-installation",
+  "name": "How do I compare quotes for a custom water feature and ClifRock installation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I compare quotes for a custom water feature and ClifRock installation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The most useful comparison is between complete project scopes, not between headline prices or photographs. Compare the design, base structure, pumps, filtration, plumbing, electrical work, ClifRock finish, drainage, lighting, controls, cleanup, warranty, and service access. Context: One contractor may quote only visible masonry while another includes equipment and preparation, making the lower number misleading. Key factors: - Identical dimensions and feature type - Included equipment and controls - Site preparation and restoration - Warranty and post-installation support Practical guidance: Give each company the same brief, photos, measurements, and budget range. Ask every bidder to list exclusions and change-order triggers in writing. Luxury Outdoor Kitchen and Living can be evaluated on its design-build process, coastal material choices, and coordination with related outdoor-living elements—not on a masonry line item alone.",
+        "@type": "Answer",
+        "description": "Compare matching scopes that include structure, excavation, pumps, filtration, plumbing, electrical work, ClifRock, drainage, controls, cleanup, warranties, and service access. Ask each contractor to identify exclusions and change-order triggers so a low initial quote does not hide missing work."
+      }
+    }
+  ],
+  "description": "Compare matching scopes that include structure, excavation, pumps, filtration, plumbing, electrical work, ClifRock, drainage, controls, cleanup, warranties, and"
+}

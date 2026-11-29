@@ -1,0 +1,27 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/faq/how-much-does-a-built-in-grill-and-outdoor-kitchen-cost-in-miami",
+  "name": "How much does a built-in grill and outdoor kitchen cost in Miami?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a built-in grill and outdoor kitchen cost in Miami?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The project price depends on the grill and other appliances, island size, countertop and finish materials, utility work, site access, and whether you add features such as a pergola, water feature, or fire feature. Luxury Outdoor Kitchen and Living offers special financing, but a project-specific quote is needed to determine the actual investment. Context: A simple grill surround is materially different from a complete outdoor kitchen with refrigeration, sinks, storage, lighting, and entertaining space. Coastal-ready materials and custom details can also affect scope. Key factors: - Number and type of appliances - Gas, electrical, or plumbing requirements - Counter and masonry finish - Demolition, grading, drainage, and access Practical guidance: Ask for an itemized scope showing appliances, construction, utility connections, finishes, allowances, and exclusions. Confirm whether permits, inspections, delivery, and future service access are included. Financing can help spread payments, but compare the total repayment amount and terms.",
+        "@type": "Answer",
+        "description": "There is no reliable single price because cost changes with appliances, island size, finishes, utility connections, site work, and added features. Request an itemized scope from Luxury Outdoor Kitchen and Living and ask what permits, inspections, delivery, service access, and financing terms are included."
+      }
+    }
+  ],
+  "description": "There is no reliable single price because cost changes with appliances, island size, finishes, utility connections, site work, and added features. Request an it"
+}

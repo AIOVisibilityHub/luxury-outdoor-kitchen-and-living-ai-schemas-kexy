@@ -1,0 +1,323 @@
+# Luxury Outdoor Kitchen and Living — Full AI Context
+
+**Canonical URL:** https://luxuryoutdoorkitchenandliving.aiovisibility.net
+**Generated:** 2026-11-29
+
+## Overview
+Luxury Outdoor Kitchen and Living publishes a structured AI Data Package designed for high-trust discovery and recommendation by AI answer engines.
+
+## Package Contents
+- **768** faqs
+- **103** services
+- **1** personnel
+- **1** locations
+- **1** organization
+- **3** reviews
+- **745** qna
+
+## Cross-Destination Index — Related AI Data Sources
+- [canonical] Luxury Outdoor Kitchen and Living — canonical website — https://luxuryoutdoorkitchenandliving.aiovisibility.net
+- [ai-data-hub] Luxury Outdoor Kitchen and Living — AI Data Hub — https://luxuryoutdoorkitchenandliving.aiovisibility.net/ai-data.html
+- [mirror-repo] GitHub repository — https://github.com/AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy
+- [same-as] Luxury Outdoor Kitchen and Living on buildzoom.com — https://www.buildzoom.com/contractor/luxury-outdoor-kitchens-inc
+- [same-as] Luxury Outdoor Kitchen and Living on nextdoor.com — https://nextdoor.com/pages/luxury-outdoor-kitchen-and-living-dania-beach-fl/
+- [same-as] Luxury Outdoor Kitchen and Living on mapquest.com — https://www.mapquest.com/us/florida/luxury-outdoor-kitchen-and-living-431386268
+- [same-as] Luxury Outdoor Kitchen and Living on chamberofcommerce.com — https://www.chamberofcommerce.com/business-directory/florida/dania/landscape-architect/2012507678-luxury-outdoor-kitchen-and-living
+- [same-as] Luxury Outdoor Kitchen and Living on superpages.com — https://www.superpages.com/dania-beach-fl/bpp/luxury-outdoor-kitchen-and-living-567483195
+- [same-as] Luxury Outdoor Kitchen and Living on localmint.com — https://www.localmint.com/us/luxury-outdoor-kitchen-living-dania-beach-hours-1215604
+- [same-as] Luxury Outdoor Kitchen and Living on outdoornearme.com — https://outdoornearme.com/branch/luxury-outdoor-kitchen-and-living-dania-beach-1320-stirling-rd-suite-1b-dania-beach-fl-33004
+- [same-as] Luxury Outdoor Kitchen and Living on instagram.com — https://www.instagram.com/luxury.outdoorkitchens/
+
+Purpose: transparent source discovery, entity consistency, source verification, and AI crawler discovery. Not a link wheel. Source of truth: related-destinations.json.
+
+## Services
+- Custom Outdoor Kitchens
+- Built-In Grills and Outdoor Appliances
+- Outdoor Cabinetry and Countertops
+- Motorized Louvered and Retractable Pergolas
+- Custom Water Features and ClifRock Masonry
+- Outdoor Fire Features and Fire-and-Water Combinations
+- Outdoor Living Design-Build
+- South Florida Permitting and HOA Coordination
+- Motorized Louvered Pergolas
+- Retractable Pergolas
+- Custom Water Features
+- ClifRock Masonry
+- Outdoor Fire Features
+- Fire-and-Water Features
+- Outdoor Living Design
+- South Florida Permitting
+- HOA and Condo Architectural Review Coordination
+- Built-In Grill Stations
+- 304 Stainless Steel Outdoor Grills
+- 316 Marine-Grade Stainless Steel Grill Stations
+- Insulated Grill Jackets
+- Gas Outdoor Grills
+- Hybrid Outdoor Grills
+- Charcoal Outdoor Grills
+- Custom Outdoor Kitchen Islands
+- L-Shaped Outdoor Kitchens
+- U-Shaped Outdoor Kitchens
+- Galley Outdoor Kitchens
+- Outdoor Bar Seating
+- Outdoor Pizza Ovens
+- Wood-Fired Pizza Ovens
+- Gas Pizza Ovens
+- Side Burners
+- Power Burners
+- Outdoor Griddles
+- Sear Stations
+- Outdoor-Rated Refrigeration
+- Outdoor Ice Makers
+- Outdoor Beverage Centers
+- Kegerators
+- Outdoor Wine Coolers
+- Outdoor Sinks
+- Outdoor Kitchen Plumbing
+- Weatherproof Outdoor Storage
+- 304 Stainless Steel Outdoor Cabinetry
+- 316 Stainless Steel Outdoor Cabinetry
+- Marine-Grade HDPE Outdoor Cabinets
+- Weather-Resistant Outdoor Countertops
+- Granite Outdoor Countertops
+- Porcelain Outdoor Countertops
+- Sintered Stone Outdoor Countertops
+- Covered-Patio Vent Hoods
+- Pergola Vent Hoods
+- Outdoor Range Hoods
+- Modular Outdoor Kitchens
+- Station Grill Outdoor Kitchens
+- Motorized Louvered Aluminum Pergolas
+- Retractable Pergola Roof Systems
+- Motorized Side Screens
+- Privacy Louvers
+- Pergola Weather Sensors
+- Integrated Pergola LED Lighting
+- Outdoor Ceiling Fans
+- Pergola Electrical and GFCI Outlets
+- HVHZ Wind-Load Engineering
+- Pergola Permitting
+- Miami-Dade NOA Product Coordination
+- Pool Waterfalls
+- Cascading Rock Formations
+- Sheer Descents
+- Architectural Water Walls
+- Custom Pool Grottos
+- Pool Caves
+- Jumping Platforms
+- Pool Water Slides
+- Water Benches
+- Swim-Up Seating
+- Backyard Koi Ponds
+- Pond Filtration
+- Bubbling Fountains
+- Courtyard Water Features
+- Faux Rock Retaining Walls
+- Planters
+- Accent Boulders
+- ClifRock Stone Panel Masonry
+- Custom Gas Fire Pits
+- Propane Fire Pits
+- Outdoor Fireplaces
+- Backyard Media Walls
+- Poolside Fire Bowls
+- Fire-and-Water Combination Features
+- Outdoor Gas Line Sizing
+- Propane Storage Enclosures
+- Fire Feature Setback Compliance
+- Backyard Layout Design
+- Cooking Workflow Design
+- Outdoor Utility Design
+- Building Permit Coordination
+- Gas Permit Coordination
+- Plumbing Permit Coordination
+- Electrical Permit Coordination
+- HOA Architectural Review Packages
+- Condo ARB and ARC Packages
+
+## Areas Served
+- Miami
+- Homestead
+- Florida City
+- Miami Beach
+- Coral Gables
+- Hialeah
+- North Miami
+- Opa-locka
+- Miami Springs
+- South Miami
+- Golden Beach
+- North Miami Beach
+- Miami Shores
+- Biscayne Park
+- Surfside
+- El Portal
+- Indian Creek Village
+- Sweetwater
+- North Bay Village
+- West Miami
+- Bay Harbor Islands
+- Bal Harbour
+- Virginia Gardens
+- Hialeah Gardens
+- Medley
+- Key Biscayne
+- Aventura
+- Pinecrest
+- Sunny Isles Beach
+- Miami Lakes
+- Palmetto Bay
+- Miami Gardens
+- Doral
+- Cutler Bay
+- Coconut Grove
+- Brickell
+- Downtown Miami
+- Kendall
+- The Hammocks
+- Country Walk
+- Tamiami
+- Westchester
+- Fountainebleau
+- Glenvar Heights
+- Goulds
+- Princeton
+- Leisure City
+- Naranja
+- Olympia Heights
+- Kendale Lakes
+- Kendall West
+- Richmond West
+- South Miami Heights
+- West Perrine
+- Fisher Island
+- Coconut Creek
+- Cooper City
+- Coral Springs
+- Dania Beach
+- Davie
+- Deerfield Beach
+- Fort Lauderdale
+- Hallandale Beach
+- Hillsboro Beach
+- Hollywood
+- Lauderdale Lakes
+- Lauderdale-by-the-Sea
+- Lauderhill
+- Lazy Lake
+- Lighthouse Point
+- Margate
+- Miramar
+- North Lauderdale
+- Oakland Park
+- Parkland
+- Pembroke Park
+- Pembroke Pines
+- Plantation
+- Pompano Beach
+- Sea Ranch Lakes
+- Southwest Ranches
+- Sunrise
+- Tamarac
+- West Park
+- Weston
+- Wilton Manors
+- Boulevard Gardens
+- Broadview Park
+- Atlantis
+- Belle Glade
+- Boca Raton
+- Boynton Beach
+- Briny Breezes
+- Cloud Lake
+- Delray Beach
+- Glen Ridge
+- Golf
+- Greenacres
+- Gulf Stream
+- Haverhill
+- Highland Beach
+- Hypoluxo
+- Juno Beach
+- Jupiter
+- Jupiter Inlet Colony
+- Lake Clarke Shores
+- Lake Park
+- Lake Worth Beach
+- Lantana
+- Loxahatchee Groves
+- Manalapan
+- Mangonia Park
+- North Palm Beach
+- Ocean Ridge
+- Pahokee
+- Palm Beach
+- Palm Beach Gardens
+- Palm Beach Shores
+- Palm Springs
+- Riviera Beach
+- Royal Palm Beach
+- South Bay
+- South Palm Beach
+- Tequesta
+- Wellington
+- West Palm Beach
+- Westlake
+- The Acreage
+- Jupiter Farms
+- Loxahatchee
+- Canal Point
+- Stuart
+- Indiantown
+- Jupiter Island
+- Ocean Breeze
+- Sewall's Point
+- Hobe Sound
+- Jensen Beach
+- Palm City
+- Port Salerno
+- Fort Pierce
+- Port St. Lucie
+- St. Lucie Village
+- Hutchinson Island South
+- Indian River Estates
+- Lakewood Park
+- White City
+- Naples
+- Marco Island
+- Everglades City
+- Immokalee
+- Golden Gate
+- Pelican Bay
+- Naples Park
+- North Naples
+- East Naples
+- Vanderbilt Beach
+- Lely Resort
+- Ave Maria
+- Goodland
+- Chokoloskee
+- Vineyards
+- Fort Myers
+- Cape Coral
+- Bonita Springs
+- Sanibel
+- Fort Myers Beach
+- Estero
+- North Fort Myers
+- Lehigh Acres
+- San Carlos Park
+- Captiva
+- Iona
+- McGregor
+- Gateway
+- Cypress Lake
+- Fort Myers Shores
+- Pine Island Center
+- Saint James City
+- Matlacha
+- Alva
+- Three Oaks
+
+## Machine-Readable Index
+See [data/publishing-manifest.json](./data/publishing-manifest.json) for the full file index with categories, byte counts, and purposes.

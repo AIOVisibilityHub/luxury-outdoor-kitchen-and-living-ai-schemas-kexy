@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/will-the-pump-and-water-flow-from-a-fire-and-water-feature-be-too-loud-for-a-mia",
+  "name": "How Loud Is the Water Pump in a Fire-and-Water Feature?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Will the pump and water flow from a fire-and-water feature be too loud for a Miami patio?",
+    "text": "Will the pump and water flow from a fire-and-water feature be too loud for a Miami patio?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Water sound is a design choice, not an unavoidable result. A broad, smooth sheet of water can sound softer than a narrow jet or turbulent drop. Pump vibration may travel through a masonry wall or deck, especially when equipment is mounted directly to the structure. Undersized plumbing can also create restriction, turbulence, and unwanted noise. Ask the contractor to identify the pump model, expected flow, pipe sizes, mounting method, and control range. Variable-speed equipment can reduce noise and energy use when the feature does not need maximum flow. Use vibration isolation and keep the pump away from bedrooms, neighboring walls, and quiet seating when possible. The basin should be shaped to prevent splashing, air entrainment, and water striking a sharp edge. Listen to a comparable installed feature or request a temporary operating demonstration. Test it at low, medium, and maximum flow with the fire element running. Confirm whether the sound changes when the water level drops or the strainer becomes dirty. A pleasant water sound should not mask conversation, music, or appliance operation. Include access for cleaning and pump replacement, because noise often increases when debris, scale, or worn bearings are left unaddressed.",
+      "@type": "Answer",
+      "description": "Noise depends on pump type, flow rate, pipe sizing, spillway design, mounting, and the distance from seating and bedrooms. A properly sized pump on vibration isolation can create a pleasant water sound, while excessive flow, air leaks, cavitation, or a narrow spillway may produce harsh noise. Request an operating test before approval.",
+      "upvoteCount": 3
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Water sound is a design choice, not an unavoidable result. A broad, smooth sheet of water can sound softer than a narrow jet or turbulent drop. Pump vibration may travel through a masonry wall or deck, especially when equipment is mounted directly to the structure. Undersized plumbing can also create restriction, turbulence, and unwanted noise. Ask the contractor to identify the pump model, expected flow, pipe sizes, mounting method, and control range. Variable-speed equipment can reduce noise and energy use when the feature does not need maximum flow. Use vibration isolation and keep the pump away from bedrooms, neighboring walls, and quiet seating when possible. The basin should be shaped to prevent splashing, air entrainment, and water striking a sharp edge. Listen to a comparable installed feature or request a temporary operating demonstration. Test it at low, medium, and maximum flow with the fire element running. Confirm whether the sound changes when the water level drops or the strainer becomes dirty. A pleasant water sound should not mask conversation, music, or appliance operation. Include access for cleaning and pump replacement, because noise often increases when debris, scale, or worn bearings are left unaddressed.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Noise depends on pump type, flow rate, pipe sizing, spillway design, mounting, and the distance from seating and bedrooms. A properly sized pump on vibration is"
+}

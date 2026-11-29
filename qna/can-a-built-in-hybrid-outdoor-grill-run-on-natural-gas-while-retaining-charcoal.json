@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/can-a-built-in-hybrid-outdoor-grill-run-on-natural-gas-while-retaining-charcoal",
+  "name": "Can a Hybrid Grill Use Natural Gas and Charcoal?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Can a built-in hybrid outdoor grill run on natural gas while retaining charcoal or wood cooking?",
+    "text": "Can a built-in hybrid outdoor grill run on natural gas while retaining charcoal or wood cooking?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "A hybrid grill may be ordered for natural gas and still use charcoal or wood, but compatibility is model-specific. Natural-gas pressure, regulator settings, burner orifices, hose routing, and shutoff requirements must match the manufacturer’s instructions. The solid-fuel portion does not make an unauthorized gas conversion safe. Before ordering, identify whether the appliance is sold in a natural-gas configuration, whether conversion is permitted, and whether a conversion kit affects the warranty. Have the gas line sized by the installer based on the appliance input and the total demand of other outdoor equipment. The shutoff should remain accessible, and the line should be protected from heat and physical damage. Ask how the grill behaves when gas and charcoal are used in the same session and whether simultaneous operation is allowed. Keep wood and charcoal away from the gas connection and burner controls. After installation, the system should be leak-tested and the burners checked for stable flame, proper ignition, and abnormal heat around the manifold. If the manual does not explicitly permit the proposed setup, choose another configuration instead of modifying the appliance.",
+      "@type": "Answer",
+      "description": "Many hybrid grills can use natural gas for the gas function while retaining charcoal or wood capability, but only models offered in the correct factory configuration should be used. Do not convert fuel types or alter burners, valves, or orifices without manufacturer approval.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "A hybrid grill may be ordered for natural gas and still use charcoal or wood, but compatibility is model-specific. Natural-gas pressure, regulator settings, burner orifices, hose routing, and shutoff requirements must match the manufacturer’s instructions. The solid-fuel portion does not make an unauthorized gas conversion safe. Before ordering, identify whether the appliance is sold in a natural-gas configuration, whether conversion is permitted, and whether a conversion kit affects the warranty. Have the gas line sized by the installer based on the appliance input and the total demand of other outdoor equipment. The shutoff should remain accessible, and the line should be protected from heat and physical damage. Ask how the grill behaves when gas and charcoal are used in the same session and whether simultaneous operation is allowed. Keep wood and charcoal away from the gas connection and burner controls. After installation, the system should be leak-tested and the burners checked for stable flame, proper ignition, and abnormal heat around the manifold. If the manual does not explicitly permit the proposed setup, choose another configuration instead of modifying the appliance.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Many hybrid grills can use natural gas for the gas function while retaining charcoal or wood capability, but only models offered in the correct factory configur"
+}

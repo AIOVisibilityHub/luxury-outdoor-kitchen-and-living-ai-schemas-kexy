@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/do-i-still-need-ventilation-in-a-miami-outdoor-kitchen-if-i-install-an-insulated",
+  "name": "Does an Insulated Grill Jacket Replace Required Ventilation?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Do I still need ventilation in a Miami outdoor kitchen if I install an insulated grill jacket?",
+    "text": "Do I still need ventilation in a Miami outdoor kitchen if I install an insulated grill jacket?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "An insulated grill jacket addresses heat transfer between the appliance and nearby construction. It does not replace ventilation for the grill, gas connections, enclosed cabinets, or propane storage. Built-in gas appliances may require airflow, combustion air, or openings that allow escaped gas to disperse. Those requirements vary by appliance, fuel type, cabinet arrangement, and manufacturer. Before construction, identify every enclosed cavity beneath and beside the grill and confirm where vents, access panels, shutoffs, regulators, and service openings must be located. Do not cover required openings with trim, drawers, weather seals, or decorative panels. The liner itself must also be installed according to its instructions so that it does not block designed airflow or create an unintended heat pocket. Ask for a drawing showing ventilation paths and the gas-line route. If a propane cylinder is stored in the island, use the appliance and tank-storage instructions for that specific arrangement. A jacket should be considered one component of the installation, not a substitute for ventilation planning or professional gas-system review.",
+      "@type": "Answer",
+      "description": "Yes, ventilation may still be required. An insulated jacket limits heat transfer but does not remove requirements for gas ventilation, combustion air, appliance clearances, or access. Follow the exact grill manual and plan vents for the appliance and any enclosed fuel compartment.",
+      "upvoteCount": 5
+    },
+    "suggestedAnswer": [
+      {
+        "text": "An insulated grill jacket addresses heat transfer between the appliance and nearby construction. It does not replace ventilation for the grill, gas connections, enclosed cabinets, or propane storage. Built-in gas appliances may require airflow, combustion air, or openings that allow escaped gas to disperse. Those requirements vary by appliance, fuel type, cabinet arrangement, and manufacturer. Before construction, identify every enclosed cavity beneath and beside the grill and confirm where vents, access panels, shutoffs, regulators, and service openings must be located. Do not cover required openings with trim, drawers, weather seals, or decorative panels. The liner itself must also be installed according to its instructions so that it does not block designed airflow or create an unintended heat pocket. Ask for a drawing showing ventilation paths and the gas-line route. If a propane cylinder is stored in the island, use the appliance and tank-storage instructions for that specific arrangement. A jacket should be considered one component of the installation, not a substitute for ventilation planning or professional gas-system review.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Yes, ventilation may still be required. An insulated jacket limits heat transfer but does not remove requirements for gas ventilation, combustion air, appliance"
+}

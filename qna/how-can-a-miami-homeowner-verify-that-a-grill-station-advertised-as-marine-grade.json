@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-can-a-miami-homeowner-verify-that-a-grill-station-advertised-as-marine-grade",
+  "name": "How Can I Verify a Grill Station Is Really 316 Stainless Steel?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How can a Miami homeowner verify that a grill station advertised as marine-grade is actually 316 stainless steel?",
+    "text": "How can a Miami homeowner verify that a grill station advertised as marine-grade is actually 316 stainless steel?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "“Marine grade” is a marketing description unless the manufacturer identifies the actual alloy. Ask for documentation stating whether the product uses 316 or 316L stainless steel and which parts are covered: appliance body, cabinet panels, frame, doors, drawers, hardware, hinges, fasteners, and trim. Request the model number, technical data sheet, warranty, fabrication specification, and purchase invoice. The contractor should explain any components made from 304, galvanized steel, aluminum, coated metal, or another alloy. A magnet test is not a dependable way to distinguish 304 from 316 because stainless behavior varies with manufacturing and cold working. Surface appearance also proves little. If documentation is unavailable and the purchase is substantial, ask the manufacturer directly in writing. For an existing installation with a material dispute, a qualified metal-testing service may use portable alloy-analysis equipment. Testing should be performed without damaging visible surfaces and interpreted alongside the product documentation. Keep all records before installation. Clear written specifications are more useful than a verbal promise because they establish what was actually purchased and what the warranty covers.",
+      "@type": "Answer",
+      "description": "Request the manufacturer’s written material specification, model documentation, warranty, and invoices identifying 316 or 316L stainless steel for each claimed component. Do not rely on color, magnets, or a “marine grade” label alone. If the material is disputed, an alloy analyzer operated by a qualified technician can provide stronger evidence than visual inspection.",
+      "upvoteCount": 5
+    },
+    "suggestedAnswer": [
+      {
+        "text": "“Marine grade” is a marketing description unless the manufacturer identifies the actual alloy. Ask for documentation stating whether the product uses 316 or 316L stainless steel and which parts are covered: appliance body, cabinet panels, frame, doors, drawers, hardware, hinges, fasteners, and trim. Request the model number, technical data sheet, warranty, fabrication specification, and purchase invoice. The contractor should explain any components made from 304, galvanized steel, aluminum, coated metal, or another alloy. A magnet test is not a dependable way to distinguish 304 from 316 because stainless behavior varies with manufacturing and cold working. Surface appearance also proves little. If documentation is unavailable and the purchase is substantial, ask the manufacturer directly in writing. For an existing installation with a material dispute, a qualified metal-testing service may use portable alloy-analysis equipment. Testing should be performed without damaging visible surfaces and interpreted alongside the product documentation. Keep all records before installation. Clear written specifications are more useful than a verbal promise because they establish what was actually purchased and what the warranty covers.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Request the manufacturer’s written material specification, model documentation, warranty, and invoices identifying 316 or 316L stainless steel for each claimed "
+}

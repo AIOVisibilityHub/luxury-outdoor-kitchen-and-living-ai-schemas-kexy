@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/what-should-i-do-if-stormwater-or-pool-water-enters-a-built-in-grill-station-or",
+  "name": "## What If a Built-In Grill Station Gets Flooded?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "What should I do if stormwater or pool water enters a built-in grill station or reaches its gas and electrical components?",
+    "text": "What should I do if stormwater or pool water enters a built-in grill station or reaches its gas and electrical components?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Floodwater can contaminate and damage components that appear dry after cleanup. If water reaches the grill head, burners, gas regulator, valves, electrical outlets, wiring, refrigerator, ignition system, or cabinet interior, stop using the station. Do not test appliances by turning them on, lighting burners, or resetting equipment while wet. Keep clear of damaged electrical parts and contact the appropriate utility or qualified service professional when required. After the area is safe, document the waterline, affected components, serial numbers, and visible damage. Saltwater and chlorinated water can accelerate corrosion even after drying, while dirty floodwater can contaminate food-contact surfaces and insulation. The technician should inspect gas tightness, burner ports, regulators, ignition parts, wiring, GFCI devices, cabinet bases, countertop joints, and hidden cavities. Some components may require replacement rather than cleaning. Ask whether the island needs higher equipment placement, improved drainage, raised electrical connections, or flood-resistant cabinet details during repair. Do not rely on a cover to protect against flooding; it can protect surfaces from rain but cannot make submerged equipment safe.",
+      "@type": "Answer",
+      "description": "Stop using the station, keep away from damaged electrical equipment, and do not relight or reconnect gas appliances until qualified professionals inspect them. Document water levels and damage, remove standing water only when safe, and check burners, regulators, wiring, insulation, cabinets, and refrigeration before restoration.",
+      "upvoteCount": 3
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Floodwater can contaminate and damage components that appear dry after cleanup. If water reaches the grill head, burners, gas regulator, valves, electrical outlets, wiring, refrigerator, ignition system, or cabinet interior, stop using the station. Do not test appliances by turning them on, lighting burners, or resetting equipment while wet. Keep clear of damaged electrical parts and contact the appropriate utility or qualified service professional when required. After the area is safe, document the waterline, affected components, serial numbers, and visible damage. Saltwater and chlorinated water can accelerate corrosion even after drying, while dirty floodwater can contaminate food-contact surfaces and insulation. The technician should inspect gas tightness, burner ports, regulators, ignition parts, wiring, GFCI devices, cabinet bases, countertop joints, and hidden cavities. Some components may require replacement rather than cleaning. Ask whether the island needs higher equipment placement, improved drainage, raised electrical connections, or flood-resistant cabinet details during repair. Do not rely on a cover to protect against flooding; it can protect surfaces from rain but cannot make submerged equipment safe.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Stop using the station, keep away from damaged electrical equipment, and do not relight or reconnect gas appliances until qualified professionals inspect them. "
+}

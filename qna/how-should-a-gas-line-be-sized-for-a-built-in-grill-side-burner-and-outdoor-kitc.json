@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-should-a-gas-line-be-sized-for-a-built-in-grill-side-burner-and-outdoor-kitc",
+  "name": "How Do I Size a Gas Line for a Grill and Side Burner?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How should a gas line be sized for a built-in grill, side burner, and outdoor kitchen appliances?",
+    "text": "How should a gas line be sized for a built-in grill, side burner, and outdoor kitchen appliances?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "A gas line should be sized for the total demand of the appliances that may operate at the same time, not just the grill’s headline BTU rating. The calculation normally considers fuel type, inlet pressure, allowable pressure drop, developed pipe length, fittings, branch layout, and appliance connection requirements. A future side burner or fire feature should be included before the trench is closed. Ask for the proposed gas-load calculation and a simple diagram showing the meter or tank, main line, branch lines, shutoffs, regulators, and appliance locations. Verify that the existing meter, regulator, or tank can supply the added demand. A grill that lights but loses heat when another appliance starts may indicate inadequate sizing, restricted flow, or a pressure problem. Do not enlarge or modify gas piping as a do-it-yourself project. The appliance manufacturer’s installation instructions and the authority having jurisdiction control the acceptable arrangement. Require pressure testing and inspection where applicable, and keep access to shutoff valves. Planning for future capacity during the initial build is often less disruptive than reopening finished pavers, concrete, or stone later.",
+      "@type": "Answer",
+      "description": "Gas-line sizing must account for the fuel type, appliance BTU demand, pipe length, route, pressure, fittings, and the possibility of simultaneous use. A line sized only for the grill may fail to supply a side burner, pizza oven, fire feature, or pool equipment. Have a qualified professional calculate demand and verify pressure before installation.",
+      "upvoteCount": 5
+    },
+    "suggestedAnswer": [
+      {
+        "text": "A gas line should be sized for the total demand of the appliances that may operate at the same time, not just the grill’s headline BTU rating. The calculation normally considers fuel type, inlet pressure, allowable pressure drop, developed pipe length, fittings, branch layout, and appliance connection requirements. A future side burner or fire feature should be included before the trench is closed. Ask for the proposed gas-load calculation and a simple diagram showing the meter or tank, main line, branch lines, shutoffs, regulators, and appliance locations. Verify that the existing meter, regulator, or tank can supply the added demand. A grill that lights but loses heat when another appliance starts may indicate inadequate sizing, restricted flow, or a pressure problem. Do not enlarge or modify gas piping as a do-it-yourself project. The appliance manufacturer’s installation instructions and the authority having jurisdiction control the acceptable arrangement. Require pressure testing and inspection where applicable, and keep access to shutoff valves. Planning for future capacity during the initial build is often less disruptive than reopening finished pavers, concrete, or stone later.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Gas-line sizing must account for the fuel type, appliance BTU demand, pipe length, route, pressure, fittings, and the possibility of simultaneous use. A line si"
+}

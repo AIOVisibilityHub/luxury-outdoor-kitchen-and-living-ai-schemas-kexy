@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-can-i-verify-that-an-outdoor-kitchen-contractor-pulled-the-correct-permit-in",
+  "name": "How Can I Check Whether an Outdoor Kitchen Contractor Pulled the Permit?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How can I verify that an outdoor kitchen contractor pulled the correct permit in South Florida?",
+    "text": "How can I verify that an outdoor kitchen contractor pulled the correct permit in South Florida?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Start with the city or county permit portal or building department and search by the exact property address. Compare the permit description, contractor or company name, issue date, status, approved valuation, and listed trades with the contract and actual construction. Check whether separate electrical, plumbing, gas, structural, zoning, or flood approvals are shown. Review inspection results and unresolved corrections. Request copies of the approved plans and permit card, not just a screenshot of an application receipt. An application pending review does not authorize construction, and a building permit may not cover specialty work. Confirm that the contractor is authorized for the scope and that the permit has not expired, been canceled, or been transferred incorrectly. Before paying the final balance, verify that all required inspections are passed and permits are closed or finalized. Keep the records with the property documents. If the online record is unclear, contact the issuing department with the permit number and ask which approvals remain open.",
+      "@type": "Answer",
+      "description": "Verify the permit through the issuing municipality using the property address, permit number, contractor name, scope, status, and inspection history. Confirm that the permit covers the kitchen, roof, gas, electrical, plumbing, and structural work actually being performed. A permit number alone does not prove that all required trade permits are active.",
+      "upvoteCount": 4
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Start with the city or county permit portal or building department and search by the exact property address. Compare the permit description, contractor or company name, issue date, status, approved valuation, and listed trades with the contract and actual construction. Check whether separate electrical, plumbing, gas, structural, zoning, or flood approvals are shown. Review inspection results and unresolved corrections. Request copies of the approved plans and permit card, not just a screenshot of an application receipt. An application pending review does not authorize construction, and a building permit may not cover specialty work. Confirm that the contractor is authorized for the scope and that the permit has not expired, been canceled, or been transferred incorrectly. Before paying the final balance, verify that all required inspections are passed and permits are closed or finalized. Keep the records with the property documents. If the online record is unclear, contact the issuing department with the permit number and ask which approvals remain open.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Verify the permit through the issuing municipality using the property address, permit number, contractor name, scope, status, and inspection history. Confirm th"
+}

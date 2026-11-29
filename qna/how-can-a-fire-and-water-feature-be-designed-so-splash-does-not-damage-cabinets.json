@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-can-a-fire-and-water-feature-be-designed-so-splash-does-not-damage-cabinets",
+  "name": "How Do I Keep Water From Splashing Onto an Outdoor Kitchen?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How can a fire-and-water feature be designed so splash does not damage cabinets, countertops, or appliances?",
+    "text": "How can a fire-and-water feature be designed so splash does not damage cabinets, countertops, or appliances?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Splash usually comes from excessive flow, an uneven edge, wind, poor basin geometry, low water level, or a spillway that is too close to the kitchen. The design should show where droplets land at low, normal, and maximum pump settings. It should also account for wind that changes direction around walls, roofs, screens, and pergolas. Keep the water path away from grill controls, refrigerator vents, electrical outlets, cabinet seams, countertop joints, and gas equipment. Use a catch basin, raised lip, correctly sized scupper, or concealed drainage channel where appropriate. Paving should remain slip-resistant, and water should not be allowed to undermine foundations or collect below cabinets. Ask for a full-flow test before the final payment, including operation with the flame lit and typical seating or kitchen activity nearby. Check the feature after rain and with the pump at its highest permitted setting. A well-designed system should include an adjustable flow control, low-water protection, overflow management, and accessible cleanouts. If the only way to stop splash is to run the pump below its designed operating range, the basin or spillway was likely not sized correctly.",
+      "@type": "Answer",
+      "description": "Control splash by sizing the spillway for the basin, limiting pump flow, accounting for wind, using a catch basin or raised edge, and directing overflow to a planned drain. Keep water away from outlets, burners, appliance vents, cabinet joints, and walking surfaces. Test the feature at maximum flow and typical wind before final installation.",
+      "upvoteCount": 3
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Splash usually comes from excessive flow, an uneven edge, wind, poor basin geometry, low water level, or a spillway that is too close to the kitchen. The design should show where droplets land at low, normal, and maximum pump settings. It should also account for wind that changes direction around walls, roofs, screens, and pergolas. Keep the water path away from grill controls, refrigerator vents, electrical outlets, cabinet seams, countertop joints, and gas equipment. Use a catch basin, raised lip, correctly sized scupper, or concealed drainage channel where appropriate. Paving should remain slip-resistant, and water should not be allowed to undermine foundations or collect below cabinets. Ask for a full-flow test before the final payment, including operation with the flame lit and typical seating or kitchen activity nearby. Check the feature after rain and with the pump at its highest permitted setting. A well-designed system should include an adjustable flow control, low-water protection, overflow management, and accessible cleanouts. If the only way to stop splash is to run the pump below its designed operating range, the basin or spillway was likely not sized correctly.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Control splash by sizing the spillway for the basin, limiting pump flow, accounting for wind, using a catch basin or raised edge, and directing overflow to a pl"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/should-a-standalone-fire-and-water-feature-use-pool-water-tap-water-softened-wat",
+  "name": "What Water Should Be Used in a Fire-and-Water Feature?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "Should a standalone fire-and-water feature use pool water, tap water, softened water, or filtered water?",
+    "text": "Should a standalone fire-and-water feature use pool water, tap water, softened water, or filtered water?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "There is no universal water choice for every feature. A pool-connected system may circulate treated pool water, while a standalone basin may use fresh water with a manufacturer-approved treatment approach. Hard water can leave scale on spillways and burners; untreated standing water can become cloudy or support algae; aggressive chemistry can damage metal, stone, sealers, pumps, and lighting. Ask the installer for acceptable pH, sanitizer, hardness, and total dissolved-solids ranges. Confirm whether the system includes filtration, an automatic refill, a drain, or a method for controlling biological growth. If the feature is connected to a pool, determine whether the extra water volume and chemical circulation affect the pool equipment or maintenance routine. Avoid adding household chemicals without manufacturer approval. Softened water is not automatically ideal, and saltwater systems may increase corrosion risk for exposed components. Specify how often the basin should be emptied, cleaned, rinsed, and refilled. The final handover should include a written water-care schedule, compatible cleaning products, seasonal shutdown instructions, and warning signs such as scaling, unusual odor, discoloration, reduced flow, or a change in burner appearance.",
+      "@type": "Answer",
+      "description": "The correct water depends on the basin design, pump, materials, treatment method, and whether the feature connects to a pool. Use water that will not create excessive scale, corrosion, staining, or biological growth, and follow the equipment manufacturer’s chemistry limits. The installer should specify fill, treatment, draining, and testing procedures.",
+      "upvoteCount": 3
+    },
+    "suggestedAnswer": [
+      {
+        "text": "There is no universal water choice for every feature. A pool-connected system may circulate treated pool water, while a standalone basin may use fresh water with a manufacturer-approved treatment approach. Hard water can leave scale on spillways and burners; untreated standing water can become cloudy or support algae; aggressive chemistry can damage metal, stone, sealers, pumps, and lighting. Ask the installer for acceptable pH, sanitizer, hardness, and total dissolved-solids ranges. Confirm whether the system includes filtration, an automatic refill, a drain, or a method for controlling biological growth. If the feature is connected to a pool, determine whether the extra water volume and chemical circulation affect the pool equipment or maintenance routine. Avoid adding household chemicals without manufacturer approval. Softened water is not automatically ideal, and saltwater systems may increase corrosion risk for exposed components. Specify how often the basin should be emptied, cleaned, rinsed, and refilled. The final handover should include a written water-care schedule, compatible cleaning products, seasonal shutdown instructions, and warning signs such as scaling, unusual odor, discoloration, reduced flow, or a change in burner appearance.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "The correct water depends on the basin design, pump, materials, treatment method, and whether the feature connects to a pool. Use water that will not create exc"
+}

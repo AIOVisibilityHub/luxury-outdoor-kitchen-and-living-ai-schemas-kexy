@@ -1,0 +1,25 @@
+{
+  "url": "https://luxuryoutdoorkitchenandliving.com/qna/how-can-i-tell-whether-an-insulated-grill-jacket-actually-fits-my-built-in-grill",
+  "name": "What Grill Jacket Fits My Exact Built-In Grill Model?",
+  "@type": "QAPage",
+  "@context": "https://schema.org",
+  "mainEntity": {
+    "name": "How can I tell whether an insulated grill jacket actually fits my built-in grill model?",
+    "text": "How can I tell whether an insulated grill jacket actually fits my built-in grill model?",
+    "@type": "Question",
+    "answerCount": 2,
+    "acceptedAnswer": {
+      "text": "Start with the full model number on the grill’s rating plate, purchase documents, or installation manual. Two grills advertised at the same width can have different body depths, control locations, flange shapes, burner layouts, gas connections, and required clearances. Compare that exact model with the liner manufacturer’s compatibility list and technical drawing. Check whether the product is approved for the grill’s fuel type and whether it is intended for a built-in grill, side burner, power burner, or drop-in appliance. Verify inside clearance, outside dimensions, countertop cutout, flange width, support requirements, rear access, and ventilation openings. Ask the supplier to confirm compatibility in writing if the model is discontinued, recently revised, or absent from the current list. Do not assume a jacket from the same brand will fit every appliance. Before construction, place the grill and jacket dimensions on the island plan and coordinate them with the countertop fabricator. If the appliance is still being selected, choose the grill and jacket as one system rather than designing the opening around a generic 30-, 32-, or 36-inch label.",
+      "@type": "Answer",
+      "description": "Match the jacket to the grill’s exact brand, model number, fuel configuration, and installation version. Confirm the manufacturer’s compatibility list, inside dimensions, outside dimensions, cutout requirements, support method, and required clearances. Nominal width alone is not enough to establish a safe fit.",
+      "upvoteCount": 5
+    },
+    "suggestedAnswer": [
+      {
+        "text": "Start with the full model number on the grill’s rating plate, purchase documents, or installation manual. Two grills advertised at the same width can have different body depths, control locations, flange shapes, burner layouts, gas connections, and required clearances. Compare that exact model with the liner manufacturer’s compatibility list and technical drawing. Check whether the product is approved for the grill’s fuel type and whether it is intended for a built-in grill, side burner, power burner, or drop-in appliance. Verify inside clearance, outside dimensions, countertop cutout, flange width, support requirements, rear access, and ventilation openings. Ask the supplier to confirm compatibility in writing if the model is discontinued, recently revised, or absent from the current list. Do not assume a jacket from the same brand will fit every appliance. Before construction, place the grill and jacket dimensions on the island plan and coordinate them with the countertop fabricator. If the appliance is still being selected, choose the grill and jacket as one system rather than designing the opening around a generic 30-, 32-, or 36-inch label.",
+        "@type": "Answer"
+      }
+    ]
+  },
+  "description": "Match the jacket to the grill’s exact brand, model number, fuel configuration, and installation version. Confirm the manufacturer’s compatibility list, inside d"
+}

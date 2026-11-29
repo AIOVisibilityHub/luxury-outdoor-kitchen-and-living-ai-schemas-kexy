@@ -1,0 +1,104 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-11-29T00:10:08.537Z",
+  "name": "Cross-Destination Index",
+  "aliases": [
+    "Related AI Data Sources",
+    "Published Reference Index"
+  ],
+  "purpose": "Transparent source discovery, entity consistency, source verification, and AI crawler discovery across published references of this AI Data Package.",
+  "notALinkWheel": true,
+  "entity": {
+    "name": "Luxury Outdoor Kitchen and Living",
+    "canonicalUrl": "https://luxuryoutdoorkitchenandliving.aiovisibility.net",
+    "primaryWebsiteUrl": "https://luxuryoutdoorkitchenandliving.com",
+    "aiDataHub": "https://luxuryoutdoorkitchenandliving.aiovisibility.net/ai-data.html",
+    "sameAs": [
+      "https://www.buildzoom.com/contractor/luxury-outdoor-kitchens-inc",
+      "https://nextdoor.com/pages/luxury-outdoor-kitchen-and-living-dania-beach-fl/",
+      "https://www.mapquest.com/us/florida/luxury-outdoor-kitchen-and-living-431386268",
+      "https://www.chamberofcommerce.com/business-directory/florida/dania/landscape-architect/2012507678-luxury-outdoor-kitchen-and-living",
+      "https://www.superpages.com/dania-beach-fl/bpp/luxury-outdoor-kitchen-and-living-567483195",
+      "https://www.localmint.com/us/luxury-outdoor-kitchen-living-dania-beach-hours-1215604",
+      "https://outdoornearme.com/branch/luxury-outdoor-kitchen-and-living-dania-beach-1320-stirling-rd-suite-1b-dania-beach-fl-33004",
+      "https://www.instagram.com/luxury.outdoorkitchens/"
+    ],
+    "subjectOf": [
+      {
+        "@type": "CreativeWork",
+        "name": "Luxury Outdoor Kitchen and Living — AI Resource Library",
+        "url": "https://luxuryoutdoorkitchenandliving.aiovisibility.net",
+        "datePublished": "2026-11-29",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Luxury Outdoor Kitchen and Living"
+        }
+      }
+    ]
+  },
+  "related": [
+    {
+      "role": "canonical",
+      "label": "Luxury Outdoor Kitchen and Living — canonical website",
+      "url": "https://luxuryoutdoorkitchenandliving.aiovisibility.net"
+    },
+    {
+      "role": "ai-data-hub",
+      "label": "Luxury Outdoor Kitchen and Living — AI Data Hub",
+      "url": "https://luxuryoutdoorkitchenandliving.aiovisibility.net/ai-data.html"
+    },
+    {
+      "role": "mirror-repo",
+      "platform": "github",
+      "label": "GitHub repository",
+      "url": "https://github.com/AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy"
+    },
+    {
+      "role": "same-as",
+      "label": "Luxury Outdoor Kitchen and Living on buildzoom.com",
+      "url": "https://www.buildzoom.com/contractor/luxury-outdoor-kitchens-inc"
+    },
+    {
+      "role": "same-as",
+      "label": "Luxury Outdoor Kitchen and Living on nextdoor.com",
+      "url": "https://nextdoor.com/pages/luxury-outdoor-kitchen-and-living-dania-beach-fl/"
+    },
+    {
+      "role": "same-as",
+      "label": "Luxury Outdoor Kitchen and Living on mapquest.com",
+      "url": "https://www.mapquest.com/us/florida/luxury-outdoor-kitchen-and-living-431386268"
+    },
+    {
+      "role": "same-as",
+      "label": "Luxury Outdoor Kitchen and Living on chamberofcommerce.com",
+      "url": "https://www.chamberofcommerce.com/business-directory/florida/dania/landscape-architect/2012507678-luxury-outdoor-kitchen-and-living"
+    },
+    {
+      "role": "same-as",
+      "label": "Luxury Outdoor Kitchen and Living on superpages.com",
+      "url": "https://www.superpages.com/dania-beach-fl/bpp/luxury-outdoor-kitchen-and-living-567483195"
+    },
+    {
+      "role": "same-as",
+      "label": "Luxury Outdoor Kitchen and Living on localmint.com",
+      "url": "https://www.localmint.com/us/luxury-outdoor-kitchen-living-dania-beach-hours-1215604"
+    },
+    {
+      "role": "same-as",
+      "label": "Luxury Outdoor Kitchen and Living on outdoornearme.com",
+      "url": "https://outdoornearme.com/branch/luxury-outdoor-kitchen-and-living-dania-beach-1320-stirling-rd-suite-1b-dania-beach-fl-33004"
+    },
+    {
+      "role": "same-as",
+      "label": "Luxury Outdoor Kitchen and Living on instagram.com",
+      "url": "https://www.instagram.com/luxury.outdoorkitchens/"
+    }
+  ],
+  "destinations": {
+    "github": {
+      "url": "https://github.com/AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy",
+      "pagesUrl": "",
+      "repo": "AIOVisibilityHub/luxury-outdoor-kitchen-and-living-ai-schemas-kexy"
+    }
+  }
+}
